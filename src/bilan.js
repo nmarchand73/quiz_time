@@ -190,7 +190,7 @@ function pop(className, html, ms) {
   setTimeout(() => el.remove(), ms);
 }
 
-// Chaque personnage a sa voix : Camille la complicité, Julien le flegme, Manon les lettres, Théo le sport, Léa la science.
+// Chaque personnage a sa voix : Camille la complicité, Paul le flegme, Manon les lettres, Théo le sport, Léa la science.
 // Situations : serie (belle série interrompue), joker (raté malgré le 50/50), facile, difficile, rate, moi (sa propre erreur), bravo.
 const VOICES = {
   Camille: {
@@ -202,7 +202,7 @@ const VOICES = {
     moi: ['Bon. Vous n\'avez rien vu, d\'accord ?', 'J\'avais la bonne réponse. Je l\'ai juste gardée pour moi.'],
     bravo: ['{run} de suite ! Je commence à te regarder autrement.', 'Tu nous laisses quelques miettes, {nom} ?']
   },
-  Julien: {
+  Paul: {
     serie: ['Toutes les bonnes choses, {nom}.', 'La série s\'achève. Sobrement.'],
     joker: ['Une chance sur deux. Tu as choisi l\'autre.', 'Les statistiques te présentent leurs excuses.'],
     facile: ['Audacieux.', 'Une réponse qui a le mérite d\'exister.'],
