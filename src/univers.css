@@ -871,3 +871,95 @@ body.chaine .clock>span{box-sizing:border-box;line-height:1;padding-top:.28em}
   body.chaine.playing .wrap{padding-top:2px;padding-bottom:0;gap:4px}
   body.chaine.playing #app{gap:4px}
 }
+
+/* ================= iPad ================= */
+button{touch-action:manipulation}
+/* Portrait : accueil et réglages tiennent, les trois réglages passent en onglets. */
+@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+  .wrap{padding-top:10px;padding-bottom:10px;gap:10px}#app{gap:10px}
+  .wrap footer{display:none}
+  body.menu .hero h1{font-size:3rem;margin:0}
+  body.menu .games{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  body.menu .games button{padding:14px;gap:8px;min-width:0}
+  body.menu .games button>svg{width:100%;height:auto;max-height:240px}
+  #app:has(.setup.trois)>.hero{display:none}
+  .back{position:static;align-self:flex-start}
+  .mtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .mtabs button{padding:12px 6px;font-size:1rem}
+  .mtabs button[aria-pressed=true]{box-shadow:0 0 0 2px var(--amber) inset;font-weight:700}
+  .setup.trois{display:block}
+  .setup.trois>.panel{display:none}
+  .setup.trois[data-tab="0"]>.panel:nth-of-type(1),.setup.trois[data-tab="1"]>.panel:nth-of-type(2),.setup.trois[data-tab="2"]>.panel:nth-of-type(3){display:block}
+  .setup .players{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-height:none}
+  .setup .players li{min-width:0;margin:0}
+  .wrap:has(.setup.trois){padding-bottom:100px}
+  .setup .startbar{position:fixed}
+  /* Six Phares : équipage sur une ligne, plateau au-dessus, carte en dessous. */
+  body.archipel.playing .crew{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+  body.archipel.playing .crew li{flex-direction:column;justify-content:center;padding:4px;gap:2px;min-width:0}
+  body.archipel.playing .crew li>div:not(.av){max-width:100%;overflow:hidden;font-size:.8rem}
+  body.archipel.playing .crew .lamps{display:none}
+  body.archipel.playing .sea{display:flex;flex-direction:column;gap:10px}
+  body.archipel.playing .map{margin:0 auto;padding:6px;width:min(100%,calc(100dvh - 500px))}
+  body.archipel.playing .map svg{width:100%;height:auto;max-height:none}
+  body.archipel.playing .side{gap:8px;min-height:0;position:relative}
+  body.archipel.playing .card{padding:12px;gap:6px;min-height:0}
+  body.archipel.playing .card .progress{display:none}
+  body.archipel.playing .card .q{font-size:1.35rem;margin:4px 0}
+  body.archipel.playing .dice{margin:0 auto;zoom:.8}
+  body.archipel.playing .side:has(.card.move) .dice{display:none}
+  body.archipel.playing .dock{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:0;padding:0;position:static}
+  body.archipel.playing .dock:has(>:only-child){grid-template-columns:1fr}
+  body.archipel.playing .dock button{min-height:0;padding:10px}
+  body.archipel.playing .choices{grid-template-columns:1fr 1fr;gap:8px}
+  body.archipel.playing .sea:has(.card.ask,.card.told,.card.pick) .map{width:min(100%,calc(100dvh - 700px))}
+}
+/* Paysage : on gagne la hauteur que prennent les barres de Safari. */
+@media(min-width:900px) and (max-width:1200px) and (max-height:850px) and (orientation:landscape){
+  .wrap{padding-top:8px;padding-bottom:8px;gap:8px}#app{gap:8px}
+  .wrap footer{display:none}
+  body.menu .games button>svg{max-height:200px}
+  body.menu .hero h1{margin:0}
+}
+/* Thèmes et bilan resserrés sur les deux orientations. */
+@media(min-width:621px) and (max-width:1200px) and (max-height:850px), (min-width:621px) and (max-width:1100px) and (orientation:portrait){
+  dialog.themes{max-width:min(96vw,900px);width:96vw;max-height:96dvh;padding:12px 14px 0}
+  dialog.themes .banks{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  dialog.themes .banks small{display:none}
+  dialog.themes .banks button{padding:8px;min-height:0;align-items:center}
+  dialog.themes h4{margin:8px 0 4px}
+  dialog.themes .row{padding:8px 0 10px;margin-top:6px}
+  .bilan{gap:10px}
+  .bilan .hero .eyebrow{display:none}
+  .bilan .hero h1{font-size:2rem}
+  .bilan .step.p1 span{height:54px}.bilan .step.p2 span{height:40px}.bilan .step.p3 span{height:30px}
+  .bilan .pcards{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .bilan .pcard{padding:8px 10px}
+  .bilan .pcard p,.bilan .pcard .bar{display:none}
+  .bilan .pcard .cups{gap:3px;margin:4px 0 0}
+  .bilan .pcard .cups b,.bilan .pcard .cups small{display:none}
+  .bilan .film,.bilan .trap{display:none}
+}
+@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+  body.archipel.playing .map{width:min(100%,calc(100dvh - 575px))}
+  body.archipel.playing .sea:has(.card.move) .map{width:min(100%,calc(100dvh - 625px))}
+  body.archipel.playing .sea:has(.card.move) .dock .cap{min-height:0;padding:6px 8px;font-size:.85rem}
+  body.archipel.playing .sea:has(.card.move) .card .sub{display:none}
+}
+@media(min-width:900px) and (max-width:1200px) and (max-height:850px) and (orientation:landscape){
+  .wrap{padding-top:4px;padding-bottom:4px;gap:6px}#app{gap:6px}
+  .bilan{gap:8px}
+}
+@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+  body.archipel.playing .sea:has(.card.told) .map{width:min(100%,calc(100dvh - 760px))}
+}
+@media(min-width:900px) and (max-width:1200px) and (max-height:850px) and (orientation:landscape){
+  .setup.trois{margin-bottom:-2px}
+  body .setup .startbar{padding-top:6px;padding-bottom:6px}
+}
+@media(max-width:620px){
+  body.chaine.playing .qcard:has(.stake){padding:4px 8px;gap:2px}
+  body.chaine.playing .qcard:has(.stake) .stake{margin:0;gap:0;padding:0}
+  body.chaine.playing .qcard:has(.stake) .stake strong{font-size:2.2rem;line-height:1.1}
+  body.chaine.playing .qcard:has(.stake) p{margin:2px 0}
+}
