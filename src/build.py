@@ -1,4 +1,4 @@
-import csv, json, re, pathlib
+import csv, json, re, pathlib, unicodedata
 
 root = pathlib.Path(__file__).resolve().parent.parent
 # La banque d'origine contient des octets Windows-1252 lus comme des caractères de contrôle (’ œ Œ € affichés en carré).
@@ -105,7 +105,8 @@ template = template.replace('__FAMILIES__', json.dumps(families, ensure_ascii=Fa
 # Une banque par catégorie, au format du fichier d'import du jeu.
 (root / 'banques').mkdir(exist_ok=True)
 levels = ['Débutant', 'Confirmé', 'Expert']
-specials = [{'file': f'theme-{n}', 'name': name, 'themes': [name]} for n, name in enumerate(packs, 1)]
+slug = lambda name: re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
+specials = [{'file': 'theme-' + slug(name), 'name': name, 'themes': [name]} for name in packs]
 for f in families + [{'file': '7-culture-generale', 'name': 'Culture générale (hors plateau)', 'themes': general}] + specials:
     rows = sorted((bank['cats'][q[0]], q[1], q[2:]) for q in bank['qs'] if bank['cats'][q[0]] in f['themes'])
     with (root / 'banques' / (f['file'] + '.csv')).open('w', encoding='utf-8-sig', newline='') as out:
