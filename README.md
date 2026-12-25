@@ -42,6 +42,13 @@ Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs au
 | Séries TV | Avant les années 80, Années 80, Années 90, Années 2000, Années 2010-2020, 4e Dimension |
 | Dessins animés | Grands classiques, Années 70-80, Des années 90 à nos jours, Animation japonaise, Cinéma d'animation, Voix et génériques |
 
+## Jouer hors connexion
+
+- **En ligne** : ouvrir la page une fois avec du réseau, attendre quelques secondes, puis elle se rouvre sans connexion. Sur iPhone ou iPad : Safari, « Partager », « Sur l'écran d'accueil » ; ouvrir une première fois cette icône avec du réseau. Sur Android : menu de Chrome, « Ajouter à l'écran d'accueil ».
+- **Sur ordinateur** : enregistrer `index.html` et l'ouvrir d'un double-clic suffit.
+
+Les mises à jour arrivent à la première ouverture avec du réseau (`sw.js`).
+
 ## Construire
 
 `index.html` est généré à partir de `src/` et `data/` :
