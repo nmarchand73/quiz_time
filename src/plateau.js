@@ -74,8 +74,9 @@ function home() {
     <button class="g-chain" data-a="chain">${chainScene()}<b>La Chaîne brisée</b><span>Remplissez la cagnotte, votez, éliminez. Un seul l'emporte.</span><em>Jouer</em></button>
     <button class="g-board" data-a="board">${scene()}<b>Les Six Phares</b><span>Lancez le dé, parcourez la roue, allumez les six phares.</span><em>Jouer</em></button>
   </div>
+  ${read(PALMARES_KEY, null) ? '<div class="quick"><div><button data-a="palmares">🏆 Palmarès</button></div></div>' : ''}
   <p class="count-qs">${BANK.qs.length.toLocaleString('fr-FR')} questions</p>`,
-  { chain: () => setup(), board: () => plSetup(), qchain: replay, qboard: () => { plSetup(); plStart(); }, rchain: resumeChain, rboard: resumeBoard });
+  { chain: () => setup(), board: () => plSetup(), palmares: () => showPalmares(), qchain: replay, qboard: () => { plSetup(); plStart(); }, rchain: resumeChain, rboard: resumeBoard });
 }
 
 const EMBLEMS = {
@@ -261,7 +262,7 @@ function plDraw(fam) {
   if (i === undefined) return null;
   G.seen.add(i); write(SEEN_KEY, [...G.seen]);
   const q = BANK.qs[i];
-  return { cat: catLabel(i), level: LEVELS[q[1]], text: q[2], good: q[3], choices: shuffle(q.slice(3)) };
+  return { at: Date.now(), cat: catLabel(i), level: LEVELS[q[1]], text: q[2], good: q[3], choices: shuffle(q.slice(3)) };
 }
 
 /* ---------- Choix des catégories, commun aux deux jeux ---------- */
@@ -367,7 +368,7 @@ function plStart() {
   const cats = activeCats();
   G = { cfg: { mode: withBots ? 'qcm' : prefs.mode, level: prefs.level, goal: prefs.goal, cats },
         players: names.map(name => ({ name, at: SEA.hub, lit: new Set(), bot: isBot(name) ? { level: prefs.bots[name] } : null })),
-        turn: 0, seen: new Set(read(SEEN_KEY, [])), pools: {} };
+        turn: 0, seen: new Set(read(SEEN_KEY, [])), pools: {}, log: [] };
   const packs = chosenPacks();
   if (prefs.themeMode) {
     if (!packs.length) return plSetup('Choisissez au moins un thème.');
@@ -404,11 +405,12 @@ function plAnswer(good) {
   SFX[good ? 'ok' : 'ko'](); flash(good ? 'ok' : 'ko');
   let note = good ? 'Bonne réponse, vous rejouez.' : 'Raté. La réponse était : ' + G.q.good;
   let lit = false;
-  if (good && G.final) return plWin(p);
+  if (good && G.final) { logAnswer(p, G.q, good, { lit: p.lit.size }); return plWin(p); }
   if (good && node.light && G.fam === node.fam && !p.lit.has(node.fam)) {
     p.lit.add(node.fam); SFX.bank(); lit = true;
     note = p.lit.size >= G.cfg.goal ? 'Tous vos phares brillent. Regagnez le port central, au compte exact.' : 'Le phare est à vous. Vous rejouez.';
   }
+  logAnswer(p, G.q, good, { lit: p.lit.size });
   Object.assign(G, { phase: 'told', good, note });
   plView();
   if (lit) plCelebrate(node.fam);
@@ -425,14 +427,15 @@ function plPick() {
 
 function plWin(p) {
   SFX.win();
+  closeGame('board', p.name);
   screen('pl-win', `<section class="panel center victory">
       ${scene()}
       <p class="eyebrow">L'archipel est illuminé</p>${avatar(p,'xl')}
       <h2>${esc(p.name)} remporte la traversée</h2>
       <div class="bigLamps">${lamps(p)}</div>
       <p class="sub">${p.lit.size} phares allumés et la question finale réussie.</p>
-      <div class="row"><button class="cta" data-a="again">Rejouer</button><button data-a="settings">Changer les réglages</button><button data-a="home">Choisir un jeu</button></div>
-    </section>`, { again: () => { plSetup(); plStart(); }, settings: () => plSetup(), home });
+      <div class="row"><button class="cta" data-a="bilan">📊 Le bilan de la soirée</button><button data-a="again">Rejouer</button><button data-a="settings">Changer les réglages</button><button data-a="home">Choisir un jeu</button></div>
+    </section>`, { bilan: showBilan, again: () => { plSetup(); plStart(); }, settings: () => plSetup(), home });
   window.cine?.('winSea', { colors: [0,1,2,3,4,5].map(k => famAt(k).color) });
   confetti(110);
 }
@@ -631,7 +634,7 @@ function plView() {
       hop(1);
     },
     pick: v => { if (G.phase === 'pick') plAsk(Number(v), G.final); },
-    choose: v => { if (G.phase !== 'ask') return; G.picked = Number(v); plAnswer(q.choices[G.picked] === q.good); },
+    choose: v => { if (G.phase !== 'ask') return; G.picked = Number(v); stampTime(q); plAnswer(q.choices[G.picked] === q.good); },
     yes: () => plAnswer(true),
     no: () => plAnswer(false),
     after: () => plNext(!G.good)

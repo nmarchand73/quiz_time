@@ -292,7 +292,7 @@ function screen(view, html, actions = {}, keymap = {}) {
   lastView = view;
   keys = keymap;
   app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => actions[b.dataset.a](b.dataset.v));
-  const playing = !['home','setup','pl-setup'].includes(view);
+  const playing = !['home','setup','pl-setup','bilan','palmares'].includes(view);
   document.body.classList.toggle('playing', playing);
   $('quit').hidden = !playing;
   if (view !== 'turn') $('stage').classList.remove('tense');
@@ -585,7 +585,7 @@ function start() {
   const withBots = prefs.names.some(isBot);
   if (withBots && prefs.names.every(isBot)) return setup('Ajoutez votre prénom pour jouer.');
   G = { cfg: { mode: withBots ? 'qcm' : prefs.mode, level:prefs.level, dur:prefs.dur, chain:prefs.chain.split(' ').map(Number), cats },
-        players: prefs.names.map(name => ({name, out:false, bot: isBot(name) ? { level: prefs.bots[name], bankAt: 2 + Math.floor(Math.random()*3) } : null})), total: 0, round: 0, seen: new Set(read(SEEN_KEY, [])), pools: {}, starter: null };
+        players: prefs.names.map(name => ({name, out:false, bot: isBot(name) ? { level: prefs.bots[name], bankAt: 2 + Math.floor(Math.random()*3) } : null})), total: 0, round: 0, seen: new Set(read(SEEN_KEY, [])), pools: {}, starter: null, log: [] };
   intro();
 }
 
@@ -619,7 +619,7 @@ function draw() {
   if (i === undefined) return null;
   G.seen.add(i); write(SEEN_KEY, [...G.seen]);
   const q = BANK.qs[i];
-  return { cat: catLabel(i), level: LEVELS[q[1]], text: q[2], good: q[3], choices: shuffle(q.slice(3)) };
+  return { at: Date.now(), cat: catLabel(i), level: LEVELS[q[1]], text: q[2], good: q[3], choices: shuffle(q.slice(3)) };
 }
 
 /* ---------- Manche ---------- */
@@ -675,13 +675,14 @@ function togglePause() {
 
 function snapshot(player) {
   const R = G.R;
-  R.history = [{ turn:R.turn, step:R.step, bank:R.bank, player, stats:{...R.stats.get(player)}, q: G.cfg.mode === 'oral' ? R.q : null }];
+  R.history = [{ log:(G.log ||= []).length, turn:R.turn, step:R.step, bank:R.bank, player, stats:{...R.stats.get(player)}, q: G.cfg.mode === 'oral' ? R.q : null }];
 }
 function undo() {
   const R = G.R, h = R.history.pop();
   if (!h) return;
   Object.assign(R, { turn:h.turn, step:h.step, bank:h.bank, q:h.q, locked:false });
   R.stats.set(h.player, h.stats);
+  G.log.length = h.log;
   R.message = 'Dernière action annulée.';
   turnView();
 }
@@ -744,6 +745,7 @@ function turnView() {
       snapshot(player);
       const gain = Math.min(chain[R.step-1], chain.at(-1) - R.bank);
       R.bank += gain; R.stats.get(player).banked += gain; R.step = 0;
+      logEvent({ p: player.name, bank: gain });
       SFX.bank(); flash('bank');
       if (R.bank >= chain.at(-1)) return endRound('Objectif atteint');
       R.message = money(gain) + ' à l\'abri.'; turnView();
@@ -756,7 +758,7 @@ function turnView() {
     no: () => answer(player, false),
     skip: () => { R.q = draw(); turnView(); },
     choose: v => {
-      R.picked = Number(v); R.locked = true;
+      R.picked = Number(v); R.locked = true; stampTime(q);
       const good = q.choices[R.picked] === q.good;
       SFX[good?'ok':'ko'](); flash(good?'ok':'ko');
       R.message = good ? 'Bonne réponse !' : 'Raté. C\'était : ' + q.good;
@@ -785,11 +787,13 @@ function answer(player, good) {
   snapshot(player);
   R.stats.get(player)[good ? 'ok' : 'ko']++;
   if (!qcm) { SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); R.message = good ? 'Bonne réponse.' : 'Raté. La réponse était : ' + R.q.good; }
+  logAnswer(player, R.q, good, { lost: !good && R.step ? chain[R.step-1] : 0 });
   R.q = null; R.locked = false; R.turn++;
   if (!good) R.step = 0;
   else if (++R.step >= chain.length) {
     const gain = chain.at(-1) - R.bank;
     R.bank += gain; R.stats.get(player).banked += gain;
+    logEvent({ p: player.name, bank: gain });
     return endRound('Chaîne complète !');
   }
   turnView();
@@ -807,6 +811,7 @@ function endRound(title) {
   SFX.end();
   const final = isFinalRound(), won = R.bank * (final ? 3 : 1);
   G.total += won;
+  logEvent({ round: G.round, pot: G.total });
   Object.assign(R, { title, won });
   showEnd();
 }
@@ -846,6 +851,7 @@ function results(votes, r) {
   const max = Math.max(...votes.values());
   const tied = [...votes.keys()].filter(p => votes.get(p) === max);
   const strongest = r[0][0];
+  votes.forEach((n, p) => logEvent({ p: p.name, votes: n }));
   const board = `<ul class="board">${r.map(([p,s],i)=>`<li>${avatar(p)}
       <div><b>${esc(p.name)}</b> ${i===0?'<small>· pilier de la manche</small>':''}<div class="bar"><i style="width:${Math.round(rate(s)*100)}%"></i></div>
       <small>${s.ok} bonne${s.ok>1?'s':''} · ${s.ko} fausse${s.ko>1?'s':''} · ${money(s.banked)} en banque</small></div>
@@ -864,6 +870,7 @@ function results(votes, r) {
 
 function eliminate(player) {
   player.out = true;
+  logEvent({ out: player.name });
   G.starter = ranking().map(([p])=>p).find(p=>!p.out);
   SFX.out(); flash('ko');
   screen('out', `<section class="panel center fall">
@@ -908,7 +915,7 @@ function duelTurn() {
   D.q = q;
   let done = false;
   const bot = D.players[i].bot;
-  const settle = good => { if (qcm && !bot) learn(q.level, good); if (!qcm) { SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); } D.marks[i].push(good); D.n++; D.q = D.pending = null; duelCheck(); };
+  const settle = good => { logAnswer(D.players[i], q, good); if (qcm && !bot) learn(q.level, good); if (!qcm) { SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); } D.marks[i].push(good); D.n++; D.q = D.pending = null; duelCheck(); };
   let pick;
   const view = picked => {
     const locked = picked !== undefined;
@@ -923,7 +930,7 @@ function duelTurn() {
       no: () => settle(false),
       choose: pick = v => {
         if (done) return;
-        done = true;
+        done = true; stampTime(q);
         const good = q.choices[Number(v)] === q.good, game = G;
         SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); D.pending = good; view(Number(v));
         setTimeout(() => { if (G === game) settle(good); }, good ? 2200 : 4000);
@@ -951,13 +958,14 @@ function duelCheck() {
   } else if (a.length === b.length && sa !== sb) winner = sa > sb ? 0 : 1;
   if (winner === null) return duelTurn();
   SFX.win();
+  closeGame('chain', D.players[winner].name);
   screen('win', `<section class="panel center">
       <p class="eyebrow">La chaîne a tenu</p>${avatar(D.players[winner],'xl')}
       <h2>${esc(D.players[winner].name)} remporte la partie</h2>
       <div class="big">${money(G.total)}</div>
       <div class="final-score" aria-label="Score du duel : ${esc(D.players[0].name)} ${sa}, ${esc(D.players[1].name)} ${sb}"><span>${esc(D.players[0].name)}</span><b>${sa}</b><i>–</i><b>${sb}</b><span>${esc(D.players[1].name)}</span></div>
-      <div class="row"><button class="cta" data-a="again">Revanche</button><button data-a="settings">Changer les réglages</button></div>
-    </section>`, { again: replay, settings: () => setup() });
+      <div class="row"><button class="cta" data-a="bilan">📊 Le bilan de la soirée</button><button data-a="again">Revanche</button><button data-a="settings">Changer les réglages</button></div>
+    </section>`, { bilan: showBilan, again: replay, settings: () => setup() });
   window.cine?.('winChain');
   if (!window.cine && !matchMedia('(prefers-reduced-motion: reduce)').matches) for (let k=0;k<90;k++) {
     const c = document.createElement('i');
@@ -1007,7 +1015,7 @@ function resumeChain() {
   if (view === 'duel') {
     const d = G.D;
     if (d.pending == null) return duelTurn();
-    d.marks[d.n % 2].push(d.pending); d.n++; d.q = d.pending = null;
+    logAnswer(d.players[d.n % 2], d.q, d.pending); d.marks[d.n % 2].push(d.pending); d.n++; d.q = d.pending = null;
     return duelCheck();
   }
   // En pleine manche : chrono arrêté jusqu'à « Reprendre ».

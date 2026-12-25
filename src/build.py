@@ -94,6 +94,8 @@ for mark, name in (('/*__PLATEAU_CSS__*/', 'plateau.css'), ('//__PLATEAU_JS__', 
     text = (here / name).read_text(encoding='utf-8')
     if name == 'plateau.css':
         text += (here / 'univers.css').read_text(encoding='utf-8')
+    else:
+        text += (here / 'bilan.js').read_text(encoding='utf-8')
     template = template.replace(mark, text)
 families = json.loads((root / 'data/familles.json').read_text(encoding='utf-8'))
 # Thèmes fourre-tout : hors plateau, car leurs questions ne correspondent à aucune catégorie.

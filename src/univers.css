@@ -618,3 +618,46 @@ body.archipel .banks:has(~ .key) small{display:none}
 /* La largeur suit l'agrandissement. */
 @media(min-width:1380px) and (min-height:880px){.wrap:has(.setup.trois){max-width:1254px}}
 @media(min-width:1700px) and (min-height:1000px){.wrap:has(.setup.trois){max-width:1400px}}
+
+/* ---------- Bilan de la soirée et palmarès ---------- */
+.bilan{display:flex;flex-direction:column;gap:16px;text-align:center}
+.bilan .hero{display:block;text-align:center}
+.podium{display:flex;justify-content:center;align-items:flex-end;gap:10px}
+.step{display:flex;flex-direction:column;align-items:center;gap:6px;width:min(170px,30vw);animation:rise .7s cubic-bezier(.2,1.3,.4,1) both}
+.step span{display:flex;align-items:center;justify-content:center;width:100%;border-radius:12px 12px 0 0;font:800 1.8rem var(--display);background:linear-gradient(#cfd8ea,#7f8ba6);color:#101a30}
+.step.p1{animation-delay:.45s}.step.p1 span{height:92px;background:linear-gradient(#ffe394,#d79c2b)}
+.step.p2{animation-delay:.25s}.step.p2 span{height:64px}
+.step.p3 span{height:46px;background:linear-gradient(#eab489,#a7633a)}
+.records{margin:0;padding:8px 14px;border-radius:999px;align-self:center;background:linear-gradient(90deg,#ffd166,#ffb347);color:#14263f;font-weight:700}
+.pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;text-align:left}
+.pcard{animation:rise .5s var(--d) both;padding:12px 14px}
+.pcard header{display:flex;align-items:center;gap:10px}
+.pcard header b{flex:1;font-size:1.1rem}
+.pcard header strong{font:800 1.6rem var(--display)}
+.pcard p{margin:6px 0 0;font-size:.85rem}
+.pcard .bar{height:8px;border-radius:9px;margin-top:8px;background:rgba(127,139,166,.3);overflow:hidden}
+.pcard .bar i{display:block;height:100%;background:linear-gradient(90deg,#4cc38a,#8be4b4);transform-origin:left;animation:fill 1s calc(var(--d) + .2s) both}
+.pcard .up{color:#2f9e6b;font-weight:600}.pcard .down{color:#d9534f;font-weight:600}
+body.chaine .pcard .up{color:#6fe0a8}body.chaine .pcard .down{color:#ff8b8b}
+.cups{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.cups li{display:flex;align-items:center;gap:5px;border-radius:999px;padding:3px 10px;font-size:.78rem;background:rgba(255,209,102,.2);box-shadow:0 0 0 1px rgba(215,156,43,.6) inset}
+.cups small{opacity:.75}
+.film h3,.trap h3{margin:0 0 8px;font:700 .85rem var(--display);text-transform:uppercase;letter-spacing:.18em}
+.film svg{width:100%;max-height:220px}
+.film text{fill:currentColor;font-size:13px;font-weight:700;text-anchor:middle}
+.film .axis{font-weight:400;opacity:.7;font-size:12px}
+.film rect{fill:#e0a93b}
+.film .grow{transform-box:fill-box;transform-origin:bottom;animation:grow .8s both}
+.film line{stroke:currentColor;stroke-opacity:.15}
+.film polyline{fill:none;stroke-width:3;stroke-linejoin:round;stroke-dasharray:1;animation:trace 1.6s .4s both}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:6px 0 0;font-size:.85rem}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
+.trap p{margin:0 0 6px}.trap b{display:block;font-size:1.15rem}.trap small{opacity:.75}
+.bilan .row{justify-content:center}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+@keyframes fill{from{transform:scaleX(0)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.bilan .cups li b{font:700 .8rem/1.3 system-ui,sans-serif;letter-spacing:0;text-transform:none}
+.bilan .cups li span{font-size:.95rem}
+.trap p b{display:inline;font-size:1rem}
