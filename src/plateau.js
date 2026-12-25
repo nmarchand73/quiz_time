@@ -236,22 +236,26 @@ const packIcon = n => PACK_STYLE[n]?.[1] || ICONS[6];
 const familyOf = cat => { if (isPack(cat)) return 8; if (GENERAL.includes(cat)) return 6; const k = FAMILIES.findIndex(f => f.themes.includes(cat)); return k < 0 ? 5 : k; };
 
 /* Plateau en roue : 42 cases sur le pourtour (dont 6 phares et 12 « relancez »), 6 rayons de 5 cases, un port central. */
+const HQ = [0,5,1,2,4,3];
 const SEA = (() => {
   const nodes = [], edges = [];
   const at = (deg, r) => [300 + r * Math.cos(deg * Math.PI / 180), 300 + r * Math.sin(deg * Math.PI / 180)];
   const add = (deg, r, extra) => { const [x, y] = at(deg, r); return nodes.push({ x, y, next: [], ...extra }) - 1; };
   const link = (a, b) => { nodes[a].next.push(b); nodes[b].next.push(a); edges.push([a, b]); };
+  // Couleurs relevées sur le plateau original. HQ : les phares, dans le sens des aiguilles d'une montre
+  // (bleu, orange, jaune, rose, vert, violet) ; les autres cases se comptent à partir de leur phare.
+  const color = (p, step) => HQ[(p + step) % 6];
   for (let k = 0; k < 6; k++) {
     const top = -90 + 60 * k;
-    add(top, 262, { fam: k, light: true, a0: top - 6, a1: top + 6 });
-    [4, null, 3, 5, null, 2].forEach((step, i) => {
+    add(top, 262, { fam: HQ[k], light: true, a0: top - 6, a1: top + 6 });
+    [3, null, 2, 5, null, 4].forEach((step, i) => {
       const deg = top + 10 + 8 * i;
-      add(deg, 262, { a0: deg - 4, a1: deg + 4, ...(step === null ? { wind: true } : { fam: (k + step) % 6 }) });
+      add(deg, 262, { a0: deg - 4, a1: deg + 4, ...(step === null ? { wind: true } : { fam: color(k, step) }) });
     });
   }
   for (let i = 0; i < 42; i++) link(i, (i + 1) % 42);
-  const ends = [0,1,2,3,4,5].map(k => [3, 1, 4, 2, 5].reduce((prev, step, i) => {
-    const id = add(-90 + 60 * k, 231 - 33.8 * (i + .5), { fam: (k + step) % 6, spoke: k, r: 231 - 33.8 * (i + .5) });
+  const ends = [0,1,2,3,4,5].map(k => [3, 4, 2, 1, 5].reduce((prev, step, i) => {
+    const id = add(-90 + 60 * k, 231 - 33.8 * (i + .5), { fam: color(k, step), spoke: k, r: 231 - 33.8 * (i + .5) });
     link(prev, id);
     return id;
   }, 7 * k));
@@ -409,6 +413,7 @@ function plSetup(error = '') {
       <h4>Traversée</h4>${seg('goal', [[3,'Courte · 3 phares'],[6,'Complète · 6 phares']])}
       <h4>Qui pose les questions ?</h4>${names.some(isBot) ? '<p class="sub">L\'écran : 4 réponses au choix (adversaires IA).</p>' : seg('mode', [['oral','Un joueur'],['qcm','L\'écran, 4 choix']])}
       <h4>Difficulté</h4>${difficulty(names, seg)}
+      ${names.some(isBot) || prefs.mode === 'qcm' ? `<h4>Jokers</h4>${seg('jokers', [[false,'Sans (officiel)'],[true,'50/50 et passer']])}` : ''}
       <h4>Questions</h4>${seg('source', [['all','Toutes'],['recent','Récentes'], ...(custom.length ? [['mine','Les miennes']] : [])])}
     </section>
     <div class="startbar"><p class="error" role="alert">${esc(error)}</p>
@@ -416,7 +421,7 @@ function plSetup(error = '') {
   </div>`, {
     home,
     ...catActions(plSetup),
-    set: v => { const [k, val] = v.split('|'); prefs[k] = k === 'goal' ? Number(val) : val; keep(); plSetup(); },
+    set: v => { const [k, val] = v.split('|'); prefs[k] = k === 'goal' ? Number(val) : k === 'jokers' ? val === 'true' : val; keep(); plSetup(); },
     remove: i => { delete prefs.bots[names[Number(i)]]; names.splice(Number(i), 1); prefs.auto = false; keep(); plSetup(); },
     bot: () => { addBot(); prefs.auto = false; keep(); plSetup(); },
     solo: () => { lineup(6, false); plSetup(); },
@@ -440,26 +445,56 @@ function plStart() {
   if (names.every(isBot)) return plSetup('Ajoutez votre prénom pour jouer.');
   const withBots = names.some(isBot);
   const cats = activeCats();
-  G = { cfg: { mode: withBots ? 'qcm' : prefs.mode, level: prefs.level, goal: prefs.goal, cats },
+  G = { cfg: { mode: withBots ? 'qcm' : prefs.mode, level: prefs.level, goal: prefs.goal, jokers: prefs.jokers, cats },
         players: names.map(name => ({ name, at: SEA.hub, lit: new Set(), bot: isBot(name) ? { level: prefs.bots[name] } : null })),
         turn: 0, seen: new Set(read(SEEN_KEY, [])), pools: {}, log: [] };
   const packs = chosenPacks();
   if (prefs.themeMode) {
     if (!packs.length) return plSetup('Choisissez au moins un thème.');
     G.packs = packs; G.slots = [0,1,2,3,4,5];
-    plNext(false);
+    plOpening();
     return briefRules('board');
   }
   const chosen = [0,1,2,3,4,5].filter(k => BANK.qs.some((q,i) => familyOf(BANK.cats[q[0]]) === k && accepts(i, cats)));
   if (!chosen.length) return plSetup('Choisissez au moins une catégorie.');
   G.slots = [0,1,2,3,4,5].map(k => chosen.includes(k) ? k : chosen[k % chosen.length]);
-  plNext(false);
+  plOpening();
   briefRules('board');
 }
 
 /* ---------- Déroulé d'un tour ---------- */
-// phases : roll, rolling, move, sail, ask, told
+// phases : start, roll, rolling, move, sail, ask, told
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Règle officielle : chacun lance le dé, le plus fort commence ; les ex aequo relancent.
+function plOpening() {
+  const rolls = G.players.map(() => []);
+  let tied = G.players.map((p, i) => i);
+  while (tied.length > 1) {
+    tied.forEach(i => rolls[i].push(1 + Math.floor(Math.random() * 6)));
+    const best = Math.max(...tied.map(i => rolls[i].at(-1)));
+    tied = tied.filter(i => rolls[i].at(-1) === best);
+  }
+  G.turn = tied[0];
+  plNext(false);
+  plUnfold();
+  if (G.players.length < 2) return;
+  Object.assign(G, { phase: 'start', rolls, note: '' });
+  plView();
+}
+
+// Le plateau se compose à l'écran, une fois les règles refermées.
+function plUnfold() {
+  const party = G;
+  const show = () => {
+    if (G !== party) return;
+    if (dlg.open) return setTimeout(show, 300);
+    window.cine?.('wheel', { tiles: SEA.nodes.filter(n => !n.hub).map(n => ({
+      x: (n.x - 300) / 262, y: (300 - n.y) / 262, color: n.wind ? '#f4ead0' : famAt(n.fam).color, wind: !!n.wind,
+      spoke: n.spoke !== undefined, a: -Math.atan2(n.x - 300, 300 - n.y) })) });
+  };
+  setTimeout(show, 0);
+}
 
 function plNext(change = true) {
   if (change) G.turn++;
@@ -573,13 +608,14 @@ function plBoard() {
     return shape + icon(n.wind ? WIND : iconAt(n.fam), n.x, n.y, n.wind ? 20 : 19, n.wind ? '#0e6b74' : '#fffaec', n.wind ? 2.6 : 2.1);
   }).join('');
   const port = `<g class="port"><circle cx="300" cy="300" r="62" fill="#e8d3a2"/><circle cx="300" cy="300" r="55" fill="#0a3240"/>
-    ${[0,1,2,3,4,5].map(k => `<path d="${sector(-120 + 60*k, -60 + 60*k, 30, 55)}" fill="${famAt(k).color}" opacity=".85" stroke="#06101f" stroke-width="2"/>`).join('')}
+    ${[0,1,2,3,4,5].map(k => `<path d="${sector(-120 + 60*k, -60 + 60*k, 30, 55)}" fill="${famAt(HQ[k]).color}" opacity=".85" stroke="#06101f" stroke-width="2"/>`).join('')}
     <circle cx="300" cy="300" r="30" fill="#0a3240" stroke="#e8d3a2" stroke-width="2"/>
     <path d="M300 276l5 19 19 5-19 5-5 19-5-19-19-5 19-5z" fill="#ffd58f"/><circle cx="300" cy="300" r="4" fill="#fff"/></g>`;
   // Les phares du haut sont dessinés en premier pour que ceux du bas passent devant.
   const towers = SEA.lights.map((id, k) => [id, k]).sort((a,b) => N[a[0]].y - N[b[0]].y).map(([id, k]) => {
     const n = N[id];
-    return `<g class="tower" id="L${k}" transform="translate(${n.x.toFixed(1)} ${(n.y-3).toFixed(1)}) scale(.8)" style="--d:-${k*1.3}s">${tower(famAt(k).color)}<circle cy="19" r="11" fill="${famAt(k).color}" stroke="#06101f" stroke-width="2"/>${icon(iconAt(k), 0, 19, 14, '#fffaec')}</g>`;
+    const f = famAt(n.fam);
+    return `<g class="tower" id="L${k}" transform="translate(${n.x.toFixed(1)} ${(n.y-3).toFixed(1)}) scale(.8)" style="--d:-${k*1.3}s">${tower(f.color)}<circle cy="19" r="11" fill="${f.color}" stroke="#06101f" stroke-width="2"/>${icon(iconAt(n.fam), 0, 19, 14, '#fffaec')}</g>`;
   }).join('');
   const pions = G.players.map((p, i) => `<g class="ship" id="ship${i}"><circle class="here" r="24"/><g class="hullg" style="animation-delay:-${i*.6}s">
       <circle cy="4" r="20" fill="#020a18" opacity=".45"/>
@@ -645,7 +681,11 @@ function plView() {
   let body = '', dock = '', keymap = {};
   const famStyle = k => `style="--c:${famAt(k).color}"`;
 
-  if (G.phase === 'roll' || G.phase === 'rolling') {
+  if (G.phase === 'start') {
+    body = `<p class="eyebrow">Qui commence ?</p><ul class="draw">${G.players.map((x, i) => `<li class="${x === p ? 'first' : ''}"><span>${esc(x.name)}</span><b>${G.rolls[i].join(' → ')}</b></li>`).join('')}</ul><div class="q">${esc(p.name)} commence</div>`;
+    dock = `<button class="askbtn" id="roll" data-a="begin">Commencer<kbd>Espace</kbd></button>`;
+    keymap = { ' ':'roll' };
+  } else if (G.phase === 'roll' || G.phase === 'rolling') {
     body = `<div class="q">${bot ? `${esc(p.name)} lance le dé…` : G.phase === 'rolling' ? 'Le dé roule…' : 'À la barre !'}</div>
       ${G.phase === 'roll' && !bot ? `<p class="sub">${p.lit.size >= G.cfg.goal ? 'Vos phares brillent : atteignez le port central au compte exact.' : 'Lancez le dé pour prendre le large.'}</p>` : ''}`;
     if (!bot && G.phase === 'roll') { dock = `<button class="askbtn" id="roll" data-a="roll">Lancer le dé<kbd>Espace</kbd></button>`; keymap[' '] = 'roll'; }
@@ -674,7 +714,7 @@ function plView() {
     body = `<header class="famhead" ${famStyle(G.fam)}><svg viewBox="0 0 24 24"><path d="${iconAt(G.fam)}"/></svg><div><b>${famAt(G.fam).name}</b><small>${esc(q.cat)} · ${q.level}${G.final ? ' · question finale' : node.light && G.fam === node.fam && !p.lit.has(G.fam) ? ' · pour le phare' : ''}</small></div></header><div class="q">${esc(q.text)}</div>`;
     if (qcm) {
       body += `<div class="choices">${q.choices.map((c,i) => `<button id="c${i}" data-a="choose" data-v="${i}" ${told||bot||q.cut?.includes(i)?'disabled':''} class="${told && c===q.good ? 'good' : told && i===G.picked ? 'bad' : q.cut?.includes(i) ? 'cut' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>`;
-      if (!told && !bot) { q.choices.forEach((_,i) => keymap[String(i+1)] = 'c'+i); body += jokerBar(p, q); Object.assign(keymap, jokerKeys); }
+      if (!told && !bot) { q.choices.forEach((_,i) => keymap[String(i+1)] = 'c'+i); if (G.cfg.jokers) { body += jokerBar(p, q); Object.assign(keymap, jokerKeys); } }
     } else if (!told) {
       body += `<div class="answer"><small>Réponse</small>${esc(q.good)}</div>`;
       dock = `<button class="ko" id="no" data-a="no">✕ Faux / passe<kbd>F</kbd></button><button class="ok" id="yes" data-a="yes">✓ Correct<kbd>C</kbd></button>`;
@@ -684,6 +724,7 @@ function plView() {
   }
 
   const act = {
+    begin: () => { if (G.phase !== 'start') return; Object.assign(G, { phase: 'roll', note: 'Bon vent !' }); plView(); },
     roll: () => {
       if (G.phase !== 'roll') return;
       G.die = 1 + Math.floor(Math.random() * 6);
@@ -702,7 +743,7 @@ function plView() {
         if (i < path.length - 1) return plLater('sail', calm() ? 0 : 260, () => hop(i+1));
         plLater('sail', calm() ? 0 : 450, () => {
           const n = SEA.nodes[p.at];
-          if (n.wind) { Object.assign(G, { phase: 'roll', note: 'Case « relancez » : à vous le dé !' }); return plView(); }
+          if (n.wind) { Object.assign(G, { phase: 'roll', note: 'Case « relancez » : à vous le dé !' }); plView(); return window.cine?.('dice'); }
           if (n.hub) return plPick();
           plAsk(n.fam);
         });
@@ -752,6 +793,7 @@ function plView() {
   if (window.innerWidth <= 860 && !bot && (G.phase === 'ask' || G.phase === 'told')) $('card').scrollIntoView({ block: 'start', behavior: 'smooth' });
   plBot(act);
   saveGame();
+  if (G.phase === 'start') auto('#roll', 7000);
   // Après la correction, le tour passe tout seul.
   if (G.phase === 'told' && !bot) auto('#roll', 6000);
   // Une IA (ou le hasard en solitaire) choisit le thème au port.

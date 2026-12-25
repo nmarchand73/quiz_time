@@ -235,7 +235,7 @@ const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; 
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
 /* ---------- Réglages mémorisés ---------- */
-const prefs = Object.assign({ names:[], mode:'oral', level:'prog', ai:'adapt', hist:[[0,0],[0,0],[0,0]], dur:150, chain:CHAINS['Classique'], off:['Mots croisés'], source:'all', bots:{}, goal:6 }, read(PREF_KEY, {}));
+const prefs = Object.assign({ names:[], mode:'oral', level:'prog', ai:'adapt', hist:[[0,0],[0,0],[0,0]], dur:150, chain:CHAINS['Classique'], off:['Mots croisés'], source:'all', bots:{}, goal:6, jokers:false }, read(PREF_KEY, {}));
 // L'ancienne chaîne classique oubliait le palier 800.
 if (prefs.chain === '20 50 100 200 300 450 600 1000') prefs.chain = CHAINS['Classique'];
 const keep = () => write(PREF_KEY, prefs);
@@ -344,6 +344,7 @@ function modal(html) {
   dlg.showModal();
 }
 $('help').onclick = () => modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
+  <li>Au départ, chacun lance le dé : le plus fort commence, et on rejoue les égalités.</li>
   <li>Tous partent du port central. Lancez le dé et avancez du nombre exact de cases, dans la direction de votre choix, sans revenir sur vos pas.</li>
   <li>La question porte sur la catégorie de la case. Bonne réponse : vous rejouez. Erreur : au joueur suivant.</li>
   <li>Une bonne réponse sur un phare l'allume et remplit une part de votre pion.</li>

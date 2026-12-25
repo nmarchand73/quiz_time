@@ -295,12 +295,12 @@ function halve(player, q) {
 // Règles en bref au lancement d'une partie, tant que la case n'est pas cochée (une par jeu).
 const BRIEF = {
   chain: ['La Chaîne brisée', ['⛓️ Chaque bonne réponse fait monter la chaîne, une erreur la brise.', '💰 <b>Banque</b> met les gains à l\'abri, avant de découvrir sa question.', '🗳️ Après chaque manche, un vote élimine un joueur.', '⚔️ Les deux derniers se départagent en duel.']],
-  board: ['Les Six Phares', ['🎲 Lancez le dé et choisissez votre cap.', '❓ La couleur de la case donne la catégorie. Juste : vous rejouez.', '🗼 Une bonne réponse sur un phare l\'allume.', '⚓ Tous les phares allumés, rentrez au port pour la question finale.']]
+  board: ['Les Six Phares', ['🎲 Le plus fort au dé commence.', '🧭 Lancez le dé et choisissez votre cap.', '❓ La couleur de la case donne la catégorie. Juste : vous rejouez.', '🗼 Une bonne réponse sur un phare l\'allume.', '⚓ Tous les phares allumés, rentrez au port pour la question finale.']]
 };
 function briefRules(which) {
   if (prefs.skipRules?.[which]) return;
   const [title, lines] = BRIEF[which];
-  modal(`<h2>${title}</h2><ul class="brief">${lines.map(l => `<li>${l}</li>`).join('')}${which === 'board' ? '<li>✂️ Jokers « 50/50 » et « Passer » : une fois chacun.</li>' : ''}</ul>
+  modal(`<h2>${title}</h2><ul class="brief">${lines.map(l => `<li>${l}</li>`).join('')}${which === 'board' && G?.cfg.jokers ? '<li>✂️ Jokers « 50/50 » et « Passer » : une fois chacun.</li>' : ''}</ul>
     <label class="nomore"><input type="checkbox" id="nomore"> Ne plus afficher</label><div class="row"><button class="cta" data-close>C'est parti</button></div>`);
   const before = dlg.onclose;
   dlg.onclose = () => { if ($('nomore')?.checked) { (prefs.skipRules ||= {})[which] = true; keep(); } before?.(); };

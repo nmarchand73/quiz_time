@@ -486,8 +486,128 @@ function cinema({ glowMap, glow, rnd }) {
   }
   const fade = (obj, k) => obj.traverse(o => { if (o.material && !o.isPoints) o.material.opacity = k; });
 
+  /* ---------- Dans l'esprit du plateau : cases gravées, chérubins, rosace, dés ---------- */
+  // Dessins originaux, tracés à l'encre sur un canevas, gardés en mémoire d'une animation à l'autre.
+  const drawn = new Map();
+  function texture(key, w, h, paint) {
+    if (!drawn.has(key)) {
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      const x = c.getContext('2d'); x.lineCap = x.lineJoin = 'round'; paint(x, w, h);
+      const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; drawn.set(key, t);
+    }
+    return drawn.get(key);
+  }
+  const INK = '#2a1c14';
+  const ENGRAVINGS = [
+    'M38 86L42 34H58L62 86ZM40 34H60M44 34V24H56V34M42 24L50 15 58 24M41 50H59M40 66H60M26 30L40 28M74 30L60 28M24 86H76',            // phare
+    'M22 66H78L68 82H32ZM50 66V16M50 18L76 58H50ZM46 26L26 60H46ZM18 90q8-6 16 0t16 0 16 0 16 0',                                      // voilier
+    'M28 16H72M28 84H72M32 16C32 40 50 40 50 50S32 60 32 84M68 16C68 40 50 40 50 50S68 60 68 84M42 76H58M46 32H54',                     // sablier
+    'M50 20a30 30 0 1 0 .1 0M20 50H80M50 20C34 34 34 66 50 80M50 20C66 34 66 66 50 80M26 34H74M26 66H74',                              // globe
+    'M50 12L57 43 88 50 57 57 50 88 43 57 12 50 43 43ZM50 24a26 26 0 1 0 .1 0M28 28L40 40M72 28L60 40M28 72L40 60M72 72L60 60',          // rose des vents
+    'M34 30a14 14 0 1 0 .1 0M44 50L76 82M66 72L74 64M58 64L66 56M34 40a4 4 0 1 0 .1 0',                                                 // clef
+    'M50 16a7 7 0 1 0 .1 0M50 30V84M34 42H66M18 60C22 92 78 92 82 60M18 60L14 72M18 60L30 66M82 60L86 72M82 60L70 66',                  // ancre
+    'M80 14C50 18 28 42 26 74L20 88M26 74C54 72 72 46 80 14M34 66L62 34M40 70L48 52M52 62L56 42'                                        // plume
+  ].map(d => new Path2D(d));
+  const frameIt = (x, w, h) => { x.strokeStyle = INK; x.lineWidth = 7; x.strokeRect(8, 8, w - 16, h - 16); x.lineWidth = 2; x.strokeRect(17, 17, w - 34, h - 34); };
+  function dieFace(x, cx, cy, s, v, a = 0) {
+    x.save(); x.translate(cx, cy); x.rotate(a);
+    x.fillStyle = '#fffaec'; x.strokeStyle = INK; x.lineWidth = s * .07;
+    x.beginPath(); x.roundRect(-s / 2, -s / 2, s, s, s * .18); x.fill(); x.stroke();
+    x.fillStyle = INK;
+    ({ 1:[4], 2:[0,8], 3:[0,4,8], 4:[0,2,6,8], 5:[0,2,4,6,8], 6:[0,2,3,5,6,8] })[v].forEach(i => {
+      x.beginPath(); x.arc((i % 3 - 1) * s * .27, (Math.floor(i / 3) - 1) * s * .27, s * .085, 0, 7); x.fill();
+    });
+    x.restore();
+  }
+  // Une case du plateau : couleur, double filet et gravure ; les « relancez » portent deux dés.
+  const tileTexture = (color, i, wind) => texture(`t${color}${wind ? 'w' : i % 8}`, 192, 192, (x, w, h) => {
+    x.fillStyle = wind ? '#f4ead0' : color; x.fillRect(0, 0, w, h);
+    frameIt(x, w, h);
+    if (wind) { dieFace(x, 70, 78, 70, 5, -.3); return dieFace(x, 124, 122, 70, 2, .35); }
+    x.save(); x.translate(26, 26); x.scale(1.4, 1.4);
+    x.strokeStyle = INK; x.lineWidth = 3.4; x.stroke(ENGRAVINGS[i % 8]);
+    // Hachures, comme au burin.
+    x.globalAlpha = .28; x.lineWidth = 1;
+    for (let y = 70; y < 92; y += 4) { x.beginPath(); x.moveTo(12 + (y - 70), y); x.lineTo(88 - (y - 70), y); x.stroke(); }
+    x.restore();
+  });
+  // Un angelot vu de profil, les bras tendus vers la droite.
+  const cherubTexture = () => texture('cherub', 256, 256, x => {
+    const skin = '#ffe9c2';
+    const shape = (d, fill = skin) => { const p = new Path2D(d); x.fillStyle = fill; x.fill(p); x.strokeStyle = INK; x.lineWidth = 4.5; x.stroke(p); };
+    shape('M112 108C86 50 40 30 10 46C30 54 34 62 36 72C24 74 20 80 18 90C34 88 42 94 46 100C36 108 36 114 38 122C60 112 80 124 106 130Z', '#fff6df');
+    x.lineWidth = 2.5; x.stroke(new Path2D('M100 106C76 76 56 62 30 54M102 116C80 98 62 90 40 88M104 124C86 116 70 112 52 114'));
+    shape('M108 112C96 134 98 166 116 180C136 192 160 180 162 160C166 140 152 116 136 108Z');
+    shape('M118 176C104 190 90 196 84 214C82 224 96 228 102 220C106 206 122 200 136 188Z');
+    shape('M146 176C150 196 170 204 172 222C176 234 190 228 186 216C182 196 172 186 164 164Z');
+    shape('M128 122C150 134 172 130 196 112C206 100 224 108 214 120C192 146 158 160 132 148Z');
+    shape('M140 44a34 34 0 1 0 .1 0Z');
+    shape('M112 62C100 44 118 26 132 40C134 24 158 24 160 40C176 36 184 56 170 64C166 50 150 52 146 58C138 48 126 50 124 66Z', '#d9a441');
+    x.fillStyle = INK; x.beginPath(); x.arc(156, 74, 3.5, 0, 7); x.fill();
+    x.lineWidth = 3; x.stroke(new Path2D('M152 92q10 6 16-4'));
+    shape('M96 146C116 156 146 150 166 136C170 150 160 164 144 170C124 178 104 170 96 146Z', '#c9546a');
+  });
+  const flat = (map, w, h = w) => new Mesh(new PlaneGeometry(w, h), new MeshBasicMaterial({ map, transparent: true, depthWrite: false, side: DoubleSide, toneMapped: false }));
+  const gilt = () => new MeshStandardMaterial({ color: 0xf1c35b, metalness: 1, roughness: .28, emissive: 0x4a3000, transparent: true });
+  const ring = (r, tube = .045) => new Mesh(new TorusGeometry(r, tube, 8, 96), gilt());
+  // Camembert frappé d'un triangle, comme au pied des rayons.
+  function medallion(color) {
+    const g = new Group(), jewel = gem(color);
+    jewel.rotation.z = Math.PI / 2;
+    g.add(ring(1.3, .07), ring(1.12, .03), jewel);
+    return g;
+  }
+
   /* ---------- Les scènes : chacune renvoie sa durée et une fonction du temps ---------- */
   const shows = {
+    // Début de partie aux Phares : le plateau se compose case par case autour de sa rosace dorée.
+    wheel(root, { tiles }) {
+      const board = new Group(), R = Math.min(halfW(), halfH()) * .78;
+      const items = tiles.map((c, i) => {
+        const m = flat(tileTexture(c.color, i, c.wind), c.spoke ? .12 : .125, c.spoke ? .1 : .16);
+        m.userData = { ...c, d: (i % 7) * .03 + (c.spoke ? .45 : 0) + i * .004, z: rnd(.6, 2.4), s: rnd(-5, 5) };
+        board.add(m); return m;
+      });
+      const rose = new Group();
+      rose.add(ring(.15, .012), ring(.095, .008));
+      for (let k = 0; k < 6; k++) { const s = new Mesh(new CylinderGeometry(.006, .006, .29, 8), gilt()); s.rotation.z = k * Math.PI / 6; rose.add(s); }
+      const rims = [ring(1.09, .008), ring(.78, .006)], burst = sparks([0xffd166, 0xfff1c4], 200, 9);
+      board.add(rose, ...rims);
+      root.add(board, burst);
+      board.scale.setScalar(R);
+      return { dur: 2.7, at: t => {
+        items.forEach(m => {
+          const u = m.userData, k = out(span(t, u.d, u.d + .8)), far = 1 + (1 - k) * 1.8;
+          m.position.set(u.x * far, u.y * far, (1 - k) * u.z);
+          m.rotation.set((1 - k) * u.s, (1 - k) * u.s * .6, u.a);
+        });
+        rose.scale.setScalar(Math.max(.001, back(span(t, 0, .7))));
+        rose.rotation.z = (1 - out(span(t, 0, 1.6))) * 5;
+        rims.forEach((r, i) => r.scale.setScalar(Math.max(.001, out(span(t, .2 + i * .15, 1.3 + i * .15)))));
+        const tilt = Math.sin(Math.PI * span(t, 1.2, 2.5));
+        board.rotation.set(-.55 * tilt, .18 * tilt, -.35 * span(t, 1.3, 2.7));
+        board.scale.setScalar(R * (1 + .25 * span(t, 2.1, 2.7)));
+        burst.userData.at(t - 1.25);
+        fade(board, Math.min(1, t * 4) * (1 - span(t, 2.15, 2.65)));
+      } };
+    },
+    // Case « relancez » : deux dés roulent au travers de l'écran.
+    dice(root) {
+      const pair = [0, 1].map(i => {
+        const g = new Group();
+        [[0,0,.5,0,0,5],[0,0,-.5,0,Math.PI,2],[.5,0,0,0,Math.PI/2,3],[-.5,0,0,0,-Math.PI/2,4],[0,.5,0,-Math.PI/2,0,1],[0,-.5,0,Math.PI/2,0,6]].forEach(([px, py, pz, rx, ry, v]) => {
+          const f = flat(texture('die' + v, 128, 128, x => { x.fillStyle = '#e9dcc0'; x.fillRect(0, 0, 128, 128); dieFace(x, 64, 64, 122, v); }), 1);
+          f.material.depthWrite = true; f.position.set(px, py, pz); f.rotation.set(rx, ry, 0); g.add(f);
+        });
+        g.userData = { i }; root.add(g); return g;
+      });
+      return { dur: 1.35, at: t => pair.forEach(g => {
+        const i = g.userData.i, k = span(t, i * .1, 1.15 + i * .1);
+        g.position.set((-halfW() - 1.5 + out(k) * (halfW() * 1.35 + 1.5)) - i * 1.5, halfH() * .1 - i * .7 + Math.abs(Math.sin(k * 9.4)) * (1 - k) * 2.6, 1);
+        g.rotation.set((1 - out(k)) * 11 + .35, (1 - out(k)) * 8 - .5 + i, i * .4);
+        fade(g, 1 - span(t, 1.05, 1.35));
+      }) };
+    },
     // Entrée dans la Chaîne : des maillons traversent l'écran en frôlant l'objectif.
     enterChain(root) {
       const items = [...Array(14)].map((_, i) => {
@@ -593,21 +713,30 @@ function cinema({ glowMap, glow, rnd }) {
     },
     // Phare allumé : son joyau jaillit, tournoie, puis rejoint la carte de l'équipage.
     light(root, { color, target }) {
-      const jewel = gem(color), halo = glow(color, 7, 0), burst = sparks([color, 0xffffff], 200, 8);
-      root.add(halo, jewel, burst);
+      const jewel = medallion(color), halo = glow(color, 7, 0), burst = sparks([color, 0xffd166, 0xffffff], 200, 8);
+      const angels = [-1, 1].map(side => { const m = flat(cherubTexture(), 2.3); m.userData = { side }; return m; });
+      root.add(halo, ...angels, jewel, burst);
+      const size = Math.min(1, halfW() / 4);
       const to = () => {
         const r = target?.getBoundingClientRect();
         return r ? [(r.left + r.width / 2) / innerWidth * 2 * halfW() - halfW(), halfH() - (r.top + r.height / 2) / innerHeight * 2 * halfH()] : [0, halfH()];
       };
-      return { dur: 2.3, at: t => {
-        const fly = out(span(t, 1.35, 2.1)), [x, y] = to();
-        jewel.position.set(x * fly, y * fly + (1 - fly) * .3, 0);
-        jewel.scale.setScalar(Math.max(.001, back(span(t, 0, .55)) * 1.5 * (1 - fly * .85)));
-        jewel.rotation.set(Math.sin(t * 2) * .35, t * 6.3 * (1 - span(t, .2, 1.3) * .5), Math.PI / 2);
+      return { dur: 2.8, at: t => {
+        const fly = out(span(t, 1.85, 2.6)), [x, y] = to(), come = out(span(t, 0, .9)), leave = out(span(t, 1.85, 2.6));
+        jewel.position.set(x * fly, y * fly + (1 - fly) * .2, .2);
+        jewel.scale.setScalar(Math.max(.001, back(span(t, .15, .8)) * 1.15 * size * (1 - fly * .8)));
+        jewel.rotation.set(Math.sin(t * 2) * .25, Math.sin(t * 3) * .35, (1 - come) * 6);
+        angels.forEach(m => {
+          const side = m.userData.side, bob = Math.sin(t * 9 + side) * .14;
+          m.position.set(side * (2.45 * size + (1 - come) * halfW() + leave * halfW()), bob - .25 + (1 - come) * 2 + leave * 2.5, 0);
+          m.scale.set(-side * size * (1 + Math.sin(t * 18) * .035), size, 1);
+          m.rotation.z = side * (.08 + bob * .3);
+          m.material.opacity = span(t, 0, .25) * (1 - span(t, 2.1, 2.55));
+        });
         halo.position.copy(jewel.position);
-        halo.material.opacity = .7 * span(t, 0, .2) * (1 - span(t, .9, 2));
-        burst.userData.at(t - .2);
-        fade(jewel, 1 - span(t, 2.05, 2.3));
+        halo.material.opacity = .65 * span(t, .2, .5) * (1 - span(t, 1.4, 2.4));
+        burst.userData.at(t - .7);
+        fade(jewel, 1 - span(t, 2.55, 2.8));
       } };
     },
     // Victoire aux Phares : les six joyaux forment la roue, puis feu d'artifice.
@@ -683,16 +812,19 @@ function cinema({ glowMap, glow, rnd }) {
     },
     // Six Phares, changement de joueur : les joyaux des six familles passent en bourrasque.
     gust(root, { colors }) {
-      const items = colors.map((c, i) => { const g = gem(c); g.scale.setScalar(.5); g.userData = { y: (i % 3 - 1) * .45 + rnd(-.15, .15), d: i * .05 }; root.add(g); return g; });
+      const items = [...Array(10)].map((_, i) => {
+        const g = i % 5 === 4 ? flat(tileTexture('#f4ead0', 0, true), 1) : flat(tileTexture(colors[i % colors.length], i, false), 1);
+        g.userData = { y: (i % 4 - 1.5) * .36 + rnd(-.12, .12), d: i * .045, s: rnd(.6, 1) }; g.scale.setScalar(g.userData.s); root.add(g); return g;
+      });
       const p = sparks([0x8ff5ea, 0xfff1c4], 140, 6, .7); root.add(p);
-      return { dur: 1.15, at: t => {
+      return { dur: 1.3, at: t => {
         items.forEach(g => {
-          const u = g.userData, k = span(t, u.d, u.d + .75);
-          g.position.set(-halfW() - 2 + k * (halfW() * 2 + 4), u.y * halfH() + Math.sin(k * 6 + u.d * 30) * .5, 1);
-          g.rotation.set(k * 7, k * 9, k * 4);
-          fade(g, k > 0 && k < 1 ? 1 : 0);
+          const u = g.userData, k = span(t, u.d, u.d + .8);
+          g.position.set(-halfW() - 2 + k * (halfW() * 2 + 4), u.y * halfH() + Math.sin(k * 6 + u.d * 30) * .45, 1);
+          g.rotation.set(Math.sin(k * 7) * .6, k * 6.28, Math.sin(k * 4 + u.d * 9) * .5);
+          g.material.opacity = k > 0 && k < 1 ? 1 : 0;
         });
-        p.position.set(-halfW() + span(t, .1, .9) * halfW() * 2, 0, 0);
+        p.position.set(-halfW() + span(t, .1, .95) * halfW() * 2, 0, 0);
         p.userData.at(t - .1);
       } };
     },
