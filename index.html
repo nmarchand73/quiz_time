@@ -1061,6 +1061,8 @@ body.archipel dialog.themes .row{background-color:#f4e8c8}
 @media(max-width:620px){body.chaine .pods:has(.pod:nth-child(7)){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));row-gap:6px}body.chaine .pods:has(.pod:nth-child(7)) .pod{--y:0px!important}}
 /* Sur téléphone, les équipages tiennent sur deux colonnes pour que le plateau et le dé remontent. */
 @media(max-width:620px){body.archipel .crew{display:grid;grid-template-columns:1fr 1fr;gap:5px;width:100%}body.archipel .crew li{min-width:0;width:auto;margin:0;padding:4px 7px;gap:6px}body.archipel .crew .av{width:28px;height:28px;font-size:.8rem}body.archipel .crew .lamps{gap:1px}body.archipel .crew .lamps i{width:13px;height:13px}body.archipel .crew .lamps svg{width:9px;height:9px}body.archipel .crew .score{font-size:1.1rem}}
+/* La police condensée pose ses chiffres haut : on les redescend au centre du cadran. */
+body.chaine .clock>span{box-sizing:border-box;line-height:1;padding-top:.28em}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
