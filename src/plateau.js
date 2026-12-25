@@ -428,8 +428,8 @@ function plSetup(error = '') {
     e.preventDefault();
     const n = $('name').value.trim();
     if (!n) return;
-    const msg = names.length >= 6 ? '6 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
-    if (!msg) addPlayer(n);
+    const msg = !seatFor(6) ? '6 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
+    if (!msg) addPlayer(n, 6);
     plSetup(msg); $('name').focus();
   };
 }

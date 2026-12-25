@@ -1057,6 +1057,10 @@ body.archipel dialog.themes .row{background-color:#f4e8c8}
 .setup .banks.chosen svg{width:16px;height:16px}
 .setup .banks.chosen b{font-size:.76rem}
 .setup .banks.chosen small{display:none}
+/* Neuf candidats sur téléphone : deux rangées, pour que les prénoms restent lisibles. */
+@media(max-width:620px){body.chaine .pods:has(.pod:nth-child(7)){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));row-gap:6px}body.chaine .pods:has(.pod:nth-child(7)) .pod{--y:0px!important}}
+/* Sur téléphone, les équipages tiennent sur deux colonnes pour que le plateau et le dé remontent. */
+@media(max-width:620px){body.archipel .crew{display:grid;grid-template-columns:1fr 1fr;gap:5px;width:100%}body.archipel .crew li{min-width:0;width:auto;margin:0;padding:4px 7px;gap:6px}body.archipel .crew .av{width:28px;height:28px;font-size:.8rem}body.archipel .crew .lamps{gap:1px}body.archipel .crew .lamps i{width:13px;height:13px}body.archipel .crew .lamps svg{width:9px;height:9px}body.archipel .crew .score{font-size:1.1rem}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -1339,11 +1343,17 @@ function lineup(size, duo = prefs.duo) {
   keep();
 }
 // En solo, le premier prénom saisi remplace « Moi » ; sinon le joueur s'ajoute à la table.
-function addPlayer(n) {
-  const names = prefs.names, mine = names.findIndex(x => x === 'Joueur 1' || x === 'Joueur 2');
+const placeholder = () => soloDefault() ? prefs.names.findIndex(x => x === 'Joueur 1' || x === 'Joueur 2') : -1;
+const seatFor = max => placeholder() >= 0 || prefs.names.length < max || prefs.names.some(isBot);
+function addPlayer(n, max) {
+  const names = prefs.names, mine = placeholder();
   delete prefs.bots[n];
-  if (soloDefault() && mine >= 0) names[mine] = n;
-  else { names.push(n); prefs.auto = false; }
+  if (mine >= 0) names[mine] = n;
+  else {
+    // Table pleine : la dernière IA cède sa place.
+    if (names.length >= max) { const i = names.findLastIndex(isBot); delete prefs.bots[names[i]]; names.splice(i, 1); }
+    names.push(n); prefs.auto = false;
+  }
   keep();
 }
 function difficulty(names, seg) {
@@ -1357,7 +1367,7 @@ function setup(error = '') {
   if (soloDefault()) lineup(9);
   const names = prefs.names;
   const seg = (key, list) => `<div class="seg">${list.map(([v,l]) => `<button aria-pressed="${String(prefs[key])===String(v)}" data-a="set" data-v="${key}|${v}">${l}</button>`).join('')}</div>`;
-  const open = [...app.querySelectorAll('details')].map(d => d.open);
+  const open = ['.panel:not(.reglages) details', '.reglages details'].map(s => !!app.querySelector(s)?.open);
   screen('setup', `
   <button class="back" data-a="home">← Choisir un jeu</button>
   <section class="hero">
@@ -1412,8 +1422,8 @@ function setup(error = '') {
     e.preventDefault();
     const n = $('name').value.trim();
     if (!n) return;
-    const msg = names.length >= 9 ? '9 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
-    if (!msg) addPlayer(n);
+    const msg = !seatFor(9) ? '9 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
+    if (!msg) addPlayer(n, 9);
     setup(msg); $('name').focus();
   };
 }
@@ -1642,7 +1652,7 @@ function answer(player, good) {
 
 /* ---------- Bilan et vote ---------- */
 const rate = s => s.ok + s.ko ? s.ok / (s.ok + s.ko) : 0;
-const ranking = () => [...G.R.stats.entries()].sort(([,a],[,b]) => rate(b) - rate(a) || b.ok - a.ok || b.banked - a.banked || a.ko - b.ko);
+const ranking = () => [...G.R.stats.entries()].sort(([,a],[,b]) => b.ok - a.ok || a.ko - b.ko || b.banked - a.banked);
 
 function endRound(title) {
   clearInterval(tick);
@@ -1743,6 +1753,7 @@ function duelIntro(strongest) {
       duelTurn();
     }
   });
+  if (strongest.bot) auto('[data-a=first]', 6000);
 }
 
 const duelBoard = active => `<div class="duel">${G.D.players.map((p,k) => {
@@ -2324,8 +2335,8 @@ function plSetup(error = '') {
     e.preventDefault();
     const n = $('name').value.trim();
     if (!n) return;
-    const msg = names.length >= 6 ? '6 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
-    if (!msg) addPlayer(n);
+    const msg = !seatFor(6) ? '6 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
+    if (!msg) addPlayer(n, 6);
     plSetup(msg); $('name').focus();
   };
 }
