@@ -1064,6 +1064,163 @@ body.archipel dialog.themes .row{background-color:#f4e8c8}
 /* La police condensée pose ses chiffres haut : on les redescend au centre du cadran. */
 body.chaine .clock>span{box-sizing:border-box;line-height:1;padding-top:.28em}
 
+/* ================= Téléphone : chaque écran tient sans défiler ================= */
+.mtabs{display:none}
+@media(max-width:620px){
+  .wrap{padding-top:6px;padding-bottom:6px;gap:6px}#app{gap:6px}
+  .wrap footer{display:none}
+  .wrap header{min-height:0}
+  body header .icon{width:36px;height:36px;min-width:0;min-height:0;padding:6px}
+  /* Accueil */
+  body.menu .hero{display:block;text-align:center}
+  body.menu .hero h1{font-size:2rem;margin:0}
+  body.menu .hero .eyebrow,.count-qs{margin:0}
+  body.menu .games{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  body.menu .games button{padding:8px;gap:4px;min-width:0}
+  body.menu .games button>svg{height:auto;max-height:110px;width:100%}
+  body.menu .games b{font-size:1rem}
+  body.menu .games span{font-size:.72rem;line-height:1.3}
+  body.menu .quick{gap:4px;margin:0}
+  body.menu .quick button{padding:6px 10px;font-size:.85rem}
+  /* Réglages : un panneau à la fois */
+  #app:has(.setup.trois)>.hero{display:none}
+  .back{position:static;align-self:flex-start;padding:3px 10px}
+  .mtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .mtabs button{padding:7px 4px;font-size:.85rem}
+  .mtabs button[aria-pressed=true]{box-shadow:0 0 0 2px var(--amber) inset;font-weight:700}
+  .setup.trois{gap:0}
+  .setup.trois>.panel{display:none;padding:10px}
+  .setup.trois[data-tab="0"]>.panel:nth-of-type(1),.setup.trois[data-tab="1"]>.panel:nth-of-type(2),.setup.trois[data-tab="2"]>.panel:nth-of-type(3){display:block}
+  .setup.trois h3{display:none}
+  .setup .players{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-height:none}
+  .setup .players li{min-width:0;padding:3px 4px;gap:4px;margin:0}
+  .setup .players .av{width:24px;height:24px;font-size:.7rem;flex:none}
+  .setup .players span,.setup .players .pname{font-size:.78rem;min-width:0;padding:2px}
+  .setup .players small{display:block;font-size:.66rem}
+  .setup .players li button{padding:2px 6px;min-height:0}
+  .setup .banks{grid-template-columns:1fr 1fr;gap:5px}
+  .setup .banks button{gap:6px;padding:4px 6px;min-width:0}
+  .setup .banks svg{width:18px;height:18px;flex:none}
+  .wrap:has(.setup.trois){padding-bottom:70px}
+  .setup .startbar{position:fixed;padding:6px 16px 8px}
+  body .setup .startbar .cta{padding:9px 26px;font-size:1rem}
+  /* Choix des thèmes */
+  dialog.themes{padding:10px 10px 0;max-width:98vw;max-height:98dvh}
+  body dialog.themes h2{font-size:1.1rem}
+  dialog.themes h4{margin:5px 0 3px}
+  dialog.themes .banks{grid-template-columns:1fr 1fr;gap:4px}
+  dialog.themes .banks button{padding:4px 6px;gap:5px;align-items:center;min-height:0}
+  dialog.themes .banks small{display:none}
+  dialog.themes .banks b{font-size:.74rem;line-height:1.15}
+  dialog.themes .banks svg{width:17px;height:17px}
+  dialog.themes .row{padding:5px 0 8px;margin-top:4px}
+  /* Chaîne : la manche */
+  body.chaine.playing .hud{gap:6px}
+  body.chaine.playing .hud .stat{padding:4px 8px}
+  body.chaine.playing .clock{width:66px;height:66px}
+  body.chaine.playing .clock>span{width:56px;height:56px;font-size:1.45rem}
+  body.chaine.playing .pods:has(.pod:nth-child(7)){grid-template-columns:repeat(9,minmax(0,1fr));gap:2px}
+  body.chaine.playing .pods .pod{padding:2px 0;min-width:0}
+  body.chaine.playing .pods:has(.pod:nth-child(7)) .pod span{display:none}
+  body.chaine.playing .pods .av{width:30px;height:30px;font-size:.75rem}
+  body.chaine.playing .arena{gap:6px}
+  body.chaine.playing .ladder{padding:4px;gap:2px}
+  body.chaine.playing .ladder li{padding:3px 0;font-size:.75rem;min-height:0}
+  body.chaine.playing .qcard{padding:10px;gap:6px;min-height:0}
+  body.chaine.playing .qcard .q{font-size:1.05rem;line-height:1.3;margin:2px 0}
+  body.chaine.playing .qcard .tag{font-size:.68rem}
+  body.chaine.playing .choices{grid-template-columns:1fr;gap:5px}
+  body.chaine.playing .choices button{padding:6px 10px;font-size:.88rem;min-height:0;line-height:1.2}
+  body.chaine.playing .stake strong{font-size:3.6rem}
+  body.chaine.playing .note:empty{display:none}
+  body.chaine.playing .dock{margin:0;padding:0;position:static}
+  body.chaine.playing .dock button{padding:8px 12px;min-height:0}
+  /* Verdict : neuf lignes serrées */
+  body.playing .board{gap:3px;margin:6px 0}
+  body.playing .board li{padding:2px 8px;gap:8px}
+  body.playing .board .av{width:26px;height:26px;font-size:.7rem}
+  body.playing .board .bar{display:none}
+  body.playing .board b,body.playing .board small{font-size:.74rem;line-height:1.2}
+  body.playing .board .votes{font-size:1rem}
+  body.playing .board .votes small,body.playing .board .votes br{display:none}
+  body.playing #app .panel.center{padding:10px}
+  /* Bilan et palmarès */
+  .bilan{gap:8px}
+  .bilan .hero .eyebrow{display:none}
+  .bilan .hero h1{font-size:1.6rem}
+  .bilan .podium .av{width:36px;height:36px;font-size:.85rem}
+  .bilan .step span{font-size:1.1rem}
+  .bilan .step.p1 span{height:44px}.bilan .step.p2 span{height:32px}.bilan .step.p3 span{height:24px}
+  .bilan .pcards{grid-template-columns:1fr 1fr;gap:5px}
+  .bilan .pcard{padding:6px 8px}
+  .bilan .pcard header{gap:4px}
+  .bilan .pcard header .av{width:22px;height:22px;font-size:.65rem}
+  .bilan .pcard header b{font-size:.78rem}
+  .bilan .pcard header strong{font-size:.95rem}
+  .bilan .pcard p,.bilan .pcard .bar{display:none}
+  .bilan .pcard .cups{gap:2px;margin:2px 0 0}
+  .bilan .pcard .cups li{padding:0 3px}
+  .bilan .pcard .cups b,.bilan .pcard .cups small{display:none}
+  .bilan .film,.bilan .trap{display:none}
+  /* Six Phares : la partie */
+  body.archipel.playing .crew{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+  body.archipel.playing .crew li{flex-direction:column;padding:2px;gap:0;justify-content:center}
+  body.archipel.playing .crew li>div:not(.av){display:none}
+  body.archipel.playing .crew .av{width:24px;height:24px;font-size:.68rem}
+  body.archipel.playing .crew .score{font-size:.85rem}
+  body.archipel.playing .sea{display:flex;flex-direction:column;gap:6px}
+  body.archipel.playing .map{padding:4px;margin:0 auto;width:min(100%,calc(100dvh - 350px))}
+  body.archipel.playing .map svg{width:100%;height:auto;max-height:none}
+  body.archipel.playing .side{gap:6px;position:relative;min-height:0}
+  body.archipel.playing .card{padding:8px;gap:4px;min-height:0}
+  body.archipel.playing .card .who,body.archipel.playing .card .progress{display:none}
+  body.archipel.playing .card .q{font-size:1.05rem;line-height:1.3;margin:2px 0}
+  body.archipel.playing .card .sub{margin:0;font-size:.82rem}
+  body.archipel.playing .card .note{margin:2px 0;font-size:.82rem}
+  body.archipel.playing .dice{margin:0 auto;zoom:.7}
+  body.archipel.playing .dock{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:0;padding:0;position:static}
+  body.archipel.playing .dock:has(>:only-child){grid-template-columns:1fr}
+  body.archipel.playing .dock button{padding:6px 8px;min-height:0;font-size:.85rem}
+  body.archipel.playing .choices{grid-template-columns:1fr;gap:5px}
+  body.archipel.playing .choices button{padding:6px 10px;font-size:.88rem;min-height:0;line-height:1.2}
+  body.archipel.playing .jokers button{padding:4px 8px;min-height:0}
+  /* Pendant la question, la carte laisse la place à la question. */
+  body.archipel.playing .sea:has(.card.ask,.card.told) .map{display:none}
+}
+@media(max-width:620px){
+  body.archipel.playing .side:has(.card.move) .dice{display:none}
+  body.archipel.playing .card.move .sub{display:none}
+  body.archipel.playing .sea:has(.card.pick) .map{display:none}
+  body.archipel.playing .sea:has(.card.move) .dock .cap{min-height:0;padding:4px 6px;font-size:.76rem}
+  body.archipel.playing .sea:has(.card.move) .dock .cap svg{width:16px;height:16px}
+  body.playing .victory .scene{width:130px;margin:0 auto}
+  body.playing .victory .av.xl{width:54px;height:54px;font-size:1.2rem}
+  body.playing .victory h2{font-size:1.3rem;margin:2px 0}
+  body.playing .victory .row{gap:5px}
+  body.playing .victory .row button{padding:7px 10px;font-size:.85rem}
+  body.chaine.playing .stake strong{font-size:3.2rem}
+  body.chaine.playing .duel .panel{padding:8px}
+  body.chaine.playing .duel .av{width:30px;height:30px}
+}
+@media(max-width:620px){
+  body.chaine.playing .qcard{padding:8px}
+  body.chaine.playing .stake strong{font-size:2.8rem}
+  body.chaine.playing .duel .panel{padding:5px}
+  body.chaine.playing .duel b{font-size:.85rem}
+  body.archipel.playing .map{width:min(100%,calc(100dvh - 370px))}
+  body.archipel.playing .card.told{padding:5px 8px;gap:2px}
+  body.archipel.playing .card.told .q{font-size:.95rem}
+  body.archipel.playing .card.told .choices button{padding:4px 10px}
+}
+@media(max-width:620px){
+  /* La réplique des IA passe en haut, sur l'en-tête, pour ne masquer aucun bouton. */
+  body .taunt{top:4px;bottom:auto;left:8px;right:96px;padding:4px 8px}
+  body .taunt p{font-size:.74rem;line-height:1.2}
+  body .taunt .av{width:26px;height:26px;font-size:.7rem}
+  body.chaine.playing .wrap{padding-top:2px;padding-bottom:0;gap:4px}
+  body.chaine.playing #app{gap:4px}
+}
+
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -1135,6 +1292,7 @@ const flash = kind => { const f = $('flash'); f.className = 'flash'; void f.offs
 function screen(view, html, actions = {}, keymap = {}) {
   const fresh = view !== lastView;
   app.innerHTML = html;
+  mobileTabs();
   if (fresh) { window.scrollTo(0,0); [...app.children].forEach(el => el.classList.add('enter')); }
   lastView = view;
   keys = keymap;
@@ -1144,6 +1302,19 @@ function screen(view, html, actions = {}, keymap = {}) {
   $('quit').hidden = !playing;
   if (view !== 'turn') $('stage').classList.remove('tense');
   saveGame();
+}
+// Sur téléphone, les trois panneaux de réglage deviennent trois onglets.
+let mtab = 0;
+function mobileTabs() {
+  const setup = app.querySelector('.setup.trois');
+  if (!setup) return;
+  const bar = document.createElement('div');
+  bar.className = 'mtabs';
+  bar.innerHTML = ['Joueurs', 'Catégories', 'La partie'].map((n, i) => `<button type="button">${n}</button>`).join('');
+  const show = i => { mtab = i; setup.dataset.tab = i; [...bar.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
+  [...bar.children].forEach((b, i) => b.onclick = () => show(i));
+  setup.before(bar);
+  show(mtab);
 }
 // Enchaînement automatique : une barre se vide sur le bouton, puis il se déclenche. Un clic va plus vite.
 function auto(sel, ms) {

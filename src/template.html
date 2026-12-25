@@ -268,6 +268,7 @@ const flash = kind => { const f = $('flash'); f.className = 'flash'; void f.offs
 function screen(view, html, actions = {}, keymap = {}) {
   const fresh = view !== lastView;
   app.innerHTML = html;
+  mobileTabs();
   if (fresh) { window.scrollTo(0,0); [...app.children].forEach(el => el.classList.add('enter')); }
   lastView = view;
   keys = keymap;
@@ -277,6 +278,19 @@ function screen(view, html, actions = {}, keymap = {}) {
   $('quit').hidden = !playing;
   if (view !== 'turn') $('stage').classList.remove('tense');
   saveGame();
+}
+// Sur téléphone, les trois panneaux de réglage deviennent trois onglets.
+let mtab = 0;
+function mobileTabs() {
+  const setup = app.querySelector('.setup.trois');
+  if (!setup) return;
+  const bar = document.createElement('div');
+  bar.className = 'mtabs';
+  bar.innerHTML = ['Joueurs', 'Catégories', 'La partie'].map((n, i) => `<button type="button">${n}</button>`).join('');
+  const show = i => { mtab = i; setup.dataset.tab = i; [...bar.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
+  [...bar.children].forEach((b, i) => b.onclick = () => show(i));
+  setup.before(bar);
+  show(mtab);
 }
 // Enchaînement automatique : une barre se vide sur le bouton, puis il se déclenche. Un clic va plus vite.
 function auto(sel, ms) {
