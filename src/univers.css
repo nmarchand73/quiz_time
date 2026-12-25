@@ -685,3 +685,26 @@ body.archipel *,.games .g-board *{font-variant-numeric:lining-nums!important}
 .brief{list-style:none;margin:12px 0;padding:0;display:flex;flex-direction:column;gap:8px;text-align:left}
 .nomore{display:flex;align-items:center;justify-content:center;gap:8px;margin:6px 0 2px;cursor:pointer}
 .nomore input{width:18px;height:18px}
+
+/* Choix des soirées à thème. */
+.pickth{width:100%;display:block;font-weight:700;padding:9px 12px}
+.pickth small{display:block;font-weight:400;opacity:.7;font-size:.75rem}
+.setup .banks.chosen{margin-top:8px;max-height:calc(100dvh - 520px);min-height:52px;overflow:auto}
+dialog.themes{max-width:min(1080px,96vw);width:1080px;max-height:92dvh;padding:18px 20px 0}
+body dialog.themes h2{margin:0;font-size:1.5rem}
+body dialog.themes .row .cta{padding:8px 30px;font-size:1rem}
+dialog.themes h4{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;opacity:.75;margin:10px 0 5px}
+dialog.themes .banks{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:7px}
+dialog.themes .banks button{display:flex;align-items:flex-start;gap:9px;padding:8px 10px;opacity:1;text-align:left;min-width:0}
+dialog.themes .banks svg{width:24px;height:24px;flex:none}
+dialog.themes .banks b{font-size:.92rem;display:block}
+dialog.themes .banks small{display:block;font-size:.68rem;line-height:1.3;opacity:.75}
+dialog.themes .row{position:sticky;bottom:0;background:inherit;background-color:#0c1729;padding:10px 0 14px;margin-top:10px;justify-content:center}
+body.chaine dialog.themes .row{background-color:#1c0b12}
+body.archipel dialog.themes .row{background-color:#f4e8c8}
+/* Sélection : des étiquettes serrées, pour que plusieurs thèmes tiennent sans être coupés. */
+.setup .banks.chosen{display:flex;flex-wrap:wrap;align-content:flex-start;gap:5px}
+.setup .banks.chosen button{flex:1 1 auto;width:auto;gap:6px;padding:3px 8px}
+.setup .banks.chosen svg{width:16px;height:16px}
+.setup .banks.chosen b{font-size:.76rem}
+.setup .banks.chosen small{display:none}

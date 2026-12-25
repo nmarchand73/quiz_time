@@ -1,0 +1,401 @@
+﻿theme;niveau;question;reponse;fausse1;fausse2;fausse3
+Culture geek;Débutant;Au XIXe siècle, quelle Britannique a rédigé des notes célèbres sur la machine analytique de Charles Babbage ?;Ada Lovelace;Florence Nightingale;Mary Shelley;Jane Austen
+Culture geek;Débutant;Combien de bits compte un octet ?;8;4;10;16
+Culture geek;Débutant;Comment appelle-t-on la consigne écrite que l'on donne à une IA générative pour obtenir une réponse ?;Un prompt;Un cookie;Un firmware;Un pixel
+Culture geek;Débutant;Comment appelle-t-on la nouvelle version qui corrige les défauts d'un logiciel ?;Une mise à jour;Une mise en page;Une mise en veille;Une mise au rebut
+Culture geek;Débutant;Comment appelle-t-on la phase pendant laquelle un modèle ajuste ses réglages à partir de données ?;L'entraînement;La fermentation;La compilation;La sauvegarde
+Culture geek;Débutant;Comment appelle-t-on la suite d'instructions, semblable à une recette, qui résout un problème ?;Un algorithme;Un octet;Un protocole Wi-Fi;Un écosystème
+Culture geek;Débutant;Comment appelle-t-on le défaut d'une IA qui reproduit les préjugés présents dans ses données ?;Un biais;Un rebond;Un écho réseau;Un court-circuit
+Culture geek;Débutant;Comment appelle-t-on le fait de se costumer en personnage de fiction ?;Le cosplay;Le fandom;Le roleplay en ligne;Le fanzine
+Culture geek;Débutant;Comment appelle-t-on le stockage de fichiers sur des serveurs distants accessibles en ligne ?;Le cloud;Le cache;Le clavier;Le cluster local
+Culture geek;Débutant;Comment appelle-t-on le symbole # qui sert à classer des publications ?;Le hashtag;Le pingback;Le smiley;Le tweet
+Culture geek;Débutant;Comment appelle-t-on les bandes dessinées japonaises ?;Des mangas;Des manhwas;Des comics;Des fumetti
+Culture geek;Débutant;Comment appelle-t-on les messages publicitaires non désirés reçus par courriel ?;Le spam;Le cache;Le cloud;Le flux
+Culture geek;Débutant;Comment appelle-t-on un logiciel dont on peut consulter, modifier et redistribuer le code ?;Un logiciel libre;Un logiciel propriétaire;Un logiciel embarqué;Un logiciel fantôme
+Culture geek;Débutant;Comment appelle-t-on un logiciel malveillant qui réclame de l'argent pour rendre les fichiers chiffrés ?;Un rançongiciel;Un pare-feu;Un partagiciel;Un gratuiciel
+Culture geek;Débutant;Comment appelle-t-on une fausse vidéo très réaliste produite par IA, qui fait dire à quelqu'un ce qu'il n'a pas dit ?;Un deepfake;Un mème;Un gif;Un podcast
+Culture geek;Débutant;Comment appelle-t-on une image ou un texte humoristique reproduit et détourné massivement en ligne ?;Un mème;Un pixel;Un plug-in;Un proxy
+Culture geek;Débutant;Comment appelle-t-on, dans l'argot en ligne, une personne qui provoque pour énerver les autres ?;Un troll;Un geek;Un lurker;Un nerd
+Culture geek;Débutant;Comment désigne-t-on une personne qui diffuse en direct ses parties de jeu vidéo ?;Un streamer;Un modérateur;Un codeur;Un testeur
+Culture geek;Débutant;Comment l'entreprise française Mistral AI a-t-elle baptisé en 2024 son assistant conversationnel ?;Le Chat;Le Coq;La Plume;Le Hibou
+Culture geek;Débutant;Comment nomme-t-on le fait qu'un modèle de langage invente une information fausse avec aplomb ?;Une hallucination;Une insomnie;Une amnésie;Une allergie
+Culture geek;Débutant;Comment s'appelait l'ordinateur d'Apple lancé en 1984 avec une souris et une interface graphique ?;Macintosh;Amiga;Spectrum;Thinkpad
+Culture geek;Débutant;Comment s'appelle l'assistant d'IA de Microsoft intégré notamment à sa suite bureautique ?;Copilot;Gemini;Le Chat;Clippy
+Culture geek;Débutant;Comment surnomme-t-on un débutant dans un jeu vidéo ou en informatique ?;Un noob;Un boss;Un modo;Un streamer
+Culture geek;Débutant;Dans l'apprentissage « supervisé », qu'accompagne généralement chaque exemple fourni à la machine ?;La réponse attendue;Une photo du programmeur;Un mot de passe;Un prix de vente
+Culture geek;Débutant;Dans le manga « Dragon Ball », comment s'appelle le héros à queue de singe ?;Son Goku;Vegeta;Naruto;Luffy
+Culture geek;Débutant;Dans quel jeu de Nintendo les joueurs s'affrontent-ils en kart en se lançant des carapaces ?;Mario Kart;F-Zero;Crash Team Racing;Gran Turismo
+Culture geek;Débutant;Dans quel jeu de société faut-il découvrir le coupable, l'arme et la pièce du crime ?;Le Cluedo;Le Scrabble;Le Trivial Pursuit;Mille Bornes
+Culture geek;Débutant;Dans quel jeu de tir et de survie, devenu un phénomène en 2017, construit-on des murs pour se protéger ?;Fortnite;Counter-Strike;Overwatch;Doom
+Culture geek;Débutant;Dans quel lieu la légende situe-t-elle les débuts d'Apple, en 1976 ?;Un garage;Un grenier à blé;Une cave à vin;Un wagon
+Culture geek;Débutant;Dans un jeu de rôle classique, qui décrit le monde et arbitre la partie ?;Le maître du jeu;Le banquier;Le capitaine;Le croupier
+Culture geek;Débutant;Dans « Le Seigneur des anneaux », quelle créature surnomme l'Anneau « mon précieux » ?;Gollum;Sauron;Saroumane;Grima
+Culture geek;Débutant;Dans « Pokémon », quelle petite créature électrique jaune accompagne Sacha ?;Pikachu;Évoli;Salamèche;Rondoudou
+Culture geek;Débutant;Dans « Super Mario », quel reptile à carapace enlève régulièrement la princesse Peach ?;Bowser;Ganondorf;King K. Rool;Donkey Kong
+Culture geek;Débutant;De quel organe les réseaux de neurones artificiels s'inspirent-ils de loin ?;Le cerveau;Le cœur;Le foie;Le poumon
+Culture geek;Débutant;En 1997, quel champion du monde d'échecs a perdu un match contre l'ordinateur Deep Blue ?;Garry Kasparov;Anatoli Karpov;Bobby Fischer;Magnus Carlsen
+Culture geek;Débutant;En 2016, quel programme de DeepMind a battu le champion de go Lee Sedol ?;AlphaGo;AlphaFold;Deep Blue;Stockfish
+Culture geek;Débutant;En quelle année la série de football « FIFA » d'Electronic Arts a-t-elle été rebaptisée « EA Sports FC » ?;2023;2019;2021;2025
+Culture geek;Débutant;Que désigne l'abréviation « LLM », très employée à propos des assistants conversationnels ?;Un grand modèle de langage;Un logiciel libre de messagerie;Une licence logicielle mondiale;Un langage de la machine
+Culture geek;Débutant;Que désigne l'abréviation « RAM » ?;La mémoire vive;La carte mère;Le disque dur;L'alimentation
+Culture geek;Débutant;Que désigne le « streaming » ?;Une diffusion lue au fur et à mesure de la réception;Un envoi de fax;Une sauvegarde sur disquette;Un nettoyage du disque
+Culture geek;Débutant;Que faut-il principalement fournir à un système d'apprentissage automatique pour qu'il apprenne ?;Des exemples en grand nombre;De l'électricité statique;Un écran tactile;Une imprimante
+Culture geek;Débutant;Que signifie l'expression « LOL » ?;Rire aux éclats;Au revoir;Je ne sais pas;À bientôt
+Culture geek;Débutant;Que signifie un « bug » en informatique ?;Une erreur dans un programme;Une mise à jour payante;Une souris sans fil;Un virus bénéfique
+Culture geek;Débutant;Que signifie « IRL », abréviation courante en ligne ?;Dans la vraie vie;Dans la salle de jeu;Internet en ligne;Il rigole lourdement
+Culture geek;Débutant;Que signifient les trois « w » placés au début de nombreuses adresses de sites ?;World Wide Web;World Web Window;Wide Window World;Web World Wire
+Culture geek;Débutant;Quel Français du XVIIe siècle construisit une célèbre machine à additionner et soustraire, ancêtre des calculateurs ?;Blaise Pascal;René Descartes;Pierre de Fermat;Marin Mersenne
+Culture geek;Débutant;Quel appareil de calcul géant, mis en service aux États-Unis en 1945, figure parmi les premiers ordinateurs électroniques ?;ENIAC;Minitel;Pascaline;Macintosh
+Culture geek;Débutant;Quel assistant vocal Apple a-t-il intégré à l'iPhone 4S en 2011 ?;Siri;Alexa;Cortana;Bixby
+Culture geek;Débutant;Quel célèbre réflexe recommande-t-on d'abord face à un appareil qui plante ?;L'éteindre puis le rallumer;Le secouer très fort;Changer d'écran;Souffler dans le clavier
+Culture geek;Débutant;Quel est le nom du programme de DeepMind qui prédit la forme tridimensionnelle des protéines ?;AlphaFold;AlphaGo;AlphaStar;AlphaTensor
+Culture geek;Débutant;Quel est le prénom du frère de Mario, habillé en vert ?;Luigi;Wario;Toad;Yoshi
+Culture geek;Débutant;Quel format audio compressé a bouleversé la diffusion de la musique à la fin des années 1990 ?;MP3;WAV;MIDI;AVI
+Culture geek;Débutant;Quel format de fichier d'Adobe conserve la mise en page d'un document sur tout appareil ?;PDF;TXT;MP3;ZIP
+Culture geek;Débutant;Quel hérisson bleu est la mascotte de Sega ?;Sonic;Spyro;Kirby;Rayman
+Culture geek;Débutant;Quel héros de manga au chapeau de paille rêve de devenir le roi des pirates ?;Monkey D. Luffy;Ichigo Kurosaki;Gon Freecss;Asta
+Culture geek;Débutant;Quel jeu de Riot Games, sorti en 2009, oppose deux équipes de cinq champions sur la « Faille de l'invocateur » ?;League of Legends;Dota 2;Heroes of the Storm;Smite
+Culture geek;Débutant;Quel jeu de construction à base de cubes, créé par le Suédois Markus Persson, est devenu un phénomène ?;Minecraft;Roblox;Terraria;Fortnite
+Culture geek;Débutant;Quel jeu de football automobile oppose des voitures autour d'un ballon géant ?;Rocket League;Mario Strikers;Destruction Derby;Trackmania
+Culture geek;Débutant;Quel jeu de simulation de vie permet de créer des personnages et de gérer leur quotidien ?;Les Sims;SimCity;Animal Crossing;Stardew Valley
+Culture geek;Débutant;Quel jeu de société consiste à acheter des rues et bâtir des hôtels ?;Le Monopoly;Le Cluedo;Le Risk;La Bonne Paye
+Culture geek;Débutant;Quel jeu des années 1980 consiste à empiler des pièces formées de quatre carrés ?;Tetris;Snake;Puyo Puyo;Columns
+Culture geek;Débutant;Quel jeu mobile de Rovio consiste à catapulter des oiseaux contre des cochons ?;Angry Birds;Flappy Bird;Cut the Rope;Fruit Ninja
+Culture geek;Débutant;Quel jeu, commercialisé en 1974, est considéré comme le premier grand jeu de rôle ?;Donjons et Dragons;Tunnels et Trolls;RuneQuest;L'Œil noir
+Culture geek;Débutant;Quel langage de programmation a pour logo une tasse de café fumante ?;Java;Ruby;Perl;Pascal
+Culture geek;Débutant;Quel langage de programmation partage son nom avec un serpent ?;Python;Ruby;Swift;Julia
+Culture geek;Débutant;Quel logiciel 3D libre et gratuit est utilisé pour l'animation et la modélisation ?;Blender;Mixer;Shaker;Grinder
+Culture geek;Débutant;Quel logiciel d'Adobe est devenu synonyme de retouche d'image ?;Photoshop;Acrobat;Audition;Premiere
+Culture geek;Débutant;Quel logiciel de Microsoft sert principalement à faire des tableaux de calcul ?;Excel;Word;PowerPoint;Outlook
+Culture geek;Débutant;Quel logiciel de Microsoft sert à préparer des diaporamas ?;PowerPoint;Excel;Access;Teams
+Culture geek;Débutant;Quel logiciel gratuit à l'icône de cône de chantier lit presque toutes les vidéos ?;VLC;iTunes;Winamp;RealPlayer
+Culture geek;Débutant;Quel logiciel libre de bureautique est issu d'une scission d'OpenOffice en 2010 ?;LibreOffice;Microsoft Office;iWork;WordPerfect
+Culture geek;Débutant;Quel logiciel sert à consulter les pages web ?;Un navigateur;Un compilateur;Un tableur;Un défragmenteur
+Culture geek;Débutant;Quel magasin en ligne, fondé par Jeff Bezos, a commencé par vendre des livres ?;Amazon;eBay;Alibaba;Cdiscount
+Culture geek;Débutant;Quel mot désigne le signal sans fil permettant de se connecter à la box ?;Le Wi-Fi;Le GPS;La FM;L'infrarouge
+Culture geek;Débutant;Quel navigateur libre a pour emblème un renard roux ?;Firefox;Chrome;Safari;Opera
+Culture geek;Débutant;Quel ninja blond abrite en lui un renard à neuf queues ?;Naruto;Sasuke;Kakashi;Boruto
+Culture geek;Débutant;Quel nom Google a-t-il donné à son assistant conversationnel, successeur de Bard, en 2024 ?;Gemini;Copilot;Llama;Grok
+Culture geek;Débutant;Quel nom porte la console de salon lancée par Microsoft en 2001 ?;La Xbox;La Dreamcast;La GameCube;La Jaguar
+Culture geek;Débutant;Quel outil d'OpenAI, présenté en 2024, génère des vidéos à partir d'un texte ?;Sora;Whisper;Codex;Veo
+Culture geek;Débutant;Quel personnage rond et jaune avale des pastilles dans un labyrinthe, poursuivi par des fantômes ?;Pac-Man;Bomberman;Q*bert;Kirby
+Culture geek;Débutant;Quel petit cadenas dans la barre d'adresse signale traditionnellement quoi ?;Une connexion chiffrée;Un site payant;Un site fermé la nuit;Un fichier verrouillé sur le disque
+Culture geek;Débutant;Quel petit fichier un site enregistre-t-il dans le navigateur pour se souvenir d'un visiteur ?;Un cookie;Un donut;Un biscuit SIM;Un jingle
+Culture geek;Débutant;Quel petit support magnétique carré servait à échanger des fichiers dans les années 1980 et 1990 ?;La disquette;Le microfilm;La carte perforée;La cassette VHS
+Culture geek;Débutant;Quel plombier moustachu est la mascotte de Nintendo ?;Mario;Sonic;Wario Bros;Crash
+Culture geek;Débutant;Quel programme protège un ordinateur contre les logiciels malveillants ?;Un antivirus;Un émulateur;Un traitement de texte;Un lecteur multimédia
+Culture geek;Débutant;Quel programme traduit un code source en langage exécutable avant son lancement ?;Un compilateur;Un tableur;Un antivirus;Un explorateur
+Culture geek;Débutant;Quel réseau social a pris le nom « X » en 2023 ?;Twitter;Snapchat;Reddit;Pinterest
+Culture geek;Débutant;Quel réseau social professionnel appartient à Microsoft ?;LinkedIn;Viadeo;Xing;Slack
+Culture geek;Débutant;Quel service en ligne de Google permet d'écrire un texte à plusieurs en même temps ?;Google Docs;Google Maps;Google Earth;Google Photos
+Culture geek;Débutant;Quel site de partage de vidéos, né en 2005, a été racheté par Google l'année suivante ?;YouTube;Dailymotion;Vimeo;Twitch
+Culture geek;Débutant;Quel studio japonais a produit « Mon voisin Totoro » ?;Le studio Ghibli;Toei Animation;Madhouse;Sunrise
+Culture geek;Débutant;Quel symbole sépare le nom de l'utilisateur du domaine dans une adresse électronique ?;L'arobase;Le dièse;L'esperluette;La barre oblique
+Culture geek;Débutant;Quel système d'IBM a remporté le jeu télévisé américain Jeopardy! en 2011 ?;Watson;Deep Thought;Einstein;Cortana
+Culture geek;Débutant;Quel système d'exploitation libre a pour mascotte un manchot ?;Linux;FreeBSD;Windows;macOS
+Culture geek;Débutant;Quel système d'exploitation mobile de Google équipe de très nombreux smartphones ?;Android;iOS;Symbian;HarmonyOS
+Culture geek;Débutant;Quel type de stockage sans pièce mobile a largement remplacé le disque dur dans les portables ?;Le SSD;Le CD-ROM;La disquette;La bande magnétique
+Culture geek;Débutant;Quelle application de messagerie verte, rachetée par Facebook en 2014, est très répandue ?;WhatsApp;Signal;Telegram;WeChat
+Culture geek;Débutant;Quelle application de vidéos courtes est développée par le groupe chinois ByteDance ?;TikTok;Vine;Likee;BeReal
+Culture geek;Débutant;Quelle connectique universelle, dont la version « C » est réversible, sert à brancher de nombreux appareils ?;L'USB;Le VGA;Le Péritel;Le port parallèle
+Culture geek;Débutant;Quelle console de salon Nintendo a popularisé en 2006 le jeu par détection de mouvements ?;La Wii;La GameCube;La Switch;La Nintendo 64
+Culture geek;Débutant;Quelle console portable grise de Nintendo, sortie en 1989, était livrée avec un célèbre puzzle ?;La Game Boy;La Game Gear;La PSP;La Lynx
+Culture geek;Débutant;Quelle créature ailée crache traditionnellement du feu dans les récits de fantasy ?;Le dragon;Le griffon;Le phénix;Le basilic
+Culture geek;Débutant;Quelle encyclopédie collaborative en ligne a été lancée en 2001 ?;Wikipédia;Britannica;Encarta;Universalis
+Culture geek;Débutant;Quelle entreprise a commercialisé en 1981 le PC, micro-ordinateur devenu un standard ?;IBM;Apple;Commodore;Atari
+Culture geek;Débutant;Quelle entreprise a mis en vente le premier iPhone en 2007 ?;Apple;Nokia;BlackBerry;Palm
+Culture geek;Débutant;Quelle entreprise japonaise fabrique la PlayStation ?;Sony;Sega;Nintendo;Panasonic
+Culture geek;Débutant;Quelle extension de nom de domaine correspond à la France ?;.fr;.fa;.fc;.ff
+Culture geek;Débutant;Quelle extension désigne couramment une archive compressée ?;.zip;.jpg;.mp4;.txt
+Culture geek;Débutant;Quelle filiale d'Alphabet exploite des taxis sans conducteur dans plusieurs villes américaines ?;Waymo;Uber;Lyft;Zoox
+Culture geek;Débutant;Quelle grande carte réunit et relie les principaux composants d'un ordinateur ?;La carte mère;La carte SIM;La carte grise;La carte son
+Culture geek;Débutant;Quelle héroïne archéologue est la vedette de la série de jeux « Tomb Raider » ?;Lara Croft;Samus Aran;Jill Valentine;Chun-Li
+Culture geek;Débutant;Quelle machine électromécanique les Allemands utilisaient-ils pour chiffrer leurs messages pendant la Seconde Guerre mondiale ?;Enigma;Colossus;La Bombe;Zuse Z3
+Culture geek;Débutant;Quelle partie d'un ordinateur est souvent surnommée son « cerveau » ?;Le processeur;Le ventilateur;L'écran;Le clavier
+Culture geek;Débutant;Quelle technique de fraude imite un organisme connu par courriel pour voler des identifiants ?;L'hameçonnage;Le référencement;Le téléchargement;Le streaming
+Culture geek;Débutant;Quelle unité, environ mille milliards d'octets, mesure souvent la capacité des gros disques ?;Le téraoctet;Le kilooctet;Le mégaoctet;Le gigahertz
+Culture geek;Débutant;Quelle école de sorcellerie fréquente Harry Potter ?;Poudlard;Beauxbâtons;Durmstrang;Brakebills
+Culture geek;Débutant;Quels deux amis ont fondé Microsoft en 1975 ?;Bill Gates et Paul Allen;Steve Jobs et Steve Wozniak;Larry Page et Sergey Brin;Bill Hewlett et Dave Packard
+Culture geek;Débutant;Quels sont les deux chiffres utilisés par le système binaire ?;0 et 1;1 et 2;0 et 9;5 et 10
+Culture geek;Débutant;Qui a écrit « Le Seigneur des anneaux » ?;J. R. R. Tolkien;C. S. Lewis;George R. R. Martin;Terry Pratchett
+Culture geek;Débutant;Une IA « générative » est surtout capable de quoi ?;Produire des textes, des images ou des sons;Produire de l'électricité;Réparer un écran cassé;Accélérer la connexion
+Culture geek;Confirmé;Combien de faces compte le dé le plus emblématique de « Donjons et Dragons », utilisé pour les attaques ?;20;6;12;100
+Culture geek;Confirmé;Comment appelle-t-on l'apprentissage où la machine cherche des structures dans des données sans étiquettes ?;L'apprentissage non supervisé;L'apprentissage supervisé;L'apprentissage par renforcement;L'apprentissage assisté
+Culture geek;Confirmé;Comment appelle-t-on l'attaque qui submerge un site de requêtes pour le rendre inaccessible ?;Le déni de service;L'hameçonnage;Le rançonnage de clés;Le cassage de mot de passe
+Culture geek;Confirmé;Comment appelle-t-on l'interface qui permet à deux logiciels de communiquer ?;Une API;Un GPU;Un DPI;Un LED
+Culture geek;Confirmé;Comment appelle-t-on l'outil qui crée un tunnel chiffré et masque l'adresse IP d'origine ?;Un VPN;Un FAI;Un CDN;Un RSS
+Culture geek;Confirmé;Comment appelle-t-on l'utilisation d'un modèle déjà entraîné pour répondre à une demande ?;L'inférence;L'indexation;L'incubation;L'importation
+Culture geek;Confirmé;Comment appelle-t-on la manière dont un programme s'appelle lui-même ?;La récursivité;La redondance;La réplication;La redirection
+Culture geek;Confirmé;Comment appelle-t-on la petite partie du processeur capable d'exécuter des tâches de façon indépendante ?;Un cœur;Un nœud;Un port;Un secteur
+Culture geek;Confirmé;Comment appelle-t-on la quantité de texte qu'un modèle peut prendre en compte à la fois ?;La fenêtre de contexte;La bande passante;La résolution;La fréquence d'horloge
+Culture geek;Confirmé;Comment appelle-t-on la surprise cachée par des développeurs dans un logiciel ou un jeu ?;Un œuf de Pâques;Un cheval de Troie;Un bonbon;Une pochette-surprise
+Culture geek;Confirmé;Comment appelle-t-on la technique qui combine plusieurs disques pour la sécurité ou la vitesse ?;Le RAID;Le VPN;Le NAT;Le DNS
+Culture geek;Confirmé;Comment appelle-t-on le délai que met un signal pour parcourir le réseau, gênant dans les jeux en ligne ?;La latence;La bande passante;La résolution;Le débit montant
+Culture geek;Confirmé;Comment appelle-t-on le fait de terminer un jeu le plus vite possible ?;Le speedrun;Le matchmaking;Le modding;Le farming
+Culture geek;Confirmé;Comment appelle-t-on les compétitions professionnelles de jeux vidéo ?;L'e-sport;Le cosplay;Le modding;Le LAN shopping
+Culture geek;Confirmé;Comment appelle-t-on un modèle dont les paramètres sont publiés et téléchargeables ?;Un modèle à poids ouverts;Un modèle en boîte noire;Un modèle dormant;Un modèle jetable
+Culture geek;Confirmé;Comment désigne-t-on le fait de dévoiler l'intrigue d'une œuvre à quelqu'un qui ne la connaît pas ?;Spoiler;Teaser;Rusher;Farmer
+Culture geek;Confirmé;Comment nomme-t-on les petits morceaux de mots que manipule un modèle de langage ?;Des jetons (tokens);Des phonèmes;Des octets;Des pixels
+Culture geek;Confirmé;Comment s'appelle le monde imaginaire où se déroule « Le Seigneur des anneaux » ?;La Terre du Milieu;Narnia;Westeros;Le Disque-Monde
+Culture geek;Confirmé;Dans l'argot du jeu en ligne, que signifie « AFK » ?;Absent du clavier;Partie terminée;Prêt à jouer;Connexion trop lente
+Culture geek;Confirmé;Dans l'écriture « leet speak », quel nombre représente le mot « leet » ?;1337;8008;2600;404
+Culture geek;Confirmé;Dans la franchise « The Legend of Zelda », comment s'appelle le héros que le joueur incarne ?;Link;Zelda;Ganon;Navi
+Culture geek;Confirmé;Dans la saga « Halo », comment s'appelle l'IA qui accompagne le Master Chief ?;Cortana;GLaDOS;Legion;Aloy
+Culture geek;Confirmé;Dans la série « Resident Evil », quel nom porte la multinationale pharmaceutique à l'origine des zombies ?;Umbrella;Abstergo;Aperture;Shinra
+Culture geek;Confirmé;Dans la série « Sonic », quel savant moustachu est le principal ennemi du hérisson ?;Le docteur Eggman;Le docteur Wily;Le docteur Neo Cortex;Le docteur Nefarious
+Culture geek;Confirmé;Dans le manga « L'Attaque des Titans », qu'est-ce qui protège l'humanité des géants au début ?;D'immenses murailles;Un océan de glace;Une barrière magique;Une armée de dragons
+Culture geek;Confirmé;Dans quel jeu de 2015 de CD Projekt Red le sorceleur Geralt part-il à la recherche de Ciri ?;The Witcher 3;Skyrim;Dragon Age : Inquisition;Gothic 3
+Culture geek;Confirmé;Dans quel jeu de société allemand de 1995 échange-t-on bois, argile, blé, laine et minerai ?;Les Colons de Catane;Carcassonne;Agricola;Les Aventuriers du Rail
+Culture geek;Confirmé;Dans quel laboratoire européen près de Genève le Web est-il né ?;Le CERN;L'ESA;Le CNRS;L'EMBL
+Culture geek;Confirmé;Dans quel pays a été conçu « Tetris » ?;L'Union soviétique;Le Japon;Les États-Unis;La Pologne
+Culture geek;Confirmé;Dans quelle base numérique écrit-on avec les chiffres 0 à 9 et les lettres A à F ?;L'hexadécimal;L'octal;Le décimal;Le binaire
+Culture geek;Confirmé;Dans quelle série de Capcom traque-t-on des créatures géantes pour fabriquer des armes avec leurs dépouilles ?;Monster Hunter;Dino Crisis;Devil May Cry;Dragon's Dogma
+Culture geek;Confirmé;Dans quelle série de romans de C. S. Lewis des enfants passent-ils par une armoire ?;Le Monde de Narnia;À la croisée des mondes;Les Chroniques de Prydain;Terremer
+Culture geek;Confirmé;Dans quelle ville s'est tenu en février 2025 le Sommet pour l'action sur l'IA ?;Paris;Londres;Séoul;Genève
+Culture geek;Confirmé;Dans « Death Note », qu'arrive-t-il à la personne dont on écrit le nom dans le cahier ?;Elle meurt;Elle perd la mémoire;Elle devient invisible;Elle change de corps
+Culture geek;Confirmé;Dans « Final Fantasy VII », quel héros blond manie une épée gigantesque ?;Cloud Strife;Squall Leonhart;Tidus;Noctis
+Culture geek;Confirmé;Dans « Le Hobbit », quel dragon garde le trésor de la Montagne Solitaire ?;Smaug;Glaurung;Fafnir;Ancalagon
+Culture geek;Confirmé;Dans « Les Chevaliers du Zodiaque », à quelle constellation est liée l'armure du héros Seiya ?;Pégase;Le Dragon;Le Cygne;Andromède
+Culture geek;Confirmé;Dans « The Last of Us », quel champignon parasite est à l'origine de l'épidémie ?;Le cordyceps;La morille;L'ergot de seigle;L'amanite
+Culture geek;Confirmé;En 1958, quel ingénieur de Texas Instruments a réalisé l'un des premiers circuits intégrés ?;Jack Kilby;Gordon Moore;William Shockley;Seymour Cray
+Culture geek;Confirmé;Qu'appelle-t-on un modèle « multimodal » ?;Il traite plusieurs types de données, comme texte et image;Il fonctionne sur plusieurs marques de téléphone;Il parle avec plusieurs accents;Il change d'avis à chaque question
+Culture geek;Confirmé;Quand une IA apprend par essais et erreurs avec des récompenses, de quel apprentissage s'agit-il ?;Par renforcement;Par correspondance;Par répétition espacée;Par osmose
+Culture geek;Confirmé;Que cherche essentiellement à faire un grand modèle de langage quand il rédige une phrase ?;Prédire la suite la plus plausible du texte;Recopier une page stockée;Traduire en binaire puis imprimer;Interroger un expert humain
+Culture geek;Confirmé;Que désigne le sigle « FAI » ?;Un fournisseur d'accès à Internet;Un fichier à imprimer;Un format audio interactif;Un filtre anti-intrusion
+Culture geek;Confirmé;Que désigne le sigle « PNJ » dans un jeu ?;Un personnage non joueur;Un point de niveau journalier;Une partie non jouée;Un pouvoir naturel du joueur
+Culture geek;Confirmé;Que désigne le « surapprentissage » d'un modèle ?;Il retient ses exemples mais généralise mal;Il apprend plus vite que prévu;Il consomme trop peu d'énergie;Il refuse tout nouvel utilisateur
+Culture geek;Confirmé;Que représente le « plongement » (embedding) d'un mot ?;Une liste de nombres reflétant son sens;Sa définition du dictionnaire;Sa prononciation enregistrée;Son nombre de lettres
+Culture geek;Confirmé;Que signifie le sigle « RAG », technique courante avec les assistants ?;Génération augmentée par recherche de documents;Réseau autonome de graphiques;Réponse automatique garantie;Rappel aléatoire des gradients
+Culture geek;Confirmé;Que signifie le sigle « RTFM », réponse peu aimable à une question simple ?;Lis le manuel;Redémarre ta machine;Regarde le forum;Réinstalle tout
+Culture geek;Confirmé;Que signifie le « T » dans le sigle GPT ?;Transformer;Traducteur;Tensor;Texte
+Culture geek;Confirmé;Que signifie « GG » à la fin d'une partie en ligne ?;Bien joué;Grosse galère;Gardez le groupe;Grand gagnant du jour
+Culture geek;Confirmé;Que signifie « URL » ?;L'adresse d'une ressource sur le web;Un réseau local sans fil;Un format d'image;Une unité de débit
+Culture geek;Confirmé;Quel algorithme de tri compare et échange des voisins jusqu'à ce que la liste soit ordonnée ?;Le tri à bulles;Le tri fusion;Le tri rapide;Le tri par tas
+Culture geek;Confirmé;Quel article de 2017, signé par des chercheurs de Google, a introduit l'architecture Transformer ?;Attention Is All You Need;Deep Residual Learning;Computing Machinery and Intelligence;The Bitter Lesson
+Culture geek;Confirmé;Quel assistant animé en forme de trombone surgissait dans Microsoft Office ?;Clippy;Bonzi;Cortana;Rover
+Culture geek;Confirmé;Quel assistant de programmation, lancé par GitHub en 2021, suggère du code au fil de la frappe ?;GitHub Copilot;Stack Overflow;GitHub Pages;Visual Basic
+Culture geek;Confirmé;Quel auteur a créé « Dragon Ball » ?;Akira Toriyama;Eiichiro Oda;Masashi Kishimoto;Rumiko Takahashi
+Culture geek;Confirmé;Quel auteur britannique a créé l'univers du « Disque-monde » ?;Terry Pratchett;Douglas Adams;Neil Gaiman;Michael Moorcock
+Culture geek;Confirmé;Quel centre de recherche de Xerox, en Californie, a inventé une grande partie de l'interface à fenêtres dans les années 1970 ?;Le PARC;Les Bell Labs;Le CERN;Le SRI
+Culture geek;Confirmé;Quel composant inventé aux laboratoires Bell en 1947 a remplacé les tubes à vide ?;Le transistor;Le circuit imprimé;Le condensateur;Le laser
+Culture geek;Confirmé;Quel créateur japonais est à l'origine de la série « Metal Gear » ?;Hideo Kojima;Shinji Mikami;Hironobu Sakaguchi;Keiji Inafune
+Culture geek;Confirmé;Quel designer japonais est le père de Mario et de Zelda ?;Shigeru Miyamoto;Hideo Kojima;Satoru Iwata;Yuji Naka
+Culture geek;Confirmé;Quel environnement de programmation par blocs colorés, issu du MIT, vise les débutants ?;Scratch;Swift;Kotlin;Rust
+Culture geek;Confirmé;Quel est le nom du règlement de l'Union européenne sur l'IA, entré en vigueur en 2024 ?;L'AI Act;Le RGPD;Le Digital Markets Act;Le Cyber Resilience Act
+Culture geek;Confirmé;Quel est le titre du cinquième volet de « The Elder Scrolls », paru en 2011 ?;Skyrim;Oblivion;Morrowind;Daggerfall
+Culture geek;Confirmé;Quel format de données léger, inspiré de JavaScript, est très utilisé pour échanger des informations ?;JSON;CSV;PDF;BMP
+Culture geek;Confirmé;Quel framework web a popularisé le langage Ruby au milieu des années 2000 ?;Ruby on Rails;Django;Laravel;Spring
+Culture geek;Confirmé;Quel générateur d'images par IA s'est d'abord utilisé surtout via la messagerie Discord en 2022 ?;Midjourney;DALL-E;Canva;Firefly
+Culture geek;Confirmé;Quel ingénieur allemand a achevé en 1941 le Z3, calculateur programmable à relais ?;Konrad Zuse;Wernher von Braun;Karl Benz;Rudolf Diesel
+Culture geek;Confirmé;Quel ingénieur d'Intel a énoncé en 1965 la « loi » sur la croissance du nombre de transistors par puce ?;Gordon Moore;Robert Noyce;Andy Grove;Federico Faggin
+Culture geek;Confirmé;Quel inventeur a présenté la souris informatique lors d'une démonstration célèbre en 1968 ?;Douglas Engelbart;Alan Kay;Ivan Sutherland;Ted Nelson
+Culture geek;Confirmé;Quel inventeur français a déposé dans les années 1970 le brevet de la carte à puce ?;Roland Moreno;André Truong;Louis Pouzin;Jacques Lewiner
+Culture geek;Confirmé;Quel jeu coopératif, créé par Matt Leacock, demande de sauver le monde de quatre maladies ?;Pandemic;Hanabi;The Game;Flash Point
+Culture geek;Confirmé;Quel jeu de 1972 d'Atari simule une partie de tennis de table ?;Pong;Breakout;Asteroids;Spacewar!
+Culture geek;Confirmé;Quel jeu de 1993 d'id Software a popularisé le tir à la première personne et les démons sur Mars ?;Doom;Wolfenstein 3D;Quake;Duke Nukem 3D
+Culture geek;Confirmé;Quel jeu de 2020 de Nintendo a fait fureur en proposant d'aménager une île peuplée d'animaux ?;Animal Crossing : New Horizons;Pikmin 3;Splatoon 2;Luigi's Mansion 3
+Culture geek;Confirmé;Quel jeu de Quantic Dream (2018) suit des androïdes qui s'éveillent à la conscience ?;Detroit : Become Human;Beyond: Two Souls;Nier: Automata;Cyberpunk 2077
+Culture geek;Confirmé;Quel jeu de cartes à collectionner, créé en 1993, oppose des « planeswalkers » ?;Magic : l'assemblée;Yu-Gi-Oh !;Hearthstone;Pokémon
+Culture geek;Confirmé;Quel jeu de déduction oppose villageois et lycanthropes, popularisé en France avec le village de Thiercelieux ?;Les Loups-Garous;Time's Up;Dixit;Citadelles
+Culture geek;Confirmé;Quel jeu de figurines de Games Workshop oppose des Space Marines à des Orks ?;Warhammer 40,000;Heroclix;BattleTech;Confrontation
+Culture geek;Confirmé;Quel jeu de société pose des tuiles pour former des villes, des routes et des abbayes ?;Carcassonne;Catane;Azul;Dominion
+Culture geek;Confirmé;Quel jeu de stratégie en temps réel de Blizzard, sorti en 1998, est devenu un sport national en Corée du Sud ?;StarCraft;Age of Empires;Command and Conquer;Warcraft III
+Culture geek;Confirmé;Quel jeu indépendant d'Eric Barone, sorti en 2016, fait reprendre la ferme d'un grand-père ?;Stardew Valley;Harvest Moon;Hollow Knight;Celeste
+Culture geek;Confirmé;Quel langage Apple a-t-il présenté en 2014 pour créer des applications ?;Swift;Kotlin;Dart;Go
+Culture geek;Confirmé;Quel langage Bjarne Stroustrup a-t-il créé en prolongement du C ?;C++;C#;Objective-C;D
+Culture geek;Confirmé;Quel langage a été conçu par Dennis Ritchie aux Bell Labs au début des années 1970 ?;C;Pascal;Fortran;Ada
+Culture geek;Confirmé;Quel langage côté serveur alimente WordPress ?;PHP;Ruby;Java;Python
+Culture geek;Confirmé;Quel langage de 1959, conçu pour la gestion, tourne encore dans de nombreuses banques ?;COBOL;Prolog;Smalltalk;Logo
+Culture geek;Confirmé;Quel langage de Google, rendu public en 2009, porte le nom d'un célèbre jeu de plateau asiatique ?;Go;Dart;Shogi;Xiangqi
+Culture geek;Confirmé;Quel langage de balisage structure les pages web ?;HTML;SMTP;SQL;FTP
+Culture geek;Confirmé;Quel langage de programmation a été créé par Brendan Eich en 1995 pour le navigateur Netscape ?;JavaScript;Java;PHP;VBScript
+Culture geek;Confirmé;Quel langage définit la présentation d'une page web, couleurs et mise en forme ?;CSS;HTTP;DNS;XML
+Culture geek;Confirmé;Quel langage sert à interroger les bases de données relationnelles ?;SQL;HTML;CSS;XML
+Culture geek;Confirmé;Quel langage système, promu à l'origine par Mozilla, met l'accent sur la sécurité de la mémoire ?;Rust;Iron;Zinc;Steel
+Culture geek;Confirmé;Quel langage éducatif, connu pour sa « tortue » qui dessine, a été conçu à la fin des années 1960 ?;Logo;Scratch;Basic;Pascal
+Culture geek;Confirmé;Quel langage, mis au point chez IBM dans les années 1950, est destiné au calcul scientifique ?;Fortran;Cobol;Lisp;Basic
+Culture geek;Confirmé;Quel langage, né chez JetBrains, est recommandé par Google pour Android depuis 2019 ?;Kotlin;Swift;Perl;Scala
+Culture geek;Confirmé;Quel logiciel de messagerie vocale et vidéo, né en 2003, a été fermé par Microsoft en 2025 ?;Skype;Zoom;Discord;FaceTime
+Culture geek;Confirmé;Quel manga d'Osamu Tezuka met en scène un petit garçon robot ?;Astro Boy;Ghost in the Shell;Akira;Dr. Slump
+Culture geek;Confirmé;Quel manga de Hiromu Arakawa suit deux frères alchimistes ?;Fullmetal Alchemist;Fairy Tail;Blue Exorcist;Soul Eater
+Culture geek;Confirmé;Quel matériau semi-conducteur est à la base de la plupart des puces ?;Le silicium;Le cuivre;Le plomb;Le graphite
+Culture geek;Confirmé;Quel micro-ordinateur en kit de 1975 a incité les fondateurs de Microsoft à écrire un interpréteur BASIC ?;L'Altair 8800;L'Apple II;Le Commodore 64;Le ZX81
+Culture geek;Confirmé;Quel micro-ordinateur français à base de microprocesseur, conçu en 1973, est souvent cité comme un pionnier mondial ?;Le Micral;Le Goupil;L'Alice;Le Logabax
+Culture geek;Confirmé;Quel moteur de conteneurs, lancé en 2013, a une baleine pour logo ?;Docker;Kubernetes;Ansible;Jenkins
+Culture geek;Confirmé;Quel moteur de recherche domine historiquement en Chine ?;Baidu;Naver;Yandex;Seznam
+Culture geek;Confirmé;Quel moteur de recherche français met en avant le respect de la vie privée ?;Qwant;Baidu;Yandex;Bing
+Culture geek;Confirmé;Quel navigateur graphique de 1993 a fait découvrir le Web au grand public ?;Mosaic;Safari;Konqueror;Maxthon
+Culture geek;Confirmé;Quel nom porte la famille de modèles d'IA publiée par Meta à partir de 2023 ?;Llama;Gemma;Claude;Command
+Culture geek;Confirmé;Quel nom porte la licence libre la plus célèbre du projet GNU ?;GPL;MIT;Apache;BSD
+Culture geek;Confirmé;Quel nom porte la partie du Web accessible seulement via des logiciels comme Tor ?;Le dark web;Le web sémantique;Le web 1.0;L'intranet
+Culture geek;Confirmé;Quel outil d'OpenAI crée des images, sous un nom inspiré d'un peintre et d'un robot de dessin animé ?;DALL-E;Sora;Midjourney;Stable Diffusion
+Culture geek;Confirmé;Quel outil de gestion de versions Linus Torvalds a-t-il créé en 2005 ?;Git;Subversion;Mercurial;CVS
+Culture geek;Confirmé;Quel patron de DeepMind a partagé le prix Nobel de chimie 2024 pour la prédiction de la structure des protéines ?;Demis Hassabis;Sam Altman;Mustafa Suleyman;Dario Amodei
+Culture geek;Confirmé;Quel personnage de la série « Portal » est une intelligence artificielle sarcastique qui promet du gâteau ?;GLaDOS;SHODAN;Cortana;EDI
+Culture geek;Confirmé;Quel petit ordinateur sur une seule carte, britannique et peu coûteux, est apparu en 2012 ?;Le Raspberry Pi;L'Arduino Uno;Le Chromecast;Le Game Boy
+Culture geek;Confirmé;Quel pionnier américain est souvent appelé, avec Robert Kahn, l'un des « pères d'Internet » ?;Vint Cerf;Jeff Bezos;Marc Andreessen;Ray Tomlinson
+Culture geek;Confirmé;Quel plugin d'animation, abandonné fin 2020, a longtemps fait tourner jeux et vidéos sur le Web ?;Flash;Silverlight;Java Web Start;QuickTime
+Culture geek;Confirmé;Quel premier tableur à succès, lancé en 1979 sur l'Apple II, a fait vendre des machines ?;VisiCalc;Lotus 1-2-3;Multiplan;Quattro
+Culture geek;Confirmé;Quel programme de base, stocké sur la carte mère, démarre un PC avant le système d'exploitation ?;Le BIOS ou UEFI;Le pilote audio;Le navigateur;Le tableur
+Culture geek;Confirmé;Quel protocole sert principalement à envoyer des courriels ?;SMTP;SNMP;NTP;SSH
+Culture geek;Confirmé;Quel protocole sécurisé de consultation des sites est signalé en début d'adresse ?;HTTPS;SMTP;Telnet;IMAP
+Culture geek;Confirmé;Quel robot géant japonais, piloté par le prince d'Euphor, a marqué la télévision française en 1978 ?;Goldorak;Mazinger;Gundam;Bioman
+Culture geek;Confirmé;Quel règlement européen sur la protection des données s'applique depuis 2018 ?;Le RGPD;Le DMA;Le DSA;La loi Hadopi
+Culture geek;Confirmé;Quel réalisateur japonais a signé « Le Voyage de Chihiro » ?;Hayao Miyazaki;Isao Takahata;Satoshi Kon;Mamoru Hosoda
+Culture geek;Confirmé;Quel réseau de neurones a remporté avec éclat le concours de reconnaissance d'images ImageNet en 2012 ?;AlexNet;LeNet;ResNet;VGG
+Culture geek;Confirmé;Quel réseau de satellites de SpaceX fournit un accès à Internet ?;Starlink;Galileo;Iridium;Eutelsat
+Culture geek;Confirmé;Quel réseau de télécommunications transporte la lumière dans des fils de verre ?;La fibre optique;L'ADSL;Le câble coaxial;La radio FM
+Culture geek;Confirmé;Quel réseau décentralisé, lancé en 2016, est l'un des emblèmes du « fédiverse » ?;Mastodon;Threads;Snapchat;Clubhouse
+Culture geek;Confirmé;Quel réseau financé par le département américain de la Défense, lancé en 1969, est l'ancêtre d'Internet ?;ARPANET;Cyclades;Usenet;Bitnet
+Culture geek;Confirmé;Quel service traduit les noms de domaine en adresses IP ?;Le DNS;Le DHCP;Le VPN;Le FTP
+Culture geek;Confirmé;Quel studio français a créé la série « Assassin's Creed » au sein de son antenne de Montréal ?;Ubisoft;Ankama;Dontnod;Arkane
+Culture geek;Confirmé;Quel studio japonais, dirigé par Hidetaka Miyazaki, a créé « Dark Souls » ?;FromSoftware;Capcom;Square Enix;Atlus
+Culture geek;Confirmé;Quel studio polonais a développé « Cyberpunk 2077 » ?;CD Projekt Red;Techland;People Can Fly;11 bit studios
+Culture geek;Confirmé;Quel système d'exploitation né aux Bell Labs vers 1969 a inspiré Linux et macOS ?;Unix;MS-DOS;CP/M;OS/2
+Culture geek;Confirmé;Quel système de gestion de bases de données libre a pour mascotte un dauphin ?;MySQL;PostgreSQL;SQLite;Oracle Database
+Culture geek;Confirmé;Quel système en ligne de commande équipait les premiers PC d'IBM sous la marque Microsoft ?;MS-DOS;Windows NT;AmigaOS;Solaris
+Culture geek;Confirmé;Quel terme désigne la réécriture d'un code pour l'améliorer sans changer son comportement ?;La refactorisation;La compilation;La virtualisation;La sérialisation
+Culture geek;Confirmé;Quel terme désigne le réglage du degré de hasard dans les réponses d'un modèle de langage ?;La température;La pression;La luminosité;La tension
+Culture geek;Confirmé;Quel type de mémoire conserve son contenu même hors tension et équipe les clés USB ?;La mémoire flash;La mémoire cache;La DRAM;Le registre
+Culture geek;Confirmé;Quel type de réseau de neurones est classiquement utilisé pour analyser des images ?;Le réseau convolutif;Le réseau en étoile;Le réseau pair à pair;Le réseau social
+Culture geek;Confirmé;Quel écrivain polonais a imaginé le sorceleur Geralt de Riv ?;Andrzej Sapkowski;Stanisław Lem;Henryk Sienkiewicz;Olga Tokarczuk
+Culture geek;Confirmé;Quel éditeur a publié « World of Warcraft » en 2004 ?;Blizzard Entertainment;BioWare;Bethesda;NCsoft
+Culture geek;Confirmé;Quel éditeur de code gratuit de Microsoft, lancé en 2015, est très utilisé par les programmeurs ?;Visual Studio Code;Eclipse;Xcode;NetBeans
+Culture geek;Confirmé;Quel étudiant finlandais a commencé à écrire le noyau Linux en 1991 ?;Linus Torvalds;Andrew Tanenbaum;Richard Stallman;Alan Cox
+Culture geek;Confirmé;Quelle autorité française veille à la protection des données personnelles ?;La CNIL;L'Arcep;L'AFNOR;L'INPI
+Culture geek;Confirmé;Quelle entreprise a commercialisé en 1971 le 4004, premier microprocesseur vendu sur une puce ?;Intel;Motorola;AMD;Zilog
+Culture geek;Confirmé;Quelle entreprise britannique conçoit l'architecture de processeurs présente dans la plupart des smartphones ?;Arm;Imagination Technologies;Dyson;Sage
+Culture geek;Confirmé;Quelle entreprise chinoise a fait sensation début 2025 avec son modèle de raisonnement R1 ?;DeepSeek;Huawei;Xiaomi;Lenovo
+Culture geek;Confirmé;Quelle entreprise d'Elon Musk propose l'assistant Grok, lancé en 2023 ?;xAI;Neuralink;SpaceX;The Boring Company
+Culture geek;Confirmé;Quelle entreprise taïwanaise grave des puces avancées pour le compte d'autres marques ?;TSMC;Acer;Asus;HTC
+Culture geek;Confirmé;Quelle entreprise édite le moteur de recherche Bing ?;Microsoft;Yahoo;Mozilla;Apple
+Culture geek;Confirmé;Quelle entreprise, concurrente d'Intel, fabrique les processeurs Ryzen ?;AMD;Qualcomm;MediaTek;IBM
+Culture geek;Confirmé;Quelle entreprise, fondée en 2021 par d'anciens d'OpenAI, développe l'assistant Claude ?;Anthropic;Cohere;Mistral AI;Perplexity
+Culture geek;Confirmé;Quelle entreprise, fondée par Gabe Newell, exploite la plateforme de vente Steam ?;Valve;Epic Games;Ubisoft;GOG
+Culture geek;Confirmé;Quelle entreprise, fondée à Palo Alto, a été créée en 1939 dans un garage par deux ingénieurs de Stanford ?;Hewlett-Packard;Texas Instruments;Intel;Xerox
+Culture geek;Confirmé;Quelle expression désigne une IA hypothétique capable d'égaler l'humain dans presque toutes les tâches intellectuelles ?;L'IA générale;L'IA étroite;L'IA symbolique;L'IA embarquée
+Culture geek;Confirmé;Quelle famille de modèles d'images apprend à retirer progressivement du « bruit » pour faire apparaître un dessin ?;Les modèles de diffusion;Les arbres de décision;Les systèmes experts;Les moteurs de règles
+Culture geek;Confirmé;Quelle héroïne chasseuse de primes est la vedette de la série « Metroid » ?;Samus Aran;Bayonetta;Jill Valentine;Aloy
+Culture geek;Confirmé;Quelle informaticienne américaine, officier de marine, a développé l'un des premiers compilateurs ?;Grace Hopper;Margaret Hamilton;Radia Perlman;Hedy Lamarr
+Culture geek;Confirmé;Quelle ingénieure a dirigé l'équipe du logiciel de bord des missions lunaires Apollo ?;Margaret Hamilton;Katherine Johnson;Sally Ride;Barbara Liskov
+Culture geek;Confirmé;Quelle monnaie numérique décrite en 2008 par « Satoshi Nakamoto » repose sur une chaîne de blocs ?;Le bitcoin;L'ether;Le dogecoin;Le litecoin
+Culture geek;Confirmé;Quelle méthode de recherche coupe à chaque étape une liste triée en deux ?;La recherche dichotomique;La recherche séquentielle;La recherche aléatoire;La recherche en profondeur
+Culture geek;Confirmé;Quelle méthode de travail par courtes itérations, popularisée par un manifeste de 2001, s'oppose au cycle en cascade ?;La méthode agile;La méthode Merise;La méthode Taylor;La méthode Monte-Carlo
+Culture geek;Confirmé;Quelle paire de protocoles constitue le socle d'Internet ?;TCP/IP;HDMI/VGA;SQL/CSS;USB/PCI
+Culture geek;Confirmé;Quelle petite mémoire très rapide, placée près du processeur, garde les données souvent utilisées ?;La mémoire cache;La mémoire morte;La mémoire d'archive;La mémoire virtuelle
+Culture geek;Confirmé;Quelle plateforme de discussion, organisée en « subreddits », a été fondée en 2005 ?;Reddit;Digg;4chan;Tumblr
+Culture geek;Confirmé;Quelle structure de données applique le principe « dernier entré, premier sorti » ?;La pile;La file;L'arbre;La table de hachage
+Culture geek;Confirmé;Quelle suite de touches « haut, haut, bas, bas… » est un célèbre code de triche ?;Le code Konami;Le code Capcom;Le code Sega;Le code Namco
+Culture geek;Confirmé;Quelle série de jeux d'action, lancée en 1997, est le titre phare de Rockstar Games ?;Grand Theft Auto;Saints Row;Mafia;Driver
+Culture geek;Confirmé;Quelle série de jeux de rôle japonais, créée par Hironobu Sakaguchi, a débuté en 1987 ?;Final Fantasy;Dragon Quest;Persona;Chrono Trigger
+Culture geek;Confirmé;Quelle technique consiste à réadapter un modèle déjà entraîné à une tâche précise avec de nouvelles données ?;Le réglage fin (fine-tuning);Le formatage;La virtualisation;La défragmentation
+Culture geek;Confirmé;Quelle technologie permet de faire tourner plusieurs ordinateurs simulés sur une seule machine ?;La virtualisation;La défragmentation;La numérisation;La compression
+Culture geek;Confirmé;Quelle valeur décimale correspond au nombre binaire 1010 ?;10;5;12;8
+Culture geek;Confirmé;Quelle vérification ajoute un code reçu sur téléphone après le mot de passe ?;L'authentification à deux facteurs;Le chiffrement symétrique;Le filtrage parental;La navigation privée
+Culture geek;Confirmé;Quelles machines britanniques, conçues à Bletchley Park par Tommy Flowers, aidaient à casser le code allemand de Lorenz ?;Les Colossus;Les Titans;Les Goliaths;Les Atlas
+Culture geek;Confirmé;Qui a conçu le jeu de cartes « Magic » ?;Richard Garfield;Gary Gygax;Klaus Teuber;Reiner Knizia
+Culture geek;Confirmé;Qui a lancé le projet GNU en 1983 ?;Richard Stallman;Linus Torvalds;Eric Raymond;Larry Wall
+Culture geek;Confirmé;Qui est crédité de l'envoi du premier courriel entre machines en 1971, avec l'arobase ?;Ray Tomlinson;Jon Postel;Bob Metcalfe;Paul Baran
+Culture geek;Confirmé;Qui est l'auteur du manga « One Piece » ?;Eiichiro Oda;Akira Toriyama;Tite Kubo;Yoshihiro Togashi
+Culture geek;Confirmé;Qui est le créateur du langage Python ?;Guido van Rossum;James Gosling;Bjarne Stroustrup;Yukihiro Matsumoto
+Culture geek;Confirmé;Selon l'AI Act, le règlement européen sur l'IA, laquelle de ces pratiques est interdite ?;La notation sociale des personnes;La traduction automatique;Le filtrage du spam;La recommandation de films
+Culture geek;Expert;Combien d'octets contient exactement un kibioctet ?;1024;1000;512;2048
+Culture geek;Expert;Comment appelle-t-on l'attaque qui cache des instructions dans un texte pour détourner un assistant ?;L'injection de prompt;Le déni de service;L'hameçonnage vocal;La force brute
+Culture geek;Expert;Comment appelle-t-on la situation où deux programmes s'attendent mutuellement et restent bloqués ?;Un interblocage;Une fuite de mémoire;Un débordement de pile;Une erreur de segmentation
+Culture geek;Expert;Comment appelle-t-on le principe selon lequel les opérateurs doivent traiter tous les flux sans discrimination ?;La neutralité du Net;Le droit à l'oubli;Le secret des correspondances;La portabilité
+Culture geek;Expert;Comment appelle-t-on le réseau de serveurs répartis qui rapproche les contenus des internautes ?;Un CDN;Un LAN;Un DNS;Un NAT
+Culture geek;Expert;Comment appelle-t-on les puces que Google a conçues spécialement pour l'apprentissage automatique ?;Les TPU;Les DVD;Les SSD;Les APU
+Culture geek;Expert;Comment appelle-t-on un groupe de quatre bits ?;Un quartet;Un sextet;Un octuor;Un duet
+Culture geek;Expert;Comment appelle-t-on un passage complet sur l'ensemble des données d'entraînement ?;Une époque;Une inférence;Une ère;Un cycle d'horloge
+Culture geek;Expert;Comment nomme-t-on l'usage du disque comme extension de la mémoire vive ?;La mémoire virtuelle;La mémoire morte;La mémoire flash;La mémoire cache
+Culture geek;Expert;Comment nomme-t-on la fonction qui mesure l'écart entre la prédiction d'un modèle et le résultat attendu ?;La fonction de perte;La fonction de hachage;La fonction d'onde;La fonction d'arrêt
+Culture geek;Expert;Comment nomme-t-on la version du protocole IP qui utilise des adresses sur 128 bits ?;IPv6;IPv4;IPv5;IPv8
+Culture geek;Expert;Comment note-t-on la façon dont le temps d'un algorithme croît avec la taille des données ?;La notation grand O;La notation polonaise inverse;La notation UML;La notation scientifique
+Culture geek;Expert;Comment s'appelle le supercalculateur européen exascale installé à Jülich, en Allemagne, inauguré en 2025 ?;JUPITER;SATURN;LUMI;LEONARDO
+Culture geek;Expert;Dans l'univers de Terremer, quelle autrice a raconté les aventures du mage Ged ?;Ursula K. Le Guin;Marion Zimmer Bradley;Robin Hobb;Anne McCaffrey
+Culture geek;Expert;Dans quel film de Miyazaki, sorti en 1997, le prince Ashitaka est-il frappé par une malédiction ?;Princesse Mononoké;Le Château ambulant;Nausicaä de la vallée du vent;Porco Rosso
+Culture geek;Expert;Dans quel jeu d'arcade de Nintendo, sorti en 1981, Mario apparaît-il pour la première fois ?;Donkey Kong;Mario Bros.;Popeye;Punch-Out!!
+Culture geek;Expert;Dans « The Secret of Monkey Island », quel est le nom du héros apprenti pirate ?;Guybrush Threepwood;LeChuck;Bernard Bernoulli;Manny Calavera
+Culture geek;Expert;En 1983, quel effondrement a frappé l'industrie, avec des cartouches d'un jeu « E.T. » enfouies dans le désert ?;Le krach du jeu vidéo en Amérique du Nord;La bulle Internet;La crise des arcades japonaises;La guerre des consoles 16 bits
+Culture geek;Expert;En 2007, le programme Chinook a permis de « résoudre » quel jeu ?;Les dames anglaises;Le go;Les échecs;L'Othello
+Culture geek;Expert;En 2024, des systèmes de Google DeepMind ont atteint le niveau médaille d'argent à quelle compétition ?;L'Olympiade internationale de mathématiques;La Coupe du monde de programmation robotique;Les Jeux mondiaux de la mémoire;Le concours Lépine
+Culture geek;Expert;Qu'était la famille « System/360 » lancée par IBM en 1964 ?;Des ordinateurs centraux compatibles entre eux;Des calculettes de poche;Des consoles de jeux;Des imprimantes à aiguilles
+Culture geek;Expert;Que désigne l'acronyme « POSIX » ?;Une norme d'interface pour les systèmes de type Unix;Un type de connecteur;Un antivirus;Un format d'image
+Culture geek;Expert;Quel algorithme de chiffrement à clé publique porte les initiales de Rivest, Shamir et Adleman ?;RSA;AES;DES;SHA
+Culture geek;Expert;Quel annuaire du Web, lancé par Jerry Yang et David Filo, fut l'un des portails phares des années 1990 ?;Yahoo;AltaVista;Lycos;Excite
+Culture geek;Expert;Quel auteur a écrit la série de référence « The Art of Computer Programming » ?;Donald Knuth;Dennis Ritchie;Brian Kernighan;Robert Sedgewick
+Culture geek;Expert;Quel chercheur a imaginé en 2014 les réseaux antagonistes génératifs, ou GAN ?;Ian Goodfellow;Andrew Ng;Andrej Karpathy;Ilya Sutskever
+Culture geek;Expert;Quel code HTTP humoristique, né d'un poisson d'avril de 1998, déclare « Je suis une théière » ?;418;404;451;999
+Culture geek;Expert;Quel code d'erreur HTTP signale une page introuvable ?;404;200;500;301
+Culture geek;Expert;Quel code d'état HTTP signifie que la requête a réussi ?;200;403;404;503
+Culture geek;Expert;Quel créateur a conçu la série de stratégie « Civilization », lancée en 1991 ?;Sid Meier;Will Wright;Peter Molyneux;Richard Garriott
+Culture geek;Expert;Quel créateur est à l'origine de « SimCity » et des « Sims » ?;Will Wright;Sid Meier;Peter Molyneux;John Romero
+Culture geek;Expert;Quel créateur français a donné naissance à « Rayman » ?;Michel Ancel;Éric Chahi;David Cage;Frédérick Raynal
+Culture geek;Expert;Quel est le nom de la langue elfique, inspirée du finnois, inventée par Tolkien ?;Le quenya;Le khuzdul;Le noir parler;Le rohirique
+Culture geek;Expert;Quel est le nom de la première console de salon commercialisée, lancée par Magnavox en 1972 ?;L'Odyssey;La Channel F;L'Atari 2600;La Vectrex
+Culture geek;Expert;Quel est le premier programme traditionnellement écrit par un débutant ?;Un « Hello, world »;Un « Good morning, user »;Un « Test OK »;Un « Start now »
+Culture geek;Expert;Quel format permet de s'abonner aux nouveautés d'un site dans un agrégateur ?;RSS;GIF;SVG;EXE
+Culture geek;Expert;Quel fut le premier ordinateur commercial produit en série aux États-Unis, livré en 1951 ?;UNIVAC I;IBM 360;PDP-8;Cray-1
+Culture geek;Expert;Quel héros albinos de Michael Moorcock porte l'épée noire Stormbringer ?;Elric de Melniboné;Fafhrd;Corum;Turin Turambar
+Culture geek;Expert;Quel informaticien a publié en 1959 un célèbre algorithme de plus court chemin ?;Edsger Dijkstra;Donald Knuth;Tony Hoare;Niklaus Wirth
+Culture geek;Expert;Quel informaticien suisse a créé le langage Pascal ?;Niklaus Wirth;Jürg Nievergelt;Bertrand Meyer;Kurt Lerch
+Culture geek;Expert;Quel ingénieur d'origine italienne a joué un rôle central dans la conception du microprocesseur Intel 4004 ?;Federico Faggin;Carlo Rubbia;Adriano Olivetti;Guglielmo Marconi
+Culture geek;Expert;Quel ingénieur de Nintendo a conçu la Game Boy et les Game & Watch ?;Gunpei Yokoi;Masayuki Uemura;Satoru Iwata;Genyo Takeda
+Culture geek;Expert;Quel ingénieur français a dirigé le réseau Cyclades, qui a inspiré les concepteurs d'Internet ?;Louis Pouzin;François Gernelle;Roland Moreno;Philippe Kahn
+Culture geek;Expert;Quel insecte trouvé dans un relais en 1947 a été collé dans un journal de bord, à Harvard ?;Un papillon de nuit;Une araignée;Un cafard;Une guêpe
+Culture geek;Expert;Quel jeu d'aventure de Cyan, sorti en 1993 sur CD-ROM, se déroule sur une île énigmatique ?;Myst;Riven;The 7th Guest;Monkey Island
+Culture geek;Expert;Quel jeu d'aventure français d'Éric Chahi, sorti en 1991, s'est aussi appelé « Out of This World » ?;Another World;Flashback;Alone in the Dark;Little Big Adventure
+Culture geek;Expert;Quel jeu de 1962, créé au MIT sur PDP-1, figure parmi les premiers jeux vidéo ?;Spacewar!;Pong;Tennis for Two;Asteroids
+Culture geek;Expert;Quel jeu de rôle inspiré de Lovecraft, édité par Chaosium, fait perdre des points de santé mentale ?;L'Appel de Cthulhu;Vampire : la Mascarade;Paranoia;RuneQuest
+Culture geek;Expert;Quel jeu de société de 1959, créé par Allan Calhamer, repose sur les négociations entre puissances européennes ?;Diplomatie;Risk;Stratego;Junta
+Culture geek;Expert;Quel jeu de société de stratégie, créé par le Français Albert Lamorisse, a inspiré le jeu « Risk » ?;La Conquête du monde;L'Empire des mers;Diplomatie;Stratego
+Culture geek;Expert;Quel laboratoire de recherche en IA, financé notamment par Xavier Niel, a été lancé à Paris en 2023 ?;Kyutai;Inria;LightOn;Hugging Face
+Culture geek;Expert;Quel langage conçu par Larry Wall est célèbre pour le traitement de texte et les expressions régulières ?;Perl;Tcl;Awk;Sed
+Culture geek;Expert;Quel langage créé chez Ericsson est réputé pour les systèmes de télécommunication tolérants aux pannes ?;Erlang;Julia;Lua;Groovy
+Culture geek;Expert;Quel langage de programmation logique est né à Marseille au début des années 1970 ?;Prolog;Ada;Smalltalk;Eiffel
+Culture geek;Expert;Quel langage fonctionnel développé à l'Inria est un des fleurons de la recherche française ?;OCaml;Haskell;Elixir;Clojure
+Culture geek;Expert;Quel langage fonctionnel porte le prénom du logicien Curry ?;Haskell;Erlang;Scala;OCaml
+Culture geek;Expert;Quel langage norvégien des années 1960 a introduit les notions de classe et d'objet ?;Simula;Algol W;Modula;Forth
+Culture geek;Expert;Quel langage orienté objet, développé au Xerox PARC dans les années 1970, a influencé Java et Ruby ?;Smalltalk;Eiffel;Modula;Forth
+Culture geek;Expert;Quel langage, commandé par le Pentagone et conçu par l'équipe de Jean Ichbiah, honore une pionnière ?;Ada;Grace;Hedy;Barbara
+Culture geek;Expert;Quel langage, conçu par John McCarthy en 1958, est célèbre pour ses nombreuses parenthèses ?;Lisp;Forth;APL;Snobol
+Culture geek;Expert;Quel manga de Kentaro Miura suit le guerrier Guts ?;Berserk;Vagabond;Claymore;Vinland Saga
+Culture geek;Expert;Quel mangaka, mort en 1989, est surnommé le « dieu du manga » ?;Osamu Tezuka;Shotaro Ishinomori;Go Nagai;Mitsuteru Yokoyama
+Culture geek;Expert;Quel mathématicien a donné son nom à l'architecture où programmes et données partagent la même mémoire ?;John von Neumann;Howard Aiken;Alonzo Church;John Atanasoff
+Culture geek;Expert;Quel métier à tisser du début du XIXe siècle était commandé par des cartes perforées ?;Le métier Jacquard;Le métier de Cartwright;La Spinning Jenny;Le métier Vaucluse
+Culture geek;Expert;Quel nom porte l'effet par lequel vouloir censurer une information la fait davantage circuler ?;L'effet Streisand;L'effet Matilda;L'effet Pygmalion;L'effet Werther
+Culture geek;Expert;Quel nom porte la partie du système d'exploitation qui gère directement le matériel et la mémoire ?;Le noyau;Le bureau;La coquille;Le registre
+Culture geek;Expert;Quel objet numérisé à l'université de l'Utah en 1975 est devenu une icône de l'image de synthèse ?;Une théière;Une chaise;Un vase;Une chaussure
+Culture geek;Expert;Quel organisme coordonne l'attribution des noms de domaine dans le monde ?;L'ICANN;L'UIT;Le W3C;L'IETF
+Culture geek;Expert;Quel organisme, fondé par Tim Berners-Lee en 1994, élabore les standards du Web ?;Le W3C;L'IEEE;L'ISO;L'ICANN
+Culture geek;Expert;Quel petit langage brésilien, dont le nom signifie « lune », sert à scripter de nombreux jeux ?;Lua;Sol;Stella;Nova
+Culture geek;Expert;Quel philosophe allemand a conçu au XVIIe siècle une calculatrice capable de multiplier et a étudié le système binaire ?;Leibniz;Kant;Hegel;Schopenhauer
+Culture geek;Expert;Quel programme a appris en 2017 les échecs, le shogi et le go en jouant contre lui-même ?;AlphaZero;AlphaFold;Deep Blue;Libratus
+Culture geek;Expert;Quel programme de l'université Carnegie-Mellon a battu des professionnels du poker en 2017 ?;Libratus;AlphaStar;Watson;Chinook
+Culture geek;Expert;Quel protocole chiffre les échanges entre navigateur et serveur, successeur de SSL ?;TLS;SSH;IPsec;WPA
+Culture geek;Expert;Quel protocole historique sert au transfert de fichiers ?;FTP;POP;NTP;SIP
+Culture geek;Expert;Quel protocole ouvert, proposé par Anthropic en 2024, sert à relier des assistants à des outils et à des données ?;MCP;HTTP;SMTP;FTP
+Culture geek;Expert;Quel roman de 1954 inaugure la trilogie « Le Seigneur des anneaux » ?;La Communauté de l'anneau;Les Deux Tours;Le Retour du roi;Le Silmarillion
+Culture geek;Expert;Quel service d'archivage permet de revoir d'anciennes versions de sites ?;La Wayback Machine;Le Time Lapse;Le Web Cache Club;La Capsule Google
+Culture geek;Expert;Quel studio de Bordeaux a développé « A Plague Tale : Innocence » ?;Asobo;Dontnod;Spiders;Ivory Tower
+Culture geek;Expert;Quel studio français a créé « Dofus » ?;Ankama;Quantic Dream;Arkane;Asobo
+Culture geek;Expert;Quel studio montpelliérain a réalisé en 2025 le jeu de rôle acclamé « Clair Obscur : Expedition 33 » ?;Sandfall Interactive;Don't Nod;Arkane Lyon;Quantic Dream
+Culture geek;Expert;Quel système d'IA de Meta a atteint en 2022 un bon niveau au jeu de négociation Diplomacy ?;Cicero;Aristote;Brutus;Machiavel
+Culture geek;Expert;Quel système de fichiers Apple a-t-il généralisé à partir de 2017 ?;APFS;NTFS;FAT16;ZFS
+Culture geek;Expert;Quel système de forums de discussion, né vers 1980, a précédé le Web ?;Usenet;GeoCities;MySpace;Blogger
+Culture geek;Expert;Quel éditeur japonais a publié le jeu « Space Invaders » en 1978 ?;Taito;Namco;Konami;Capcom
+Culture geek;Expert;Quelle architecture de processeur ouverte et libre de droits a été lancée à Berkeley ?;RISC-V;x86;PowerPC;SPARC
+Culture geek;Expert;Quelle fonction d'activation, très répandue, remplace toute valeur négative par zéro ?;ReLU;La sigmoïde;La tangente hyperbolique;Softmax
+Culture geek;Expert;Quelle fonction transforme les scores de sortie d'un réseau en probabilités dont la somme vaut 1 ?;Softmax;ReLU;Le logarithme;La valeur absolue
+Culture geek;Expert;Quelle machine de 1948, construite à Manchester, a exécuté l'un des premiers programmes enregistrés en mémoire ?;La Manchester Baby;L'ENIAC;Le Harvard Mark I;Le Z1
+Culture geek;Expert;Quelle machine à café de l'université de Cambridge fut la vedette de l'une des premières webcams ?;La cafetière de la Trojan Room;La machine du Blue Lab;Le percolateur de King's Hall;La théière de la Turing Room
+Culture geek;Expert;Quelle méthode ajuste pas à pas les paramètres pour réduire l'erreur ?;La descente de gradient;La montée en charge;La règle de trois;La division euclidienne
+Culture geek;Expert;Quelle technique désactive au hasard des neurones pendant l'entraînement pour limiter le surapprentissage ?;Le dropout;Le backup;Le reboot;L'overclocking
+Culture geek;Expert;Quelle technique entraîne un petit modèle à imiter les réponses d'un plus grand ?;La distillation;La cristallisation;La fragmentation;La numérisation
+Culture geek;Expert;Quelle unité de base de calcul quantique peut se trouver dans une superposition d'états ?;Le qubit;Le trit;Le nibble;Le baud
+Culture geek;Expert;Quelle « loi » ironique dit qu'une longue discussion en ligne finit par une comparaison avec les nazis ?;La loi de Godwin;La loi de Murphy;La loi de Poe;La loi de Brandolini
+Culture geek;Expert;Quels deux auteurs ont lancé la série de « Livres dont vous êtes le héros » avec « Le Sorcier de la Montagne de Feu » ?;Steve Jackson et Ian Livingstone;Joe Dever et Gary Chalk;Gygax et Arneson;Weis et Hickman
+Culture geek;Expert;Qui a co-créé « Donjons et Dragons » avec Gary Gygax ?;Dave Arneson;Steve Jackson;Ian Livingstone;Greg Stafford
+Culture geek;Expert;Qui a inventé l'algorithme de tri rapide (quicksort) ?;Tony Hoare;John Backus;Niklaus Wirth;Ken Thompson
+Culture geek;Expert;Qui est le concepteur du jeu « Tetris » ?;Alexey Pajitnov;Vladimir Pokhilko;Henk Rogers;Gunpei Yokoi
+Culture geek;Expert;Sur combien de bits est codée une adresse IPv4 ?;32;16;64;128

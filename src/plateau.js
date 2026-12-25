@@ -153,7 +153,38 @@ const PICTO = {
   voiture: 'M5 17H3v-5l3-1 2-4h8l3 4 2 1v4h-2M9.500 17h5M7 15a2 2 0 1 0 .01 0M17 15a2 2 0 1 0 .01 0M6 11h13M12 7v4',
   montre: 'M12 6a6 6 0 1 0 0 12 6 6 0 1 0 0-12M9 7l1-5h4l1 5M9 17l1 5h4l1-5M12 9v3l2 2',
   repere: 'M12 22s7-7 7-12.500a7 7 0 0 0-14 0C5 15 12 22 12 22zM12 7a2.500 2.500 0 1 0 .01 0',
-  rideaux: 'M3 3h18M4 3v18c4-2 6-9 6-18M20 3v18c-4-2-6-9-6-18'
+  rideaux: 'M3 3h18M4 3v18c4-2 6-9 6-18M20 3v18c-4-2-6-9-6-18',
+  soucoupe: 'M2 13c0-2 4.500-4 10-4s10 2 10 4-4.500 4-10 4-10-2-10-4zM7 9.500C7 6 9 4 12 4s5 2 5 5.500M7 20l1-3M17 20l-1-3M12 17v4',
+  loupe: 'M10.500 4a6.500 6.500 0 1 0 .01 0M15.500 15.500L21 21',
+  empreinte: 'M5 11a7 7 0 0 1 14 0v3M8 20c1-3 1-6 1-9a3 3 0 0 1 6 0c0 4 0 7-1 10M12 11c0 4 0 7-2 10M5 15v2M18 17l-1 3',
+  loup: 'M3 8c4-2 14-2 18 0 0 5-2 8-5 8-2 0-3-2-4-2s-2 2-4 2c-3 0-5-3-5-8zM7 11h2M15 11h2',
+  puce: 'M7 7h10v10H7zM10 10h4v4h-4zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4',
+  engrenage: 'M12 8.500a3.500 3.500 0 1 0 .01 0M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2',
+  bulle: 'M3 4h18v12H11l-5 5v-5H3zM7 8.500h10M7 12h7',
+  cape: 'M8 3h8l4 17-8-4-8 4zM9 3a3 3 0 0 0 6 0',
+  plume: 'M20 3C12 4 7 9 6 17l-2 4 4-2c8-1 11-7 12-16zM6 17l8-8',
+  torii: 'M3 5c6 2 12 2 18 0M5 10h14M7 6v15M17 6v15M12 6v4',
+  antenne: 'M7 3l5 6 5-6M4 9h16v12H4zM8 13h5v4H8zM16.500 13h.01M16.500 17h.01',
+  tablette: 'M7 3h10v18H7zM11 18h2M10.500 9l4 2.500-4 2.500z',
+  spirale: 'M12 12a1.500 1.500 0 1 1 1.500 1.500c-2 .5-4-1-4-3a4.500 4.500 0 0 1 4.500-4.500c3.500 0 5.500 2.500 5.500 6a7.500 7.500 0 0 1-7.500 7.500c-5 0-8.500-3.500-8.500-8.500',
+  toon: 'M4 6h16v13H4zM8 2l4 4 4-4M9 12h.01M15 12h.01M9 15c2 2 4 2 6 0',
+  grotte: 'M3 20c0-9 4-15 9-15s9 6 9 15zM9 20c0-4 1-6 3-6s3 2 3 6',
+  chateau: 'M4 21V8h3v3h3V8h4v3h3V8h3v13zM10 21v-4a2 2 0 0 1 4 0v4M5.500 8V4',
+  bougie: 'M9 10h6v11H9zM12 10V8M12 8c-2-1-2-3 0-6 2 3 2 5 0 6M6 21h12',
+  hautForme: 'M7 4h10v13H7zM3 17h18v3H3zM7 13h10',
+  fusee: 'M12 2c4 3 5 8 4 13H8C7 10 8 5 12 2zM12 8.500a1.500 1.500 0 1 0 .01 0M8 13l-3 5h4M16 13l3 5h-4M10.500 18l1.500 4 1.500-4',
+  raisin: 'M8 8a2.200 2.200 0 1 0 .01 0M13 8a2.200 2.200 0 1 0 .01 0M10.500 12.500a2.200 2.200 0 1 0 .01 0M15.500 12.500a2.200 2.200 0 1 0 .01 0M13 17a2.200 2.200 0 1 0 .01 0M12 8V3c2 0 4 0 5 2',
+  bouteille: 'M10 2h4v6c2 1 3 2.500 3 4.500V22H7v-9.500C7 10.500 8 9 10 8zM7 14h10M7 18h10',
+  tonneau: 'M6 3h12c3 6 3 12 0 18H6C3 15 3 9 6 3zM4.500 8h15M4.500 16h15M12 3v18',
+  verreArt: 'M7 3h10c0 6-2 9-5 9S7 9 7 3zM12 12v8M8 21h8M7.500 7h9',
+  fiole: 'M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.500 15h9',
+  assiette: 'M12 5a7 7 0 1 0 0 14 7 7 0 1 0 0-14M12 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6M2 4v5a1.500 1.500 0 0 0 3 0V4M3.500 4v16M21 4c-2 1-2.500 4-2 8h2v8',
+  couronne: 'M3 18L4 7l5 4 3-7 3 7 5-4 1 11zM4 21h16',
+  grimoire: 'M5 3h13v18H7a2 2 0 0 1-2-2zM5 19a2 2 0 0 1 2-2h11M11.500 7l1 2.500 2.500 1-2.500 1-1 2.500-1-2.500-2.500-1 2.500-1z',
+  pomme: 'M12 8c-3-3-8-1-8 4s4 10 8 8c4 2 8-3 8-8s-5-7-8-4zM12 8c0-3 1-5 4-5',
+  ronde: 'M12 3a2.500 2.500 0 1 0 .01 0M5 14a2.500 2.500 0 1 0 .01 0M19 14a2.500 2.500 0 1 0 .01 0M7 13l3-5M17 13l-3-5M8 17h8',
+  clef: 'M7 8a4 4 0 1 0 .01 0M10 11l10 10M17 18l2-2M14 15l2-2',
+  palais: 'M3 21V11l3-3 3 3v3l3-8 3 8v-3l3-3 3 3v10zM12 6V2l3 1-3 1M10.500 21v-3a1.500 1.500 0 0 1 3 0v3'
 };
 const PICTO_OF = {
   'Actualités': 'journal', 'Divertissement': 'tele', 'Divertissements': 'tele', 'La vie des années 80': 'mode', 'La vie des années 90': 'mode',
@@ -163,7 +194,16 @@ const PICTO_OF = {
   'Playlist': 'casque', 'Accro des écrans': 'ecrans', "Bulletin d'infos": 'porteVoix', '#Culture': 'diese', 'Le tour du web': 'ondes', 'Jeux et sports': 'manette',
   'Technologie': 'vaisseau', 'Scènes et personnages': 'masque', 'Star Wars/Histoire': 'sabre', 'Divers': 'eclats', 'Lieux et décors': 'planete', 'Droïdes et créatures': 'droide',
   'Avant 1960': 'projecteur', 'Années 60 et 70': 'vinyle', 'Années 80': 'cassette', 'Années 90': 'clap', 'Années 2000': 'lunettes', 'Surprises': 'cadeau',
-  'Acteurs et personnages': 'noeud', 'Films': 'bobine', 'Véhicules': 'voiture', 'Armes et gadgets': 'montre', 'Lieux': 'repere', 'Les coulisses': 'rideaux'
+  'Acteurs et personnages': 'noeud', 'Films': 'bobine', 'Véhicules': 'voiture', 'Armes et gadgets': 'montre', 'Lieux': 'repere', 'Les coulisses': 'rideaux',
+  'Préhistoire et Antiquité': 'grotte', 'Moyen Âge': 'chateau', 'De la Renaissance aux Lumières': 'bougie', 'XIXe siècle': 'hautForme', 'XXe siècle': 'fusee',
+  'Géographie des vins': 'raisin', 'Les crus': 'bouteille', 'Histoire du vin': 'tonneau', 'Arts et vins': 'verreArt', 'Sciences et vin': 'fiole', 'Accords gourmets': 'assiette',
+  'Héros et héroïnes': 'couronne', 'Il était une fois': 'grimoire', 'Les méchants': 'pomme', 'La ronde des personnages': 'ronde', 'Décors et accessoires': 'clef', 'Le monde magique de Disney': 'palais',
+  'Romans et auteurs': 'livre', 'Films cultes': 'clap', 'Séries télé': 'tele', 'BD, mangas et jeux vidéo': 'manette', 'Mondes et créatures': 'soucoupe', 'Temps X': 'sablier',
+  'Informatique': 'puce', 'Internet': 'ondes', 'Langages et logiciels': 'engrenage', 'Intelligence artificielle': 'droide', 'Jeux vidéo': 'manette', 'Univers cultes': 'eclats',
+  'Grands classiques': 'etoile', 'Années 70-80': 'tele', 'Des années 90 à nos jours': 'tablette', 'Animation japonaise': 'torii', "Cinéma d'animation": 'bobine', 'Voix et génériques': 'note',
+  'Avant les années 80': 'antenne', 'Années 2010-2020': 'tablette', '4e Dimension': 'spirale',
+  'École franco-belge': 'bulle', 'Héros et personnages': 'masque', 'Auteurs et dessinateurs': 'plume', 'Mangas': 'torii', 'Comics': 'cape', "BD à l'écran": 'clap',
+  'Films à suspense': 'bobine', 'Séries policières': 'tele', 'Détectives et enquêteurs': 'loupe', 'Criminels de fiction': 'loup', 'Indices et police scientifique': 'empreinte'
 };
 const pictoOf = (pack, cat) => PICTO[PICTO_OF[`${pack}/${cat}`] || PICTO_OF[cat]] || packIcon(pack);
 // La légende des couleurs d'un thème, dans l'ordre des cases de la roue.
@@ -180,7 +220,16 @@ const PACK_STYLE = {
   'Star Wars': ['#ffd54a', 'M12 2l2.500 7.500L22 12l-7.500 2.500L12 22l-2.500-7.500L2 12l7.500-2.500z'],
   'Cinéma en France': ['#ff7a59', 'M4 10h16v10H4zM4 10l1.500-5 15 1.500-.5 3.500M9 5.500l2 4.500M15 6l2 4'],
   'Gastronomie en France': ['#ffb347', 'M7 3v8M4.500 3v5a2.500 2.500 0 0 0 5 0V3M7 11v10M17 3c-2 1-3 4-3 8h3zM17 11v10'],
-  'James Bond': ['#c9d3e6', 'M12 4a8 8 0 1 0 .1 0M12 1v6M12 17v6M1 12h6M17 12h6']
+  'James Bond': ['#c9d3e6', 'M12 4a8 8 0 1 0 .1 0M12 1v6M12 17v6M1 12h6M17 12h6'],
+  'Histoire de France': ['#6f9bff', 'M3 18L4 7l5 4 3-7 3 7 5-4 1 11zM4 21h16'],
+  'Vins': ['#c0486e', 'M7 3h10c0 6-2 9-5 9S7 9 7 3zM12 12v8M8 21h8M7.500 7h9'],
+  'Science-Fiction': ['#8cf27a', 'M2 13c0-2 4.500-4 10-4s10 2 10 4-4.500 4-10 4-10-2-10-4zM7 9.500C7 6 9 4 12 4s5 2 5 5.500M7 20l1-3M17 20l-1-3M12 17v4'],
+  'Thrillers': ['#ff5d5d', 'M10.500 4a6.500 6.500 0 1 0 .01 0M15.500 15.500L21 21'],
+  'Culture geek': ['#7aa2ff', 'M7 7h10v10H7zM10 10h4v4h-4zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4'],
+  'BD': ['#ffa04d', 'M3 4h18v12H11l-5 5v-5H3zM7 8.500h10M7 12h7'],
+  'Séries TV': ['#e879f9', 'M7 3l5 6 5-6M4 9h16v12H4zM8 13h5v4H8zM16.500 13h.01M16.500 17h.01'],
+  'Dessins animés': ['#ffe14d', 'M4 6h16v13H4zM8 2l4 4 4-4M9 12h.01M15 12h.01M9 15c2 2 4 2 6 0'],
+  'Disney': ['#4fd6d0', 'M3 21V11l3-3 3 3v3l3-8 3 8v-3l3-3 3 3v10zM12 6V2l3 1-3 1M10.500 21v-3a1.500 1.500 0 0 1 3 0v3']
 };
 const packColor = n => PACK_STYLE[n]?.[0] || '#cbd5e8';
 const packIcon = n => PACK_STYLE[n]?.[1] || ICONS[6];
@@ -269,6 +318,35 @@ function plDraw(fam) {
 // Dans la Chaîne, la logique a sa propre tuile ; sur la roue à six couleurs, elle est rangée en Sciences.
 const groupOf = c => game !== 'board' && c === 'Logique' ? 7 : familyOf(c);
 const themesOf = k => BANK.cats.filter(c => groupOf(c) === k);
+// Choix des soirées à thème : une grande fenêtre, les thèmes regroupés par famille.
+const PACK_GROUPS = [
+  ['Les époques', ['Nos années 80', 'Nos années 90', 'Années 2000', 'Décennie 2010-2020']],
+  ['Les écrans', ['Cinéma en France', 'Séries TV', 'Disney', 'Dessins animés', 'Star Wars', 'James Bond']],
+  ['L\'imaginaire', ['Science-Fiction', 'Thrillers', 'BD', 'Culture geek']],
+  ['Savoirs et plaisirs', ['Histoire de France', 'Gastronomie en France', 'Vins']]
+];
+const packCount = name => BANK.qs.reduce((n, q) => n + (BANK.cats[q[0]] === name), 0);
+const packTile = (name, detail) => `<svg viewBox="0 0 24 24"><path d="${packIcon(name)}"/></svg><span><b>${name}</b><small>${detail ? BANK.sub[name].join(' · ') : packCount(name) + ' questions'}</small></span>`;
+function pickThemes(redraw) {
+  const board = game === 'board', on = new Set(chosenPacks());
+  const listed = PACK_GROUPS.flatMap(g => g[1]), others = BANK.packs.filter(n => !listed.includes(n));
+  const groups = [...PACK_GROUPS, ...(others.length ? [['Autres', others]] : [])];
+  modal(`<h2>${board ? 'Le thème de la soirée' : 'Les thèmes de la soirée'}</h2>
+    ${groups.map(([title, names]) => `<h4>${title}</h4><div class="banks">${names.filter(n => BANK.packs.includes(n)).map(n => `<button style="--c:${packColor(n)}" aria-pressed="${on.has(n)}" data-t="${BANK.packs.indexOf(n)}">${packTile(n, true)}</button>`).join('')}</div>`).join('')}
+    <div class="row"><button class="cta" data-close>${board ? 'Fermer' : 'Valider'}</button></div>`);
+  dlg.classList.add('themes');
+  dlg.scrollTop = 0;
+  const done = dlg.onclose;
+  dlg.onclose = () => { dlg.classList.remove('themes'); dlg.onclose = null; done?.(); redraw(); };
+  dlg.querySelectorAll('[data-t]').forEach(b => b.onclick = () => {
+    const name = BANK.packs[b.dataset.t];
+    if (board) { prefs.boardPack = name; keep(); return dlg.close(); }
+    on.has(name) ? on.delete(name) : on.add(name);
+    b.setAttribute('aria-pressed', on.has(name));
+    prefs.packs = [...on]; keep();
+  });
+}
+
 function catPanel(open) {
   const count = k => BANK.qs.reduce((n, q) => n + (groupOf(BANK.cats[q[0]]) === k && !prefs.off.includes(BANK.cats[q[0]])), 0);
   const board = game === 'board';
@@ -279,7 +357,8 @@ function catPanel(open) {
   if (prefs.themeMode) {
     const on = chosenPacks();
     return `<section class="panel"><h3>2 · Les catégories</h3>${tabs}
-    <div class="banks">${BANK.packs.map((name,k) => `<button style="--c:${packColor(name)}" aria-pressed="${on.includes(name)}" data-a="pack" data-v="${k}"><svg viewBox="0 0 24 24"><path d="${packIcon(name)}"/></svg><span><b>${name}</b><small>${BANK.qs.reduce((n, q) => n + (BANK.cats[q[0]] === name), 0)} questions</small></span></button>`).join('')}</div>${board ? on.length ? colorKey(on[0]) : '<p class="sub">Choisissez le thème de la soirée.</p>' : ''}</section>`;
+    <button class="pickth" data-a="themes">${on.length ? (board ? 'Changer de thème' : 'Modifier la sélection') : board ? 'Choisir le thème' : 'Choisir les thèmes'}<small>${BANK.packs.length} soirées au choix</small></button>
+    <div class="banks chosen">${on.map(name => `<button style="--c:${packColor(name)}" aria-pressed="true" data-a="themes">${packTile(name)}</button>`).join('')}</div>${board ? on.length ? colorKey(on[0]) : '' : ''}</section>`;
   }
   return `<section class="panel"><h3>2 · Les catégories</h3>${tabs}
     <div class="banks">${groups.map((f,k) => {
@@ -294,12 +373,7 @@ function catPanel(open) {
 }
 const catActions = redraw => ({
   mode2: v => { prefs.themeMode = v === 'packs'; keep(); redraw(); },
-  pack: k => {
-    const name = BANK.packs[k], on = new Set(prefs.packs || []);
-    if (game === 'board') { prefs.boardPack = name; keep(); return redraw(); }
-    on.has(name) ? on.delete(name) : on.add(name);
-    prefs.packs = [...on]; keep(); redraw();
-  },
+  themes: () => pickThemes(redraw),
   fam: k => {
     const themes = themesOf(Number(k)), on = themes.some(c => !prefs.off.includes(c));
     prefs.off = prefs.off.filter(c => !themes.includes(c));

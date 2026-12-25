@@ -6,5 +6,14 @@
  "Star Wars": ["Technologie","Scènes et personnages","Histoire","Divers","Lieux et décors","Droïdes et créatures"],
  "Cinéma en France": ["Avant 1960","Années 60 et 70","Années 80","Années 90","Années 2000","Surprises"],
  "James Bond": ["Acteurs et personnages","Films","Véhicules","Armes et gadgets","Lieux","Les coulisses"],
- "Gastronomie en France": ["Géographie","Divertissements","Histoire","Arts et littérature","Sciences et nature","Surprises"]
+ "Gastronomie en France": ["Géographie","Divertissements","Histoire","Arts et littérature","Sciences et nature","Surprises"],
+ "Histoire de France": ["Préhistoire et Antiquité","Moyen Âge","De la Renaissance aux Lumières","XIXe siècle","XXe siècle","Surprises"],
+ "Vins": ["Géographie des vins","Les crus","Histoire du vin","Arts et vins","Sciences et vin","Accords gourmets"],
+ "Disney": ["Héros et héroïnes","Il était une fois","Les méchants","La ronde des personnages","Décors et accessoires","Le monde magique de Disney"],
+ "Science-Fiction": ["Romans et auteurs","Films cultes","Séries télé","BD, mangas et jeux vidéo","Mondes et créatures","Temps X"],
+ "Thrillers": ["Romans et auteurs","Films à suspense","Séries policières","Détectives et enquêteurs","Criminels de fiction","Indices et police scientifique"],
+ "Culture geek": ["Informatique","Internet","Langages et logiciels","Intelligence artificielle","Jeux vidéo","Univers cultes"],
+ "BD": ["École franco-belge","Héros et personnages","Auteurs et dessinateurs","Mangas","Comics","BD à l'écran"],
+ "Séries TV": ["Avant les années 80","Années 80","Années 90","Années 2000","Années 2010-2020","4e Dimension"],
+ "Dessins animés": ["Grands classiques","Années 70-80","Des années 90 à nos jours","Animation japonaise","Cinéma d'animation","Voix et génériques"]
 }

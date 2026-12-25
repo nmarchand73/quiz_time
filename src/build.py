@@ -57,7 +57,7 @@ rules = {
     'Cinéma en France': about(r'français|\bfrance\b|louis de funès|bourvil|gabin|depardieu|delon|belmondo|deneuve|bardot|truffaut|godard|besson|les césar|fernandel|coluche|pagnol|\btati\b', cat='Cinéma'),
     'Gastronomie en France': about(r'français|\bfrance\b|bretagne|breton|alsac|provence|provençal|normand|savoie|savoyard|\blyon|bourgogne|bourguignon|bordeaux|bordelais|auvergne|périgord|lorrain|champagne|\bjura\b|\bcorse\b|basque|niçois|marseille|toulouse|dijon', cat='Gastronomie'),
 }
-assert set(rules) == set(packs), 'une règle par thème'
+assert set(rules) <= set(packs), 'règle pour un thème inconnu'
 news_rows = json.loads((root / 'data/actualite.json').read_text(encoding='utf-8'))
 pool = [q for q in bank['qs'] if bank['cats'][q[0]] not in packs] + [[bank['cats'].index(t), *r] for t, rows in news_rows.items() for r in rows]
 for name, match in rules.items():
