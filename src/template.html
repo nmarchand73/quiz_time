@@ -227,7 +227,9 @@ const app = $('app'), dlg = $('dlg');
 let G = null, tick = null, keys = {}, lastView = '', game = 'home';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money = n => n.toLocaleString('fr-FR') + ' €';
+const money = n => n.toLocaleString('fr-FR') + '\u00a0€';
+// Pour les montants mis en valeur : chiffres alignés et symbole plus discret.
+const sum = n => `<span class="sum">${n.toLocaleString('fr-FR')}<i>€</i></span>`;
 const shuffle = a => { for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
@@ -271,6 +273,7 @@ function screen(view, html, actions = {}, keymap = {}) {
   mobileTabs();
   if (fresh) { window.scrollTo(0,0); [...app.children].forEach(el => el.classList.add('enter')); }
   lastView = view;
+  if (fresh) transition(view);
   keys = keymap;
   app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => actions[b.dataset.a](b.dataset.v));
   const playing = !['home','setup','pl-setup','bilan','palmares'].includes(view);
@@ -278,6 +281,11 @@ function screen(view, html, actions = {}, keymap = {}) {
   $('quit').hidden = !playing;
   if (view !== 'turn') $('stage').classList.remove('tense');
   saveGame();
+}
+// Une transition 3D accompagne les changements d'écran, jamais la lecture d'une question.
+function transition(view) {
+  const show = view === 'end' ? 'sweep' : view === 'vote0' || view === 'pass0' ? 'vortex' : view === 'results' ? 'slam' : view === 'bilan' || view === 'palmares' ? 'spiral' : '';
+  if (show) setTimeout(() => window.cine?.(show));
 }
 // Sur téléphone, les trois panneaux de réglage deviennent trois onglets.
 let mtab = 0;
@@ -712,7 +720,7 @@ function turnView() {
   } else if (!q) {
     body = `<div class="stake ${R.step?'hot':''}">
         <small>${R.step ? 'En jeu' : 'À vous de jouer'}</small>
-        <strong>${money(R.step ? chain[R.step-1] : chain[0])}</strong>
+        <strong>${sum(R.step ? chain[R.step-1] : chain[0])}</strong>
         <span>${R.step ? `Mettez en banque, ou tentez <b>${money(chain[R.step])}</b>` : 'à décrocher avec la première bonne réponse'}</span>
       </div>`;
     dock = `<button class="bankbtn" id="bank" data-a="bank" ${R.step?'':'disabled'}>Banque<kbd>B</kbd></button>
@@ -734,18 +742,18 @@ function turnView() {
   if (!R.paused) dock = `${G.players.some(p=>p.bot) ? '' : undoBtn}${dock}${pauseBtn}`;
   if (bot && !R.paused) {
     if (!q) body = `<div class="stake ${R.step?'hot':''}"><small>${R.step ? 'En jeu' : 'Au tour de ' + esc(player.name)}</small>
-      <strong>${money(R.step ? chain[R.step-1] : chain[0])}</strong><span class="think">${esc(player.name)} réfléchit<i></i><i></i><i></i></span></div>`;
+      <strong>${sum(R.step ? chain[R.step-1] : chain[0])}</strong><span class="think">${esc(player.name)} réfléchit<i></i><i></i><i></i></span></div>`;
     dock = pauseBtn; keymap = { p:'pause' };
   }
   const html = `
     <div class="hud">
-      <div class="stat"><small>${isFinalRound()?'Finale ×3':'Manche '+G.round}</small><b title="Cagnotte">${money(G.total)}</b></div>
+      <div class="stat"><small>${isFinalRound()?'Finale ×3':'Manche '+G.round}</small><b title="Cagnotte">${sum(G.total)}</b></div>
       <div class="clock"><span id="timer"></span></div>
-      <div class="stat"><small>En banque</small><b>${money(R.bank)}</b></div>
+      <div class="stat"><small>En banque</small><b>${sum(R.bank)}</b></div>
     </div>
     ${pods(player, list)}
     <div class="arena">
-      <ol class="panel ladder" aria-label="Chaîne des gains">${chain.map((v,i)=>`<li class="${i<R.step?'done':i===R.step?'next':''}">${window.innerWidth<=760 ? v.toLocaleString('fr-FR') : money(v)}</li>`).join('')}</ol>
+      <ol class="panel ladder" aria-label="Chaîne des gains">${chain.map((v,i)=>`<li class="${i<R.step?'done':i===R.step?'next':''}">${window.innerWidth<=760 ? v.toLocaleString('fr-FR') : sum(v)}</li>`).join('')}</ol>
       <section class="panel qcard" aria-live="polite"><div class="turnname">${avatar(player)}<span>${esc(player.name)}</span></div>${body}<p class="note ${/^Raté/.test(R.message||'')?'ko':/^Bonne|abri/.test(R.message||'')?'ok':''}">${esc(R.message||'')}</p></section>
     </div>
     <div class="dock">${dock}</div>`;
@@ -873,7 +881,7 @@ function showEnd() {
   const R = G.R, { title, won } = R, final = isFinalRound(), r = ranking();
   screen('end', `<section class="panel center">
       <p class="eyebrow">Fin de la manche</p><h2>${title}</h2>
-      <div class="big">+ ${money(won)}</div>
+      <div class="big">+ ${sum(won)}</div>
       <p class="sub">Cagnotte : ${money(G.total)}${final ? ' · gains de la manche triplés' : ''}</p>
       ${host(R.said || (R.said = line(roundKind(won))))}
       ${R.q ? `<p class="sub last-q" style="margin-top:14px">Dernière question : ${esc(R.q.text)}<br><b style="color:var(--ok)">${esc(R.q.good)}</b></p>` : ''}
@@ -953,7 +961,7 @@ function duelIntro(strongest) {
   setTimeout(() => window.cine?.('duel'));
   const list = alive();
   screen('duelintro', `<section class="panel center">
-      <p class="eyebrow">Duel final</p><h2>${money(G.total)} à gagner</h2>
+      <p class="eyebrow">Duel final</p><h2>${sum(G.total)} à gagner</h2>
       ${host(G.duelLine || (G.duelLine = line('last')))}
       <p class="sub">5 questions chacun, puis mort subite. ${esc(strongest.name)}, choisissez qui commence.</p>
       <div class="pick">${list.map((p,i)=>strongest.bot && p!==strongest ? '' : `<button data-a="first" data-v="${i}">${avatar(p)}<b>${esc(p.name)}</b></button>`).join('')}</div>
@@ -1027,7 +1035,7 @@ function duelCheck() {
   screen('win', `<section class="panel center">
       <p class="eyebrow">La chaîne a tenu</p>${avatar(D.players[winner],'xl')}
       <h2>${esc(D.players[winner].name)} remporte la partie</h2>
-      <div class="big">${money(G.total)}</div>
+      <div class="big">${sum(G.total)}</div>
       <div class="final-score" aria-label="Score du duel : ${esc(D.players[0].name)} ${sa}, ${esc(D.players[1].name)} ${sb}"><span>${esc(D.players[0].name)}</span><b>${sa}</b><i>–</i><b>${sb}</b><span>${esc(D.players[1].name)}</span></div>
       <div class="row"><button class="cta" data-a="bilan">📊 Le bilan de la soirée</button><button data-a="again">Revanche</button><button data-a="settings">Changer les réglages</button></div>
     </section>`, { bilan: showBilan, again: replay, settings: () => setup() });

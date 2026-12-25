@@ -875,7 +875,7 @@ body.chaine .clock>span{box-sizing:border-box;line-height:1;padding-top:.28em}
 /* ================= iPad ================= */
 button{touch-action:manipulation}
 /* Portrait : accueil et réglages tiennent, les trois réglages passent en onglets. */
-@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+@media(min-width:621px) and (max-width:1100px) and (max-aspect-ratio:81/100){
   .wrap{padding-top:10px;padding-bottom:10px;gap:10px}#app{gap:10px}
   .wrap footer{display:none}
   body.menu .hero h1{font-size:3rem;margin:0}
@@ -922,7 +922,7 @@ button{touch-action:manipulation}
   body.menu .hero h1{margin:0}
 }
 /* Thèmes et bilan resserrés sur les deux orientations. */
-@media(min-width:621px) and (max-width:1200px) and (max-height:850px), (min-width:621px) and (max-width:1100px) and (orientation:portrait){
+@media(min-width:621px) and (max-width:1200px) and (max-height:850px), (min-width:621px) and (max-width:1100px) and (max-aspect-ratio:81/100){
   dialog.themes{max-width:min(96vw,900px);width:96vw;max-height:96dvh;padding:12px 14px 0}
   dialog.themes .banks{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
   dialog.themes .banks small{display:none}
@@ -940,7 +940,7 @@ button{touch-action:manipulation}
   .bilan .pcard .cups b,.bilan .pcard .cups small{display:none}
   .bilan .film,.bilan .trap{display:none}
 }
-@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+@media(min-width:621px) and (max-width:1100px) and (max-aspect-ratio:81/100){
   body.archipel.playing .map{width:min(100%,calc(100dvh - 575px))}
   body.archipel.playing .sea:has(.card.move) .map{width:min(100%,calc(100dvh - 625px))}
   body.archipel.playing .sea:has(.card.move) .dock .cap{min-height:0;padding:6px 8px;font-size:.85rem}
@@ -950,7 +950,7 @@ button{touch-action:manipulation}
   .wrap{padding-top:4px;padding-bottom:4px;gap:6px}#app{gap:6px}
   .bilan{gap:8px}
 }
-@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+@media(min-width:621px) and (max-width:1100px) and (max-aspect-ratio:81/100){
   body.archipel.playing .sea:has(.card.told) .map{width:min(100%,calc(100dvh - 760px))}
 }
 @media(min-width:900px) and (max-width:1200px) and (max-height:850px) and (orientation:landscape){
@@ -990,7 +990,7 @@ button{touch-action:manipulation}
   :root{--foot:calc(env(safe-area-inset-bottom, 0px) + 16px)}
   body.archipel.playing .map{width:min(100%,calc(100dvh - 385px - env(safe-area-inset-bottom, 0px)))}
 }
-@media(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+@media(min-width:621px) and (max-width:1100px) and (max-aspect-ratio:81/100){
   body.archipel.playing .map{width:min(100%,calc(100dvh - 595px - env(safe-area-inset-bottom, 0px)))}
   body.archipel.playing .sea:has(.card.move) .map{width:min(100%,calc(100dvh - 645px - env(safe-area-inset-bottom, 0px)))}
   body.archipel.playing .sea:has(.card.ask,.card.pick) .map{width:min(100%,calc(100dvh - 720px - env(safe-area-inset-bottom, 0px)))}
@@ -1000,6 +1000,17 @@ button{touch-action:manipulation}
   .setup .players{max-height:max(120px,calc(100dvh - 420px))}
 }
 /* Le dessin du plateau suit toujours son cadre. */
-@media(max-width:620px),(min-width:621px) and (max-width:1100px) and (orientation:portrait){
+@media(max-width:620px),(min-width:621px) and (max-width:1100px) and (max-aspect-ratio:81/100){
   body.archipel.playing .sea .map svg{width:100%!important;height:auto!important;max-width:100%}
 }
+
+/* ================= Montants ================= */
+.sum{display:inline-block;white-space:nowrap;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.sum i{font-style:normal;font-size:.72em;margin-left:.14em;opacity:.85}
+/* La police condensée pose ses chiffres haut : on les recentre. */
+body.chaine .sum,body.chaine .ladder li{font-variant-numeric:lining-nums tabular-nums}
+body.chaine .sum{position:relative;top:.09em}
+body.chaine .big .sum{padding:0 .04em}
+/* La mise garde sa taille et son dégradé. */
+body.chaine .stake strong .sum{position:static;font:inherit;color:inherit;letter-spacing:inherit}
+body.chaine .stake strong{padding-top:.1em}

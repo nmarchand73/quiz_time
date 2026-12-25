@@ -632,6 +632,70 @@ function cinema({ glowMap, glow, rnd }) {
         works.forEach(p => { p.position.set(p.userData.x * halfW(), p.userData.y * halfH(), 0); p.userData.at(t - p.userData.d); });
       } };
     },
+    /* ---------- Transitions d'écran : brèves, et l'interface reste cliquable ---------- */
+    // Fin de manche : trois chaînes tirent le rideau.
+    sweep(root) {
+      const rows = [-1, 0, 1].map(r => {
+        const g = new Group(), mat = r ? steel() : ruby();
+        for (let i = 0; i < 9; i++) { const m = link(mat); m.position.x = (i - 4) * 1.75; m.rotation.x = i % 2 ? Math.PI / 2 : 0; g.add(m); }
+        root.add(g); return g;
+      });
+      return { dur: 1.15, at: t => rows.forEach((g, i) => {
+        const dir = i === 1 ? -1 : 1, k = span(t, i * .07, .95 + i * .07), reach = halfW() + 9;
+        g.position.set(dir * (-reach + out(k) * reach * 2), (i - 1) * halfH() * .62, 1.5 - i);
+        g.rotation.set(k * 3.1 * dir, Math.sin(k * 3.14) * .25, (i - 1) * .08);
+        fade(g, Math.min(1, k * 5) * (1 - span(k, .7, 1)));
+      }) };
+    },
+    // Vote : un tunnel de maillons fonce vers la table.
+    vortex(root) {
+      const items = [...Array(24)].map((_, i) => { const m = link(i % 4 ? steel() : ruby()); root.add(m); m.userData = { a: i * .8, d: i * .022 }; return m; });
+      return { dur: 1.5, at: t => items.forEach(m => {
+        const u = m.userData, k = span(t, u.d, u.d + .9), a = u.a + k * 2.4, r = 1.2 + k * k * Math.max(halfW(), halfH()) * 1.1;
+        m.position.set(Math.cos(a) * r, Math.sin(a) * r, -22 + k * 30);
+        m.rotation.set(k * 2, k * 3, a + Math.PI / 2);
+        fade(m, Math.min(1, k * 4) * (1 - span(k, .72, 1)));
+      }) };
+    },
+    // Verdict : les maillons tombent et basculent, comme autant de voix.
+    slam(root) {
+      const items = [...Array(11)].map((_, i) => { const m = link(i % 3 ? steel() : ruby()); root.add(m); m.userData = { x: (i / 10 - .5) * 1.9, d: rnd(0, .3), r: rnd(-4, 4), z: rnd(-4, 2) }; return m; });
+      return { dur: 1.3, at: t => items.forEach(m => {
+        const u = m.userData, k = span(t, u.d, u.d + .9);
+        m.position.set(u.x * halfW(), halfH() * (1.3 - k * k * 2.7), u.z);
+        m.rotation.set(u.r * k, u.r * .6 * k, u.r * .3 + k * 3);
+        fade(m, Math.min(1, k * 5) * (1 - span(k, .78, 1)));
+      }) };
+    },
+    // Bilan et palmarès : une spirale d'or monte depuis le bas.
+    spiral(root) {
+      const items = [...Array(22)].map((_, i) => { const m = link(gold()); root.add(m); m.scale.setScalar(.6); return m; });
+      const p = sparks([0xffd166, 0xffffff], 160, 8); root.add(p);
+      return { dur: 1.7, at: t => {
+        items.forEach((m, i) => {
+          const k = span(t, i * .025, 1.05 + i * .025), a = i * .7 + k * 5, r = halfW() * (.25 + .7 * k);
+          m.position.set(Math.cos(a) * r, -halfH() - 1 + out(k) * halfH() * 2.4, Math.sin(a) * 3);
+          m.rotation.set(k * 4, a, k * 2);
+          fade(m, Math.min(1, k * 4) * (1 - span(k, .7, 1)));
+        });
+        p.userData.at(t - .35);
+      } };
+    },
+    // Six Phares, changement de joueur : les joyaux des six familles passent en bourrasque.
+    gust(root, { colors }) {
+      const items = colors.map((c, i) => { const g = gem(c); g.scale.setScalar(.5); g.userData = { y: (i % 3 - 1) * .45 + rnd(-.15, .15), d: i * .05 }; root.add(g); return g; });
+      const p = sparks([0x8ff5ea, 0xfff1c4], 140, 6, .7); root.add(p);
+      return { dur: 1.15, at: t => {
+        items.forEach(g => {
+          const u = g.userData, k = span(t, u.d, u.d + .75);
+          g.position.set(-halfW() - 2 + k * (halfW() * 2 + 4), u.y * halfH() + Math.sin(k * 6 + u.d * 30) * .5, 1);
+          g.rotation.set(k * 7, k * 9, k * 4);
+          fade(g, k > 0 && k < 1 ? 1 : 0);
+        });
+        p.position.set(-halfW() + span(t, .1, .9) * halfW() * 2, 0, 0);
+        p.userData.at(t - .1);
+      } };
+    },
     // Bonne réponse, erreur, mise en banque : une gerbe brève.
     burst(root, { kind }) {
       const color = { ok: 0x57f2a0, ko: 0xff3b55, bank: 0xffcc55 }[kind] || 0xffffff;

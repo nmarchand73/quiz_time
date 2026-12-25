@@ -466,6 +466,7 @@ function plNext(change = true) {
   G.cur = G.players[G.turn % G.players.length];
   Object.assign(G, { phase: 'roll', dest: new Map(), q: null, picked: null, fam: null, note: change ? '' : 'Bon vent !' });
   plView();
+  if (change) window.cine?.('gust', { colors: [0,1,2,3,4,5].map(k => famAt(k).color) });
 }
 
 function plAsk(fam, final = false) {
