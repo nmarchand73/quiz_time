@@ -6,7 +6,7 @@ import {
   TubeGeometry, SphereGeometry, CylinderGeometry, ConeGeometry, PlaneGeometry, BufferGeometry, BufferAttribute,
   MeshPhysicalMaterial, MeshStandardMaterial, MeshBasicMaterial, ShaderMaterial, SpriteMaterial,
   DirectionalLight, PointLight, HemisphereLight, CanvasTexture, PMREMGenerator,
-  AdditiveBlending, DoubleSide, InstancedMesh, Object3D, Shape, ExtrudeGeometry, TorusGeometry, ACESFilmicToneMapping, SRGBColorSpace
+  AdditiveBlending, DoubleSide, InstancedMesh, Object3D, Shape, ExtrudeGeometry, BoxGeometry, TorusGeometry, ACESFilmicToneMapping, SRGBColorSpace
 } from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 
@@ -347,7 +347,7 @@ function init() {
     pointer.sy += (pointer.y - pointer.sy) * Math.min(1, dt * 2.5);
     scenes[mode].update(time, stage.classList.contains('tense'));
     renderer.render(scenes[mode].scene, camera);
-    if (mode === 'home') cards?.draw(time);
+    cards?.draw(time);
   }
   function resize() {
     renderer.setSize(innerWidth, innerHeight, false);
@@ -358,7 +358,7 @@ function init() {
   function loop(now) {
     requestAnimationFrame(loop);
     if (document.hidden) return;
-    if (still.matches) { if (mode === 'home') cards?.draw(2, true); return; }
+    if (still.matches) { cards?.draw(8, true); return; }
     // 40 images/s suffisent à un décor.
     if (now - last < 24) return;
     last = now;
@@ -888,152 +888,199 @@ function cardArt({ glow, rnd }) {
   const std = (color, extra = {}) => new MeshStandardMaterial({ color, roughness: .6, ...extra });
   const phys = (color, extra = {}) => new MeshPhysicalMaterial({ color, roughness: .18, clearcoat: 1, ...extra });
 
+  // Dégradé vertical commun aux faisceaux : une lumière qui s'éteint sans bord net.
+  const beam = (rgb, strength, length, radius) => {
+    const g = new ConeGeometry(radius, length, 48, 1, true); g.translate(0, -length / 2, 0);
+    return new Mesh(g, new ShaderMaterial({ transparent: true, depthWrite: false, side: DoubleSide, blending: AdditiveBlending,
+      vertexShader: `varying float h; varying vec3 n, v; void main(){ h = uv.y; vec4 mv = modelViewMatrix*vec4(position,1.); n = normalize(normalMatrix*normal); v = -mv.xyz; gl_Position = projectionMatrix*mv; }`,
+      fragmentShader: `varying float h; varying vec3 n, v; void main(){ float soft = pow(abs(dot(normalize(n), normalize(v))), 2.2); gl_FragColor = vec4(${rgb}, ${strength}*soft*pow(h, 2.2)); }` }));
+  };
+  const hoop = (r, tube, material) => { const m = new Mesh(new TorusGeometry(r, tube, 10, 180), material); m.rotation.x = Math.PI / 2; return m; };
+  const ease = k => 1 - Math.pow(1 - Math.max(0, Math.min(1, k)), 4);
+
   function chain() {
-    const scene = new Scene(), camera = new PerspectiveCamera(30, 2, .1, 60);
+    const scene = new Scene(), camera = new PerspectiveCamera(28, 2, .1, 60);
     scene.environment = env;
-    scene.environmentIntensity = .7;
-    const steel = phys(0xe6e9f2, { metalness: 1 }), ruby = phys(0xff2e4d, { metalness: .8, emissive: 0x60000f });
-    const tube = (from, to, closed) => new TubeGeometry(new Stadium(from, to), 120, .19, 28, closed);
-    const cap = new SphereGeometry(.19, 24, 16);
+    scene.environmentIntensity = .85;
+    const steel = phys(0xdfe3ee, { metalness: 1, roughness: .09 }), ruby = phys(0xb80f2e, { metalness: .9, roughness: .12, emissive: 0x2a0006 });
+    const gold = phys(0xd9ac55, { metalness: 1, roughness: .2 });
+    const tube = (from, to, closed) => new TubeGeometry(new Stadium(from, to), 180, .125, 36, closed);
+    const cap = new SphereGeometry(.125, 32, 20);
     const half = (from, to) => {
       const g = new Group(), c = new Stadium(from, to);
       g.add(new Mesh(tube(from, to), ruby));
-      [0, 1].forEach(u => { const s = new Mesh(cap, ruby); c.getPoint(u, s.position); g.add(s); });
+      [0, 1].forEach(u => { const m = new Mesh(cap, ruby); c.getPoint(u, m.position); g.add(m); });
       return g;
     };
     const trio = new Group();
     const whole = new Mesh(tube(0, 1, true), steel), a = half(...LEFT), b = half(...RIGHT);
     whole.position.x = -1.1; a.position.x = .62; b.position.x = 1.12;
-    // Plans presque perpendiculaires : les deux anneaux s'enfilent sans se traverser.
     a.rotation.x = b.rotation.x = Math.PI / 2 - .55;
-    const spark = glow(0xff6a5a, 1.9, .8); spark.position.set(.87, 0, .3);
+    const spark = glow(0xffc9a0, .9, .6); spark.position.set(.87, 0, .2);
     trio.add(whole, a, b, spark);
-    trio.position.y = .75;
-    trio.scale.setScalar(1.18);
+    trio.position.y = .62;
     scene.add(trio);
 
-    // Le plateau télé : un disque sombre, deux anneaux de lumière et cinq candidats.
-    const floor = new Mesh(new CylinderGeometry(3.5, 3.7, .22, 64), phys(0x180810, { metalness: .2, roughness: .4, envMapIntensity: .25, clearcoat: .4 }));
-    floor.position.y = -1.6;
-    const rim = new Mesh(new TorusGeometry(3.45, .025, 8, 120), new MeshBasicMaterial({ color: 0xff4a63 }));
-    rim.rotation.x = Math.PI / 2; rim.position.y = -1.47;
-    const inner = rim.clone(); inner.scale.setScalar(.7);
-    scene.add(floor, rim, inner);
-    const players = [0x5cc8ee, 0x6a63f0, 0xd45ce8, 0xee5f97, 0xee9355].map((color, i) => {
-      const g = new Group(), ang = (i - 2) * .52;
-      const desk = new Mesh(new CylinderGeometry(.24, .17, .5, 24), phys(0x46121f, { metalness: .7 }));
-      desk.position.y = .25;
-      const head = new Mesh(new SphereGeometry(.21, 32, 24), phys(color, { metalness: .25, emissive: color, emissiveIntensity: .25 }));
-      head.position.y = .78;
-      g.add(desk, head);
-      g.position.set(Math.sin(ang) * 2.75, -1.49, Math.cos(ang) * 2.1 - .5);
-      g.userData.head = head;
+    // Un socle de laque noire, cerclé de filets d'or.
+    const floor = new Mesh(new CylinderGeometry(3.3, 3.34, .1, 128), phys(0x0b0307, { metalness: .2, roughness: .28, envMap: env, envMapIntensity: .07, clearcoat: .25 }));
+    floor.position.y = -1.55;
+    const metal = [[3.3, .014], [2.55, .006], [1.5, .004]].map(([r, w]) => { const m = hoop(r, w, gold); m.position.y = -1.49; return m; });
+    scene.add(floor, ...metal);
+    // Neuf candidats : de fines colonnes, chacune coiffée d'une perle de verre.
+    const HUES = [0x8fd8f2, 0x9b95ff, 0xe49af0, 0xf49ab8, 0xf4b584, 0xe6e58c, 0x9fe59a, 0x93e8d0, 0x8fb8f4];
+    const column = new CylinderGeometry(.035, .06, .46, 20), pearl = new SphereGeometry(.085, 32, 24);
+    const players = HUES.map((color, i) => {
+      const g = new Group(), ang = (i - 4) * .27;
+      const post = new Mesh(column, gold); post.position.y = .23;
+      const head = new Mesh(pearl, phys(color, { metalness: .1, roughness: .05, emissive: color, emissiveIntensity: .45 })); head.position.y = .56;
+      const aura = glow(color, .55, .35); aura.position.y = .56;
+      g.add(post, head, aura);
+      g.position.set(Math.sin(ang) * 2.75, -1.5, Math.cos(ang) * 2.2 - .55);
+      g.userData = { head, aura };
       scene.add(g);
       return g;
     });
-    const dust = [...Array(26)].map(() => { const s = glow(0xffc2cc, rnd(.05, .14), rnd(.3, .8)); s.position.set(rnd(-4, 4), rnd(-1, 2.6), rnd(-2, 1)); scene.add(s); return s; });
-    const key = new DirectionalLight(0xffffff, 1.5); key.position.set(-3, 4, 5);
-    const back = new DirectionalLight(0xff2e4d, 5); back.position.set(4, 2, -4);
-    const red = new PointLight(0xff3050, 14, 7); red.position.set(.8, .6, 1.2);
-    scene.add(key, back, red);
+    const shaft = [-1, 1].map(side => { const m = beam('1.,.62,.68', '.16', 5.4, .75); m.position.set(side * 2.9, 3.2, -1.7); m.userData.side = side; scene.add(m); return m; });
+    // Une poussière d'or, presque immobile.
+    const motes = [...Array(44)].map(() => { const m = glow(0xffd9a0, rnd(.018, .055), rnd(.2, .7)); m.position.set(rnd(-4.2, 4.2), rnd(-1.2, 2.4), rnd(-2.5, 1.2)); m.userData.p = rnd(0, 6.3); scene.add(m); return m; });
+    const key = new DirectionalLight(0xfff1e6, 1.3); key.position.set(-3, 4, 5);
+    const rimLight = new DirectionalLight(0xff3a52, 3.2); rimLight.position.set(4, 1.5, -4);
+    const warm = new PointLight(0xffb27a, 6, 6); warm.position.set(.9, .7, 1.4);
+    scene.add(key, rimLight, warm);
+    let born = null;
     return { scene, camera, at(t, px, py) {
-      camera.position.set(px * 1.9 + Math.sin(t * .25) * .35, 1.35 - py * .9, 8.6);
-      camera.lookAt(0, -.3, 0);
-      trio.rotation.set(Math.sin(t * .5) * .1, Math.sin(t * .37) * .32, .03);
-      const gap = Math.sin(t * 1.1) * .07;
-      b.position.x = 1.12 + gap;
-      b.rotation.z = -.04 - gap * .8;
-      spark.material.opacity = .45 + .4 * Math.pow(Math.sin(t * 2.3), 2);
-      players.forEach((g, i) => { g.userData.head.position.y = .78 + Math.sin(t * 1.6 + i * 1.3) * .035; });
-      dust.forEach((s, i) => { s.position.y += Math.sin(t * .6 + i) * .001; });
+      born ??= t;
+      const intro = ease((t - born) / 3.2);
+      camera.position.set(px * 1.2 + Math.sin(t * .16) * .32, 1.45 - py * .5 + (1 - intro) * 1.1, 8.9 + (1 - intro) * 2.2);
+      camera.lookAt(0, -.4, 0);
+      trio.rotation.set(Math.sin(t * .31) * .06, Math.sin(t * .23) * .26 + (1 - intro) * 1.1, .02);
+      const gap = Math.sin(t * .6) * .045;
+      b.position.x = 1.12 + gap; b.rotation.z = -.03 - gap * .6;
+      spark.material.opacity = .28 + .3 * Math.pow(Math.sin(t * 1.1), 2);
+      shaft.forEach(m => { const d = m.userData.side; m.rotation.z = d * (.5 + Math.sin(t * .28 + d) * .14); });
+      // Toutes les six secondes, une perle s'éteint doucement, puis se rallume.
+      const turn = Math.floor(t / 6), k = (t % 6) / 6, gone = (turn * 4 + 2) % players.length;
+      players.forEach((g, i) => {
+        const d = i === gone ? Math.pow(Math.sin(Math.PI * k), 2) : 0, { head, aura } = g.userData;
+        head.material.emissiveIntensity = .45 * (1 - d);
+        aura.material.opacity = .35 * (1 - d);
+        head.position.y = .56 - d * .07;
+      });
+      motes.forEach(m => { m.position.y += Math.sin(t * .35 + m.userData.p) * .0007; });
     } };
   }
 
   function lighthouse() {
-    const scene = new Scene(), camera = new PerspectiveCamera(30, 2, .1, 80);
-    const sea = new PlaneGeometry(22, 12, 70, 44);
+    const scene = new Scene(), camera = new PerspectiveCamera(28, 2, .1, 80);
+    scene.environment = env;
+    scene.environmentIntensity = .35;
+    const gold = phys(0xd9ac55, { metalness: 1, roughness: .22 });
+    const sea = new PlaneGeometry(22, 12, 120, 70);
     sea.rotateX(-Math.PI / 2);
-    const water = new Mesh(sea, phys(0x23a3ac, { metalness: .12, roughness: .2, flatShading: true, emissive: 0x06333d }));
+    const water = new Mesh(sea, phys(0x0c4f5e, { metalness: .2, roughness: .22, envMap: env, envMapIntensity: .12, clearcoat: .4, emissive: 0x03171f }));
     water.position.set(0, -1.55, -1.5);
     scene.add(water);
     const base = sea.attributes.position.array.slice();
 
     const isle = new Group();
-    const rock = new Mesh(new SphereGeometry(1.35, 9, 7), std(0x27405e, { flatShading: true, roughness: .9 }));
-    rock.scale.set(1.15, .42, .9);
+    const rock = new Mesh(new SphereGeometry(.95, 11, 8), std(0x1d3049, { flatShading: true, roughness: .95 }));
+    rock.scale.set(1.15, .34, .9);
     isle.add(rock);
-    for (let i = 0; i < 5; i++) {
-      const s = new Mesh(new CylinderGeometry(.42 - (i + 1) * .032, .42 - i * .032, .4, 40), std(i % 2 ? 0xfbf3e0 : 0xe4503f, { roughness: .45 }));
-      s.position.y = .68 + i * .4;
-      isle.add(s);
+    // Une tour élancée, d'ivoire et de carmin, baguée d'or.
+    const radius = y => .3 - y * .062;
+    for (let i = 0; i < 6; i++) {
+      const y0 = i * .36, m = new Mesh(new CylinderGeometry(radius(y0 + .36), radius(y0), .36, 64), phys(i % 2 ? 0xf6efdd : 0xb9382f, { roughness: .35, clearcoat: .6 }));
+      m.position.y = .24 + y0 + .18; isle.add(m);
+      if (i) { const band = hoop(radius(y0) + .004, .007, gold); band.position.y = .24 + y0; isle.add(band); }
     }
-    const deck = new Mesh(new CylinderGeometry(.37, .37, .09, 32), std(0x1c2c47));
-    deck.position.y = 2.53;
-    const lantern = new Mesh(new CylinderGeometry(.2, .2, .34, 16), new MeshBasicMaterial({ color: 0xffefb8, toneMapped: false }));
-    lantern.position.y = 2.75;
-    const roof = new Mesh(new ConeGeometry(.33, .42, 32), std(0xe4503f, { roughness: .4 }));
-    roof.position.y = 3.13;
-    const knob = new Mesh(new SphereGeometry(.07, 16, 12), std(0xffd166, { metalness: .8, roughness: .25 }));
-    knob.position.y = 3.39;
-    const door = new Mesh(new PlaneGeometry(.17, .3), std(0x1c2c47));
-    door.position.set(0, .62, .43);
-    const halo = glow(0xffd873, 2.3, .85); halo.position.y = 2.75;
-    const ray = new ConeGeometry(.75, 6, 36, 1, true);
-    ray.translate(0, -3, 0); ray.rotateZ(Math.PI / 2);
-    const rayMat = new ShaderMaterial({
-      transparent: true, depthWrite: false, side: DoubleSide, blending: AdditiveBlending,
-      vertexShader: `varying float h; void main(){ h = uv.y; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
-      fragmentShader: `varying float h; void main(){ gl_FragColor = vec4(1.,.88,.55, .34*pow(h, 1.8)); }`
-    });
-    const lamp = new Group(), r1 = new Mesh(ray, rayMat), r2 = new Mesh(ray, rayMat);
-    r2.rotation.y = Math.PI;
-    lamp.add(r1, r2); lamp.position.y = 2.75;
-    isle.add(deck, lantern, roof, knob, door, halo, lamp);
-    isle.position.set(.55, -1.45, 0);
+    const top = .24 + 6 * .36;
+    const deck = new Mesh(new CylinderGeometry(.25, .22, .06, 48), gold); deck.position.y = top + .03;
+    const rail = hoop(.25, .006, gold); rail.position.y = top + .17;
+    const lantern = new Mesh(new CylinderGeometry(.13, .13, .24, 32), new MeshBasicMaterial({ color: 0xfff1c4, toneMapped: false })); lantern.position.y = top + .18;
+    const bars = [...Array(8)].map((_, i) => { const m = new Mesh(new CylinderGeometry(.007, .007, .24, 8), gold), an = i / 8 * Math.PI * 2; m.position.set(Math.cos(an) * .138, top + .18, Math.sin(an) * .138); return m; });
+    const dome = new Mesh(new SphereGeometry(.17, 40, 20, 0, Math.PI * 2, 0, Math.PI / 2), phys(0x2c4a66, { metalness: .8, roughness: .25 })); dome.position.y = top + .3;
+    const spire = new Mesh(new CylinderGeometry(.004, .012, .22, 12), gold); spire.position.y = top + .56;
+    const halo = glow(0xffd891, 1.5, .8); halo.position.y = top + .18;
+    const lamp = new Group(), r1 = beam('1.,.9,.64', '.3', 5.5, .46), r2 = beam('1.,.9,.64', '.3', 5.5, .46);
+    r1.rotation.z = Math.PI / 2; r2.rotation.z = -Math.PI / 2;
+    lamp.add(r1, r2); lamp.position.y = top + .18;
+    isle.add(deck, rail, lantern, ...bars, dome, spire, halo, lamp);
+    isle.position.set(0, -1.46, 0);
     scene.add(isle);
 
-    const boat = new Group();
-    const hull = new Mesh(new CylinderGeometry(.34, .2, .2, 4), phys(0xfdf8ec));
-    hull.scale.set(1.5, 1, .7); hull.rotation.y = Math.PI / 4;
-    const sail = (w, h, color, x) => {
-      const shape = new Shape(); shape.moveTo(0, 0); shape.lineTo(w, 0); shape.lineTo(0, h); shape.lineTo(0, 0);
-      const m = new Mesh(new ExtrudeGeometry(shape, { depth: .02, bevelEnabled: false }), std(color, { side: DoubleSide, emissive: color, emissiveIntensity: .18 }));
-      m.position.set(x, .13, 0); return m;
-    };
-    boat.add(hull, sail(-.5, .95, 0x55e3ea, -.03), sail(.36, .72, 0xffca55, .03));
-    boat.position.set(-2.1, -1.35, 1.1);
-    scene.add(boat);
+    // La rose du plateau original, posée sur l'eau : fines cases serties d'or, mêmes couleurs, même ordre.
+    const HUES = [0x3f7fc4, 0xc4682f, 0xd9a33a, 0xbf4a7f, 0x3f9a5e, 0x7455b4];
+    const rose = new Group(), tiles = [];
+    const R = 2.3, slot = Math.PI * 2 / 42;
+    const tileGeo = new BoxGeometry(R * slot * .84, .035, .3);
+    for (let k = 0; k < 6; k++) [0, 3, -1, 2, 5, -1, 4].forEach((step, i) => {
+      const color = step < 0 ? 0xe9dfc4 : HUES[(k + step) % 6];
+      const m = new Mesh(tileGeo, phys(color, { metalness: .25, roughness: .2, emissive: color, emissiveIntensity: .16 }));
+      const n = k * 7 + i, an = n * slot - Math.PI / 2;
+      m.userData = { n, x: Math.cos(an) * R, z: Math.sin(an) * R };
+      m.rotation.y = -an - Math.PI / 2;
+      if (!i) m.scale.set(1.1, 1.8, 1.25);
+      rose.add(m); tiles.push(m);
+    });
+    rose.add(hoop(R - .2, .007, gold), hoop(R + .2, .011, gold));
+    rose.position.set(0, -1.34, 0);
+    scene.add(rose);
+    // Six camemberts de verre sur un anneau d'or, autour de la lanterne.
+    const wedge = new Shape(); wedge.moveTo(0, 0); wedge.absarc(0, 0, .19, -Math.PI / 6, Math.PI / 6, false); wedge.lineTo(0, 0);
+    const wedgeGeo = new ExtrudeGeometry(wedge, { depth: .035, bevelEnabled: true, bevelSize: .012, bevelThickness: .016, bevelSegments: 4, curveSegments: 20 });
+    wedgeGeo.translate(-.12, 0, -.018);
+    const orbit = new Group();
+    orbit.add(hoop(.86, .004, gold));
+    const wedges = HUES.map((c, i) => { const m = new Mesh(wedgeGeo, phys(c, { metalness: .5, roughness: .08, emissive: c, emissiveIntensity: .45 })); m.userData.a = i / 6 * Math.PI * 2; orbit.add(m); return m; });
+    orbit.position.set(0, -1.46 + top + .18, 0);
+    scene.add(orbit);
 
     const moon = new Group();
-    const disc = new Mesh(new SphereGeometry(.42, 32, 24), std(0xfff3cc, { emissive: 0xffe9a8, emissiveIntensity: .55, roughness: 1 }));
-    moon.add(glow(0xffe7a8, 2.6, .5), disc);
-    moon.position.set(3.4, 1.65, -3);
+    moon.add(glow(0xffe7b8, 1.7, .45), new Mesh(new SphereGeometry(.19, 48, 32), new MeshBasicMaterial({ color: 0xfff4d8, toneMapped: false })));
+    moon.position.set(3.5, 1.5, -3);
     scene.add(moon);
-    const stars = [...Array(34)].map(() => { const s = glow(0xfff4d6, rnd(.07, .17), 1); s.position.set(rnd(-7, 7), rnd(.2, 3.2), rnd(-5, -3.5)); s.userData.p = rnd(0, 6.3); scene.add(s); return s; });
-    const sun = new DirectionalLight(0xfff0d0, 2.4); sun.position.set(3.5, 3, 4);
-    const fill = new DirectionalLight(0x5fd8e8, 1.4); fill.position.set(-5, 2, 1);
-    scene.add(sun, fill, new HemisphereLight(0x9fe0e0, 0x08303c, 1.1));
+    const stars = [...Array(60)].map(() => { const m = glow(0xfff4d6, rnd(.025, .09), 1); m.position.set(rnd(-7, 7), rnd(-.1, 3), rnd(-5, -3.6)); m.userData.p = rnd(0, 6.3); scene.add(m); return m; });
+    const glints = [...Array(26)].map(() => { const m = glow(0xffe9b0, rnd(.03, .08), 0); m.position.set(rnd(1, 3.6), -1.4, rnd(-3.4, .4)); m.userData.p = rnd(0, 6.3); scene.add(m); return m; });
+    const sun = new DirectionalLight(0xffe9c8, 1.9); sun.position.set(3.5, 3, 4);
+    const fillLight = new DirectionalLight(0x5fc8e8, 1.1); fillLight.position.set(-5, 2, 1);
+    scene.add(sun, fillLight, new HemisphereLight(0x8fd4dc, 0x06222e, .7));
+    let born = null;
     return { scene, camera, at(t, px, py) {
-      camera.position.set(px * 2.2 + Math.sin(t * .22) * .3, .95 - py * .8, 8.4);
-      camera.lookAt(0, .15, 0);
+      born ??= t;
+      const age = t - born, intro = ease(age / 3.2);
+      camera.position.set(px * 1.4 + Math.sin(t * .14) * .35, 1.75 - py * .5 + (1 - intro) * 1.6, 8.1 + (1 - intro) * 2.4);
+      camera.lookAt(0, -.12, 0);
       const p = sea.attributes.position;
       for (let i = 0; i < p.count; i++) {
         const x = base[i * 3], z = base[i * 3 + 2];
-        p.array[i * 3 + 1] = Math.sin(x * 1.4 + t * 1.2) * .06 + Math.sin(z * 2.1 - t * 1.6 + x * .6) * .055;
+        p.array[i * 3 + 1] = Math.sin(x * 1.7 + t * .8) * .028 + Math.sin(z * 2.6 - t * 1.1 + x * .7) * .024;
       }
       p.needsUpdate = true;
-      lamp.rotation.y = t * .7;
-      halo.material.opacity = .6 + .4 * Math.pow(Math.abs(Math.sin(t * .7)), 10);
-      boat.position.y = -1.34 + Math.sin(t * 1.4) * .045;
-      boat.rotation.set(0, .35, Math.sin(t * 1.1) * .07);
-      stars.forEach(s => { s.material.opacity = .35 + .65 * Math.pow(Math.sin(t * .9 + s.userData.p), 2); });
+      sea.computeVertexNormals();
+      tiles.forEach(m => {
+        const { n, x, z } = m.userData, k = ease((age - .3 - n * .03) / 1.1);
+        // Une onde lente parcourt la rose.
+        const swell = Math.pow(Math.max(0, Math.sin(t * .9 - n * slot)), 6);
+        m.position.set(x, (1 - k) * .9 + swell * .07, z);
+        m.scale.y = (n % 7 ? 1 : 1.8) * Math.max(.001, k);
+        m.visible = k > 0;
+        m.material.emissiveIntensity = .16 + swell * .4;
+      });
+      rose.rotation.y = -t * .045;
+      orbit.rotation.set(.16, t * .22, .05);
+      wedges.forEach(m => { const an = m.userData.a; m.position.set(Math.cos(an) * .86, 0, Math.sin(an) * .86); m.rotation.set(Math.PI / 2 - .7, 0, -an); });
+      lamp.rotation.y = t * .45;
+      halo.material.opacity = .55 + .45 * Math.pow(Math.abs(Math.sin(t * .45)), 12);
+      stars.forEach(m => { m.material.opacity = .2 + .6 * Math.pow(Math.sin(t * .45 + m.userData.p), 2); });
+      glints.forEach(m => { m.material.opacity = Math.pow(Math.max(0, Math.sin(t * 1.3 + m.userData.p * 3)), 8) * .7; });
     } };
   }
 
   const arts = { 'g-chain': chain, 'g-board': lighthouse }, made = {};
   function draw(t, once) {
     for (const [name, factory] of Object.entries(arts)) {
-      const card = document.querySelector('.games .' + name);
+      // Sur le menu, les deux vignettes ; sur les réglages d'un jeu, son en-tête.
+      const card = document.querySelector('.games .' + name) || document.querySelector('.hero.' + (name === 'g-chain' ? 'chain' : 'phares'));
       if (!card) continue;
       let view = card.querySelector('canvas.art');
       if (view && once) continue;
