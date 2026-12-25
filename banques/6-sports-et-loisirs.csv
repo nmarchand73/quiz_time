@@ -18,12 +18,12 @@ Gastronomie;Débutant;Par quel fleuve la région de Saint-Émilion et ses nombre
 Gastronomie;Débutant;Parmi ces Saints, lequel ne porte pas le nom d'un cru viticole ou d'un grand vignoble ?;St Raphaël;St Julien;St Amour;St Aubin
 Gastronomie;Débutant;Parmi ces différentes marques de sirops se cache un intrus, mais lequel ?;Champomy;Teisseire;Marie Dolin;Williams
 Gastronomie;Débutant;Pour les protéger de quels prédateurs plantait-on autrefois des roses à l'entrée des vignobles ?;Des pucerons;Des abeilles;Des araignées;Des fourmis
-Gastronomie;Débutant;Pour réaliser quel gâteau faut-il mélanger ufs, beurre, farine et sucre en quantités égales ?;Quatre-quarts;Brownie;Vacherin;Muffin
+Gastronomie;Débutant;Pour réaliser quel gâteau faut-il mélanger œufs, beurre, farine et sucre en quantités égales ?;Quatre-quarts;Brownie;Vacherin;Muffin
 Gastronomie;Débutant;Qu'est-ce qu'un blini, dont le nom vient du vieux slave « mlin », qui signifie « moudre » ?;Une crêpe;Un gâteau;Une gaufre;Une tarte
 Gastronomie;Débutant;Qu'y a-t-il dans un cappuccino et pas dans un expresso ni même dans un café viennois ?;Du lait;De l'eau;Du café;Du sucre
 Gastronomie;Débutant;Qu'y a-t-il dans un chili con carne en plus des haricots pimentés à la tomate ?;De la viande;Des ananas;Du sucre;Du raisin
 Gastronomie;Débutant;Que mettent les ménagères anglaises dans le Christmas Cake pour mieux le conserver ?;Un alcool;De la gélatine;Du sapin;De la crème
-Gastronomie;Débutant;Que trouve-t-on dans le sushi et dans le gohan japonais, cuit à l'eau sans aucun condiment ?;Du riz;Du buf;Du canard;Du saumon
+Gastronomie;Débutant;Que trouve-t-on dans le sushi et dans le gohan japonais, cuit à l'eau sans aucun condiment ?;Du riz;Du bœuf;Du canard;Du saumon
 Gastronomie;Débutant;Quel dessert découpe-t-on traditionnellement à la fin du repas de mariage ?;Pièce montée;Diplomate;Financier;Ambassadeur
 Gastronomie;Débutant;Quel entremets de génoise, fourré de crème au beurre, est parfumé au café ?;Moka;Religieuse;Bavarois;Diplomate
 Gastronomie;Débutant;Quel est le premier fromage le plus consommé en France ?;Emmental;Roquefort;Brie;Gruyère
@@ -41,7 +41,7 @@ Gastronomie;Débutant;Quel gâteau décore-t-on traditionnellement de sapins et 
 Gastronomie;Débutant;Quel pays d'Amérique latine au drapeau bleu et blanc possède le plus grand vignoble ?;L'Argentine;Le Pérou;La Colombie;Le Chili
 Gastronomie;Débutant;Quel poisson faut-il pêcher pour obtenir du caviar bon marché ?;Esturgeon;Carpe;Brochet;Sandre
 Gastronomie;Débutant;Quel savoir-faire français a été inscrit à l'UNESCO en 2022 ?;La baguette de pain;Le croissant;Le camembert;La crêpe
-Gastronomie;Débutant;Quel synonyme de dessert glacé à base de crème fraîche et d'ufs est « excellent » ?;Parfait;Extra;Super;Génial
+Gastronomie;Débutant;Quel synonyme de dessert glacé à base de crème fraîche et d'œufs est « excellent » ?;Parfait;Extra;Super;Génial
 Gastronomie;Débutant;Quel verbe utilise-t-on lorsque l'on souhaite mettre un vin dans la glace pour le refroidir ?;Frapper;Glacer;Couper;Tirer
 Gastronomie;Débutant;Quelle est la saveur du Champomy, appartenant à la marque Orangina Schweppes ?;Pomme;Citron;Ananas;Orange
 Gastronomie;Débutant;Quelle star a popularisé dans les publicités de la marque Nespresso le slogan « What esle » ?;George Clooney;John Travolta;Bard Pitt;Tom Hanks
@@ -73,7 +73,7 @@ Gastronomie;Confirmé;Qu'est-ce que l'allium sativum, qui entre dans la composit
 Gastronomie;Confirmé;Que prenez-vous au petit-déjeuner à Osaka si vous vous pressez un mikan ?;Un jus d'orange;Un lait battu;Un thé;Un milk-shake
 Gastronomie;Confirmé;Que vous offre votre hôte Chinois quand il vous propose du « cha » ?;Du thé;Du whisky;Du chocolat;Du café
 Gastronomie;Confirmé;Quel alcool ajoute-t-on à un sorbet au citron pour en faire un « colonel » ?;Vodka;Rhum;Cognac;Whisky
-Gastronomie;Confirmé;Quel appareil permet de mesurer le taux d'alcool d'un vin ?;Un ébullioscope;Un alcootest;Un nolitre;Un barrica
+Gastronomie;Confirmé;Quel appareil permet de mesurer le taux d'alcool d'un vin ?;Un ébullioscope;Un alcootest;Un œnolitre;Un barrica
 Gastronomie;Confirmé;Quel aéronef annonce chaque année la récolte du Château Guiraud en Sauternes ?;Une montgolfière;Un ULM;Un avion;Un delta-plane
 Gastronomie;Confirmé;Quel célèbre gâteau breton est né dans la région de Douarnenez ?;Kouign-amann;Diplomate;Tortillon;Pogne
 Gastronomie;Confirmé;Quel dessert italien porte un nom qui peut être traduit par « crème cuite » ?;Panna cotta;Panforte;Tiramisu;Amatriciana
@@ -138,7 +138,7 @@ Gastronomie;Expert;Quel fromage français utilise le taureau comme logotype ?;Le
 Gastronomie;Expert;Quel fromage présente une ligne orange en-dessous de sa pâte de couleur ivoire ?;Le barousse;Le munster;Le Curé nantais;Le mouflon
 Gastronomie;Expert;Quel fromage triple-crème est produit dans les régions de Normandie et de Bourgogne ?;Brillat-savarin;Gaperon;Pélardon;Mélusine
 Gastronomie;Expert;Quel ingrédient controversé se retrouve dans plusieurs boissons énergisantes de la marque Red Bull ?;La taurine;La cocaïne;Le glutamate;La glycine
-Gastronomie;Expert;Quel morceau de choix vous invite-t-on à gober au milieu d'un repas en Arabie Saoudite ?;il de mouton;Langue de serpent;Cur de souris;Queue de chat
+Gastronomie;Expert;Quel morceau de choix vous invite-t-on à gober au milieu d'un repas en Arabie Saoudite ?;Œil de mouton;Langue de serpent;Cœur de souris;Queue de chat
 Gastronomie;Expert;Quel raisin, destiné à la production du vin, est le plus cultivé dans la région de Dao, au Portugal ?;Le touriga;Le riaja;Le touzao;L'ugni
 Gastronomie;Expert;Quel restaurant de Barcelone a été classé premier des « 50 Best » en 2024 ?;Disfrutar;El Bulli;Tickets;Lasarte
 Gastronomie;Expert;Quel restaurant de Lima a été classé premier des « 50 Best » en 2025 ?;Maido;Central;Astrid y Gastón;Mayta
@@ -246,7 +246,7 @@ Loisirs;Confirmé;Quel studio français a créé « Clair Obscur: Expedition 33 
 Loisirs;Confirmé;Quel système d'exploitation pouvait être installé sur la PS2 ?;Linux;Windows;Android;Mac OS
 Loisirs;Confirmé;Quel était le nom de prototype de la Wii depuis la conférence de presse précédant l'E3 de 2004 ?;Revolution;Nintendo 64;Super GameCube;Wiitendo
 Loisirs;Confirmé;Quel était le poids allégé du modèle Slim de la PlayStation 2 ?;900 g;1 500 g;600 g;1 200 g
-Loisirs;Confirmé;Quel était le prix de lancement de la PlayStation 2 en France ?;450 ;620 ;740 ;560 
+Loisirs;Confirmé;Quel était le prix de lancement de la PlayStation 2 en France ?;450 €;620 €;740 €;560 €
 Loisirs;Confirmé;Quelle arme est utilisée par Luigi dans 'Luigi's Mansion' sous la dénomination « Ectoblast 3000 » ?;Un aspirateur;Un lance-flammes;Une raquette;Un marteau
 Loisirs;Confirmé;Quelle extension de « World of Warcraft » retrace le retour de la Légion Ardente ?;Legion;Pandaria;Cataclysm;Lich King
 Loisirs;Confirmé;Quelle petite peluche aux dents pointues a fait fureur en 2025 ?;Le Labubu;Le Furby;Le Tamagotchi;Le Squishmallow
@@ -349,7 +349,7 @@ Sports;Débutant;Comme quelle autre grande joueuse Sharapova ponctue-t-elle ses 
 Sports;Débutant;Comment appelle-t-on un arrêt de jeu au basket-ball ?;Un temps mort;Une zone press;Un entre-deux;Un dribble
 Sports;Débutant;Comment appelle-t-on une descente rapide en ski alpin ?;Un schuss;Un combiné;Un slalom;Un freestyle
 Sports;Débutant;Comment est dénommé le championnat de France de basket-ball depuis 1993 ?;Pro A;Super G;B Pro;CFA
-Sports;Débutant;Comment se prénomment les surs Williams, joueuses de tennis américaines professionnelles ?;Venus et Serena;Martina et Kimi;Monica et Steffi;Sarah et Sabrina
+Sports;Débutant;Comment se prénomment les sœurs Williams, joueuses de tennis américaines professionnelles ?;Venus et Serena;Martina et Kimi;Monica et Steffi;Sarah et Sabrina
 Sports;Débutant;Contre qui Maria Sharapova a-t-elle une nouvelle fois perdu à Winbledon en 2015 ?;Serena Williams;Elina Svitolina;Sabine Lisicki;Justine Henin
 Sports;Débutant;Dans quel alphabet le mot Golf est-il associé à la lettre G ?;Radio;Sémaphore;Gotique;Phonétique
 Sports;Débutant;Dans quel championnat le club CA Osuasuna évolue-t-il ?;Espagnol;Grec;Portugais;Italien
@@ -378,14 +378,14 @@ Sports;Débutant;De quoi a-t-on besoin pour pouvoir utiliser des remontées méc
 Sports;Débutant;Depuis 2014, la capacité du stade Vélodrome de Marseille a été portée à combien de places ?;67 394;49 634;77 548;58 832
 Sports;Débutant;Des suites de quelle maladie le boxeur Tommy Morrison dut-il se retirer du circuit ?;Le sida;La grippe;La mononucléose;Le cancer
 Sports;Débutant;En France, dans quel sport collectif gagne-t-on le Bouclier de Brennus ?;Rugby;Basket-ball;Football;Handball
-Sports;Débutant;En boxe, que jette-t-on pour signifier l'abandon dun match ?;Une éponge;Une ceinture;Un gant;Une culotte
+Sports;Débutant;En boxe, que jette-t-on pour signifier l'abandon d’un match ?;Une éponge;Une ceinture;Un gant;Une culotte
 Sports;Débutant;En boxe, quel coup touche le boxeur adverse en passant sous sa garde ?;Un uppercut;Un direct;Un crochet;Une esquive
 Sports;Débutant;En boxe, quel emplacement de forme carrée est délimité par des cordes ?;Le ring;Le green;Le court;Le podium
 Sports;Débutant;En combien de temps la course Ironman est-elle réalisée ?;Moins d'1 jour;1 semaine;3 jours;1 mois
-Sports;Débutant;En compétition d'haltérophilie, les deux mouvements évalués sont l'épaulé-jeté et...;Larraché;Lépaulé;Le jeté;Le lancé
+Sports;Débutant;En compétition d'haltérophilie, les deux mouvements évalués sont l'épaulé-jeté et...;L’arraché;L’épaulé;Le jeté;Le lancé
 Sports;Débutant;En escalade, quel système constitue un point d'ancrage dans la roche ?;Coinceur;Relais;Grigri;Mousqueton
 Sports;Débutant;En golf, quelle pièce de sable permet de pimenter parfois considérablement le jeu ?;Bunker;Chip;Grip;Dropper
-Sports;Débutant;En haltérophilie, de combien dessais l'athlète dispose-t-il pour chaque mouvement ?;Trois;Cinq;Quatre;Six
+Sports;Débutant;En haltérophilie, de combien d’essais l'athlète dispose-t-il pour chaque mouvement ?;Trois;Cinq;Quatre;Six
 Sports;Débutant;En haltérophilie, les disques sont la plupart du temps constitué de métal mais aussi de...;Caoutchouc;Polypropylène;Carbone;Feutre
 Sports;Débutant;En quelle année la coupe de l'UEFA est-elle devenue l'Europa League ?;2009;2011;2007;2013
 Sports;Débutant;En quelle année la ville de Pyeongchang fut-elle élue pour les JO de 2018 ?;2011;2009;2008;2010
@@ -471,7 +471,7 @@ Sports;Débutant;Quel pays a remporté le Coupe du monde de football 2018 ?;Fran
 Sports;Débutant;Quel pays a été le dernier à entrer durant la parade des nations de Jeux olympiques de 2016 ?;Le Brésil;La Suisse;La Grèce;Le Sénégal
 Sports;Débutant;Quel pays a été suspendu de toutes les disciplines d'athlétisme aux JO de 2016 ?;La Russie;Haïti;Le Canada;L'Autriche
 Sports;Débutant;Quel pongiste belge a participé à ses septièmes Jeux olympiques à l'âge de 42 ans ?;Jean-Michel Saive;Grégory Obert;Martin Bratanov;Yannick Vostes
-Sports;Débutant;Quel problème médical touche très sévèrement le milieu haltérophile ?;Le dopage;Le SIDA;Lanémie;Lhémophilie
+Sports;Débutant;Quel problème médical touche très sévèrement le milieu haltérophile ?;Le dopage;Le SIDA;L’anémie;L’hémophilie
 Sports;Débutant;Quel produit un haltérophile utilise-t-il pour améliorer la prise de barre ?;La magnésie;La vaseline;La farine;La rouille
 Sports;Débutant;Quel sport de raquette porte le nom de la ville anglaise où il fut inventé ?;Le badminton;Le padel;Le tennis;Le squash
 Sports;Débutant;Quel sport est pratiqué sur la glace avec de lourdes pierres en granite poli ?;Curling;Bobsleigh;Luge;Skeleton
@@ -706,7 +706,7 @@ Sports;Confirmé;Quel joueur des Girondins est régulièrement capitaine du club
 Sports;Confirmé;Quel joueur espagnol a remporté Roland-Garros chez les hommes en 2025 ?;Carlos Alcaraz;Rafael Nadal;Alejandro Davidovich;Pablo Carreño
 Sports;Confirmé;Quel logo les joueurs du FC Barcelone ont-ils porté sur leurs maillots de 2006 à 2011 ?;UNICEF;UNESCO;OMS;ONU
 Sports;Confirmé;Quel milieu de terrain espagnol a reçu le Ballon d'or en 2024 ?;Rodri;Pedri;Gavi;Dani Olmo
-Sports;Confirmé;Quel mouvement haltérophile a été abandonné depuis les Jeux de 1972 ?;Le développé;Lépaulé-jeté;Le lancé;Larraché
+Sports;Confirmé;Quel mouvement haltérophile a été abandonné depuis les Jeux de 1972 ?;Le développé;L’épaulé-jeté;Le lancé;L’arraché
 Sports;Confirmé;Quel métier exerçait Roland Garros, qui a donné son nom au stade construit en 1928 ?;Aviateur;Navigateur;Avocat;Footballeur
 Sports;Confirmé;Quel noeud bien connu des grimpeurs permet de se vacher en toute sécurité ?;Cabestan;Papillon;Pêcheur;Chaise
 Sports;Confirmé;Quel nom donne-t-on à la partie située à l'avant d'une fixation de ski ?;Butée;Télémark;Ressort;Talonnière
@@ -886,21 +886,21 @@ Sports;Expert;En quelle année la finale de la Ligue des Champions a-t-elle eu l
 Sports;Expert;En quelle année les Jeux olympiques ont-ils été télévisés pour la première fois ?;1936;1952;1947;1963
 Sports;Expert;En quelle année les Jeux olympiques se sont-ils déroulés à Paris pour la première fois ?;1900;1928;1920;1908
 Sports;Expert;En simple, en son centre, un filet de tennis doit avoir quelle hauteur ?;91 cm;75 cm;103 cm;88 cm
-Sports;Expert;En ski, le christiana est une technique permettant d'effectuer quelle manuvre ?;Un virage;Un freinage;Un arrêt;Un saut
+Sports;Expert;En ski, le christiana est une technique permettant d'effectuer quelle manœuvre ?;Un virage;Un freinage;Un arrêt;Un saut
 Sports;Expert;En tir à l'arc féminin, quelle équipe nationale a essayé de conserver sa médaille d'or à Rio ?;La Corée du Sud;L'Inde;Le Venezuela;Le Mexique
 Sports;Expert;Jusqu'à quel rang mondial Maria Sharapova a-t-elle chuté en 2009 ?;102e;72e;42e;132e
 Sports;Expert;L'Olympique lyonnais a quitté le stade Gerland pour quelle commune ?;Décines-Charpieu;Vénissieux;Villeurbanne;Vaulx-en-Velin
 Sports;Expert;La Coupe d'Espagne de football (ou Coupe du Roi) fut créée en quelle année ?;1902;1920;1932;1946
 Sports;Expert;Laquelle de ces disciplines a été ajoutée pour la voile aux Jeux olympiques de 2016 ?;Skiff femmes;Skiff hommes;RS:X hommes;RS:X femmes
 Sports;Expert;Lequel de ces joueurs n'a pas remporté le Trophée Zamora en jouant pour Barcelone ?;Pepe Reina;José Pesuo;Pedro Artoia;Javier Urruticoechea
-Sports;Expert;Lequel de ces pays a participé à ses premiers Jeux olympiques d'été en 2016 ?;Le Soudan du Sud;La Mongolie;LÉgypte;Taïwan
+Sports;Expert;Lequel de ces pays a participé à ses premiers Jeux olympiques d'été en 2016 ?;Le Soudan du Sud;La Mongolie;L’Égypte;Taïwan
 Sports;Expert;Lequel de ces pays a participé à ses premiers Jeux olympiques à Rio en 2016 ?;Le Kosovo;La Lettonie;La Lituanie;La Slovaquie
 Sports;Expert;Lequel de ces pays a été banni des Jeux olympiques d'été de 2016 ?;Le Koweït;La Corée du Sud;L'Allemagne;Le Chili
 Sports;Expert;Lequel de ces sports ne figure pas parmi les épreuves disputées en pentathlon moderne ?;Le cyclisme;La natation;La course à pied;Le tir au pistolet
 Sports;Expert;Lev Yachine a subi une amputation de quelle partie du corps ?;La jambe;La main;Le bras;Le pied
 Sports;Expert;Où Maria Sharapova a-t-elle commencé par un forfait en 2016 ?;Open de Brisbane;Open d'Australie;US Open;Open de Coubertin
 Sports;Expert;Où Maria Sharapova a-t-elle remporté son tout premier tournoi sur terre battue ?;Amelia Island;Birmingham;Doha;Indian Wells
-Sports;Expert;Où furent organisés les premiers championnats d'Europe dhaltérophilie en 1896 ?;Rotterdam;Rome;Lisbonne;Lyon
+Sports;Expert;Où furent organisés les premiers championnats d'Europe d’haltérophilie en 1896 ?;Rotterdam;Rome;Lisbonne;Lyon
 Sports;Expert;Où jouait Karl-Heinz Förster avant de signer à l'Olympique de Marseille ?;Stuttgart;Nuremberg;Munich;Düsseldorf
 Sports;Expert;Où jouait l'OGC Nice avant d'utiliser l'Allianz Riviera depuis 2013 ?;Stade du Ray;Stade de La Bocca;Stade de Lorient;Stade Océane
 Sports;Expert;Où les premiers jeux Olympiques d'hiver ont-ils eu lieu en 1924 ?;Chamonix;Grenoble;Oslo;Innsbruck

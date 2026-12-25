@@ -1,8 +1,11 @@
 import csv, json, re, pathlib
 
 root = pathlib.Path(__file__).resolve().parent.parent
+# La banque d'origine contient des octets Windows-1252 lus comme des caractères de contrôle (’ œ Œ € affichés en carré).
+CP1252 = {c: bytes([c]).decode('cp1252', 'ignore') for c in range(0x80, 0xA0)}
 bank = json.loads((root / 'data/bank.fr.json').read_text(encoding='utf-8'))
 clean = lambda s: re.sub(r'</?[a-z]*>|</', '', s).strip()
+bank['qs'] = [[*q[:2], *(t.translate(CP1252) for t in q[2:])] for q in bank['qs']]
 bank['qs'] = [r[:2] + [clean(s) for s in r[2:]] for r in bank['qs']]
 # Questions formulées « à ce jour » : elles peuvent être périmées (banque datée de 2022).
 dated = re.compile(r"actuel|aujourd'hui|à ce jour|de nos jours|en ce moment|dernier record|détient le record|jusqu'à présent", re.I)
@@ -71,6 +74,7 @@ bank['recent'] = len(extra)  # les dernières de la liste
 bank['sub'] = json.loads((root / 'data/editions.json').read_text(encoding='utf-8'))
 assert list(bank['sub']) == packs and all(len(v) == 6 for v in bank['sub'].values()), 'editions.json'
 labels = json.loads((root / 'data/categories-themes.json').read_text(encoding='utf-8'))
+labels = {name: {text.translate(CP1252): k for text, k in rows.items()} for name, rows in labels.items()}
 bank['subOf'], unfiled = {}, 0
 for i, q in enumerate(bank['qs']):
     name = bank['cats'][q[0]]
@@ -95,6 +99,7 @@ families = json.loads((root / 'data/familles.json').read_text(encoding='utf-8'))
 # Thèmes fourre-tout : hors plateau, car leurs questions ne correspondent à aucune catégorie.
 general = ['Culture générale', 'Vie quotidienne', 'Pays du monde']
 assert sorted(general + [t for f in families for t in f['themes']]) == sorted(c for c in bank['cats'] if c not in packs), 'chaque thème classé une seule fois'
+assert not any(0x80 <= ord(c) < 0xA0 for q in bank['qs'] for t in q[2:] for c in t), 'caractère mal encodé'
 assert template.count('__FAMILIES__') == 1
 template = template.replace('__FAMILIES__', json.dumps(families, ensure_ascii=False))
 # Une banque par catégorie, au format du fichier d'import du jeu.

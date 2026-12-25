@@ -76,7 +76,7 @@ Culture générale;Débutant;En quelle année a été bu le premier Coca-Cola co
 Culture générale;Débutant;En quelle année est sortie la première version du film 'E.T.' ?;1982;1980;1986;1984
 Culture générale;Débutant;En quelle année fut créée la ville expérimentale Auroville ?;1968;1978;1988;1998
 Culture générale;Débutant;En sport, de quelle couleur est le carton représentant l'exclusion d'un joueur ?;Rouge;Jaune;Noire;Orange
-Culture générale;Débutant;Fils de Laïos et de Jocaste, qui dipe a-t-il tué dans la mythologie grecque ?;Son père;Son fils;Sa mère;Sa fille
+Culture générale;Débutant;Fils de Laïos et de Jocaste, qui Œdipe a-t-il tué dans la mythologie grecque ?;Son père;Son fils;Sa mère;Sa fille
 Culture générale;Débutant;Fruit du citronnier, le citron est un agrume riche en quelle vitamine ?;Vitamine C;Vitamine D;Vitamine A;Vitamine B
 Culture générale;Débutant;La peau de quel animal ne faut-il pas vendre avant de l'avoir tué ?;Ours;Lapin;Lion;Tigre
 Culture générale;Débutant;La saignée a peu à peu médicalement remplacé quel hermaphrodite ?;Sangsue;Cochenille;Lombric;Escargot
@@ -139,7 +139,7 @@ Culture générale;Débutant;Quel fruit le Frère Clément a-t-il créé en 1900
 Culture générale;Débutant;Quel grand pont français est proche du pont de Normandie ?;Le pont de Tancarville;le pont Mathilde;Le pont de Gaillon;Le pont de Rangiport
 Culture générale;Débutant;Quel groupe punk rock a chanté en public une chanson anti-Poutine à Moscou ?;Pussy Riot;Blonde Electra;Nina Sky;Zap Mama
 Culture générale;Débutant;Quel jeu de dés, populaire au comptoir des bars, porte le nom de sa combinaison gagnante ?;Le 421;Le 325;Le 210;Le 666
-Culture générale;Débutant;Quel mets fin est composé d'ufs d'esturgeon noirs non fécondés ?;Le caviar;Le frai;Le surimi;La coque
+Culture générale;Débutant;Quel mets fin est composé d'œufs d'esturgeon noirs non fécondés ?;Le caviar;Le frai;Le surimi;La coque
 Culture générale;Débutant;Quel métier exerçait le sportif argentin Juan Manuel Fangio ?;Pilote;Boxeur;Coureur;Nageur
 Culture générale;Débutant;Quel nom a choisi le pape élu en mai 2025 ?;Léon XIV;François II;Jean XXIV;Benoît XVII
 Culture générale;Débutant;Quel nom est couramment employé pour désigner le « sucre roux » ?;Cassonade;Sucre gélifiant;Sucre glace;Sucre candi
@@ -256,7 +256,7 @@ Culture générale;Confirmé;Coluche avait annoncé sa candidature aux élection
 Culture générale;Confirmé;Combien compte-t-on de ponts à Amsterdam, capitale du royaume des Pays-Bas ?;Environ 400;Environ 200;Environ 800;Environ 600
 Culture générale;Confirmé;Combien coûte une boisson alcoolisée sur un vol international 'Air France' en première classe ?;Rien;20 euros;10 euros;30 euros
 Culture générale;Confirmé;Combien d'habitants le cité d'Auroville comptait-elle en 2014 ?;2 314;6 874;12 422;16 647
-Culture générale;Confirmé;Combien de curs une pieuvre normalement constituée possède-t-elle ?;Trois;Quatre;Cinq;Deux
+Culture générale;Confirmé;Combien de cœurs une pieuvre normalement constituée possède-t-elle ?;Trois;Quatre;Cinq;Deux
 Culture générale;Confirmé;Combien de kilomètres couvrent les alignements de Carnac ?;4 kilomètres;10 kilomètres;5 kilomètres;2 kilomètres
 Culture générale;Confirmé;Combien de kilos de sucre les Français consomment-ils en moyenne chaque année ?;30 kg;50 kg;70 kg;10 kg
 Culture générale;Confirmé;Combien de périls attribue-t-on à Saint Patrick, le Saint patron des Irlandais ?;12;6;3;10
@@ -647,7 +647,7 @@ Culture générale;Expert;Quel photographe reconnu se distingue par sa vision de
 Culture générale;Expert;Quel pianiste et organiste fut également le directeur du musée Marmottan-Monet ?;Jacques Taddei;Jules Grison;Paul Berthier;Charles Desmazures
 Culture générale;Expert;Quel pilote de rallye français est devenu champion du monde des rallyes (WRC) en 2013 ?;Sébastien Ogier;Sébastien Loeb;Sébastien Bourdais;Sébastien Rousseaux
 Culture générale;Expert;Quel poisson a la particularité de posséder des arêtes vertes ?;L'orphie;Le gavial;Le diodon;Le merlan
-Culture générale;Expert;Quel poisson a pour habitude de se gonfler à l'approche du danger ?;Le diodon;Le spotanus;Le cyclostome;Languille
+Culture générale;Expert;Quel poisson a pour habitude de se gonfler à l'approche du danger ?;Le diodon;Le spotanus;Le cyclostome;L’anguille
 Culture générale;Expert;Quel poisson est parfois appelé « le requin d'eau douce » ?;Le brochet;La carpe;La truite;La perche
 Culture générale;Expert;Quel pont du réseau routier permet de relier la ville de Venise à la terre ferme ?;Pont de la Liberté;Pont des Soupirs;Pont des Lagunes;Pont du Rialto
 Culture générale;Expert;Quel président Français trouva la mort dans une situation « inhabituelle » ?;Félix Faure;Georges Pompidou;René Coty;Raymond Poincaré
@@ -886,11 +886,11 @@ Pays du monde;Expert;Dans quel pays vivent les Ladins, parlant une des plus rare
 Pays du monde;Expert;Dans quel style artistique le musée Horta a-t-il été construit à Bruxelles ?;Art nouveau;Néobaroque;Postmoderne;Art déco
 Pays du monde;Expert;Dans quelle ville anglaise se trouve le stade de football Old Trafford ?;Manchester;Liverpool;Lancaster;Birmingham
 Pays du monde;Expert;Dans quelle ville belge peut-on trouver un monument intitulé 'Au pigeon soldat' ?;Charleroi;Bastogne;Namur;Dinant
-Pays du monde;Expert;Dans quelle ville belge se situe lAbbaye de Maredsous, connue pour sa bière et son fromage ?;Denée;Chimay;Maredret;Maredsous
+Pays du monde;Expert;Dans quelle ville belge se situe l’Abbaye de Maredsous, connue pour sa bière et son fromage ?;Denée;Chimay;Maredret;Maredsous
 Pays du monde;Expert;Dans quelle ville du Canada peut-on visiter le musée scientifique baptisé « Cosmodôme » ?;Laval;Longueuil;Montréal;Toronto
 Pays du monde;Expert;De quelle discipline la revue britannique 'The Lancet' traite-t-elle ?;Science médicale;Aviation;Astronomie;Physique et chimie
 Pays du monde;Expert;En quelle année la première ligne du métro londonien a-t-elle été inaugurée ?;1863;1872;1879;1869
-Pays du monde;Expert;La poutine est un mets dorigine québécoise composé de frites, de fromage et de sauce...;Brune;Bleue;Blanche;Verte
+Pays du monde;Expert;La poutine est un mets d’origine québécoise composé de frites, de fromage et de sauce...;Brune;Bleue;Blanche;Verte
 Pays du monde;Expert;Le Sado est la cérémonie de préparation de quelle boisson ?;Thé vert;Café;Saké;Jus de cerise
 Pays du monde;Expert;Où le peuple des Caraïbes vivait-il avant la fin du IXe siècle ?;Venezuela;Canada;Mexique;Brésil
 Pays du monde;Expert;Qu'a de particulier la sortie des jeux vidéos « Dragon Quest » au Japon ?;Sort le week-end;Est gratuite;Sort le 1er janvier;Est en français
@@ -905,7 +905,7 @@ Pays du monde;Expert;Quel animal est le Kitsune, créature surnaturelle posséda
 Pays du monde;Expert;Quel animal légendaire est mis en scène lors de la Ducasse de Mons en Belgique ?;Un dragon;Un chien;Un paon;Un loup
 Pays du monde;Expert;Quel biscuit au miel extrêmement dur fait la fierté de la ville de Dinant en Belgique ?;La couque;La tuile;La palette;Le rocher
 Pays du monde;Expert;Quel célèbre site préhistorique semble être un sanctuaire du culte solaire ?;Stonehenge;Blaenavon;Silbury Hill;Greenwich
-Pays du monde;Expert;Quel endroit est souvent considéré comme étant le « cur de Londres » ?;Charing Cross;Covent Garden;Oxford Street;Trafalgar Square
+Pays du monde;Expert;Quel endroit est souvent considéré comme étant le « cœur de Londres » ?;Charing Cross;Covent Garden;Oxford Street;Trafalgar Square
 Pays du monde;Expert;Quel est le style architectural de la très célèbre basilique Saint-Marc de Venise ?;Byzantin;Gothique;Baroque;Roman
 Pays du monde;Expert;Quel groupe représenta la Belgique en 2003 au Concours Eurovision de la chanson ?;Urban Trad;The Kids;Hooverphonic;Univers Zéro
 Pays du monde;Expert;Quel humoriste et improvisateur québécois a adopté des petites chinoises ?;Jean-Michel Anctil;Daniel Lemire;Laurent Paquin;Louis-José Houde
@@ -986,7 +986,7 @@ Vie quotidienne;Débutant;Dans une célèbre comptine française, qui a « perdu
 Vie quotidienne;Débutant;De combien de dents se compose une dentition définitive complète ?;32;44;40;36
 Vie quotidienne;Débutant;De quel dieu scandinave une partie des attributs de Saint Nicolas serait-elle inspirée ?;Odin;Loki;Thor;Vali
 Vie quotidienne;Débutant;De quel héros de fiction Lily, tuée par Lord Voldemort, est-elle la mère ?;Harry Potter;Luke Skywalker;Frodon Sacquet;Mowgli
-Vie quotidienne;Débutant;De quel organe du corps humain un pacemaker règle-t-il le rythme ?;Le cur;Le poumon;Le rein;Le foie
+Vie quotidienne;Débutant;De quel organe du corps humain un pacemaker règle-t-il le rythme ?;Le cœur;Le poumon;Le rein;Le foie
 Vie quotidienne;Débutant;De quel type de céramique la faïence et la terre cuite font-elles partie ?;Poreuse;Fine;Vitrifiée;Stannifère
 Vie quotidienne;Débutant;De quelle filiale du groupe Nestlé George Clooney est-il devenu le séduisant ambassadeur ?;Nespresso;Ricoré;Jacques Vabre;Carte Noire
 Vie quotidienne;Débutant;De quelle poudre chocolatée pourriez-vous avoir « une énorme envie » ?;Nesquik;Milka;Ovomaltine;Banania
@@ -1188,7 +1188,7 @@ Vie quotidienne;Confirmé;Dans quel film Billy Bob Thornton interprète-t-il un 
 Vie quotidienne;Confirmé;Dans quel genre d'appareil est mort en 1968 l'astronaute russe Youri Gagarine ?;Un avion;Une fusée;Une navette;Une capsule
 Vie quotidienne;Confirmé;Dans quel pays a été fabriquée la première tablette de chocolat ?;Angleterre;Mexique;Suisse;Brésil
 Vie quotidienne;Confirmé;Dans quel pays la production de gin a-t-elle réellement commencé ?;Ancien Pays-Bas;Portugal;Suède;Hongrie
-Vie quotidienne;Confirmé;Dans quel roman de Jules Renard le héros doit-il faire face à la haine que lui vous sa mère ?;Poil de Carotte;La Maîtresse;Bucoliques;LÉcornifleur
+Vie quotidienne;Confirmé;Dans quel roman de Jules Renard le héros doit-il faire face à la haine que lui vous sa mère ?;Poil de Carotte;La Maîtresse;Bucoliques;L’Écornifleur
 Vie quotidienne;Confirmé;Dans quelle série télévisée Halloween est-il le jour le plus magique de l'année ?;Charmed;Glitch;Heroes;Fallen
 Vie quotidienne;Confirmé;Dans quelle variante du gin fizz ajoute-t-on un jaune d'oeuf ?;Golden fizz;Chicken fizz;Green fizz;Silver fizz
 Vie quotidienne;Confirmé;Dans quelle ville est-il interdit de célébrer Halloween dans les écoles ?;Moscou;Londres;Berlin;Amsterdam
@@ -1237,7 +1237,7 @@ Vie quotidienne;Confirmé;Lequel de ces produits permet l'hydratation, la protec
 Vie quotidienne;Confirmé;Les branches de quel arbuste sont traditionnellement utilisées pour la fête des Rameaux ?;Le buis;Le houx;Le chèvrefeuille;Le yucca
 Vie quotidienne;Confirmé;Les cheveux qui tombent repoussent environ combien de fois dans une vie ?;25;15;45;35
 Vie quotidienne;Confirmé;Les rois mages, au nombre de trois, ont apporté de l'or, de l'encens et quoi d'autre ?;De la myrrhe;De l'ambre;De la coriandre;Du musc
-Vie quotidienne;Confirmé;Lesquels de ces muscles sont les plus actifs du corps humain ?;Ceux de l'il;Ceux de la langue;Ceux du bras;Ceux de la jambe
+Vie quotidienne;Confirmé;Lesquels de ces muscles sont les plus actifs du corps humain ?;Ceux de l'œil;Ceux de la langue;Ceux du bras;Ceux de la jambe
 Vie quotidienne;Confirmé;Outre le grès, quel matériau de céramique est cuit à plus de 1 200° C ?;Porcelaine;Faïence;Patine;Colombin
 Vie quotidienne;Confirmé;Outre les enfants, de qui Saint Nicolas est-il également le patron ?;Avocats;Informaticiens;Charpentiers;Secrétaires
 Vie quotidienne;Confirmé;Où avez-vous un cheveu si vous zozotez et rencontrez donc une gêne ?;Sur la langue;Sur le front;Sous les pieds;Dans la main
@@ -1377,7 +1377,7 @@ Vie quotidienne;Confirmé;À quelle société appartient la marque d'eau minéra
 Vie quotidienne;Expert;Au Luxembourg, que distribue le père Fouettard aux vilains enfants ?;Brindilles;Ronces;Orties;Chardons
 Vie quotidienne;Expert;Combien d'années de mariage symbolisent les noces de faïence ?;9 ans;29 ans;19 ans;39 ans
 Vie quotidienne;Expert;Combien d'assiettes prévues pour le déjeuner furent embarquées à bord du Titanic ?;2 500;1 500;3 500;4 500
-Vie quotidienne;Expert;Combien de couleurs différentes l'il humain est-il capable de distinguer ?;300 000;400 000;100 000;200 000
+Vie quotidienne;Expert;Combien de couleurs différentes l'œil humain est-il capable de distinguer ?;300 000;400 000;100 000;200 000
 Vie quotidienne;Expert;Combien de fleurs un cacaoyer peut-il produire annuellement ?;100 000;10 000;100;1 000
 Vie quotidienne;Expert;Combien de pages peuvent être présentes sur l'écran home de l'iPhone ?;12;11;9;10
 Vie quotidienne;Expert;Combien distingue-t-on environ d'espèces de sapin dans le monde ?;46;6;460;4 600
@@ -1423,7 +1423,7 @@ Vie quotidienne;Expert;De quelle couleur étaient les premiers autobus roulant d
 Vie quotidienne;Expert;De quelle substance l'organisme des albinos est-il dépourvu ?;De mélanine;De quinine;De dopamine;D'insuline
 Vie quotidienne;Expert;De quoi des automobiles protègent-elles les enfants à Halloween au Manitoba, à Churchill ?;Ours polaires;Rats d'égout;Chauves-souris;Kangourous
 Vie quotidienne;Expert;Depuis quelle année le savoir-faire de la céramique d'art est-il reconnu en France ?;2009;1989;1979;1999
-Vie quotidienne;Expert;Durant quelle phase de repos le cheveu cesse-t-il dévoluer ?;Catagène;Anagène;Télogène;Patogène
+Vie quotidienne;Expert;Durant quelle phase de repos le cheveu cesse-t-il d’évoluer ?;Catagène;Anagène;Télogène;Patogène
 Vie quotidienne;Expert;En 2007, quel créateur a dessiné pour Lenôtre la bûche de Noël ?;Karl Lagerfeld;Gianni Versace;Pierre Cardin;Paco Rabanne
 Vie quotidienne;Expert;En 2008, sur quel endroit du corps était-il chic de porter le mini-sac Chanel ?;À la cheville;Autour du cou;Au poignet;À la taille
 Vie quotidienne;Expert;En 2013, combien d'eaux minérales naturelles la France a-t-elle reconnu sur son territoire ?;82;59;67;75
@@ -1479,7 +1479,7 @@ Vie quotidienne;Expert;Quel duo a lancé une collection dans une boutique avec d
 Vie quotidienne;Expert;Quel est le moyen de transport qui possède kiosque, coque et schnorkel ?;Le sous-marin;Le side-car;Le tracteur;Le TGV
 Vie quotidienne;Expert;Quel est le pays d'origine de la chaîne de magasins Hennes et Mauritz ?;Suède;Espagne;Royaume-Uni;France
 Vie quotidienne;Expert;Quel est le point de passage incontournable du défilé de Saint-Nicolas à Metz ?;Place d'Armes;Fort de Queuleu;Les Trinitaires;Fort Moselle
-Vie quotidienne;Expert;Quel est le verdoyant pays du 'Taxi Mauve' de Michel Déon ?;LIrlande;La Suisse;LAustralie;Le Brésil
+Vie quotidienne;Expert;Quel est le verdoyant pays du 'Taxi Mauve' de Michel Déon ?;L’Irlande;La Suisse;L’Australie;Le Brésil
 Vie quotidienne;Expert;Quel explorateur a rapporté le cacao en Europe en 1528 ?;Cortés;Charcot;Christophe Colomb;Foucauld
 Vie quotidienne;Expert;Quel faux grain de beauté était employé pour faire ressortir la blancheur du teint ?;Mouche;Abeille;Guêpe;Frelon
 Vie quotidienne;Expert;Quel franco-tunisien a sculpté les silhouettes de Grace Jones et de Tina Turner ?;Azzedine Alaïa;Emanuel Ungaro;Bouchra Jarrar;Izet Curi
@@ -1507,7 +1507,7 @@ Vie quotidienne;Expert;Quel pays fut le théâtre d'un foyer épidémique centr�
 Vie quotidienne;Expert;Quel personnage biblique cachait sa force sous la longueur de ses cheveux ?;Samson;Thola;Samgar;Eli
 Vie quotidienne;Expert;Quel produit a pour slogan : « Le Cola embrasse l'orange » ?;Mezzo Mix;Dasani;Enviga;BlaK
 Vie quotidienne;Expert;Quel produit de maquillage a pour effet d'imiter le bronzage et de donner meilleure mine ?;Terre indienne;Eau italienne;Baume anglais;Sel irlandais
-Vie quotidienne;Expert;Quel rappeur français au succès grandissant chante le tube 'maman jai mal' ?;MHD;Kaaris;Nekfeu;Booba
+Vie quotidienne;Expert;Quel rappeur français au succès grandissant chante le tube 'maman j’ai mal' ?;MHD;Kaaris;Nekfeu;Booba
 Vie quotidienne;Expert;Quel revêtement à base d'argile peut rendre une céramique plus lisse ?;Engobe;Lustre;Chamotte;Estèque
 Vie quotidienne;Expert;Quel récipient cylindrique à fond plat est utilisé dans de nombreux laboratoires ?;Un bécher;Une cuvette;Un décanteur;Une pipette
 Vie quotidienne;Expert;Quel terme relate le blanchissement des cheveux qui survient au cours de l'existence ?;Canitie;Sarcopénie;Ostéopénie;Gériatrie

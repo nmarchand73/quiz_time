@@ -1,6 +1,6 @@
 ﻿theme;niveau;question;reponse;fausse1;fausse2;fausse3
 Arts;Débutant;'La Bavaria' a été la première statue colossale à avoir été fondue en quelle matière ?;Bronze;Étain;Nickel;Argent
-Arts;Débutant;Au Louvre, quelles uvres sont exposées dans les Cours Marly et Puget ?;Des sculptures;Des tableaux;Des momies;Des croquis
+Arts;Débutant;Au Louvre, quelles œuvres sont exposées dans les Cours Marly et Puget ?;Des sculptures;Des tableaux;Des momies;Des croquis
 Arts;Débutant;Combien de panneaux de verre composent la Pyramide du Louvre ?;673;832;427;1 044
 Arts;Débutant;Comment était utilisé le Louvre à sa construction en 1190 ?;En forteresse;En ferme;En musée;En bureau
 Arts;Débutant;Dans quel musée français peut-on admirer la 'Victoire de Samothrace' ?;Musée du Louvre;Musée d'Orsay;Musée Rodin;Musée Picasso
@@ -39,9 +39,9 @@ Arts;Confirmé;Dans quel type de sculpture le français Auguste Cain était-il s
 Arts;Confirmé;Dans quelle ville se situeront les futures réserves du Louvre ?;Lievin;Lyon;Bruxelles;Pau
 Arts;Confirmé;De combien de personnages est composée la sculpture de Rodin 'Les Bourgeois de Calais' ?;Six;Deux;Dix;Quatre
 Arts;Confirmé;De quel peintre un portrait s'est-il vendu plus de 200 millions de dollars en 2025 ?;Gustav Klimt;Claude Monet;Pablo Picasso;Andy Warhol
-Arts;Confirmé;De quel sculpteur les uvres ne nous sont-elles parvenues que sous forme de copies ?;Myron;Phidias;Scopas;Lysippe
+Arts;Confirmé;De quel sculpteur les œuvres ne nous sont-elles parvenues que sous forme de copies ?;Myron;Phidias;Scopas;Lysippe
 Arts;Confirmé;En peignant quels sujets Paul Delaroche a-t-il bâti la majorité de sa fortune ?;La royauté anglaise;L'Ouest américain;Les chiens;Les enfants
-Arts;Confirmé;Le célèbre 'Portrait du duc de Wellington' est représentatif de l'uvre de quel peintre ?;Goya;Danby;Hayez;Lawrence
+Arts;Confirmé;Le célèbre 'Portrait du duc de Wellington' est représentatif de l'œuvre de quel peintre ?;Goya;Danby;Hayez;Lawrence
 Arts;Confirmé;Que cherche à apporter de nouveau à la peinture le mouvement romantique des Nazaréens ?;La spiritualité;La nature;La musique;La Laïcité
 Arts;Confirmé;Que peut-on voir depuis le passage Richelieu en regardant vers le Louvre ?;Des sculptures;Des tableaux;Des tombes;Des dessins
 Arts;Confirmé;Quel artiste a peint 'L'Embarquement d'Ulysse' en 1646 ?;Le Lorrain;Le Limousin;Le Parisien;Le Lyonnais
@@ -59,8 +59,8 @@ Arts;Confirmé;Quelle est la taille, sans le socle, du 'David' de Michel-Ange ?;
 Arts;Confirmé;Quelle exposition annuelle présentait au Louvre les artistes officiels ?;Le Salon;La Crèche;La Vente;La Biennale
 Arts;Confirmé;Quelle scène le tableau de Turner 'Pluie, Vapeur et Vitesse' représente-t-il ?;Une voie ferrée;Un étang;Un sauna;Une usine
 Arts;Confirmé;Quelle écriture est-il possible de déchiffrer sur la Stèle de Minnakht ?;Des hiéroglyphes;Du cunéiforme;Du chinois;Du grec
-Arts;Confirmé;Qui a peint une uvre représentant dipe répondant à l'énigme du sphinx ?;Ingres;Van Eyck;Degas;Poussin
-Arts;Confirmé;Sir Charles Barry est célèbre pour son rôle dans la reconstruction de quel édifice ?;Palais de Westminster;Basilique StPierre;Mur dHadrien;Abbaye de Tintern
+Arts;Confirmé;Qui a peint une œuvre représentant Œdipe répondant à l'énigme du sphinx ?;Ingres;Van Eyck;Degas;Poussin
+Arts;Confirmé;Sir Charles Barry est célèbre pour son rôle dans la reconstruction de quel édifice ?;Palais de Westminster;Basilique StPierre;Mur d’Hadrien;Abbaye de Tintern
 Arts;Confirmé;Sur quel tableau de Van Gogh des militants ont-ils jeté de la soupe à Londres en 2022 ?;Les Tournesols;La Nuit étoilée;Les Iris;La Chambre
 Arts;Confirmé;À quel sculpteur doit-on la statue équestre de Vercingétorix située à Clermont-Ferrand ?;Auguste Bartholdi;Antoine Bourdelle;Jean Baffier;Honoré Daumier
 Arts;Confirmé;À quel sculpteur doit-on le célèbre Lion de Belfort, sculpture monumentale en ronde-bosse ?;Auguste Bartholdi;Honoré Daumier;Félix Charpentier;Antoine Bourdelle
@@ -70,15 +70,15 @@ Arts;Expert;Dans quel pays le premier romantisme a-t-il vu le jour à Iéna ?;Al
 Arts;Expert;Dans quelle ville belge peut-on admirer une statue du soldat légendaire Silvius Brabo ?;Anvers;Bruxelles;Namur;Bastogne
 Arts;Expert;De quel mouvement ou école de peinture l'artiste Franz Pforr faisait-il partie ?;Les Nazaréens;Les Anciens;Les Cubistes;Les Futuristes
 Arts;Expert;De quel pays viennent les grands taureaux barbus présentés au Louvre ?;Irak;Chili;Égypte;Allemagne
-Arts;Expert;De quelle origine est 'L'ivoire Barberini', chef duvre du Musée du Louvre ?;Byzantine;Bouddhiste;Islamique;Étrusque
-Arts;Expert;En principe, le musée du Louvre ne conserve que des uvres datant d'avant quelle date ?;1848;1701;1940;1683
+Arts;Expert;De quelle origine est 'L'ivoire Barberini', chef d’œuvre du Musée du Louvre ?;Byzantine;Bouddhiste;Islamique;Étrusque
+Arts;Expert;En principe, le musée du Louvre ne conserve que des œuvres datant d'avant quelle date ?;1848;1701;1940;1683
 Arts;Expert;George Dawe est connu pour avoir peint plus de 300 tableaux sur quel sujet ?;Les généraux russes;Les lions;Les trains;Les acrobates
 Arts;Expert;Quel artisan, très présent au Louvre, a donné son nom à une école d'ameublement parisienne ?;Boulle;Billard;Bill;Billot
 Arts;Expert;Quel artiste a décoré une fontaine à côté du centre Beaubourg, à Paris ?;Jean Tinguely;David Smith;Charles Despiau;Pol Bury
 Arts;Expert;Quel artiste a peint un célèbre portrait d'Alexander von Humboldt ?;Weitsch;Bierstadt;Hansen;Spitzweg
 Arts;Expert;Quel artiste allemand a peint le célèbre tableau 'Lever de lune sur la mer' ?;Friedrich;Quidor;Raeburn;Runge
-Arts;Expert;Quel artiste compte parmi ses uvres 'La Dentelière' travaillant la dentelle aux fuseaux ?;Tropinine;Malmström;Stieler;Bierstadt
-Arts;Expert;Quel artiste compte parmi ses uvres célèbres le tableau intitulé 'Spolarium' ?;Juan Luna;George Stubbs;James Barry;Henry Fuseli
+Arts;Expert;Quel artiste compte parmi ses œuvres 'La Dentelière' travaillant la dentelle aux fuseaux ?;Tropinine;Malmström;Stieler;Bierstadt
+Arts;Expert;Quel artiste compte parmi ses œuvres célèbres le tableau intitulé 'Spolarium' ?;Juan Luna;George Stubbs;James Barry;Henry Fuseli
 Arts;Expert;Quel artiste urbain anonyme a semé une série d'animaux dans les rues de Londres en 2024 ?;Banksy;Invader;JR;Shepard Fairey
 Arts;Expert;Quel martyr plein de flèches a été peint par Andrea Mantegna vers 1480 ?;Saint Sébastien;Jésus;Judas;Saint Louis
 Arts;Expert;Quel peintre romantique réalisa la grande peinture 'Le Dernier jour de Pompéi' ?;Brioullov;Girodet;Gros;Delacroix
@@ -147,13 +147,13 @@ Littérature;Débutant;Dans 'Game of Thrones', quel animal apparaît sur le blas
 Littérature;Débutant;Dans 'Hunger Games', qui se porte volontaire pour être tribut à la place de Haymitch ?;Peeta;Katniss;Primrose;Gale
 Littérature;Débutant;Dans la saga 'Hunger Games', que manque-t-il à un Avox ?;La langue;Les dents;Les yeux;Les mains
 Littérature;Débutant;Dans la saga 'Hunger Games', qui utilise le symbole du geai moqueur ?;Les rebelles;Le capitole;Le District 11;Le District 12
-Littérature;Débutant;Dans quel domaine Maxime Chattam, auteur de romans policiers, a-t-il suivi une formation ?;Criminologie;Ébénisterie;Pâtisserie;nologie
+Littérature;Débutant;Dans quel domaine Maxime Chattam, auteur de romans policiers, a-t-il suivi une formation ?;Criminologie;Ébénisterie;Pâtisserie;Œnologie
 Littérature;Débutant;De quel écrit provient l'expression « vieux comme Mathusalem » ?;Bible;Quid;Guide Michelin;Petit Larousse
 Littérature;Débutant;De quelle section militaire provient l'expression « être mis à pied » ?;Cavalerie;Infanterie;Radio;Logistique
 Littérature;Débutant;La mort de quel tribut a été le seul moment où Katniss a craqué et pleuré ?;Rue;Glimmer;Cato;Peeta
 Littérature;Débutant;Où faut-il généralement d'abord se rendre en arrivant à l'hôpital ?;Accueil;Acueil;Acceuil;Aceuil
 Littérature;Débutant;Où habitent les Stark dans la série 'Game of Thrones' ?;Winterfell;Valyria;Corbois;Port-Réal
-Littérature;Débutant;Qu'est-ce que La Fontaine appelle « la machine ronde » ?;La terre;Largent;La royauté;La supercherie
+Littérature;Débutant;Qu'est-ce que La Fontaine appelle « la machine ronde » ?;La terre;L’argent;La royauté;La supercherie
 Littérature;Débutant;Que dit-on d'une femme qui engage une relation durable pour de l'argent ?;Vénale;Vénnale;Vainale;Veinale
 Littérature;Débutant;Que peut-on observer sur la broche de Katniss, reçue d'une commerçante de la Plaque ?;Un geai moqueur;Un arc;Une pioche;Un globe
 Littérature;Débutant;Que protège la Garde de Nuit dans la série télévisée 'Game of Thrones' ?;Le Mur;La frontière;Le jardin;La reine
@@ -168,14 +168,14 @@ Littérature;Débutant;Quel membre de la famille de Katniss est mort dans une mi
 Littérature;Débutant;Quel moraliste, célèbre pour ses 'Maximes', est mort dans le bras de Bossuet ?;La Rochefoucauld;La Bruyère;La Luzerne;La Fontaine
 Littérature;Débutant;Quel métier Maxime Chattam a-t-il exercé avant de devenir romancier ?;Comédien;Avocat;Libraire;Boucher
 Littérature;Débutant;Quel personnage de 'Game of Thrones' a été jeté dans le vide par Jaime Lannister ?;Bran;Ned;Jon;Craster
-Littérature;Débutant;Quel personnage de Molière dit : « Je me sens un cur à aimer toute la terre » ?;Dom Juan;Gargantua;Tartuffe;Sganarelle
+Littérature;Débutant;Quel personnage de Molière dit : « Je me sens un cœur à aimer toute la terre » ?;Dom Juan;Gargantua;Tartuffe;Sganarelle
 Littérature;Débutant;Quel personnage important de 'Hunger Games' porte généralement une rose blanche ?;Snow;Peeta;Katniss;Cinna
 Littérature;Débutant;Quel poète a dit dans 'Spleen' : « J'ai plus de souvenirs que si j'avais mille ans » ?;Charles Baudelaire;Arthur Rimbaud;Victor Hugo;Jean Giraudoux
 Littérature;Débutant;Quel poète chilien a reçu le prix Nobel de littérature en 1971 ?;Pablo Neruda;Gabriela Mistral;Pablo de Rokha;Vicente Huidobro
 Littérature;Débutant;Quel poète et écrivain français était surnommé « le pape » du surréalisme ?;André Breton;René Char;Paul Éluard;Alain Jouffroy
 Littérature;Débutant;Quel poète romantique a écrit : « Un seul être vous manque et tout est dépeuplé » ?;Lamartine;Chateaubriand;Prosper Mérimée;Victor Hugo
-Littérature;Débutant;Quel poète, auteur d'Alcools', a aussi écrit des romans libertins ?;Apollinaire;Mauriac;Balzac;Montaigne
-Littérature;Débutant;Quel romancier du XIXe siècle sest lui-même baptisé « le Napoléon des lettres » ?;Balzac;Goethe;Verlaine;Montesquieu
+Littérature;Débutant;Quel poète, auteur d’'Alcools', a aussi écrit des romans libertins ?;Apollinaire;Mauriac;Balzac;Montaigne
+Littérature;Débutant;Quel romancier du XIXe siècle s’est lui-même baptisé « le Napoléon des lettres » ?;Balzac;Goethe;Verlaine;Montesquieu
 Littérature;Débutant;Quel sport de combat a vu naître l'expression « jeter l'éponge » ?;Boxe;Judo;Lutte;Catch
 Littérature;Débutant;Quel véhicule vient récupérer les vainqueurs à la fin des jeux de 'Hunger Games' ?;Un aéroglisseur;Un bateau;Une limousine;Une motocyclette
 Littérature;Débutant;Quel écrivain allemand a travaillé et repris pendant 60 ans son livre 'Faust' ?;Goethe;Becker;Jacoby;Lingg
@@ -192,7 +192,7 @@ Littérature;Débutant;Quelle expression signifie que vous possédez un modèle 
 Littérature;Débutant;Quelle idée ou concept semble parfois être le remède à tous les maux ?;Panacée;Panascée;Pannacée;Panassée
 Littérature;Débutant;Quelle science a pour objet la recherche de l'origine des mots ?;Étymologie;Éthymologie;Hétymologie;Étimologie
 Littérature;Débutant;Quelle simple supposition peut être étudiée, confrontée, utilisée ou discutée ?;Hypothèse;Hypotèse;Hipothèse;Hyppothèse
-Littérature;Débutant;Qui Arthur Raimbaud appelait-il son « compagnon denfer » ?;Paul Verlaine;André Malraux;Gérard de Nerval;Henri Michaux
+Littérature;Débutant;Qui Arthur Raimbaud appelait-il son « compagnon d’enfer » ?;Paul Verlaine;André Malraux;Gérard de Nerval;Henri Michaux
 Littérature;Débutant;Qui a dit : « Je n'ai jamais eu qu'une seule ride et je suis assise dessus » ?;Jeanne Calment;Albert Einstein;Mère Teresa;Woody Allen
 Littérature;Débutant;Qui a dit : « Je suis fier que l'on me compare à Michel Platini » ?;Zinédine Zidane;Laurent Blanc;Lionel Messi;David Beckham
 Littérature;Débutant;Qui a dit : « La vie ne vaut rien, mais rien ne vaut la vie » ?;André Malraux;Albert Camus;Jules Renard;Oscar Wilde
@@ -202,7 +202,7 @@ Littérature;Débutant;Qui a dit : « Quand j'étais jeune j'étais très con : 
 Littérature;Débutant;Qui a dit : « Quand les gens parlent de toi, c'est que tu existes » ?;Éric Cantona;Serge Gainsbourg;Grand corps malade;Coluche
 Littérature;Débutant;Qui a dit : « Un intellectuel assis va moins loin qu'un con qui marche » ?;Michel Audiard;Frédéric Dard;Tristan Bernard;Serge Gainsbourg
 Littérature;Débutant;Qui a dit : « Un seul être vous manque, et tout est dépeuplé » ?;Lamartine;Stendhal;Voltaire;Montesquieu
-Littérature;Débutant;Qui a dit à sa femme dans 'Le Petit Poucet' : « Je sens la chair fraîche » ?;LOgre;Le roi;Le loup;Le bûcheron
+Littérature;Débutant;Qui a dit à sa femme dans 'Le Petit Poucet' : « Je sens la chair fraîche » ?;L’Ogre;Le roi;Le loup;Le bûcheron
 Littérature;Débutant;Qui donne à Katniss un instrument qui extrait du liquide des arbres ?;Haymitch;Johanna;Gale;Peeta
 Littérature;Débutant;Qui est la mère des dragons dans la série télévisée 'Game of Thrones' ?;Daenerys Targaryen;Donan Martell;Lisa Arryn;Jon Arryn
 Littérature;Débutant;Qui est la promise du roi Joffrey Baratheon dans la saga 'Game of Thrones' ?;Sansa;Arya;Daenerys;Catelyn
@@ -215,9 +215,9 @@ Littérature;Confirmé;Au XVIIIe siècle, quelle profession a généré « la fi
 Littérature;Confirmé;Au XVIe siècle, que coupait-on réellement pour « couper le sifflet » à quelqu'un ?;Gorge;Main;Pieds;Sexe
 Littérature;Confirmé;Combien d'Immaculés Daenerys décide-t-elle d'acheter dans 'Game of Thrones' ?;10 000;20 000;5 000;15 000
 Littérature;Confirmé;Comment est surnommé Sandor Clegane dans la série 'Game of Thrones' ?;Le limier / Le chien;Le brûlé;Le lion;Le dragon
-Littérature;Confirmé;Comment le prince Joffrey a-t-il baptisé son épée dans 'Game of Thrones' ?;Dent-de-Lion;Mangecur;Coupe-lame;Grand-griffe
+Littérature;Confirmé;Comment le prince Joffrey a-t-il baptisé son épée dans 'Game of Thrones' ?;Dent-de-Lion;Mangecœur;Coupe-lame;Grand-griffe
 Littérature;Confirmé;Comment voyait-on un ourson pour qu'il devienne un « ours mal léché » ?;Difforme;Malade;Rasé;Enragé
-Littérature;Confirmé;Complétez cette citation : « L'important n'est pas qu'une histoire soit véritable, mais quelle soit... »;Vraie;Juste;Sensée;Plausible
+Littérature;Confirmé;Complétez cette citation : « L'important n'est pas qu'une histoire soit véritable, mais qu’elle soit... »;Vraie;Juste;Sensée;Plausible
 Littérature;Confirmé;Complétez cette citation de Lord Byron : « Le meilleur prophète de l'avenir est le... »;Passé;Pouvoir;Destin;Mensonge
 Littérature;Confirmé;Dans 'Game of Thrones', pendant son coma, quel animal chuchote à Bran de voler ?;Une corneille;Un serpent;Un dragon;Une louve
 Littérature;Confirmé;Dans 'Game of Thrones', quel est le principal château du Mur depuis l'abandon de Fort Nox ?;Châteaunoir;Tour Ombreuse;Fort-Levant;Noirlac
@@ -249,11 +249,11 @@ Littérature;Confirmé;Quel héros de Pagnol dit que « pour gagner de l'argent,
 Littérature;Confirmé;Quel héros de Shakespeare dit devant une tombe : « J'aimais Ophélia » ?;Hamlet;Horatio;Polonius;Claudius
 Littérature;Confirmé;Quel mammifère amphibien adulte n'a pas d'autre prédateur que l'homme ?;Hippopotame;Hipopotame;Hipoppotame;Hypopotame
 Littérature;Confirmé;Quel moyen permet d'augmenter la mémorisation de l'information ?;Mnémotechnique;Maimotechnique;Mémotechnique;Mnaimotechnique
-Littérature;Confirmé;Quel poète du XIXe siècle a été surnommé « lhomme aux semelles de vent » ?;Arthur Rimbaud;Charles Baudelaire;Antoine Jofre;Édouard Dujardin
+Littérature;Confirmé;Quel poète du XIXe siècle a été surnommé « l’homme aux semelles de vent » ?;Arthur Rimbaud;Charles Baudelaire;Antoine Jofre;Édouard Dujardin
 Littérature;Confirmé;Quel prix Simone de Beauvoir a-t-elle obtenu pour 'Les Mandarins' ?;Prix Goncourt;Prix Nobel;Prix Femina;Prix Renaudot
 Littérature;Confirmé;Quel roman de Maxime Chattam nous projette dans New York en compagnie de Matt et Tobias ?;L'Alliance des Trois;Maléfices;Carnages;Prédateurs
 Littérature;Confirmé;Quel thérapeute irez-vous consulter pour retrouver l'usage d'une main ?;Kinésithérapeute;Kinésitérapeute;Kynésithérapeute;Kinésythérapeute
-Littérature;Confirmé;Quel écrivain a fait publier les uvres de son ami La Boétie ?;Montaigne;Mallarmé;Mirabeau;Montesquieu
+Littérature;Confirmé;Quel écrivain a fait publier les œuvres de son ami La Boétie ?;Montaigne;Mallarmé;Mirabeau;Montesquieu
 Littérature;Confirmé;Quel écrivain américain du XIXe siècle a été traduit en France par Baudelaire ?;Edgar Allan Poe;Mark Frost;Chuck Wendig;Henry James
 Littérature;Confirmé;Quel écrivain franco-algérien a été emprisonné en Algérie en 2024 puis libéré en 2025 ?;Boualem Sansal;Kamel Daoud;Yasmina Khadra;Salim Bachi
 Littérature;Confirmé;Quel écrivain russe a été excommunié par l'Église orthodoxe ?;Léon Tolstoï;Roman Goul;Leonid Andreïev;Vladimir Charov
@@ -306,19 +306,19 @@ Littérature;Expert;Dans le langage de quelles courses arrivait-on « les doigts
 Littérature;Expert;Dans le premier 'Hunger Games', quel acteur joue le rôle du tribut mâle du District 11 ?;Dayo Okeniyi;Rupert Grint;Liam Hemsworth;Nicholas Hoult
 Littérature;Expert;Dans quel lieu public pouvait-on jadis entendre un « minute papillon » ?;Café;Musée;Université;Théâtre
 Littérature;Expert;Dans quel pays Louis Hémon est-il mort écrasé par un train ?;Canada;Suisse;Inde;Allemagne
-Littérature;Expert;Dans quel pays dAsie Paul Claudel a-t-il passé 14 ans comme consul ?;Chine;Corée du Nord;Japon;Corée du Sud
+Littérature;Expert;Dans quel pays d’Asie Paul Claudel a-t-il passé 14 ans comme consul ?;Chine;Corée du Nord;Japon;Corée du Sud
 Littérature;Expert;Dans quel roman à suspense l'univers des G.I. n'a-t-il pas échappé à Maxime Chattam ?;Prédateurs;Léviatemps;Oz;Carnages
 Littérature;Expert;Dans quelle ville peut-on suivre l'enquête de Brady O'Donnel dans 'La Promesse des ténèbres' ?;New York;Paris;Berlin;Dublin
 Littérature;Expert;De combien de notes se compose l'appel au geai moqueur de Rue ?;4;6;5;3
 Littérature;Expert;De quelle monde provient la célèbre expression « veiller au grain » ?;Maritime;Universitaire;Agricole;Des affaires
 Littérature;Expert;L'expression « être une tête de turc » provient de quel endroit particulier ?;Fête foraine;Théâtre;Opéra;Cirque
-Littérature;Expert;Lequel de ces personnages ne retrouve-t-on pas dans 'In Tenebris' de Maxime Chattam ?;Guy de Timée;Annabel ODonnel;Jack Thayer;Joshua Brolin
+Littérature;Expert;Lequel de ces personnages ne retrouve-t-on pas dans 'In Tenebris' de Maxime Chattam ?;Guy de Timée;Annabel O’Donnel;Jack Thayer;Joshua Brolin
 Littérature;Expert;Près de quel fleuve William Faulkner est-il né et mort ?;Le Mississipi;Le Potomac;Le Rio Grande;Le Colorado
 Littérature;Expert;Près de quelle ville du sud-ouest Montaigne et Montesquieu ont-ils vécu ?;Bordeaux;Toulouse;Lyon;Marseille
 Littérature;Expert;Qu'avez-vous probablement si vos selles sont fort liquides ?;Diarrhée;Dhiarrée;Diarrée;Diarée
 Littérature;Expert;Qu'observe-t-on sur la peau lorsque du sang quitte les vaisseaux ?;Ecchymose;Eccymose;Ecquimose;Equimose
 Littérature;Expert;Que dit Peeta la première fois qu'il découvre le Capitole de ses propres yeux ?;Le voici;C'est fabuleux;On y est;Incroyable
-Littérature;Expert;Quel acteur de doublage français a suggéré à Maxime Chattam décrire pour le théâtre ?;Pierre Hatet;Xavier Fagnon;Hervé Grull;Philippe Catoire
+Littérature;Expert;Quel acteur de doublage français a suggéré à Maxime Chattam d’écrire pour le théâtre ?;Pierre Hatet;Xavier Fagnon;Hervé Grull;Philippe Catoire
 Littérature;Expert;Quel auteur a reçu le prix Goncourt 2026 pour « L'Inconnue du quai de Javel » ?;Philippe Jaenada;Sylvain Prudhomme;Yannick Haenel;Emmanuel Carrère
 Littérature;Expert;Quel camouflage Peeta a-t-il dessiné sur sa main au centre d'entraînement ?;Une écorce;Une rivière;Une herbe;Une roche
 Littérature;Expert;Quel dramaturge a confié la mise en scène du 'Soulier de satin' à Jean-Louis Barrault ?;Paul Claudel;Jean Giono;René Char;François Mauriac
@@ -330,7 +330,7 @@ Littérature;Expert;Quel loup-garou surgit pour défendre Arya dans la saison 4 
 Littérature;Expert;Quel objet a causé la blessure à la jambe de Peeta dans la première partie ?;Une épée;Une bougie;Une flèche;Une boule de feu
 Littérature;Expert;Quel objet est à l'origine de l'expression « voir midi à sa porte » ?;Cadran solaire;Sismographe;Girouette;Calendrier
 Littérature;Expert;Quel os résulte de la soudure de quatre vertèbres atrophiées ?;Coccyx;Cocyx;Coxis;Coccis
-Littérature;Expert;Quel poète du XIXe siècle a écrit : « Ne mattends pas. Ce soir, le nuit sera noire et blanche » ?;Gérard de Nerval;Auguste Arnould;Jules Breton;Émile Carré
+Littérature;Expert;Quel poète du XIXe siècle a écrit : « Ne m’attends pas. Ce soir, le nuit sera noire et blanche » ?;Gérard de Nerval;Auguste Arnould;Jules Breton;Émile Carré
 Littérature;Expert;Quel rapport lexical est à l'origine de l'expression « être dans les choux » ?;Paronymie;Apocope;Paraphrase;Anastrophe
 Littérature;Expert;Quel roman a valu le prix Goncourt 2023 à Jean-Baptiste Andrea ?;Veiller sur elle;Ma reine;Des diables et des saints;Cent millions d'années et un jour
 Littérature;Expert;Quel roman a valu le prix Goncourt 2025 à Laurent Mauvignier ?;La Maison vide;Histoires de la nuit;Continuer;Des hommes
