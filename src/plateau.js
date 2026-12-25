@@ -697,7 +697,7 @@ function plView() {
       dock = [...G.dest.keys()].map((id,i) => {
         const n = SEA.nodes[id];
         keymap[String(i+1)] = 'd'+i;
-        const name = n.wind ? 'Relancez le dé' : n.hub ? 'Port central' : (n.light ? 'Phare · ' : '') + famAt(n.fam).name;
+        const name = n.wind ? 'Relancez le dé' : n.hub ? 'Port central' : (n.light ? '<i class="kind">Phare · </i>' : '') + famAt(n.fam).name;
         const prize = n.light && !p.lit.has(n.fam), goal = n.hub && p.lit.size >= G.cfg.goal;
         return `<button class="cap ${prize ? 'prize' : ''} ${goal ? 'prize final' : ''}" id="d${i}" data-a="move" data-v="${id}" data-to="${id}" style="--c:${n.wind || n.hub ? '#ffd58f' : famAt(n.fam).color}"><b>${i+1}</b><svg viewBox="0 0 24 24"><path d="${n.wind ? WIND : n.hub ? HELM : iconAt(n.fam)}"/></svg><span>${name}</span></button>`;
       }).join('');

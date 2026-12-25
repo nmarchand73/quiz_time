@@ -1076,3 +1076,27 @@ body.archipel.archipel .card .answer{font-size:calc(clamp(1.5rem,4vh,2.2rem)*var
   body.archipel.archipel .card.ask .q,body.archipel.archipel .card.told .q{font-size:calc(1.5rem*var(--fit,1));line-height:1.2}
   body.archipel.archipel .card .choices button{font-size:calc(1.1rem*var(--fit,1))}
 }
+
+/* ================= Six Phares : les choix de cap sur téléphone ================= */
+.cap .kind{font-style:normal}
+@media(max-width:620px){
+  body.archipel.playing.archipel .dock .cap{position:relative;display:flex;align-items:center;gap:6px;min-height:46px;padding:5px 8px 5px 6px;font-size:.88rem;line-height:1.15;overflow-wrap:normal;hyphens:manual;text-align:left}
+  body.archipel.playing.archipel .dock .cap b{flex:none;width:22px;height:22px;font-size:.78rem}
+  body.archipel.playing.archipel .dock .cap svg{flex:none;width:17px;height:17px}
+  body.archipel.playing.archipel .dock .cap span{flex:1;min-width:0}
+  body.archipel .dock .cap .kind{display:none}
+  /* La mention « à allumer » devient une étoile posée dans le coin : elle ne vole plus la place du nom. */
+  body.archipel.playing.archipel .dock .cap.prize::after{content:"★";position:absolute;top:-7px;right:-3px;margin:0;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:#8a3b14;color:#ffe9b0;font-size:.7rem}
+}
+@media(max-width:360px){body.archipel.playing.archipel .dock .cap svg{display:none}}
+@media(max-width:620px){
+  body.archipel.playing.archipel .dock .cap.prize{padding-right:13px}
+  body.archipel.playing.archipel .dock .cap{font-size:.84rem}
+}
+/* Choix de catégorie : une seule colonne, la place ne manque pas. */
+@media(max-width:620px) and (orientation:portrait){
+  body.archipel.playing.archipel .side:has(.card.pick) .dock{display:grid;grid-template-columns:1fr;gap:8px}
+  body.archipel.playing.archipel .side:has(.card.pick) .dock .cap{min-height:clamp(48px,7.4vh,62px);padding:6px 14px 6px 10px;gap:12px;font-size:1.08rem}
+  body.archipel.playing.archipel .side:has(.card.pick) .dock .cap b{width:28px;height:28px;font-size:.9rem}
+  body.archipel.playing.archipel .side:has(.card.pick) .dock .cap svg{display:block;width:24px;height:24px}
+}
