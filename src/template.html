@@ -401,8 +401,12 @@ function addBot() {
 }
 function botKnows(bot, q) {
   const lv = LEVELS.indexOf(q.level), style = (bot.level - 1) * .06;
-  const base = prefs.ai === 'calm' ? [.58,.42,.3][lv] : prefs.ai === 'strong' ? [.79,.65,.51][lv] : humanRate(lv) - .01;
-  return Math.random() < Math.min(.9, Math.max(.27, base + style));
+  // Aux Six Phares, une bonne réponse fait rejouer : l'IA se trompe plus souvent,
+  // et de plus en plus à mesure que sa série s'allonge.
+  const board = game === 'board';
+  const base = prefs.ai === 'calm' ? (board ? [.45,.32,.22] : [.58,.42,.3])[lv] : prefs.ai === 'strong' ? (board ? [.68,.55,.42] : [.79,.65,.51])[lv] : humanRate(lv) - (board ? .14 : .01);
+  const tired = board ? (G?.run || 0) * .09 : 0;
+  return Math.random() < Math.min(board ? .72 : .9, Math.max(board ? .15 : .27, base + style - tired));
 }
 function botPick(bot, q) {
   if (botKnows(bot, q)) return q.choices.indexOf(q.good);

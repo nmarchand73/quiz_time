@@ -498,6 +498,7 @@ function plUnfold() {
 
 function plNext(change = true) {
   if (change) G.turn++;
+  G.run = 0; // bonnes réponses d'affilée du joueur en cours
   G.cur = G.players[G.turn % G.players.length];
   Object.assign(G, { phase: 'roll', dest: new Map(), q: null, picked: null, fam: null, note: change ? '' : 'Bon vent !' });
   plView();
@@ -523,6 +524,7 @@ function plAnswer(good) {
     note = p.lit.size >= G.cfg.goal ? 'Tous vos phares brillent. Regagnez le port central, au compte exact.' : 'Le phare est à vous. Vous rejouez.';
   }
   logAnswer(p, G.q, good, { lit: p.lit.size });
+  if (good) G.run = (G.run || 0) + 1;
   Object.assign(G, { phase: 'told', good, note });
   plView();
   if (lit) plCelebrate(node.fam);
