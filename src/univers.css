@@ -550,7 +550,7 @@ body.chaine.playing .choices:has(.good) button:not(.good):not(.bad){opacity:.4}
 .final-score{display:grid;grid-template-columns:1fr auto auto auto 1fr;align-items:center;gap:12px;margin:6px 0}
 .final-score span{font-weight:700;color:var(--mut);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .final-score span:last-child{text-align:left}
-.final-score b{min-width:1.7em;padding:2px 8px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);font:800 1.6rem var(--display);text-align:center;font-variant-numeric:tabular-nums}
+.final-score b{min-width:1.7em;padding:.3em 8px .08em;line-height:1;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);font:800 1.6rem var(--display);text-align:center;font-variant-numeric:tabular-nums}
 .final-score i{font-style:normal;color:var(--mut)}
 
 /* Port central : les six catégories sur deux colonnes, pour tenir à l'écran. */

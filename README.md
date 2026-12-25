@@ -5,14 +5,15 @@ Deux jeux de questions en français, dans une seule page HTML, sans serveur ni c
 - **La Chaîne brisée** : quiz chronométré à élimination.
 - **Les Six Phares** : jeu de plateau à six catégories.
 
-Seul contre des IA (cinq adversaires par défaut), ou à plusieurs autour du même écran. 18 835 questions.
+Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs autour du même écran. 18 835 questions.
 
 **Jouer : https://nmarchand73.github.io/quiz_time/**
 
 ## En jeu
 
 - Règles rappelées au démarrage de chaque partie (case « Ne plus afficher »).
-- Jokers « 50/50 » et « Passer », une fois chacun par partie.
+- La Chaîne brisée suit les règles de l'émission : neuf candidats, neuf paliers jusqu'à 1 000, tour à deux de 1 min 30 comptant triple, aucun joker.
+- Aux Six Phares, jokers « 50/50 » et « Passer », une fois chacun par partie.
 - Effets de série, et adversaires IA qui réagissent selon leur caractère.
 - Bilan de fin de partie avec trophées, et palmarès conservé d'une partie à l'autre.
 - Partie en cours sauvegardée dans le navigateur.

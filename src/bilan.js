@@ -300,7 +300,7 @@ const BRIEF = {
 function briefRules(which) {
   if (prefs.skipRules?.[which]) return;
   const [title, lines] = BRIEF[which];
-  modal(`<h2>${title}</h2><ul class="brief">${lines.map(l => `<li>${l}</li>`).join('')}<li>✂️ Jokers « 50/50 » et « Passer » : une fois chacun.</li></ul>
+  modal(`<h2>${title}</h2><ul class="brief">${lines.map(l => `<li>${l}</li>`).join('')}${which === 'board' ? '<li>✂️ Jokers « 50/50 » et « Passer » : une fois chacun.</li>' : ''}</ul>
     <label class="nomore"><input type="checkbox" id="nomore"> Ne plus afficher</label><div class="row"><button class="cta" data-close>C'est parti</button></div>`);
   const before = dlg.onclose;
   dlg.onclose = () => { if ($('nomore')?.checked) { (prefs.skipRules ||= {})[which] = true; keep(); } before?.(); };

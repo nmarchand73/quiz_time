@@ -221,7 +221,7 @@ const BANK = JSON.parse(document.getElementById('bank').textContent);
 const NEEDS_CHOICES = /\b(parmi|suivante?s?|ci-dessous|lequel|laquelle|lesquels|lesquelles|intrus|propositions?|de ces|de ceux|de celles)\b/i;
 const LEVELS = ['Débutant','Confirmé','Expert'];
 const SEEN_KEY = 'chaine-vues', PREF_KEY = 'chaine-reglages';
-const CHAINS = { 'Classique':'20 50 100 200 300 450 600 1000', 'Petite':'10 20 50 100 200', 'Grosse':'100 250 500 1000 2500 5000 7500 10000' };
+const CHAINS = { 'Classique':'20 50 100 200 300 450 600 800 1000', 'Petite':'10 20 50 100 200', 'Grosse':'100 250 500 1000 2500 5000 7500 10000' };
 const $ = id => document.getElementById(id);
 const app = $('app'), dlg = $('dlg');
 let G = null, tick = null, keys = {}, lastView = '', game = 'home';
@@ -234,6 +234,8 @@ const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 
 /* ---------- Réglages mémorisés ---------- */
 const prefs = Object.assign({ names:[], mode:'oral', level:'prog', ai:'adapt', hist:[[0,0],[0,0],[0,0]], dur:150, chain:CHAINS['Classique'], off:['Mots croisés'], source:'all', bots:{}, goal:6 }, read(PREF_KEY, {}));
+// L'ancienne chaîne classique oubliait le palier 800.
+if (prefs.chain === '20 50 100 200 300 450 600 1000') prefs.chain = CHAINS['Classique'];
 const keep = () => write(PREF_KEY, prefs);
 // Ancien nom par défaut.
 { const i = prefs.names.indexOf('Moi'); if (i >= 0 && !prefs.names.includes('Joueur 1') && !Object.hasOwn(prefs.bots, 'Moi')) prefs.names[i] = 'Joueur 1'; }
@@ -327,11 +329,11 @@ $('help').onclick = () => modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
   <li>Au port, sans tous vos phares, vous choisissez la catégorie.</li>
   <li>Tous vos phares allumés, atteignez le port au compte exact : vos adversaires choisissent le thème de la question finale. Une bonne réponse gagne.</li>
 </ol><p class="sub">Questions : en partie issues d'<a href="https://www.openquizzdb.org/" target="_blank" rel="noopener">OpenQuizzDB</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, adaptées.</p><div class="row"><button data-close>Fermer</button></div>` : `<h2>Règles du jeu</h2><ol>
-  <li>Chaque manche est chronométrée. Les joueurs répondent à tour de rôle.</li>
-  <li>Les bonnes réponses d'affilée font monter la chaîne. Une erreur la brise.</li>
+  <li>Neuf candidats répondent à tour de rôle. Chaque manche est chronométrée, 10 secondes de moins à chaque fois.</li>
+  <li>Neuf bonnes réponses d'affilée font monter la chaîne jusqu'à 1 000. Une erreur la brise.</li>
   <li><b>Banque</b> met la chaîne à l'abri. Il faut le dire avant de découvrir sa question.</li>
   <li>Après la manche, un vote secret élimine un joueur. Le meilleur répondant tranche les égalités.</li>
-  <li>La manche à deux compte triple, puis un duel en 5 questions désigne la personne gagnante.</li>
+  <li>La manche à deux dure 1 min 30 et compte triple. Puis un duel en 5 questions chacun, avec mort subite en cas d'égalité.</li>
 </ol><p class="sub">Questions : en partie issues d'<a href="https://www.openquizzdb.org/" target="_blank" rel="noopener">OpenQuizzDB</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, adaptées.</p><div class="row"><button data-close>Fermer</button></div>`);
 $('quit').onclick = () => {
   modal(`<h2>Quitter la partie ?</h2><p class="sub">La partie est enregistrée : vous pourrez la reprendre depuis le menu « Choisir un jeu ».</p>
@@ -490,7 +492,8 @@ function difficulty(names, seg) {
 
 function setup(error = '') {
   clearInterval(tick); G = null; setGame('chain');
-  if (soloDefault()) lineup(6);
+  // Comme à l'écran : neuf candidats.
+  if (soloDefault()) lineup(9);
   const names = prefs.names;
   const seg = (key, list) => `<div class="seg">${list.map(([v,l]) => `<button aria-pressed="${String(prefs[key])===String(v)}" data-a="set" data-v="${key}|${v}">${l}</button>`).join('')}</div>`;
   const open = [...app.querySelectorAll('details')].map(d => d.open);
@@ -507,7 +510,7 @@ function setup(error = '') {
   <div class="setup trois">
     <section class="panel">
       <h3>1 · Les joueurs <span class="sub">${names.length}/9</span></h3>
-      <div class="seg" style="margin-bottom:10px"><button data-a="solo">Jouer seul contre 5 IA</button><button data-a="duo">2 joueurs + 4 IA</button><button data-a="bot" ${names.length>=9?'disabled':''}>+ Adversaire IA</button></div>
+      <div class="seg" style="margin-bottom:10px"><button data-a="solo">Jouer seul contre 8 IA</button><button data-a="duo">2 joueurs + 7 IA</button><button data-a="bot" ${names.length>=9?'disabled':''}>+ Adversaire IA</button></div>
       <form class="addrow" id="add"><input type="text" id="name" maxlength="18" placeholder="Prénom" autocomplete="off" aria-label="Prénom d'un joueur"><button>Ajouter</button></form>
       ${names.length ? `<ul class="players">${names.map((n,i)=>`<li><div class="av" style="--h:${(195+i*47)%360}">${esc(initials(n))}</div>${playerName(n, i)}<button data-a="remove" data-v="${i}" aria-label="Retirer ${esc(n)}">✕</button></li>`).join('')}</ul>` : '<p class="empty">Ajoutez au moins 3 joueurs.</p>'}
     </section>
@@ -517,7 +520,7 @@ function setup(error = '') {
       <h4>Difficulté</h4>${difficulty(names, seg)}
       <h4>Questions</h4>${seg('source', [['all','Toutes'],['recent','Récentes'], ...(custom.length ? [['mine','Les miennes']] : [])])}
       <details ${open[1]?'open':''}><summary>Plus d'options</summary>
-        <h4>Première manche (puis 10 s de moins à chaque fois)</h4>
+        <h4>Première manche (puis 10 s de moins ; tour à deux : 1 min 30)</h4>
         ${seg('dur', [[90,'1 min 30'],[120,'2 min'],[150,'2 min 30'],[180,'3 min']])}
         <h4>Chaîne des gains</h4>
         ${seg('chain', Object.entries(CHAINS).map(([k,v])=>[v,k]))}
@@ -535,8 +538,8 @@ function setup(error = '') {
     set: v => { const [k, val] = v.split('|'); prefs[k] = k === 'dur' ? Number(val) : val; keep(); setup(); },
     remove: i => { delete prefs.bots[names[Number(i)]]; names.splice(Number(i), 1); prefs.auto = false; keep(); setup(); },
     bot: () => { addBot(); prefs.auto = false; keep(); setup(); },
-    solo: () => { lineup(6, false); setup(); },
-    duo: () => { lineup(6, true); setup(); },
+    solo: () => { lineup(9, false); setup(); },
+    duo: () => { lineup(9, true); setup(); },
     ...catActions(setup),
     pickfile: () => $('file').click(),
     model: downloadModel,
@@ -605,7 +608,8 @@ function intro() {
   G.round++;
   const list = alive(), final = isFinalRound();
   if (!G.starter || G.starter.out) G.starter = [...list].sort((a,b)=>a.name.localeCompare(b.name,'fr'))[0];
-  const dur = Math.max(30, G.cfg.dur - 10 * (G.round - 1));
+  // Le tour à deux dure toujours 1 min 30.
+  const dur = final ? 90 : Math.max(30, G.cfg.dur - 10 * (G.round - 1));
   G.R = { dur, left: dur*1000, turn: list.indexOf(G.starter), step: 0, bank: 0, q: null, locked: false, paused: false, running: false, ended: false,
           history: [], stats: new Map(list.map(p=>[p,{ok:0,ko:0,banked:0}])) };
   screen('intro', `${pods(G.starter)}
@@ -687,9 +691,8 @@ function turnView() {
     keymap[' '] = 'ask'; keymap.b = 'bank';
   } else if (qcm) {
     body = `<span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
-      <div class="choices">${q.choices.map((c,i)=>`<button id="c${i}" data-a="choose" data-v="${i}" ${R.locked||bot||q.cut?.includes(i)?'disabled':''} class="${R.locked && c===q.good ? 'good' : R.locked && i===R.picked ? 'bad' : q.cut?.includes(i) ? 'cut' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>${R.locked ? '' : jokerBar(player, q)}`;
+      <div class="choices">${q.choices.map((c,i)=>`<button id="c${i}" data-a="choose" data-v="${i}" ${R.locked||bot?'disabled':''} class="${R.locked && c===q.good ? 'good' : R.locked && i===R.picked ? 'bad' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>`;
     q.choices.forEach((_,i)=>keymap[String(i+1)] = 'c'+i);
-    Object.assign(keymap, jokerKeys);
     dock = '';
   } else {
     body = `<span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
@@ -734,8 +737,6 @@ function turnView() {
     yes: () => answer(player, true),
     no: () => answer(player, false),
     skip: () => { R.q = draw(); turnView(); },
-    jhalf: () => { halve(player, q); turnView(); },
-    jskip: () => { jokersOf(player).skip = true; R.q = draw(); R.message = 'Question passée.'; turnView(); },
     choose: v => {
       R.picked = Number(v); R.locked = true; stampTime(q);
       const good = q.choices[R.picked] === q.good;
