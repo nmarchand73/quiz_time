@@ -1014,3 +1014,41 @@ body.chaine .big .sum{padding:0 .04em}
 /* La mise garde sa taille et son dégradé. */
 body.chaine .stake strong .sum{position:static;font:inherit;color:inherit;letter-spacing:inherit}
 body.chaine .stake strong{padding-top:.1em}
+
+/* ================= Boutons : cibles confortables et rangées alignées ================= */
+button{-webkit-tap-highlight-color:transparent}
+/* Tablette et téléphone : assez hauts pour le doigt, texte centré. */
+@media(max-width:1200px),(pointer:coarse){
+  body .back{min-height:40px;display:inline-flex;align-items:center;padding-inline:14px}
+  body .seg button,body .mtabs button,body .resume button,body .quick button{min-height:40px}
+  body .setup .players li button{min-width:38px;min-height:38px;display:grid;place-items:center}
+  body .jokers button{min-height:40px;padding-inline:14px}
+  body .setup .banks.chosen button{min-height:42px;align-items:center}
+  body dialog.themes .banks button{min-height:38px}
+}
+@media(max-width:620px){
+  body .setup .players li button{min-width:34px;min-height:34px}
+  body .seg button,body .mtabs button{min-height:38px}
+  body.menu .quick button{min-height:40px}
+  body.archipel.playing .dock{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.archipel.playing .dock:has(>:only-child){grid-template-columns:minmax(0,1fr)}
+  body.archipel.playing .dock .cap{min-width:0;white-space:normal;line-height:1.15;text-align:left}
+}
+/* Rangées d'actions : même hauteur ; sur téléphone, l'action principale en pleine largeur. */
+#app .panel .row,#app .bilan .row{align-items:stretch;justify-content:center;gap:10px}
+#app .panel .row>button,#app .bilan .row>button{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+@media(max-width:620px){
+  #app .panel .row,#app .bilan .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;width:100%}
+  #app .panel .row>button,#app .bilan .row>button{width:100%;margin:0;padding-inline:8px;min-height:44px}
+  #app .panel .row>.cta,#app .bilan .row>.cta{grid-column:1/-1}
+}
+/* Écran tactile : les raccourcis clavier n'ont rien à faire sur les boutons. */
+@media(pointer:coarse){button kbd{display:none}}
+@media(max-width:620px){
+  button kbd{display:none}
+  body.archipel.playing .jokers button{min-height:36px;padding:4px 12px}
+  body.archipel.playing .sea:has(.card.move) .dock .cap{font-size:.7rem;gap:4px;padding-inline:5px;overflow-wrap:anywhere}
+}
+@media(min-width:900px) and (max-width:1200px) and (max-height:720px) and (orientation:landscape){
+  body .setup .players{max-height:max(110px,calc(100dvh - 432px))}
+}
