@@ -1067,3 +1067,12 @@ button{-webkit-tap-highlight-color:transparent}
 @media(min-width:1201px) and (min-height:850px){.hero.has3d>canvas.art{width:240px;height:120px}}
 @media(max-width:620px){.hero.has3d>canvas.art{display:none}}
 @media(min-width:621px) and (max-width:1200px),(min-width:621px) and (max-height:849px){.hero.has3d>canvas.art{width:128px;height:64px}}
+/* ================= Six Phares : questions bien lisibles ================= */
+/* --fit (plateau.js) ne réduit le texte que si la carte déborde. */
+body.archipel.archipel .card.ask .q,body.archipel.archipel .card.told .q{font-size:calc(clamp(1.75rem,5.2vh,3.1rem)*var(--fit,1));line-height:1.22;text-wrap:balance}
+body.archipel.archipel .card .choices button{font-size:calc(clamp(1.2rem,3.1vh,1.65rem)*var(--fit,1))}
+body.archipel.archipel .card .answer{font-size:calc(clamp(1.5rem,4vh,2.2rem)*var(--fit,1))}
+@media(max-width:620px){
+  body.archipel.archipel .card.ask .q,body.archipel.archipel .card.told .q{font-size:calc(1.5rem*var(--fit,1));line-height:1.2}
+  body.archipel.archipel .card .choices button{font-size:calc(1.1rem*var(--fit,1))}
+}

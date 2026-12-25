@@ -790,6 +790,7 @@ function plView() {
     b.onmouseenter = b.onfocus = () => $('trail').setAttribute('d', G.dest.get(Number(b.dataset.to))?.map((id,i) => `${i?'L':'M'}${SEA.nodes[id].x} ${SEA.nodes[id].y}`).join('') || '');
     b.onmouseleave = b.onblur = () => $('trail').setAttribute('d', '');
   });
+  plFit();
   if (window.innerWidth <= 860 && !bot && (G.phase === 'ask' || G.phase === 'told')) $('card').scrollIntoView({ block: 'start', behavior: 'smooth' });
   plBot(act);
   saveGame();
@@ -803,6 +804,17 @@ function plView() {
     plLater('pick', 2500, () => plAsk(slot, G.final));
   }
 }
+
+// Le texte de la question est grand ; il ne rétrécit que s'il ne tient pas.
+function plFit() {
+  const card = $('card');
+  if (!card) return;
+  card.style.removeProperty('--fit');
+  if (G.phase !== 'ask' && G.phase !== 'told') return;
+  const over = () => card.scrollHeight > card.clientHeight + 8 || document.documentElement.scrollHeight > innerHeight + 2;
+  for (let k = .95; over() && k > .6; k -= .05) card.style.setProperty('--fit', k.toFixed(2));
+}
+addEventListener('resize', () => { if (game === 'board' && G) plFit(); });
 
 // Action différée, annulée si la partie ou la phase a changé entre-temps.
 function plLater(phase, ms, fn) {

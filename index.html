@@ -1416,6 +1416,15 @@ button{-webkit-tap-highlight-color:transparent}
 @media(min-width:1201px) and (min-height:850px){.hero.has3d>canvas.art{width:240px;height:120px}}
 @media(max-width:620px){.hero.has3d>canvas.art{display:none}}
 @media(min-width:621px) and (max-width:1200px),(min-width:621px) and (max-height:849px){.hero.has3d>canvas.art{width:128px;height:64px}}
+/* ================= Six Phares : questions bien lisibles ================= */
+/* --fit (plateau.js) ne réduit le texte que si la carte déborde. */
+body.archipel.archipel .card.ask .q,body.archipel.archipel .card.told .q{font-size:calc(clamp(1.75rem,5.2vh,3.1rem)*var(--fit,1));line-height:1.22;text-wrap:balance}
+body.archipel.archipel .card .choices button{font-size:calc(clamp(1.2rem,3.1vh,1.65rem)*var(--fit,1))}
+body.archipel.archipel .card .answer{font-size:calc(clamp(1.5rem,4vh,2.2rem)*var(--fit,1))}
+@media(max-width:620px){
+  body.archipel.archipel .card.ask .q,body.archipel.archipel .card.told .q{font-size:calc(1.5rem*var(--fit,1));line-height:1.2}
+  body.archipel.archipel .card .choices button{font-size:calc(1.1rem*var(--fit,1))}
+}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -3139,6 +3148,7 @@ function plView() {
     b.onmouseenter = b.onfocus = () => $('trail').setAttribute('d', G.dest.get(Number(b.dataset.to))?.map((id,i) => `${i?'L':'M'}${SEA.nodes[id].x} ${SEA.nodes[id].y}`).join('') || '');
     b.onmouseleave = b.onblur = () => $('trail').setAttribute('d', '');
   });
+  plFit();
   if (window.innerWidth <= 860 && !bot && (G.phase === 'ask' || G.phase === 'told')) $('card').scrollIntoView({ block: 'start', behavior: 'smooth' });
   plBot(act);
   saveGame();
@@ -3152,6 +3162,17 @@ function plView() {
     plLater('pick', 2500, () => plAsk(slot, G.final));
   }
 }
+
+// Le texte de la question est grand ; il ne rétrécit que s'il ne tient pas.
+function plFit() {
+  const card = $('card');
+  if (!card) return;
+  card.style.removeProperty('--fit');
+  if (G.phase !== 'ask' && G.phase !== 'told') return;
+  const over = () => card.scrollHeight > card.clientHeight + 8 || document.documentElement.scrollHeight > innerHeight + 2;
+  for (let k = .95; over() && k > .6; k -= .05) card.style.setProperty('--fit', k.toFixed(2));
+}
+addEventListener('resize', () => { if (game === 'board' && G) plFit(); });
 
 // Action différée, annulée si la partie ou la phase a changé entre-temps.
 function plLater(phase, ms, fn) {
