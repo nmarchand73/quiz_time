@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04080f">
+<title>La Chaîne brisée — le quiz à élimination</title>
+<style>
+:root{
+  --bg:#04080f;--panel:rgba(14,24,42,.78);--panel2:#0d1a2f;--line:rgba(132,190,255,.18);
+  --txt:#f3f7ff;--mut:#93a6c6;--cyan:#41e2ff;--amber:#ffb547;--ok:#35d68a;--ko:#ff5a67;
+  --r:18px;--display:"Avenir Next Condensed","Bahnschrift","Roboto Condensed","Arial Narrow",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--txt);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100dvh;overflow-x:hidden}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:10px 16px;font-weight:600;transition:transform .12s,border-color .2s,box-shadow .2s,filter .2s}
+button:hover:not(:disabled){border-color:var(--cyan);filter:brightness(1.12)}
+button:active:not(:disabled){transform:scale(.97)}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+input[type=text],input[type=number]{width:100%;background:#070e1c;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+
+/* ---------- Décor ---------- */
+.stage{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 70% at 50% -10%,#163256 0,#081224 45%,var(--bg) 75%)}
+.beam{position:absolute;top:-15vh;width:26vw;min-width:170px;height:105vh;transform-origin:50% 0;background:linear-gradient(rgba(120,200,255,.17),transparent 85%);clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);filter:blur(9px);animation:sweep 13s ease-in-out infinite alternate}
+.beam:nth-child(1){left:-6vw;--a:-32deg;--b:-14deg}
+.beam:nth-child(2){left:22vw;--a:-6deg;--b:12deg;animation-delay:-5s}
+.beam:nth-child(3){right:22vw;--a:6deg;--b:-12deg;animation-delay:-9s}
+.beam:nth-child(4){right:-6vw;--a:32deg;--b:14deg;animation-delay:-2s}
+.floor{position:absolute;left:50%;bottom:-30vh;width:170vw;height:58vh;translate:-50% 0;border-radius:50%;background:repeating-radial-gradient(ellipse,transparent 0 38px,rgba(65,226,255,.12) 39px 40px);mask:linear-gradient(transparent,#000 40%)}
+.stage.tense .beam{background:linear-gradient(rgba(255,80,100,.22),transparent 85%)}
+@keyframes sweep{from{rotate:var(--a)}to{rotate:var(--b)}}
+.flash{position:fixed;inset:0;z-index:5;pointer-events:none;opacity:0}
+.flash.ok{animation:flash .6s;box-shadow:inset 0 0 140px 30px var(--ok)}
+.flash.ko{animation:flash .6s;box-shadow:inset 0 0 140px 30px var(--ko)}
+.flash.bank{animation:flash .8s;box-shadow:inset 0 0 160px 40px var(--amber)}
+@keyframes flash{20%{opacity:.75}}
+
+/* ---------- Structure ---------- */
+.wrap{max-width:1120px;margin:0 auto;padding:14px 16px 24px;min-height:100dvh;display:flex;flex-direction:column;gap:14px}
+.top{display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-family:var(--display);text-transform:uppercase;letter-spacing:.18em;font-size:1rem;white-space:nowrap}
+.brand b{color:var(--amber)}
+.icon{width:42px;height:42px;padding:0;border-radius:50%;display:grid;place-items:center}
+.icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.icon[aria-pressed=true]{color:var(--mut)}
+#app{flex:1;display:flex;flex-direction:column;gap:14px}
+#app>.enter{animation:enter .35s backwards}
+@keyframes enter{from{opacity:.001;translate:0 14px}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 20px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(8px)}
+.center{margin:auto;width:100%;max-width:640px;text-align:center}
+.eyebrow{font-family:var(--display);text-transform:uppercase;letter-spacing:.24em;color:var(--cyan);font-size:.85rem;font-weight:700}
+h1,h2{font-family:var(--display);line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(2.6rem,9vw,5rem);text-transform:uppercase;letter-spacing:.04em}
+h1 span{color:var(--amber);display:inline-block;text-shadow:0 0 30px rgba(255,181,71,.6)}
+h2{font-size:clamp(1.7rem,5vw,2.6rem);margin:6px 0 12px}
+.sub{color:var(--mut)}
+.cta{font-family:var(--display);text-transform:uppercase;letter-spacing:.12em;font-size:1.25rem;padding:16px 34px;border:0;border-radius:40px;background:linear-gradient(180deg,#ffd58f,#f59300);color:#221400;box-shadow:0 0 32px rgba(255,181,71,.45),inset 0 -3px 0 rgba(0,0,0,.2)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+kbd{font:600 .72rem ui-monospace,Menlo,monospace;border:1px solid currentColor;border-radius:5px;padding:1px 6px;opacity:.65;margin-left:8px}
+@media(pointer:coarse){kbd{display:none}}
+
+/* ---------- Avatars ---------- */
+.av{--h:200;width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;font:800 1.15rem var(--display);color:#06101f;background:linear-gradient(145deg,hsl(var(--h) 90% 76%),hsl(var(--h) 75% 52%))}
+.av.xl{width:104px;height:104px;font-size:3rem;margin:0 auto 10px;box-shadow:0 0 40px hsl(var(--h) 90% 60%/.5)}
+
+/* ---------- Accueil ---------- */
+.hero{text-align:center;padding:8px 0}
+.hero svg{width:130px;height:56px;filter:drop-shadow(0 0 10px rgba(65,226,255,.7))}
+.setup{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.setup h3{font:700 .85rem var(--display);text-transform:uppercase;letter-spacing:.2em;color:var(--cyan);margin-bottom:12px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.addrow{display:flex;gap:8px}
+.players{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.players li{display:flex;align-items:center;gap:12px;background:#08101f;border:1px solid var(--line);border-radius:40px;padding:5px 6px 5px 5px;}
+.players li span:nth-child(2){flex:1;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.players li button{width:34px;height:34px;padding:0;border-radius:50%}
+.empty{color:var(--mut);text-align:center;padding:18px;border:1px dashed var(--line);border-radius:14px;margin-top:12px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.opts button{text-align:left;padding:12px 14px}
+.opts small{display:block;font-weight:400;color:var(--mut)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.chip{border-radius:30px;padding:7px 14px;font-size:.9rem}
+[aria-pressed=true]:not(.icon){border-color:var(--cyan);background:rgba(65,226,255,.16);box-shadow:0 0 0 1px var(--cyan) inset}
+details summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+details summary::after{content:"+";color:var(--cyan)}
+details[open] summary::after{content:"−"}
+details label{display:block;color:var(--mut);font-size:.88rem;margin:14px 0 6px}
+.startbar{grid-column:1/-1;text-align:center;position:sticky;bottom:0;padding:12px 0 calc(8px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 55%);z-index:2}
+.error{color:var(--ko);min-height:1.4em;font-weight:600}
+
+/* ---------- Jeu ---------- */
+.hud{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 16px}
+.stat small{display:block;color:var(--mut);font-size:.72rem;text-transform:uppercase;letter-spacing:.16em}
+.stat b{font:800 1.7rem var(--display);white-space:nowrap}
+.stat:last-child{text-align:right;border-color:rgba(255,181,71,.45)}
+.stat:last-child b{color:var(--amber)}
+.clock{--p:100;--c:var(--cyan);width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c) calc(var(--p)*1%),#15243d 0);box-shadow:0 0 34px color-mix(in srgb,var(--c) 45%,transparent)}
+.clock>span{width:96px;height:96px;border-radius:50%;background:radial-gradient(#101e36,#050b17);display:grid;place-items:center;font:800 2rem var(--display);font-variant-numeric:tabular-nums}
+.clock.low{--c:var(--ko);animation:beat 1s infinite}
+@keyframes beat{15%{scale:1.07}}
+.pods{display:flex;justify-content:center;align-items:flex-end;gap:8px}
+.pod{flex:1;max-width:112px;min-width:0;display:flex;flex-direction:column;align-items:center;translate:0 var(--y,0);transition:opacity .3s}
+.pod .av{margin-bottom:-12px;z-index:1;transition:scale .25s,box-shadow .25s}
+.pod span{width:100%;text-align:center;padding:14px 4px 6px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);font-weight:700;font-size:.85rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pod i{width:66%;height:30px;background:linear-gradient(rgba(65,226,255,.3),transparent);clip-path:polygon(0 0,100% 0,78% 100%,22% 100%)}
+.pod.on .av{scale:1.2;box-shadow:0 0 0 3px var(--amber),0 0 30px var(--amber)}
+.pod.on span{border-color:var(--amber);color:var(--amber)}
+.pod.on i{height:44px;margin-bottom:-14px;background:linear-gradient(rgba(255,181,71,.7),transparent)}
+.pod.out{opacity:.28;filter:grayscale(1)}
+.pod.out span{text-decoration:line-through}
+.arena{display:grid;grid-template-columns:170px 1fr;gap:14px;flex:1}
+.ladder{list-style:none;display:flex;flex-direction:column-reverse;justify-content:center;padding:12px}
+.ladder li{position:relative;text-align:center;font:700 1.05rem var(--display);color:var(--mut);padding:6px 4px;border:4px solid #223553;border-radius:40px;margin-top:-6px;background:#081121;transition:.25s}
+.ladder li:nth-child(even){margin-inline:14px}
+.ladder li.done{color:var(--txt);border-color:var(--cyan);background:#0d3550}
+.ladder li.next{color:var(--amber);border-color:var(--amber);box-shadow:0 0 20px rgba(255,181,71,.55);z-index:1;scale:1.08}
+.qcard{display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center;min-height:270px}
+.turnname{font:800 1.5rem var(--display);text-transform:uppercase;letter-spacing:.1em;color:var(--amber)}
+.tag{align-self:center;font-size:.8rem;color:var(--mut);border:1px solid var(--line);border-radius:30px;padding:2px 12px}
+.q{font-size:clamp(1.35rem,3.4vw,2.1rem);font-weight:700;line-height:1.25;text-wrap:balance}
+.answer{align-self:center;border:1px dashed var(--ok);color:var(--ok);border-radius:12px;padding:8px 22px;font-weight:800;font-size:1.25rem}
+.answer small{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choices button{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;font-size:1.05rem;border-radius:40px}
+.choices button b{width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--cyan);color:#06101f;font-size:.85rem}
+.choices button:disabled{opacity:.8}
+.choices button.good,.choices button.bad{opacity:1}
+.choices button.good{background:#0f5b3a;border-color:var(--ok)}
+.choices button.bad{background:#651c27;border-color:var(--ko)}
+.note{min-height:1.5em;color:var(--mut)}
+.dock{position:sticky;bottom:0;z-index:3;display:flex;gap:10px;justify-content:center;padding:10px 0 calc(6px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 40%)}
+.dock button{flex:1;max-width:280px;min-height:62px;font:800 1.2rem var(--display);text-transform:uppercase;letter-spacing:.08em;border-radius:16px}
+.dock .small{flex:0 0 auto;font-size:.9rem;padding-inline:14px}
+.ok{background:linear-gradient(#3fe097,#1ca866);color:#03200f;border:0}
+.ko{background:linear-gradient(#ff6f7b,#d63645);color:#fff;border:0}
+.bankbtn{background:linear-gradient(#ffd58f,#f59300);color:#221400;border:0}
+.bankbtn:not(:disabled){box-shadow:0 0 24px rgba(255,181,71,.5)}
+.askbtn{background:linear-gradient(#66e9ff,#0ea5c9);color:#04121c;border:0}
+
+/* ---------- Bilans ---------- */
+.big{font:800 clamp(3rem,12vw,5.5rem) var(--display);color:var(--amber);text-shadow:0 0 34px rgba(255,181,71,.55);animation:pop .6s cubic-bezier(.2,.8,.3,1.5) both}
+@keyframes pop{from{opacity:0;scale:.4}}
+.board{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:14px;text-align:left}
+.board li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;background:#08101f;border:1px solid var(--line);border-radius:14px;padding:8px 14px}
+.bar{height:7px;border-radius:9px;background:#1a2942;overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--ok))}
+.board small{color:var(--mut)}
+.votes small{font:400 .75rem system-ui,sans-serif}
+.votes{font:800 1.5rem var(--display);color:var(--ko);text-align:right}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:18px}
+.pick button{display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px 10px;border-radius:16px}
+.pick button:hover:not(:disabled){border-color:var(--ko);box-shadow:0 0 24px rgba(255,90,103,.4)}
+.fall{border-color:var(--ko);background:radial-gradient(80% 70% at 50% 0,rgba(255,90,103,.35),var(--panel))}
+.fall .av{animation:drop 1.6s .2s both}
+@keyframes drop{40%{rotate:-8deg}100%{filter:grayscale(1) brightness(.6);rotate:9deg;translate:0 10px}}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duel .panel{text-align:center;padding:14px}
+.duel .on{border-color:var(--amber);box-shadow:0 0 28px rgba(255,181,71,.35)}
+.duel .av{margin:0 auto 6px}
+.pips{display:flex;gap:7px;justify-content:center;margin-top:8px;flex-wrap:wrap}
+.pips i{width:18px;height:18px;border-radius:50%;border:2px solid var(--line)}
+.pips i.y{background:var(--ok);border-color:var(--ok)}
+.pips i.n{background:var(--ko);border-color:var(--ko)}
+.confetti{position:fixed;top:-20px;width:9px;height:15px;pointer-events:none;animation:rain linear forwards;z-index:4}
+@keyframes rain{to{translate:0 110vh;rotate:720deg}}
+dialog{margin:auto;max-width:min(520px,92vw);background:#0c1729;color:var(--txt);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+dialog::backdrop{background:rgba(2,5,10,.75);backdrop-filter:blur(4px)}
+dialog ol{padding-left:20px;display:flex;flex-direction:column;gap:8px}
+footer{color:var(--mut);font-size:.72rem;text-align:center;opacity:.8}
+footer a{color:inherit}
+body.playing footer{display:none}
+
+@media(min-width:761px) and (max-height:860px){
+  .wrap{gap:10px}#app{gap:10px}.clock{width:92px;height:92px}.clock>span{width:78px;height:78px;font-size:1.6rem}
+  .pod .av{width:34px;height:34px}.pod span{padding-top:12px}.pod i{height:16px}.qcard{min-height:0;gap:8px}.ladder li{padding:2px 4px}.panel{padding:12px 18px}.dock button{min-height:52px}
+}
+@media(max-width:760px){
+  .setup{grid-template-columns:1fr}
+  .brand{font-size:.78rem;letter-spacing:.1em}
+  .arena{grid-template-columns:1fr;gap:8px;align-content:start}
+  .ladder{flex-direction:row;padding:6px;justify-content:space-between}
+  .ladder li,.ladder li:nth-child(even){flex:1;margin:0 -2px;border-width:2px;font-size:.78rem;padding:4px 0;white-space:nowrap}
+  .stat{padding:6px 10px}.stat b{font-size:1.25rem}
+  .clock{width:88px;height:88px}.clock>span{width:76px;height:76px;font-size:1.5rem}
+  .choices{grid-template-columns:1fr}
+  .pod .av{width:30px;height:30px;font-size:.85rem}
+  .pod span{font-size:.68rem}.pod i{height:14px}
+  .pods{gap:3px}
+  .panel{padding:14px}
+  .qcard{min-height:220px}
+  .dock{gap:6px}.dock button{font-size:1.05rem;letter-spacing:.02em;padding-inline:8px;white-space:nowrap}
+  .dock .small{width:48px;padding:0;font-size:1rem}.dock .lbl{display:none}
+  .top{gap:8px}.icon{width:38px;height:38px}
+}
+/*__PLATEAU_CSS__*/
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage" aria-hidden="true"><i class="beam"></i><i class="beam"></i><i class="beam"></i><i class="beam"></i><i class="floor"></i></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">La Chaîne <b>brisée</b></div>
+    <button class="icon" id="help" title="Règles du jeu" aria-label="Règles du jeu"><svg viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4 2.800c-.7.3-1 .9-1 1.700v.5M12 18h.01"/></svg></button>
+    <button class="icon" id="sound" title="Son" aria-label="Couper le son" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path id="waves" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></button>
+    <button class="icon" id="full" title="Plein écran" aria-label="Plein écran"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+    <button class="icon" id="quit" title="Quitter la partie" aria-label="Quitter la partie" hidden><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </header>
+  <main id="app"></main>
+</div>
+<dialog id="dlg"></dialog>
+<script type="application/json" id="bank">__BANK__</script>
+<script>
+"use strict";
+const BANK = JSON.parse(document.getElementById('bank').textContent);
+// En mode présentateur, les questions qui n'ont pas de sens sans les choix sont écartées.
+const NEEDS_CHOICES = /\b(parmi|suivante?s?|ci-dessous|lequel|laquelle|lesquels|lesquelles|intrus|propositions?|de ces|de ceux|de celles)\b/i;
+const LEVELS = ['Débutant','Confirmé','Expert'];
+const SEEN_KEY = 'chaine-vues', PREF_KEY = 'chaine-reglages';
+const CHAINS = { 'Classique':'20 50 100 200 300 450 600 1000', 'Petite':'10 20 50 100 200', 'Grosse':'100 250 500 1000 2500 5000 7500 10000' };
+const $ = id => document.getElementById(id);
+const app = $('app'), dlg = $('dlg');
+let G = null, tick = null, keys = {}, lastView = '', game = 'home';
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => n.toLocaleString('fr-FR') + ' €';
+const shuffle = a => { for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+/* ---------- Réglages mémorisés ---------- */
+const prefs = Object.assign({ names:[], mode:'oral', level:'prog', ai:'adapt', hist:[[0,0],[0,0],[0,0]], dur:150, chain:CHAINS['Classique'], off:['Mots croisés'], mute:false, source:'all', bots:{}, goal:6 }, read(PREF_KEY, {}));
+const keep = () => write(PREF_KEY, prefs);
+// Ancien nom par défaut.
+{ const i = prefs.names.indexOf('Moi'); if (i >= 0 && !prefs.names.includes('Joueur 1') && !Object.hasOwn(prefs.bots, 'Moi')) prefs.names[i] = 'Joueur 1'; }
+// Anciens réglages de difficulté.
+prefs.level = { 0:'easy', 1:'normal', 2:'hard', mix:'normal' }[prefs.level] || prefs.level;
+
+/* ---------- Dosage de la difficulté ---------- */
+// Parts de questions Débutant / Confirmé / Expert.
+const MIX = { easy:[.75,.25,0], normal:[.35,.45,.2], hard:[.1,.4,.5] };
+// progress : avancement de la partie, de 0 à 1 (utile seulement en mode progressif).
+function pickLevel(setting, progress) {
+  const mix = MIX[setting === 'prog' ? (progress < .34 ? 'easy' : progress < .67 ? 'normal' : 'hard') : setting] || MIX.normal;
+  let r = Math.random();
+  return r < mix[0] ? 0 : r < mix[0] + mix[1] ? 1 : 2;
+}
+// Taux de réussite du joueur humain, par niveau, amorcé avec une valeur moyenne.
+const PRIOR = [.7,.55,.42];
+const humanRate = lv => (prefs.hist[lv][0] + PRIOR[lv] * 8) / (prefs.hist[lv][1] + 8);
+function learn(levelName, good) {
+  const h = prefs.hist[LEVELS.indexOf(levelName)];
+  // Les anciennes réponses pèsent de moins en moins.
+  if (h[1] >= 40) { h[0] *= .95; h[1] *= .95; }
+  h[0] += good ? 1 : 0; h[1]++;
+  keep();
+}
+
+/* ---------- Sons synthétisés ---------- */
+let audio = null;
+function tone(freq, dur = .12, type = 'sine', delay = 0, vol = .11) {
+  if (prefs.mute) return;
+  try {
+    audio = audio || new AudioContext();
+    const t = audio.currentTime + delay, o = audio.createOscillator(), g = audio.createGain();
+    o.type = type; o.frequency.value = freq;
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    o.connect(g).connect(audio.destination); o.start(t); o.stop(t + dur);
+  } catch {}
+}
+const SFX = {
+  ok: () => { tone(660); tone(990, .18, 'sine', .08); },
+  ko: () => tone(130, .4, 'sawtooth'),
+  bank: () => [520,660,780,1040].forEach((f,i) => tone(f, .14, 'triangle', i*.07)),
+  tick: () => tone(1200, .05, 'square', 0, .035),
+  end: () => [330,247,165].forEach((f,i) => tone(f, .5, 'sawtooth', i*.18)),
+  out: () => { tone(90, 1.2, 'sawtooth'); tone(95, 1.2, 'square', 0, .07); },
+  win: () => [523,659,784,1047,784,1047].forEach((f,i) => tone(f, .22, 'triangle', i*.13))
+};
+const flash = kind => { const f = $('flash'); f.className = 'flash'; void f.offsetWidth; f.className = 'flash ' + kind; };
+
+/* ---------- Rendu et commandes ---------- */
+function screen(view, html, actions = {}, keymap = {}) {
+  const fresh = view !== lastView;
+  app.innerHTML = html;
+  if (fresh) { window.scrollTo(0,0); [...app.children].forEach(el => el.classList.add('enter')); }
+  lastView = view;
+  keys = keymap;
+  app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => actions[b.dataset.a](b.dataset.v));
+  const playing = !['home','setup','pl-setup'].includes(view);
+  document.body.classList.toggle('playing', playing);
+  $('quit').hidden = !playing;
+  if (view !== 'turn') $('stage').classList.remove('tense');
+  saveGame();
+}
+// Enchaînement automatique : une barre se vide sur le bouton, puis il se déclenche. Un clic va plus vite.
+function auto(sel, ms) {
+  const b = app.querySelector(sel);
+  if (!b) return;
+  b.classList.add('count');
+  b.style.setProperty('--t', ms + 'ms');
+  const fire = () => { if (!b.isConnected) return; if (dlg.open) return setTimeout(fire, 1000); b.click(); };
+  setTimeout(fire, ms);
+}
+const replay = () => { setup(); start(); };
+// Les prénoms des humains se corrigent directement dans la liste ; ceux des IA sont fixes.
+const playerName = (n, i) => isBot(n)
+  ? `<span>${esc(n)} <small class="sub">IA · ${BOT_LEVELS[prefs.bots[n]][0]}</small></span>`
+  : `<input class="pname" data-i="${i}" value="${esc(n)}" maxlength="${$('name')?.maxLength > 0 ? $('name').maxLength : 16}" aria-label="Nom du joueur ${i+1}" title="Cliquez pour renommer" autocomplete="off" spellcheck="false">`;
+// Mise à jour sur place, sans redessiner l'écran : un clic sur « Jouer » juste après la saisie n'est pas perdu.
+document.addEventListener('change', e => {
+  const field = e.target.closest?.('.players .pname');
+  if (!field) return;
+  const names = prefs.names, i = Number(field.dataset.i), name = field.value.trim();
+  if (!name || names.some((x, k) => k !== i && x.toLowerCase() === name.toLowerCase())) { field.value = names[i]; return; }
+  delete prefs.bots[name];
+  names[i] = field.value = name;
+  field.closest('li').querySelector('.av').textContent = initials(name);
+  keep();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches?.('.players .pname')) e.target.blur(); });
+document.addEventListener('keydown', e => {
+  if (dlg.open || e.repeat || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input,textarea,select,summary')) return;
+  const id = keys[e.key.toLowerCase()], b = id && $(id);
+  if (!b) return;
+  e.preventDefault();
+  if (!b.disabled) b.click();
+});
+
+function modal(html) {
+  const R = G && G.R;
+  const resume = R && R.running && !R.paused;
+  if (resume) togglePause();
+  dlg.innerHTML = html;
+  dlg.onclose = () => { if (resume && G && G.R === R && R.paused) togglePause(); };
+  dlg.querySelector('[data-close]').onclick = () => dlg.close();
+  dlg.showModal();
+}
+$('help').onclick = () => modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
+  <li>Tous partent du port central. Lancez le dé et avancez du nombre exact de cases, dans la direction de votre choix, sans revenir sur vos pas.</li>
+  <li>La question porte sur la catégorie de la case. Bonne réponse : vous rejouez. Erreur : au joueur suivant.</li>
+  <li>Une bonne réponse sur un phare l'allume et remplit une part de votre pion.</li>
+  <li>Sur une case « relancez », rejouez le dé sans question.</li>
+  <li>Au port, sans tous vos phares, vous choisissez la catégorie.</li>
+  <li>Tous vos phares allumés, atteignez le port au compte exact : vos adversaires choisissent le thème de la question finale. Une bonne réponse gagne.</li>
+</ol><p class="sub">Questions : en partie issues d'<a href="https://www.openquizzdb.org/" target="_blank" rel="noopener">OpenQuizzDB</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, adaptées.</p><div class="row"><button data-close>Fermer</button></div>` : `<h2>Règles du jeu</h2><ol>
+  <li>Chaque manche est chronométrée. Les joueurs répondent à tour de rôle.</li>
+  <li>Les bonnes réponses d'affilée font monter la chaîne. Une erreur la brise.</li>
+  <li><b>Banque</b> met la chaîne à l'abri. Il faut le dire avant de découvrir sa question.</li>
+  <li>Après la manche, un vote secret élimine un joueur. Le meilleur répondant tranche les égalités.</li>
+  <li>La manche à deux compte triple, puis un duel en 5 questions désigne la personne gagnante.</li>
+</ol><p class="sub">Questions : en partie issues d'<a href="https://www.openquizzdb.org/" target="_blank" rel="noopener">OpenQuizzDB</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, adaptées.</p><div class="row"><button data-close>Fermer</button></div>`);
+$('quit').onclick = () => {
+  modal(`<h2>Quitter la partie ?</h2><p class="sub">La partie est enregistrée : vous pourrez la reprendre depuis le menu « Choisir un jeu ».</p>
+    <div class="row"><button data-close>Continuer à jouer</button><button class="ko" id="leave">Quitter</button></div>`);
+  $('leave').onclick = () => { saveGame(); dlg.onclose = null; dlg.close(); game === 'board' ? plSetup() : setup(); };
+};
+const paintSound = () => { $('sound').setAttribute('aria-pressed', prefs.mute); $('waves').style.display = prefs.mute ? 'none' : ''; };
+$('sound').onclick = () => { prefs.mute = !prefs.mute; keep(); paintSound(); };
+$('full').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(()=>{});
+
+/* ---------- Éléments communs ---------- */
+const hue = p => (195 + G.players.findIndex(x => x.name === p.name) * 47) % 360;
+// « Joueur 2 » donne « J2 », pour ne pas confondre deux pastilles « J ».
+const initials = n => [...n][0].toUpperCase() + (n.match(/\s(\d{1,2})$/)?.[1] || '');
+// Les joueurs IA portent une petite étincelle au coin de leur pastille.
+const avatar = (p, cls = '') => `<div class="av ${cls}${p.bot || isBot(p.name) ? ' ai" title="Joueur IA' : ''}" style="--h:${hue(p)}">${esc(initials(p.name))}</div>`;
+function pods(active, players = G.players) {
+  const mid = (players.length - 1) / 2 || 1;
+  return `<div class="pods">${players.map((p,i) => `<div class="pod ${active && p.name===active.name?'on':''} ${p.out?'out':''}" style="--y:${Math.round(((i-mid)/mid)**2*10)}px">${avatar(p)}<span>${esc(p.name)}</span><i></i></div>`).join('')}</div>`;
+}
+
+/* ---------- Accueil ---------- */
+/* ---------- Adversaires IA (simulés dans le navigateur) ---------- */
+const BOT_NAMES = ['Camille','Julien','Manon','Théo','Léa','Hugo','Chloé','Lucas','Emma','Antoine'];
+// Les tables déjà mémorisées passent aux prénoms français.
+const OLD_BOT_NAMES = ['Nova','Atlas','Iris','Orion','Vega','Milo','Zora','Pixel'];
+const BOT_LEVELS = [['Prudent', .55], ['Solide', .68], ['Redoutable', .82]];
+const isBot = name => Object.hasOwn(prefs.bots, name);
+const freeBotName = () => BOT_NAMES.find(n => !prefs.names.some(x => x.toLowerCase() === n.toLowerCase()));
+prefs.names.forEach((old, i) => {
+  const name = OLD_BOT_NAMES.includes(old) && isBot(old) && freeBotName();
+  if (!name) return;
+  prefs.names[i] = name; prefs.bots[name] = prefs.bots[old]; delete prefs.bots[old];
+});
+const humans = () => G.players.filter(p => !p.bot);
+const soloHuman = () => humans().length === 1 && G.players.length > 1;
+
+function addBot() {
+  const name = freeBotName();
+  if (!name || prefs.names.length >= 9) return false;
+  prefs.names.push(name);
+  prefs.bots[name] = Math.floor(Math.random() * BOT_LEVELS.length);
+  return true;
+}
+function botKnows(bot, q) {
+  const lv = LEVELS.indexOf(q.level), style = (bot.level - 1) * .06;
+  const base = prefs.ai === 'calm' ? [.58,.42,.3][lv] : prefs.ai === 'strong' ? [.79,.65,.51][lv] : humanRate(lv) - .01;
+  return Math.random() < Math.min(.9, Math.max(.27, base + style));
+}
+function botPick(bot, q) {
+  if (botKnows(bot, q)) return q.choices.indexOf(q.good);
+  const wrong = q.choices.map((c,i)=>i).filter(i => q.choices[i] !== q.good);
+  return wrong[Math.floor(Math.random() * wrong.length)];
+}
+// Vote : surtout les erreurs, avec une part de hasard et parfois la rivalité.
+function botVote(voter, list) {
+  const score = p => { const s = G.R.stats.get(p); return s.ko * 2 - s.ok - s.banked / 300 + Math.random() * 2.5; };
+  return list.filter(p => p !== voter).map(p => [p, score(p)]).sort((a,b) => b[1] - a[1])[0][0];
+}
+
+/* ---------- Questions personnelles ---------- */
+const CUSTOM_KEY = 'chaine-mes-questions';
+const BASE_CATS = BANK.cats.length, BASE_QS = BANK.qs.length;
+const MODEL = 'theme;niveau;question;reponse;fausse1;fausse2;fausse3\n' +
+  'Famille;Débutant;De quelle couleur est la porte d\'entrée de Mamie ?;Verte;Bleue;Rouge;Blanche\n' +
+  'Famille;Confirmé;En quelle année avons-nous adopté le chat ?;2019;;;\n';
+let custom = read(CUSTOM_KEY, []);
+
+// Chaque entrée : [thème, niveau 0-2, question, réponse, fausses réponses (0 ou 3)]
+function applyCustom() {
+  BANK.cats.length = BASE_CATS; BANK.qs.length = BASE_QS;
+  for (const [theme, level, text, good, ...wrong] of custom) {
+    let c = BANK.cats.indexOf(theme);
+    if (c < 0) c = BANK.cats.push(theme) - 1;
+    BANK.qs.push([c, level, text, good, ...wrong]);
+  }
+}
+
+function parseCSV(text, sep) {
+  const rows = [[]]; let cell = '', quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) { if (c === '"' && text[i+1] === '"') { cell += '"'; i++; } else if (c === '"') quoted = false; else cell += c; }
+    else if (c === '"' && !cell) quoted = true;
+    else if (c === sep) { rows.at(-1).push(cell); cell = ''; }
+    else if (c === '\n') { rows.at(-1).push(cell); cell = ''; rows.push([]); }
+    else if (c !== '\r') cell += c;
+  }
+  rows.at(-1).push(cell);
+  return rows.map(r => r.map(x => x.trim())).filter(r => r.some(Boolean));
+}
+
+function parseQuestions(text) {
+  const head = text.split('\n')[0];
+  const sep = [';', '\t', ','].find(x => head.includes(x)) || ';';
+  const rows = parseCSV(text, sep), out = [], bad = [];
+  if (rows[0] && /^th[eè]me$/i.test(rows[0][0])) rows.shift();
+  const levels = { '':0, '1':0, '2':1, '3':2, 'debutant':0, 'confirme':1, 'expert':2 };
+  rows.forEach((r, i) => {
+    const [theme, level = '', question, answer, ...rest] = r;
+    const lv = levels[level.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()];
+    const wrong = rest.slice(0, 3).filter(Boolean);
+    if (!theme || !question || !answer || lv === undefined) return bad.push(i + 1);
+    out.push([theme, lv, question, answer, ...(wrong.length === 3 ? wrong : [])]);
+  });
+  return { out, bad };
+}
+
+async function importFile(file) {
+  if (!file) return;
+  if (file.size > 1e6) return setup('Fichier trop gros (1 Mo au maximum).');
+  const bytes = await file.arrayBuffer();
+  let text;
+  try { text = new TextDecoder('utf-8', { fatal:true }).decode(bytes); }
+  catch { text = new TextDecoder('windows-1252').decode(bytes); } // CSV enregistré par Excel
+  const { out, bad } = parseQuestions(text.replace(/^\uFEFF/, ''));
+  if (!out.length) return setup('Aucune question lisible. Partez du fichier modèle.');
+  custom = out; applyCustom();
+  prefs.off = prefs.off.filter(c => !out.some(q => q[0] === c)); keep();
+  write(CUSTOM_KEY, custom);
+  setup(bad.length ? `${out.length} question(s) importée(s). Lignes ignorées : ${bad.slice(0,8).join(', ')}.` : '');
+}
+
+function downloadModel() {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\uFEFF' + MODEL], { type:'text/csv' }));
+  a.download = 'mes-questions.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+applyCustom();
+
+// Par défaut on joue seul contre l'IA : tant que la table n'a pas été composée à la main,
+// chaque jeu prépare la sienne (vous et 5 IA pour la Chaîne, vous et 2 IA pour les Phares).
+const soloDefault = () => prefs.auto ?? !prefs.names.length;
+function lineup(size, duo = prefs.duo) {
+  const names = prefs.names, humans = names.filter(n => !isBot(n));
+  const first = humans[0] || 'Joueur 1';
+  const table = [first, ...(duo ? [humans[1] || (first === 'Joueur 2' ? 'Joueur 1' : 'Joueur 2')] : [])];
+  prefs.auto = true; prefs.duo = !!duo;
+  if (names.length === size && table.every((n, i) => names[i] === n) && names.slice(table.length).every(isBot)) return keep();
+  names.length = 0; prefs.bots = {}; names.push(...table);
+  while (names.length < size) addBot();
+  keep();
+}
+// En solo, le premier prénom saisi remplace « Moi » ; sinon le joueur s'ajoute à la table.
+function addPlayer(n) {
+  const names = prefs.names, mine = names.findIndex(x => x === 'Joueur 1' || x === 'Joueur 2');
+  delete prefs.bots[n];
+  if (soloDefault() && mine >= 0) names[mine] = n;
+  else { names.push(n); prefs.auto = false; }
+  keep();
+}
+function difficulty(names, seg) {
+  return seg('level', [['easy','Facile'],['normal','Normale'],['hard','Difficile'],['prog','Progressive']]) +
+    (names.some(isBot) ? `<p class="sub" style="margin:12px 0 6px">Force des adversaires IA</p>${seg('ai', [['calm','Tranquilles'],['adapt','À votre niveau'],['strong','Redoutables']])}` : '');
+}
+
+function setup(error = '') {
+  clearInterval(tick); G = null; setGame('chain');
+  if (soloDefault()) lineup(6);
+  const names = prefs.names;
+  const seg = (key, list) => `<div class="seg">${list.map(([v,l]) => `<button aria-pressed="${String(prefs[key])===String(v)}" data-a="set" data-v="${key}|${v}">${l}</button>`).join('')}</div>`;
+  const open = [...app.querySelectorAll('details')].map(d => d.open);
+  screen('setup', `
+  <button class="back" data-a="home">← Choisir un jeu</button>
+  <section class="hero">
+    <svg viewBox="0 0 120 52" aria-hidden="true" fill="none" stroke-width="7" stroke-linecap="round">
+      <rect x="6" y="12" width="48" height="28" rx="14" stroke="#e9eefb"/>
+      <path d="M82 12H68a14 14 0 0 0 0 28h10M94 12h6a14 14 0 0 1 0 28h-10" stroke="#ff2e4d"/>
+      <path d="M84 3l3 8M94 49l-3-8" stroke="#ff2e4d" stroke-width="3"/></svg>
+    <h1>La Chaîne <span>brisée</span></h1>
+    <p class="sub">Répondez, mettez en banque, éliminez. Un seul repart avec la cagnotte.</p>
+  </section>
+  <div class="setup trois">
+    <section class="panel">
+      <h3>1 · Les joueurs <span class="sub">${names.length}/9</span></h3>
+      <div class="seg" style="margin-bottom:10px"><button data-a="solo">Jouer seul contre 5 IA</button><button data-a="duo">2 joueurs + 4 IA</button><button data-a="bot" ${names.length>=9?'disabled':''}>+ Adversaire IA</button></div>
+      <form class="addrow" id="add"><input type="text" id="name" maxlength="18" placeholder="Prénom" autocomplete="off" aria-label="Prénom d'un joueur"><button>Ajouter</button></form>
+      ${names.length ? `<ul class="players">${names.map((n,i)=>`<li><div class="av" style="--h:${(195+i*47)%360}">${esc(initials(n))}</div>${playerName(n, i)}<button data-a="remove" data-v="${i}" aria-label="Retirer ${esc(n)}">✕</button></li>`).join('')}</ul>` : '<p class="empty">Ajoutez au moins 3 joueurs.</p>'}
+    </section>
+    ${catPanel(open[0])}
+    <section class="panel reglages"><h3>3 · La partie</h3>
+      <h4>Qui pose les questions ?</h4>${names.some(isBot) ? '<p class="sub">L\'écran : 4 réponses au choix (adversaires IA).</p>' : seg('mode', [['oral','Un présentateur'],['qcm','L\'écran, 4 choix']])}
+      <h4>Difficulté</h4>${difficulty(names, seg)}
+      <h4>Questions</h4>${seg('source', [['all','Toutes'],['recent','Récentes'], ...(custom.length ? [['mine','Les miennes']] : [])])}
+      <details ${open[1]?'open':''}><summary>Plus d'options</summary>
+        <h4>Première manche (puis 10 s de moins à chaque fois)</h4>
+        ${seg('dur', [[90,'1 min 30'],[120,'2 min'],[150,'2 min 30'],[180,'3 min']])}
+        <h4>Chaîne des gains</h4>
+        ${seg('chain', Object.entries(CHAINS).map(([k,v])=>[v,k]))}
+        <p class="sub" style="margin-top:8px">${prefs.chain.split(' ').map(v=>money(Number(v))).join(' → ')}</p>
+        <h4>Mes questions</h4>
+        <p class="sub" style="margin-bottom:8px">${custom.length ? `${custom.length} question${custom.length>1?'s':''} importée${custom.length>1?'s':''}` : 'Fichier CSV : thème, niveau, question, réponse.'}</p>
+        <div class="seg"><button data-a="pickfile">Importer un fichier</button><button data-a="model">Télécharger le modèle</button>${custom.length ? '<button data-a="clear">Effacer mes questions</button>' : ''}</div>
+        <input type="file" id="file" accept=".csv,.tsv,.txt" hidden>
+      </details>
+    </section>
+    <div class="startbar"><p class="error" role="alert">${esc(error)}</p>
+      <button class="cta" data-a="go" ${names.length<3?'disabled':''}>Entrer sur le plateau</button></div>
+  </div>`, {
+    home,
+    set: v => { const [k, val] = v.split('|'); prefs[k] = k === 'dur' ? Number(val) : val; keep(); setup(); },
+    remove: i => { delete prefs.bots[names[Number(i)]]; names.splice(Number(i), 1); prefs.auto = false; keep(); setup(); },
+    bot: () => { addBot(); prefs.auto = false; keep(); setup(); },
+    solo: () => { lineup(6, false); setup(); },
+    duo: () => { lineup(6, true); setup(); },
+    ...catActions(setup),
+    pickfile: () => $('file').click(),
+    model: downloadModel,
+    clear: () => { custom = []; write(CUSTOM_KEY, custom); applyCustom(); if (prefs.source === 'mine') prefs.source = 'all'; keep(); setup(); },
+    go: start
+  });
+  $('file').onchange = e => importFile(e.target.files[0]);
+  $('add').onsubmit = e => {
+    e.preventDefault();
+    const n = $('name').value.trim();
+    if (!n) return;
+    const msg = names.length >= 9 ? '9 joueurs au maximum.' : names.some(x=>x.toLowerCase()===n.toLowerCase()) ? 'Ce prénom est déjà pris.' : '';
+    if (!msg) addPlayer(n);
+    setup(msg); $('name').focus();
+  };
+}
+
+function start() {
+  const cats = activeCats();
+  if (!cats.size) return setup(prefs.themeMode ? 'Choisissez au moins un thème.' : 'Choisissez au moins une catégorie.');
+  if (prefs.names.length < 3) return;
+  const withBots = prefs.names.some(isBot);
+  if (withBots && prefs.names.every(isBot)) return setup('Ajoutez votre prénom pour jouer.');
+  G = { cfg: { mode: withBots ? 'qcm' : prefs.mode, level:prefs.level, dur:prefs.dur, chain:prefs.chain.split(' ').map(Number), cats },
+        players: prefs.names.map(name => ({name, out:false, bot: isBot(name) ? { level: prefs.bots[name], bankAt: 2 + Math.floor(Math.random()*3) } : null})), total: 0, round: 0, seen: new Set(read(SEEN_KEY, [])), pools: {}, starter: null };
+  intro();
+}
+
+/* ---------- Questions ---------- */
+const alive = () => G.players.filter(p => !p.out);
+const isFinalRound = () => alive().length === 2;
+
+function currentLevel() {
+  return pickLevel(G.cfg.level, (G.round - 1) / Math.max(1, G.players.length - 2));
+}
+
+// La question n°i convient-elle aux réglages ? cats = thèmes cochés, ou null pour tous.
+function accepts(i, cats) {
+  const q = BANK.qs[i], own = i >= BASE_QS, mine = prefs.source === 'mine' && custom.length > 0;
+  if (mine ? !own : cats ? !cats.has(q[0]) : isPack(BANK.cats[q[0]])) return false;
+  if (prefs.source === 'recent' && !prefs.themeMode && (own || i < BASE_QS - BANK.recent)) return false;
+  return G.cfg.mode === 'qcm' ? q.length >= 7 : own || !NEEDS_CHOICES.test(q[2]);
+}
+
+function draw() {
+  const level = currentLevel(), key = String(level);
+  if (!G.pools[key] || !G.pools[key].length) {
+    const usable = lv => BANK.qs.map((q,i)=>i).filter(i => accepts(i, G.cfg.cats) && (lv === null || BANK.qs[i][1] === lv));
+    let match = usable(level);
+    if (!match.length) match = usable(null);
+    let fresh = match.filter(i => !G.seen.has(i));
+    if (!fresh.length) { match.forEach(i => G.seen.delete(i)); fresh = match; }
+    G.pools[key] = shuffle(fresh);
+  }
+  const i = G.pools[key].pop();
+  if (i === undefined) return null;
+  G.seen.add(i); write(SEEN_KEY, [...G.seen]);
+  const q = BANK.qs[i];
+  return { cat: catLabel(i), level: LEVELS[q[1]], text: q[2], good: q[3], choices: shuffle(q.slice(3)) };
+}
+
+/* ---------- Manche ---------- */
+function intro() {
+  clearInterval(tick);
+  G.round++;
+  const list = alive(), final = isFinalRound();
+  if (!G.starter || G.starter.out) G.starter = [...list].sort((a,b)=>a.name.localeCompare(b.name,'fr'))[0];
+  const dur = Math.max(30, G.cfg.dur - 10 * (G.round - 1));
+  G.R = { dur, left: dur*1000, turn: list.indexOf(G.starter), step: 0, bank: 0, q: null, locked: false, paused: false, running: false, ended: false,
+          history: [], stats: new Map(list.map(p=>[p,{ok:0,ko:0,banked:0}])) };
+  screen('intro', `${pods(G.starter)}
+    <section class="panel center">
+      <p class="eyebrow">${final ? 'Dernière manche · gains triplés' : `Manche ${G.round} sur ${G.players.length - 1}`}</p>
+      <h2>${esc(G.starter.name)} ouvre la chaîne</h2>
+      <p class="sub">${Math.floor(dur/60)} min ${String(dur%60).padStart(2,'0')} pour atteindre ${money(G.cfg.chain.at(-1))} · cagnotte ${money(G.total)}</p>
+      <div class="row"><button class="cta" id="go" data-a="go">Lancer le chrono<kbd>Espace</kbd></button></div>
+    </section>`, { go: () => { G.R.running = true; G.R.last = Date.now(); tick = setInterval(update, 100); turnView(); } }, { ' ':'go' });
+  window.cine?.('round');
+  auto('#go', 6000);
+}
+
+function update() {
+  const R = G && G.R;
+  if (!R || !R.running) return;
+  const now = Date.now(), dt = now - R.last;
+  if (!R.paused && !R.locked) R.left -= R.botPlay ? dt / 2 : dt;
+  R.last = now;
+  const el = $('timer');
+  if (el) {
+    const s = Math.max(0, Math.ceil(R.left/1000));
+    el.textContent = Math.floor(s/60) + ':' + String(s%60).padStart(2,'0');
+    el.parentElement.style.setProperty('--p', Math.max(0, R.left / (R.dur * 10)));
+    el.parentElement.classList.toggle('low', s <= 10);
+    $('stage').classList.toggle('tense', s <= 10);
+    if (s !== R.saved) { R.saved = s; saveGame(); }
+    if (s <= 10 && s > 0 && !R.paused && s !== R.beep) { R.beep = s; SFX.tick(); }
+  }
+  if (R.left <= 0) return endRound('Temps écoulé');
+  if (!R.paused && R.botPlay) {
+    R.botWait -= dt;
+    if (R.botWait <= 0) { const play = R.botPlay; R.botPlay = null; play(); }
+  }
+}
+
+function togglePause() {
+  const R = G.R;
+  update();
+  if (R.ended) return;
+  R.paused = !R.paused;
+  turnView();
+}
+
+function snapshot(player) {
+  const R = G.R;
+  R.history = [{ turn:R.turn, step:R.step, bank:R.bank, player, stats:{...R.stats.get(player)}, q: G.cfg.mode === 'oral' ? R.q : null }];
+}
+function undo() {
+  const R = G.R, h = R.history.pop();
+  if (!h) return;
+  Object.assign(R, { turn:h.turn, step:h.step, bank:h.bank, q:h.q, locked:false });
+  R.stats.set(h.player, h.stats);
+  R.message = 'Dernière action annulée.';
+  turnView();
+}
+
+function turnView() {
+  const R = G.R, list = alive(), player = list[R.turn % list.length], chain = G.cfg.chain;
+  const q = R.q, qcm = G.cfg.mode === 'qcm';
+  let keymap = { p:'pause', z:'undo' };
+  const bot = player.bot;
+  R.botPlay = null;
+  let body, dock;
+  const undoBtn = `<button class="small" id="undo" data-a="undo" ${R.history.length && !R.locked && !R.paused && !G.players.some(p=>p.bot) ? '' : 'disabled'} title="Annuler la dernière action (Z)" aria-label="Annuler">↶<span class="lbl"> Annuler</span></button>`;
+  const pauseBtn = `<button class="small" id="pause" data-a="pause" aria-label="${R.paused?'Reprendre':'Pause'}">${R.paused?'▶<span class="lbl"> Reprendre</span>':'❚❚<span class="lbl"> Pause</span>'}</button>`;
+  if (R.paused) {
+    body = `<div class="q">Pause</div><p class="sub">Le chrono est arrêté et la question masquée.</p>`;
+    dock = pauseBtn;
+    keymap[' '] = 'pause';
+  } else if (!q) {
+    body = `<div class="stake ${R.step?'hot':''}">
+        <small>${R.step ? 'En jeu' : 'À vous de jouer'}</small>
+        <strong>${money(R.step ? chain[R.step-1] : chain[0])}</strong>
+        <span>${R.step ? `Mettez en banque, ou tentez <b>${money(chain[R.step])}</b>` : 'à décrocher avec la première bonne réponse'}</span>
+      </div>`;
+    dock = `<button class="bankbtn" id="bank" data-a="bank" ${R.step?'':'disabled'}>Banque<kbd>B</kbd></button>
+            <button class="askbtn" id="ask" data-a="ask">Question<kbd>Espace</kbd></button>`;
+    keymap[' '] = 'ask'; keymap.b = 'bank';
+  } else if (qcm) {
+    body = `<span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
+      <div class="choices">${q.choices.map((c,i)=>`<button id="c${i}" data-a="choose" data-v="${i}" ${R.locked||bot?'disabled':''} class="${R.locked && c===q.good ? 'good' : R.locked && i===R.picked ? 'bad' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>`;
+    q.choices.forEach((_,i)=>keymap[String(i+1)] = 'c'+i);
+    dock = '';
+  } else {
+    body = `<span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
+      <div class="answer"><small>Réponse</small>${esc(q.good)}</div>
+      <div><button class="chip" data-a="skip">Changer de question</button></div>`;
+    dock = `<button class="ko" id="no" data-a="no">✕ Faux / passe<kbd>F</kbd></button>
+            <button class="ok" id="yes" data-a="yes">✓ Correct<kbd>C</kbd></button>`;
+    keymap.c = 'yes'; keymap.f = 'no';
+  }
+  if (!R.paused) dock = `${G.players.some(p=>p.bot) ? '' : undoBtn}${dock}${pauseBtn}`;
+  if (bot && !R.paused) {
+    if (!q) body = `<div class="stake ${R.step?'hot':''}"><small>${R.step ? 'En jeu' : 'Au tour de ' + esc(player.name)}</small>
+      <strong>${money(R.step ? chain[R.step-1] : chain[0])}</strong><span class="think">${esc(player.name)} réfléchit<i></i><i></i><i></i></span></div>`;
+    dock = pauseBtn; keymap = { p:'pause' };
+  }
+  const html = `
+    <div class="hud">
+      <div class="stat"><small>${isFinalRound()?'Finale ×3':'Manche '+G.round}</small><b title="Cagnotte">${money(G.total)}</b></div>
+      <div class="clock"><span id="timer"></span></div>
+      <div class="stat"><small>En banque</small><b>${money(R.bank)}</b></div>
+    </div>
+    ${pods(player, list)}
+    <div class="arena">
+      <ol class="panel ladder" aria-label="Chaîne des gains">${chain.map((v,i)=>`<li class="${i<R.step?'done':i===R.step?'next':''}">${window.innerWidth<=760 ? v.toLocaleString('fr-FR') : money(v)}</li>`).join('')}</ol>
+      <section class="panel qcard" aria-live="polite"><div class="turnname">${avatar(player)}<span>${esc(player.name)}</span></div>${body}<p class="note ${/^Raté/.test(R.message||'')?'ko':/^Bonne|abri/.test(R.message||'')?'ok':''}">${esc(R.message||'')}</p></section>
+    </div>
+    <div class="dock">${dock}</div>`;
+  const acts = {
+    bank: () => {
+      snapshot(player);
+      const gain = Math.min(chain[R.step-1], chain.at(-1) - R.bank);
+      R.bank += gain; R.stats.get(player).banked += gain; R.step = 0;
+      SFX.bank(); flash('bank');
+      if (R.bank >= chain.at(-1)) return endRound('Objectif atteint');
+      R.message = money(gain) + ' à l\'abri.'; turnView();
+    },
+    ask: () => {
+      R.q = draw(); R.message = R.q ? '' : 'Aucune question disponible avec ces réglages.';
+      turnView();
+    },
+    yes: () => answer(player, true),
+    no: () => answer(player, false),
+    skip: () => { R.q = draw(); turnView(); },
+    choose: v => {
+      R.picked = Number(v); R.locked = true;
+      const good = q.choices[R.picked] === q.good;
+      SFX[good?'ok':'ko'](); flash(good?'ok':'ko');
+      R.message = good ? 'Bonne réponse !' : 'Raté. C\'était : ' + q.good;
+      turnView();
+      const next = () => {
+        if (G?.R !== R || R.ended || !R.locked) return;
+        if (R.paused) return setTimeout(next, 300);
+        answer(player, good);
+      };
+      setTimeout(next, good ? 2200 : 4000);
+    },
+    undo, pause: togglePause
+  };
+  screen('turn', html, acts, keymap);
+  if (bot && !R.paused && !R.locked) {
+    R.botWait = q ? 3200 + Math.random() * 1800 : 1800;
+    R.botPlay = q ? () => acts.choose(botPick(bot, q))
+      : () => R.step && R.step >= bot.bankAt ? acts.bank() : acts.ask();
+  }
+  update();
+}
+
+function answer(player, good) {
+  const R = G.R, chain = G.cfg.chain, qcm = G.cfg.mode === 'qcm';
+  if (qcm && !player.bot && R.q) learn(R.q.level, good);
+  snapshot(player);
+  R.stats.get(player)[good ? 'ok' : 'ko']++;
+  if (!qcm) { SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); R.message = good ? 'Bonne réponse.' : 'Raté. La réponse était : ' + R.q.good; }
+  R.q = null; R.locked = false; R.turn++;
+  if (!good) R.step = 0;
+  else if (++R.step >= chain.length) {
+    const gain = chain.at(-1) - R.bank;
+    R.bank += gain; R.stats.get(player).banked += gain;
+    return endRound('Chaîne complète !');
+  }
+  turnView();
+}
+
+/* ---------- Bilan et vote ---------- */
+const rate = s => s.ok + s.ko ? s.ok / (s.ok + s.ko) : 0;
+const ranking = () => [...G.R.stats.entries()].sort(([,a],[,b]) => rate(b) - rate(a) || b.ok - a.ok || b.banked - a.banked || a.ko - b.ko);
+
+function endRound(title) {
+  clearInterval(tick);
+  const R = G.R;
+  if (R.ended) return;
+  R.ended = true; R.running = false; R.locked = false;
+  SFX.end();
+  const final = isFinalRound(), won = R.bank * (final ? 3 : 1);
+  G.total += won;
+  Object.assign(R, { title, won });
+  showEnd();
+}
+
+function showEnd() {
+  const R = G.R, { title, won } = R, final = isFinalRound(), r = ranking();
+  screen('end', `<section class="panel center">
+      <p class="eyebrow">Fin de la manche</p><h2>${title}</h2>
+      <div class="big">+ ${money(won)}</div>
+      <p class="sub">Cagnotte : ${money(G.total)}${final ? ' · gains de la manche triplés' : ''}</p>
+      ${R.q ? `<p class="sub" style="margin-top:14px">Dernière question : ${esc(R.q.text)}<br><b style="color:var(--ok)">${esc(R.q.good)}</b></p>` : ''}
+      <div class="row"><button class="cta" data-a="go">${final ? 'Place au duel' : 'Passer au vote'}</button></div>
+    </section>`, { go: () => final ? duelIntro(r[0][0]) : vote(0, new Map(), r) });
+  auto('[data-a=go]', 8000);
+}
+
+function vote(n, votes, r) {
+  const list = alive();
+  if (n >= list.length) return results(votes, r);
+  const voter = list[n];
+  const cast = p => { votes.set(p, (votes.get(p)||0) + 1); vote(n+1, votes, r); };
+  if (voter.bot) return cast(botVote(voter, list));
+  const ask = () => screen('vote'+n, `<section class="panel center">
+        <p class="eyebrow">${esc(voter.name)}, à l'abri des regards</p><h2>Qui brise la chaîne ?</h2>
+        <div class="pick">${list.map((p,i)=>p===voter?'':`<button data-a="pick" data-v="${i}">${avatar(p)}<b>${esc(p.name)}</b></button>`).join('')}</div>
+      </section>`, { pick: v => cast(list[Number(v)]) });
+  if (soloHuman()) return ask();
+  screen('pass'+n, `<section class="panel center">
+      <p class="eyebrow">Vote secret · ${n+1} / ${list.length}</p>
+      <p class="sub" style="margin:12px 0">Passez l'appareil à</p>
+      ${avatar(voter,'xl')}<h2>${esc(voter.name)}</h2>
+      <div class="row"><button class="cta" data-a="go">C'est moi</button></div>
+    </section>`, { go: ask });
+}
+
+function results(votes, r) {
+  const max = Math.max(...votes.values());
+  const tied = [...votes.keys()].filter(p => votes.get(p) === max);
+  const strongest = r[0][0];
+  const board = `<ul class="board">${r.map(([p,s],i)=>`<li>${avatar(p)}
+      <div><b>${esc(p.name)}</b> ${i===0?'<small>· pilier de la manche</small>':''}<div class="bar"><i style="width:${Math.round(rate(s)*100)}%"></i></div>
+      <small>${s.ok} bonne${s.ok>1?'s':''} · ${s.ko} fausse${s.ko>1?'s':''} · ${money(s.banked)} en banque</small></div>
+      <div class="votes">${votes.get(p)||0}<br><small>voix</small></div></li>`).join('')}</ul>`;
+  let options = tied.length === 1 ? tied : tied.filter(p => p !== strongest);
+  // Un maillon fort IA tranche lui-même.
+  if (tied.length > 1 && strongest.bot) options = [r.map(([p])=>p).reverse().find(p => options.includes(p))];
+  const btn = p => `<button class="ko" data-a="out" data-v="${alive().indexOf(p)}">Éliminer ${esc(p.name)}</button>`;
+  screen('results', `<section class="panel center">
+      <p class="eyebrow">Le verdict</p><h2>${tied.length === 1 ? 'La table a parlé' : `Égalité : ${esc(strongest.name)} tranche`}</h2>
+      ${board}<div class="row">${options.map(btn).join('')}</div>
+    </section>`, { out: v => eliminate(alive()[Number(v)]) });
+  // Quand il n'y a rien à trancher, le verdict s'applique tout seul.
+  if (options.length === 1) auto('[data-a=out]', 7000);
+}
+
+function eliminate(player) {
+  player.out = true;
+  G.starter = ranking().map(([p])=>p).find(p=>!p.out);
+  SFX.out(); flash('ko');
+  screen('out', `<section class="panel center fall">
+      <p class="eyebrow">Éliminé de la chaîne</p>
+      ${avatar(player,'xl')}<h2>${esc(player.name)}</h2>
+      <p>La chaîne se brise avec vous. Au revoir !</p>
+      <div class="row">${G.players.some(p=>p.bot) && humans().every(p=>p.out)
+        ? '<button class="cta" data-a="again">Nouvelle partie</button><button data-a="go">Regarder la fin</button>'
+        : '<button class="cta" data-a="go">Manche suivante</button>'}</div>
+    </section>`, { go: intro, again: replay });
+  window.cine?.('out');
+  if (!app.querySelector('[data-a=again]')) auto('[data-a=go]', 4500);
+}
+
+/* ---------- Duel final ---------- */
+function duelIntro(strongest) {
+  G.strongest = strongest.name;
+  setTimeout(() => window.cine?.('duel'));
+  const list = alive();
+  screen('duelintro', `<section class="panel center">
+      <p class="eyebrow">Duel final</p><h2>${money(G.total)} à gagner</h2>
+      <p class="sub">5 questions chacun, puis mort subite. ${esc(strongest.name)}, choisissez qui commence.</p>
+      <div class="pick">${list.map((p,i)=>strongest.bot && p!==strongest ? '' : `<button data-a="first" data-v="${i}">${avatar(p)}<b>${esc(p.name)}</b></button>`).join('')}</div>
+    </section>`, {
+    first: v => {
+      const first = list[Number(v)];
+      G.D = { players: [first, list.find(p=>p!==first)], marks: [[],[]], n: 0 };
+      G.round = G.players.length - 1;
+      duelTurn();
+    }
+  });
+}
+
+const duelBoard = active => `<div class="duel">${G.D.players.map((p,k) => {
+  const m = G.D.marks[k], shown = Math.max(5, m.length + (k === active && m.length >= 5 ? 1 : 0));
+  return `<div class="panel ${k===active?'on':''}">${avatar(p)}<b>${esc(p.name)}</b><div class="pips">${Array.from({length:shown},(_,i)=>`<i class="${m[i]===undefined?'':m[i]?'y':'n'}"></i>`).join('')}</div></div>`;
+}).join('')}</div>`;
+
+function duelTurn() {
+  const D = G.D, i = D.n % 2, q = D.q || draw(), qcm = G.cfg.mode === 'qcm';
+  if (!q) return setup('Aucune question disponible avec ces réglages.');
+  D.q = q;
+  let done = false;
+  const bot = D.players[i].bot;
+  const settle = good => { if (qcm && !bot) learn(q.level, good); if (!qcm) { SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); } D.marks[i].push(good); D.n++; D.q = D.pending = null; duelCheck(); };
+  let pick;
+  const view = picked => {
+    const locked = picked !== undefined;
+    screen('duel', `${duelBoard(i)}
+      <section class="panel qcard center" style="max-width:none"><p class="eyebrow">${D.n>=10?'Mort subite':'Duel final'} · à ${esc(D.players[i].name)}</p>
+        <span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
+        ${qcm ? `<div class="choices">${q.choices.map((c,k)=>`<button id="c${k}" data-a="choose" data-v="${k}" ${locked||D.players[i].bot?'disabled':''} class="${locked && c===q.good ? 'good' : locked && k===picked ? 'bad' : ''}"><b>${k+1}</b>${esc(c)}</button>`).join('')}</div>`
+              : `<div class="answer"><small>Réponse</small>${esc(q.good)}</div>`}
+      </section>
+      <div class="dock">${qcm ? '' : `<button class="ko" id="no" data-a="no">✕ Faux / passe<kbd>F</kbd></button><button class="ok" id="yes" data-a="yes">✓ Correct<kbd>C</kbd></button>`}</div>`, {
+      yes: () => settle(true),
+      no: () => settle(false),
+      choose: pick = v => {
+        if (done) return;
+        done = true;
+        const good = q.choices[Number(v)] === q.good, game = G;
+        SFX[good?'ok':'ko'](); flash(good?'ok':'ko'); D.pending = good; view(Number(v));
+        setTimeout(() => { if (G === game) settle(good); }, good ? 2200 : 4000);
+      }
+    }, bot ? {} : qcm ? {'1':'c0','2':'c1','3':'c2','4':'c3'} : {c:'yes', f:'no'});
+  };
+  view();
+  if (bot) {
+    const game = G, n = D.n;
+    const play = () => {
+      if (G !== game || D.n !== n || done) return;
+      if (dlg.open) return setTimeout(play, 500);
+      pick(botPick(bot, q));
+    };
+    setTimeout(play, 3800);
+  }
+}
+
+function duelCheck() {
+  const D = G.D, [a,b] = D.marks, sa = a.filter(Boolean).length, sb = b.filter(Boolean).length;
+  let winner = null;
+  if (a.length <= 5 && b.length <= 5) {
+    if (sa > sb + (5 - b.length)) winner = 0;
+    else if (sb > sa + (5 - a.length)) winner = 1;
+  } else if (a.length === b.length && sa !== sb) winner = sa > sb ? 0 : 1;
+  if (winner === null) return duelTurn();
+  SFX.win();
+  screen('win', `<section class="panel center">
+      <p class="eyebrow">La chaîne a tenu</p>${avatar(D.players[winner],'xl')}
+      <h2>${esc(D.players[winner].name)} remporte la partie</h2>
+      <div class="big">${money(G.total)}</div>
+      <div class="final-score" aria-label="Score du duel : ${esc(D.players[0].name)} ${sa}, ${esc(D.players[1].name)} ${sb}"><span>${esc(D.players[0].name)}</span><b>${sa}</b><i>–</i><b>${sb}</b><span>${esc(D.players[1].name)}</span></div>
+      <div class="row"><button class="cta" data-a="again">Revanche</button><button data-a="settings">Changer les réglages</button></div>
+    </section>`, { again: replay, settings: () => setup() });
+  window.cine?.('winChain');
+  if (!window.cine && !matchMedia('(prefers-reduced-motion: reduce)').matches) for (let k=0;k<90;k++) {
+    const c = document.createElement('i');
+    c.className = 'confetti';
+    c.style.cssText = `left:${Math.random()*100}vw;background:hsl(${Math.random()*360} 90% 62%);animation-duration:${2+Math.random()*2.5}s;animation-delay:${Math.random()*1.2}s`;
+    c.onanimationend = () => c.remove();
+    document.body.append(c);
+  }
+}
+
+/* ---------- Partie en cours : enregistrée au fil du jeu, une par jeu ---------- */
+const SAVE_KEY = { chain: 'chaine-partie', board: 'phares-partie' };
+const drop = key => { try { localStorage.removeItem(key); } catch {} };
+function saveGame() {
+  if (!G) return;
+  if (game === 'board') {
+    if (lastView === 'pl-win') return drop(SAVE_KEY.board);
+    if (lastView !== 'pl-turn' || !G.cur) return;
+    const { seen, pools, cur, dest, chooser, stamp, spin, cfg, players, ...rest } = G;
+    return write(SAVE_KEY.board, { ...rest, cfg: { ...cfg, cats: [...cfg.cats] }, players: players.map(p => ({ ...p, lit: [...p.lit] })) });
+  }
+  if (lastView === 'win') return drop(SAVE_KEY.chain);
+  // Pendant un vote secret, on garde l'état de fin de manche : le vote recommence à la reprise.
+  if (!['intro','turn','end','out','duelintro','duel'].includes(lastView)) return;
+  const { seen, pools, cfg, R, D, starter, ...rest } = G;
+  write(SAVE_KEY.chain, { ...rest, view: lastView, cfg: { ...cfg, cats: [...cfg.cats] }, starter: starter?.name,
+    R: R && { ...R, botPlay: null, history: [], stats: [...R.stats].map(([p, s]) => [p.name, s]) },
+    D: D && { ...D, players: D.players.map(p => p.name) } });
+}
+// Le plateau est enregistré à chaque étape ; en plein déplacement du pion, on n'écrit rien.
+addEventListener('pagehide', () => { if (game === 'chain') saveGame(); });
+
+function resumeChain() {
+  const s = read(SAVE_KEY.chain, null);
+  if (!s) return home();
+  setGame('chain');
+  const { view, R, D, starter, cfg, ...rest } = s;
+  G = { ...rest, cfg: { ...cfg, cats: new Set(cfg.cats) }, seen: new Set(read(SEEN_KEY, [])), pools: {} };
+  const who = name => G.players.find(p => p.name === name);
+  G.starter = who(starter);
+  if (R) G.R = { ...R, stats: new Map(R.stats.map(([n, x]) => [who(n), x])) };
+  if (D) G.D = { ...D, players: D.players.map(who) };
+  if (view === 'intro') { G.round--; return intro(); }
+  if (view === 'out') return intro();
+  if (view === 'end') return showEnd();
+  if (view === 'duelintro') return duelIntro(who(G.strongest));
+  if (view === 'duel') {
+    const d = G.D;
+    if (d.pending == null) return duelTurn();
+    d.marks[d.n % 2].push(d.pending); d.n++; d.q = d.pending = null;
+    return duelCheck();
+  }
+  // En pleine manche : chrono arrêté jusqu'à « Reprendre ».
+  const answered = G.R.locked && G.R.q;
+  Object.assign(G.R, { running: true, paused: !answered, locked: false, last: Date.now() });
+  tick = setInterval(update, 100);
+  if (!answered) return turnView();
+  const list = alive();
+  answer(list[G.R.turn % list.length], answered.choices[G.R.picked] === answered.good);
+  if (!G.R.ended) togglePause();
+}
+
+function resumeBoard() {
+  const s = read(SAVE_KEY.board, null);
+  if (!s) return home();
+  clearInterval(tick); setGame('board');
+  G = { ...s, cfg: { ...s.cfg, cats: new Set(s.cfg.cats) }, players: s.players.map(p => ({ ...p, lit: new Set(p.lit) })),
+        seen: new Set(read(SEEN_KEY, [])), pools: {}, dest: new Map() };
+  G.cur = G.players[G.turn % G.players.length];
+  lastView = '';
+  if (G.phase === 'pick') { plMount(); return plPick(); }
+  if (['rolling','move','sail'].includes(G.phase)) { G.phase = 'move'; G.dest = reachable(G.cur.at, G.die); }
+  plView();
+  if (G.die) { const [x, y] = DIE_TURN[G.die]; $('cube').style.transform = `rotateX(${x}deg) rotateY(${y}deg)`; }
+}
+
+// Les parties à proposer au menu. Une sauvegarde illisible est ignorée.
+function savedGames() {
+  const out = [];
+  try {
+    const c = read(SAVE_KEY.chain, null), b = read(SAVE_KEY.board, null);
+    if (c) out.push(['rchain', 'La Chaîne brisée', `${c.D || c.view === 'duelintro' ? 'duel final' : 'manche ' + c.round} · ${money(c.total)}`]);
+    if (b) { const p = b.players[b.turn % b.players.length]; out.push(['rboard', 'Les Six Phares', `à ${p.name} · ${p.lit.length}/${b.cfg.goal} phares`]); }
+  } catch {}
+  return out;
+}
+
+//__PLATEAU_JS__
+paintSound();
+home();
+</script>
+</body>
+</html>

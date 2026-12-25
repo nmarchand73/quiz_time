@@ -1,0 +1,928 @@
+theme;niveau;question;reponse;fausse1;fausse2;fausse3
+Logique;0;Quel nombre vient après : 3, 7, 11, 15 ?;19;21;18;17
+Logique;0;Quel nombre vient après : 5, 11, 17, 23 ?;29;31;28;25
+Logique;0;Quel nombre vient après : 2, 9, 16, 23 ?;30;32;29;36
+Logique;0;Quel nombre vient après : 11, 20, 29, 38 ?;47;49;46;43
+Logique;0;Quel nombre vient après : 4, 15, 26, 37 ?;48;50;47;49
+Logique;0;Quel nombre vient après : 8, 13, 18, 23 ?;28;30;27;24
+Logique;0;Quel nombre vient après : 7, 15, 23, 31 ?;39;41;38;40
+Logique;0;Quel nombre vient après : 1, 14, 27, 40 ?;53;55;52;57
+Logique;0;Quel nombre vient après : 50, 44, 38, 32 ?;26;28;25;24
+Logique;0;Quel nombre vient après : 81, 72, 63, 54 ?;45;47;44;49
+Logique;0;Quel nombre vient après : 100, 88, 76, 64 ?;52;54;51;48
+Logique;0;Quel nombre vient après : 64, 57, 50, 43 ?;36;38;35;32
+Logique;0;Quel nombre vient après : 95, 80, 65, 50 ?;35;37;34;36
+Logique;1;Quel nombre vient après : 2, 6, 18, 54 ?;162;90;216;166
+Logique;0;Quel nombre vient après : 3, 6, 12, 24 ?;48;36;72;50
+Logique;0;Quel nombre vient après : 5, 10, 20, 40 ?;80;60;120;76
+Logique;1;Quel nombre vient après : 1, 4, 16, 64 ?;256;112;320;259
+Logique;1;Quel nombre vient après : 4, 12, 36, 108 ?;324;180;432;330
+Logique;0;Quel nombre vient après : 7, 14, 28, 56 ?;112;84;168;111
+Logique;1;Quel nombre vient après : 2, 10, 50, 250 ?;1250;450;1500;1246
+Logique;0;Quel nombre vient après : 6, 12, 24, 48 ?;96;72;144;94
+Logique;1;Quel nombre vient après : 2, 3, 5, 8, 12 ?;17;16;18;21
+Logique;1;Quel nombre vient après : 1, 4, 9, 16, 25 ?;36;34;38;40
+Logique;1;Quel nombre vient après : 5, 7, 12, 20, 31 ?;45;42;48;46
+Logique;1;Quel nombre vient après : 4, 9, 15, 22, 30 ?;39;38;40;45
+Logique;1;Quel nombre vient après : 3, 7, 15, 27, 43 ?;63;59;67;69
+Logique;1;Quel nombre vient après : 10, 11, 14, 19, 26 ?;35;33;37;41
+Logique;1;Quel nombre vient après : 6, 9, 15, 24, 36 ?;51;48;54;50
+Logique;1;Quel nombre vient après : 1, 3, 10, 22, 39 ?;61;56;66;58
+Logique;1;Quel nombre vient après : 1, 4, 9, 16 ?;25;23;27;22
+Logique;1;Quel nombre vient après : 9, 16, 25, 36 ?;49;47;51;53
+Logique;1;Quel nombre vient après : 5, 10, 17, 26 ?;37;35;39;43
+Logique;1;Quel nombre vient après : 3, 8, 15, 24 ?;35;33;37;31
+Logique;1;Quel nombre vient après : 18, 27, 38, 51 ?;66;64;68;72
+Logique;2;Quel nombre vient après : 1, 8, 27 ?;64;46;16;70
+Logique;2;Quel nombre vient après : 8, 27, 64 ?;125;101;25;123
+Logique;2;Quel nombre vient après : 1, 2, 3, 5, 8 ?;13;16;12;19
+Logique;2;Quel nombre vient après : 2, 5, 7, 12, 19 ?;31;38;27;28
+Logique;2;Quel nombre vient après : 3, 4, 7, 11, 18 ?;29;36;26;35
+Logique;2;Quel nombre vient après : 4, 7, 11, 18, 29 ?;47;58;41;45
+Logique;2;Quel nombre vient après : 1, 6, 7, 13, 20 ?;33;40;28;30
+Logique;2;Quel nombre vient après : 5, 8, 13, 21, 34 ?;55;68;48;56
+Logique;2;Quel nombre vient après : 3, 5, 10, 12, 24, 26 ?;52;28;50;55
+Logique;2;Quel nombre vient après : 1, 4, 8, 11, 22, 25 ?;50;28;47;52
+Logique;2;Quel nombre vient après : 4, 6, 18, 20, 60, 62 ?;186;64;188;187
+Logique;2;Quel nombre vient après : 2, 4, 20, 22, 110, 112 ?;560;114;561;556
+Logique;2;Quel nombre vient après : 5, 7, 14, 16, 32, 34 ?;68;36;66;72
+Logique;2;Quel nombre vient après : 2, 5, 20, 23, 92, 95 ?;380;98;377;381
+Logique;2;Quel nombre vient après : 2, 10, 4, 20, 6, 30 ?;8;40;32;9
+Logique;2;Quel nombre vient après : 1, 20, 4, 18, 7, 16 ?;10;14;19;16
+Logique;2;Quel nombre vient après : 5, 3, 10, 4, 15, 5 ?;20;6;10;21
+Logique;2;Quel nombre vient après : 30, 2, 27, 6, 24, 10 ?;21;14;7;22
+Logique;2;Quel nombre vient après : 7, 50, 8, 45, 9, 40 ?;10;35;41;14
+Logique;0;Quelle lettre vient après : A, C, E, G ?;I;J;H;K
+Logique;0;Quelle lettre vient après : B, D, F, H ?;J;K;I;L
+Logique;0;Quelle lettre vient après : A, D, G, J ?;M;N;L;O
+Logique;0;Quelle lettre vient après : Z, Y, X, W ?;V;W;U;X
+Logique;1;Quelle lettre vient après : Z, X, V, T ?;R;S;Q;T
+Logique;1;Quelle lettre vient après : C, G, K, O ?;S;T;R;U
+Logique;1;Quelle lettre vient après : Y, V, S, P ?;M;N;L;O
+Logique;1;Quelle lettre vient après : B, F, J, N ?;R;S;Q;T
+Logique;1;Quelle lettre vient après : A, F, K, P ?;U;V;T;W
+Logique;1;Quelle lettre vient après : W, S, O, K ?;G;H;F;I
+Logique;0;Quelle lettre vient après : D, G, J, M ?;P;Q;O;R
+Logique;1;Quelle lettre vient après : E, J, O, T ?;Y;Z;X;A
+Logique;2;Quelle lettre vient après : A, B, D, G ?;K;J;L;I
+Logique;2;Quelle lettre vient après : B, C, E, H ?;L;K;M;J
+Logique;2;Quelle lettre vient après : C, D, F, I ?;M;L;N;K
+Logique;2;Quelle lettre vient après : D, E, G, J ?;N;M;O;L
+Logique;0;Nous sommes lundi. Quel jour serons-nous dans 10 jours ?;jeudi;vendredi;mercredi;samedi
+Logique;0;Nous sommes mercredi. Quel jour serons-nous dans 15 jours ?;jeudi;vendredi;mercredi;samedi
+Logique;0;Nous sommes vendredi. Quel jour serons-nous dans 9 jours ?;dimanche;lundi;samedi;mardi
+Logique;1;Nous sommes mardi. Quel jour serons-nous dans 30 jours ?;jeudi;vendredi;mercredi;samedi
+Logique;1;Nous sommes samedi. Quel jour serons-nous dans 45 jours ?;mardi;mercredi;lundi;jeudi
+Logique;2;Nous sommes jeudi. Quel jour serons-nous dans 100 jours ?;samedi;dimanche;vendredi;lundi
+Logique;1;Nous sommes dimanche. Quel jour serons-nous dans 60 jours ?;jeudi;vendredi;mercredi;samedi
+Logique;2;Nous sommes lundi. Quel jour serons-nous dans 365 jours ?;mardi;mercredi;lundi;jeudi
+Logique;1;Nous sommes mercredi. Quel jour serons-nous dans 50 jours ?;jeudi;vendredi;mercredi;samedi
+Logique;2;Nous sommes vendredi. Quel jour serons-nous dans 200 jours ?;mardi;mercredi;lundi;jeudi
+Logique;1;Si 3 machines fabriquent 3 pièces en 3 minutes, combien de minutes faut-il à 9 machines pour fabriquer 9 pièces ?;3;9;1;6
+Logique;1;Si 4 machines fabriquent 4 pièces en 4 minutes, combien de minutes faut-il à 12 machines pour fabriquer 12 pièces ?;4;12;1;8
+Logique;1;Si 5 machines fabriquent 5 pièces en 5 minutes, combien de minutes faut-il à 100 machines pour fabriquer 100 pièces ?;5;100;1;10
+Logique;1;Si 6 machines fabriquent 6 pièces en 6 minutes, combien de minutes faut-il à 18 machines pour fabriquer 18 pièces ?;6;18;1;12
+Logique;1;Si 7 machines fabriquent 7 pièces en 7 minutes, combien de minutes faut-il à 21 machines pour fabriquer 21 pièces ?;7;21;1;14
+Logique;2;Un stylo et sa gomme coûtent 1,10 € en tout. Le stylo coûte 1,00 € de plus que la gomme. Combien coûte la gomme ?;0,05 €;0,10 €;0,15 €;0,03 €
+Logique;2;Un stylo et sa gomme coûtent 2,20 € en tout. Le stylo coûte 2,00 € de plus que la gomme. Combien coûte la gomme ?;0,10 €;0,20 €;0,30 €;0,05 €
+Logique;2;Un stylo et sa gomme coûtent 3,30 € en tout. Le stylo coûte 3,00 € de plus que la gomme. Combien coûte la gomme ?;0,15 €;0,30 €;0,45 €;0,07 €
+Logique;2;Un stylo et sa gomme coûtent 11,00 € en tout. Le stylo coûte 10,00 € de plus que la gomme. Combien coûte la gomme ?;0,50 €;1,00 €;1,50 €;0,25 €
+Logique;2;Un stylo et sa gomme coûtent 5,50 € en tout. Le stylo coûte 5,00 € de plus que la gomme. Combien coûte la gomme ?;0,25 €;0,50 €;0,75 €;0,12 €
+Logique;2;Des nénuphars doublent leur surface chaque jour et couvrent tout l'étang en 10 jours. En combien de jours couvrent-ils la moitié ?;9 jours;5 jours;8 jours;6 jours
+Logique;2;Des nénuphars doublent leur surface chaque jour et couvrent tout l'étang en 20 jours. En combien de jours couvrent-ils la moitié ?;19 jours;10 jours;18 jours;11 jours
+Logique;2;Des nénuphars doublent leur surface chaque jour et couvrent tout l'étang en 30 jours. En combien de jours couvrent-ils la moitié ?;29 jours;15 jours;28 jours;16 jours
+Logique;2;Des nénuphars doublent leur surface chaque jour et couvrent tout l'étang en 48 jours. En combien de jours couvrent-ils la moitié ?;47 jours;24 jours;46 jours;25 jours
+Logique;2;Des nénuphars doublent leur surface chaque jour et couvrent tout l'étang en 60 jours. En combien de jours couvrent-ils la moitié ?;59 jours;30 jours;58 jours;31 jours
+Logique;0;On coupe une corde en 5 morceaux, sans la replier. Combien de coups de ciseaux faut-il ?;4;5;6;2
+Logique;0;On coupe une corde en 8 morceaux, sans la replier. Combien de coups de ciseaux faut-il ?;7;8;9;4
+Logique;1;On coupe une corde en 10 morceaux, sans la replier. Combien de coups de ciseaux faut-il ?;9;10;11;5
+Logique;1;On coupe une corde en 12 morceaux, sans la replier. Combien de coups de ciseaux faut-il ?;11;12;13;6
+Logique;1;On coupe une corde en 20 morceaux, sans la replier. Combien de coups de ciseaux faut-il ?;19;20;21;10
+Logique;1;Dans une salle, 5 personnes se serrent la main, chacune une fois avec chacune des autres. Combien de poignées de main ?;10;20;25;15
+Logique;1;Dans une salle, 6 personnes se serrent la main, chacune une fois avec chacune des autres. Combien de poignées de main ?;15;30;36;21
+Logique;1;Dans une salle, 8 personnes se serrent la main, chacune une fois avec chacune des autres. Combien de poignées de main ?;28;56;64;36
+Logique;1;Dans une salle, 10 personnes se serrent la main, chacune une fois avec chacune des autres. Combien de poignées de main ?;45;90;100;55
+Logique;2;Des poules et des lapins totalisent 8 têtes et 26 pattes. Combien y a-t-il de lapins ?;5;3;4;6
+Logique;2;Des poules et des lapins totalisent 10 têtes et 32 pattes. Combien y a-t-il de lapins ?;6;4;5;8
+Logique;2;Des poules et des lapins totalisent 14 têtes et 40 pattes. Combien y a-t-il de lapins ?;6;8;7;10
+Logique;2;Des poules et des lapins totalisent 7 têtes et 22 pattes. Combien y a-t-il de lapins ?;4;3;5;8
+Logique;2;Des poules et des lapins totalisent 18 têtes et 50 pattes. Combien y a-t-il de lapins ?;7;11;9;12
+Logique;0;Quel mot n'a pas sa place : pomme, poire, cerise, carotte ?;carotte;pomme;poire;cerise
+Logique;0;Quel mot n'a pas sa place : violon, guitare, harpe, trompette ?;trompette;violon;guitare;harpe
+Logique;0;Quel nombre n'a pas sa place : 4, 8, 12, 15 ?;15;4;8;12
+Logique;0;Quelle forme n'a pas sa place : carré, rectangle, losange, cercle ?;cercle;carré;rectangle;losange
+Logique;1;Quel nombre n'a pas sa place : 9, 16, 25, 30 ?;30;9;16;25
+Logique;1;Quel nombre n'a pas sa place : 7, 11, 13, 15 ?;15;7;11;13
+Logique;1;Quel mot n'a pas sa place : radar, kayak, été, lune ?;lune;radar;kayak;été
+Logique;2;Quel nombre n'a pas sa place : 27, 64, 100, 125 ?;100;27;64;125
+Logique;0;Main est à gant ce que pied est à quoi ?;chaussette;chapeau;écharpe;ceinture
+Logique;0;Oiseau est à nid ce qu'abeille est à quoi ?;ruche;terrier;tanière;étable
+Logique;0;Jour est à nuit ce que blanc est à quoi ?;noir;gris;clair;neige
+Logique;1;Thermomètre est à température ce que baromètre est à quoi ?;pression;humidité;vitesse;altitude
+Logique;1;Auteur est à roman ce que compositeur est à quoi ?;symphonie;orchestre;violon;concert
+Logique;1;8 est à 64 ce que 5 est à quoi ?;25;40;10;125
+Logique;2;12 est à 21 ce que 47 est à quoi ?;74;56;94;77
+Logique;0;Léa est plus grande que Tom et Tom est plus grand que Zoé. Qui est le plus petit des trois ?;Zoé;Tom;Léa;On ne peut pas savoir
+Logique;1;Paul court plus vite que Marc. Jean court moins vite que Marc. Qui arrive en tête des trois ?;Paul;Marc;Jean;On ne peut pas savoir
+Logique;2;Anne est plus âgée que Bob. Chloé est plus âgée que Bob. Qui est l'aînée des trois ?;On ne peut pas savoir;Anne;Chloé;Bob
+Logique;1;Tous les blips sont des blops et tous les blops sont des blups. Que peut-on affirmer ?;Tous les blips sont des blups;Tous les blups sont des blips;Aucun blup n'est un blip;Tous les blops sont des blips
+Logique;2;Aucun chat n'est un poisson. Félix est un chat. Que peut-on affirmer ?;Félix n'est pas un poisson;Félix est un poisson;Aucun poisson ne nage;Tous les chats s'appellent Félix
+Logique;2;S'il pleut, la route est mouillée. La route n'est pas mouillée. Que peut-on en déduire ?;Il ne pleut pas;Il pleut;Il va pleuvoir;Rien du tout
+Logique;0;Dans une course, vous dépassez le deuxième. Quelle place occupez-vous ?;deuxième;première;troisième;dernière
+Logique;0;Qu'est-ce qui pèse le plus lourd : un kilo de plumes ou un kilo de plomb ?;Ils pèsent le même poids;Le kilo de plomb;Le kilo de plumes;Cela dépend du volume
+Logique;1;Le père de Luc a trois fils : Riri, Fifi et qui d'autre ?;Luc;Loulou;Picsou;On ne peut pas savoir
+Logique;1;Le frère de ma mère a un fils. Qu'est-il pour moi ?;mon cousin;mon neveu;mon oncle;mon frère
+Logique;1;La fille du frère de mon père est ma quoi ?;cousine;nièce;tante;sœur
+Logique;2;Une femme regarde un portrait et dit : « Sa mère est la fille unique de ma mère. » Qui est sur le portrait ?;son enfant;elle-même;sa mère;sa sœur
+Logique;2;Un homme a cinq filles et chaque fille a un frère. Combien a-t-il d'enfants au minimum ?;6;10;5;11
+Logique;0;Combien de mois de l'année comptent au moins 28 jours ?;12;1;2;11
+Logique;1;Un fermier a 17 moutons. Tous sauf 9 s'enfuient. Combien lui en reste-t-il ?;9;8;17;26
+Logique;1;Vous avez 3 pommes et vous en prenez 2. Combien de pommes avez-vous entre les mains ?;2;1;3;5
+Logique;1;Un escargot grimpe 3 m le jour et glisse de 2 m la nuit sur un mur de 10 m. Quel jour atteint-il le sommet ?;le 8e;le 10e;le 9e;le 7e
+Logique;1;Une horloge sonne 6 coups en 5 secondes. En combien de secondes sonne-t-elle 12 coups ?;11;10;12;9
+Logique;2;Il est 3 h 15. Quel angle forment les deux aiguilles d'une horloge ?;7,5 degrés;0 degré;15 degrés;5 degrés
+Logique;1;Un livre a des pages numérotées de 1 à 100. Combien de fois le chiffre 9 est-il imprimé ?;20;10;11;19
+Logique;1;Combien de carrés au total compte une grille de 2 cases sur 2 ?;5;4;6;8
+Logique;2;Combien de carrés au total compte une grille de 3 cases sur 3 ?;14;9;10;13
+Logique;2;Il y a 10 chaussettes noires et 10 blanches dans un tiroir. Combien en sortir à l'aveugle pour être sûr d'avoir une paire de même couleur ?;3;2;11;12
+Logique;2;Dans un sac, 4 billes rouges, 4 vertes et 4 bleues. Combien en tirer à l'aveugle pour être sûr d'en avoir 2 de la même couleur ?;4;3;5;9
+Logique;0;Quel nombre vient après : 80, 72, 64, 56 ?;48;49;50;47
+Logique;0;Quel nombre vient après : 39, 42, 45, 48 ?;51;52;49;47
+Logique;0;Quel nombre vient après : 104, 95, 86, 77 ?;68;69;70;72
+Logique;0;Quel nombre vient après : 144, 130, 116, 102 ?;88;89;90;84
+Logique;0;Quel nombre vient après : 98, 86, 74, 62 ?;50;51;52;46
+Logique;0;Quel nombre vient après : 77, 73, 69, 65 ?;61;62;63;67
+Logique;0;Quel nombre vient après : 17, 24, 31, 38 ?;45;46;43;49
+Logique;0;Quel nombre vient après : 41, 48, 55, 62 ?;69;70;67;71
+Logique;0;Quel nombre vient après : 81, 73, 65, 57 ?;49;50;51;46
+Logique;0;Quel nombre vient après : 75, 71, 67, 63 ?;59;60;61;58
+Logique;0;Quel nombre vient après : 19, 30, 41, 52 ?;63;64;61;62
+Logique;0;Quel nombre vient après : 82, 78, 74, 70 ?;66;67;68;65
+Logique;0;Quel nombre vient après : 45, 57, 69, 81 ?;93;94;91;92
+Logique;0;Quel nombre vient après : 22, 31, 40, 49 ?;58;59;56;55
+Logique;0;Quel nombre vient après : 26, 41, 56, 71 ?;86;87;84;88
+Logique;0;Quel nombre vient après : 42, 48, 54, 60 ?;66;67;64;69
+Logique;0;Quel nombre vient après : 51, 48, 45, 42 ?;39;40;41;37
+Logique;0;Quel nombre vient après : 27, 34, 41, 48 ?;55;56;53;59
+Logique;0;Quel nombre vient après : 30, 39, 48, 57 ?;66;67;64;69
+Logique;0;Quel nombre vient après : 22, 29, 36, 43 ?;50;51;48;49
+Logique;0;Quel nombre vient après : 19, 28, 37, 46 ?;55;56;53;59
+Logique;0;Quel nombre vient après : 92, 81, 70, 59 ?;48;49;50;52
+Logique;0;Quel nombre vient après : 2, 6, 10, 14 ?;18;19;16;24
+Logique;0;Quel nombre vient après : 54, 66, 78, 90 ?;102;103;100;108
+Logique;0;Quel nombre vient après : 90, 82, 74, 66 ?;58;59;60;61
+Logique;0;Quel nombre vient après : 52, 67, 82, 97 ?;112;113;110;108
+Logique;0;Quel nombre vient après : 69, 58, 47, 36 ?;25;26;27;21
+Logique;0;Quel nombre vient après : 44, 55, 66, 77 ?;88;89;86;87
+Logique;0;Quel nombre vient après : 50, 42, 34, 26 ?;18;19;20;24
+Logique;0;Quel nombre vient après : 16, 24, 32, 40 ?;48;49;46;45
+Logique;0;Quel nombre vient après : 27, 30, 33, 36 ?;39;40;37;35
+Logique;0;Quel nombre vient après : 48, 52, 56, 60 ?;64;65;62;66
+Logique;0;Quel nombre vient après : 55, 64, 73, 82 ?;91;92;89;95
+Logique;0;Quel nombre vient après : 25, 39, 53, 67 ?;81;82;79;80
+Logique;0;Quel nombre vient après : 53, 64, 75, 86 ?;97;98;95;100
+Logique;0;Quel nombre vient après : 25, 33, 41, 49 ?;57;58;55;53
+Logique;0;Quel nombre vient après : 3, 10, 17, 24 ?;31;32;29;35
+Logique;0;Quel nombre vient après : 31, 28, 25, 22 ?;19;20;21;17
+Logique;0;Quel nombre vient après : 34, 41, 48, 55 ?;62;63;60;61
+Logique;0;Quel nombre vient après : 29, 33, 37, 41 ?;45;46;43;42
+Logique;0;Quel nombre vient après : 16, 22, 28, 34 ?;40;41;38;44
+Logique;0;Quel nombre vient après : 73, 65, 57, 49 ?;41;42;43;40
+Logique;0;Quel nombre vient après : 58, 73, 88, 103 ?;118;119;116;120
+Logique;0;Quel nombre vient après : 4, 8, 12, 16 ?;20;21;18;24
+Logique;0;Quel nombre vient après : 47, 40, 33, 26 ?;19;20;21;18
+Logique;1;Quel nombre vient après : 4, 10, 18, 28, 40 ?;54;52;56;50
+Logique;1;Quel nombre vient après : 27, 28, 36, 51, 73 ?;102;95;109;104
+Logique;1;Quel nombre vient après : 26, 34, 47, 65, 88 ?;116;111;121;120
+Logique;1;Quel nombre vient après : 13, 18, 27, 40, 57 ?;78;74;82;79
+Logique;1;Quel nombre vient après : 28, 34, 46, 64, 88 ?;118;112;124;117
+Logique;1;Quel nombre vient après : 4, 6, 12, 22, 36 ?;54;50;58;56
+Logique;1;Quel nombre vient après : 3, 9, 21, 39, 63 ?;93;87;99;91
+Logique;1;Quel nombre vient après : 4, 11, 22, 37, 56 ?;79;75;83;78
+Logique;1;Quel nombre vient après : 29, 32, 41, 56, 77 ?;104;98;110;103
+Logique;1;Quel nombre vient après : 13, 22, 33, 46, 61 ?;78;76;80;81
+Logique;1;Quel nombre vient après : 4, 11, 23, 40, 62 ?;89;84;94;93
+Logique;1;Quel nombre vient après : 15, 24, 37, 54, 75 ?;100;96;104;98
+Logique;1;Quel nombre vient après : 27, 30, 40, 57, 81 ?;112;105;119;116
+Logique;1;Quel nombre vient après : 2, 11, 24, 41, 62 ?;87;83;91;85
+Logique;1;Quel nombre vient après : 10, 13, 22, 37, 58 ?;85;79;91;84
+Logique;1;Quel nombre vient après : 29, 37, 47, 59, 73 ?;89;87;91;90
+Logique;1;Quel nombre vient après : 7, 10, 17, 28, 43 ?;62;58;66;60
+Logique;1;Quel nombre vient après : 21, 27, 40, 60, 87 ?;121;114;128;125
+Logique;1;Quel nombre vient après : 19, 22, 28, 37, 49 ?;64;61;67;66
+Logique;1;Quel nombre vient après : 21, 27, 39, 57, 81 ?;111;105;117;107
+Logique;1;Quel nombre vient après : 5, 13, 23, 35, 49 ?;65;63;67;61
+Logique;1;Quel nombre vient après : 18, 22, 30, 42, 58 ?;78;74;82;79
+Logique;1;Quel nombre vient après : 30, 34, 44, 60, 82 ?;110;104;116;108
+Logique;1;Quel nombre vient après : 2, 11, 23, 38, 56 ?;77;74;80;81
+Logique;1;Quel nombre vient après : 6, 10, 16, 24, 34 ?;46;44;48;42
+Logique;1;Quel nombre vient après : 17, 26, 41, 62, 89 ?;122;116;128;125
+Logique;1;Quel nombre vient après : 23, 32, 42, 53, 65 ?;78;77;79;81
+Logique;1;Quel nombre vient après : 9, 13, 23, 39, 61 ?;89;83;95;85
+Logique;1;Quel nombre vient après : 10, 14, 19, 25, 32 ?;40;39;41;46
+Logique;1;Quel nombre vient après : 29, 36, 46, 59, 75 ?;94;91;97;93
+Logique;1;Quel nombre vient après : 14, 18, 27, 41, 60 ?;84;79;89;85
+Logique;1;Quel nombre vient après : 23, 25, 33, 47, 67 ?;93;87;99;89
+Logique;1;Quel nombre vient après : 4, 8, 14, 22, 32 ?;44;42;46;43
+Logique;1;Quel nombre vient après : 4, 8, 15, 25, 38 ?;54;51;57;56
+Logique;1;Quel nombre vient après : 23, 29, 38, 50, 65 ?;83;80;86;89
+Logique;1;Quel nombre vient après : 17, 19, 24, 32, 43 ?;57;54;60;61
+Logique;1;Quel nombre vient après : 14, 15, 21, 32, 48 ?;69;64;74;68
+Logique;1;Quel nombre vient après : 23, 26, 33, 44, 59 ?;78;74;82;80
+Logique;1;Quel nombre vient après : 6, 8, 16, 30, 50 ?;76;70;82;73
+Logique;1;Quel nombre vient après : 29, 38, 52, 71, 95 ?;124;119;129;122
+Logique;1;Quel nombre vient après : 19, 25, 36, 52, 73 ?;99;94;104;97
+Logique;1;Quel nombre vient après : 19, 23, 29, 37, 47 ?;59;57;61;63
+Logique;1;Quel nombre vient après : 24, 27, 32, 39, 48 ?;59;57;61;65
+Logique;1;Quel nombre vient après : 22, 24, 28, 34, 42 ?;52;50;54;55
+Logique;1;Quel nombre vient après : 21, 23, 28, 36, 47 ?;61;58;64;60
+Logique;1;Quel nombre vient après : 15, 16, 19, 24, 31 ?;40;38;42;41
+Logique;1;Quel nombre vient après : 22, 26, 36, 52, 74 ?;102;96;108;100
+Logique;1;Quel nombre vient après : 8, 15, 28, 47, 72 ?;103;97;109;101
+Logique;1;Quel nombre vient après : 29, 35, 48, 68, 95 ?;129;122;136;125
+Logique;1;Quel nombre vient après : 23, 27, 36, 50, 69 ?;93;88;98;95
+Logique;1;Quel nombre vient après : 21, 27, 38, 54, 75 ?;101;96;106;103
+Logique;1;Quel nombre vient après : 21, 22, 26, 33, 43 ?;56;53;59;57
+Logique;1;Quel nombre vient après : 19, 24, 30, 37, 45 ?;54;53;55;56
+Logique;1;Quel nombre vient après : 6, 9, 19, 36, 60 ?;91;84;98;88
+Logique;1;Quel nombre vient après : 15, 20, 32, 51, 77 ?;110;103;117;116
+Logique;1;Quel nombre vient après : 14, 17, 24, 35, 50 ?;69;65;73;70
+Logique;1;Quel nombre vient après : 20, 22, 30, 44, 64 ?;90;84;96;92
+Logique;1;Quel nombre vient après : 17, 23, 35, 53, 77 ?;107;101;113;103
+Logique;1;Quel nombre vient après : 28, 32, 38, 46, 56 ?;68;66;70;72
+Logique;1;Quel nombre vient après : 22, 31, 47, 70, 100 ?;137;130;144;138
+Logique;1;Quel nombre vient après : 18, 20, 25, 33, 44 ?;58;55;61;57
+Logique;1;Quel nombre vient après : 15, 18, 27, 42, 63 ?;90;84;96;94
+Logique;1;Quel nombre vient après : 23, 31, 45, 65, 91 ?;123;117;129;124
+Logique;1;Quel nombre vient après : 1, 2, 9, 22, 41 ?;66;60;72;68
+Logique;1;Quel nombre vient après : 21, 24, 30, 39, 51 ?;66;63;69;68
+Logique;1;Quel nombre vient après : 14, 19, 29, 44, 64 ?;89;84;94;85
+Logique;1;Quel nombre vient après : 7, 15, 30, 52, 81 ?;117;110;124;114
+Logique;1;Quel nombre vient après : 13, 22, 35, 52, 73 ?;98;94;102;104
+Logique;1;Quel nombre vient après : 20, 21, 29, 44, 66 ?;95;88;102;101
+Logique;1;Quel nombre vient après : 21, 24, 28, 33, 39 ?;46;45;47;44
+Logique;2;Quel nombre vient après : 15, 31, 63, 127 ?;255;254;257;191
+Logique;2;Quel nombre vient après : 14, 31, 65, 133 ?;269;266;271;201
+Logique;2;Quel nombre vient après : 3, 12, 39, 120 ?;363;360;366;201
+Logique;2;Quel nombre vient après : 5, 11, 23, 47 ?;95;94;97;71
+Logique;2;Quel nombre vient après : 7, 22, 67, 202 ?;607;606;610;337
+Logique;2;Quel nombre vient après : 13, 25, 49, 97 ?;193;194;195;145
+Logique;2;Quel nombre vient après : 13, 40, 121, 364 ?;1093;1092;1096;607
+Logique;2;Quel nombre vient après : 14, 30, 62, 126 ?;254;252;256;190
+Logique;2;Quel nombre vient après : 6, 14, 30, 62 ?;126;124;128;94
+Logique;2;Quel nombre vient après : 12, 25, 51, 103 ?;207;206;209;155
+Logique;2;Quel nombre vient après : 11, 24, 50, 102 ?;206;204;208;154
+Logique;2;Quel nombre vient après : 14, 29, 59, 119 ?;239;238;241;179
+Logique;2;Quel nombre vient après : 11, 25, 53, 109 ?;221;218;223;165
+Logique;2;Quel nombre vient après : 9, 28, 85, 256 ?;769;768;772;427
+Logique;2;Quel nombre vient après : 14, 43, 130, 391 ?;1174;1173;1177;652
+Logique;2;Quel nombre vient après : 4, 7, 13, 25 ?;49;50;51;37
+Logique;2;Quel nombre vient après : 11, 34, 103, 310 ?;931;930;934;517
+Logique;2;Quel nombre vient après : 5, 13, 29, 61 ?;125;122;127;93
+Logique;2;Quel nombre vient après : 15, 33, 69, 141 ?;285;282;287;213
+Logique;2;Quel nombre vient après : 4, 9, 19, 39 ?;79;78;81;59
+Logique;2;Quel nombre vient après : 10, 19, 37, 73 ?;145;146;147;109
+Logique;2;Quel nombre vient après : 11, 36, 111, 336 ?;1011;1008;1014;561
+Logique;2;Quel nombre vient après : 8, 19, 41, 85 ?;173;170;175;129
+Logique;2;Quel nombre vient après : 3, 11, 35, 107 ?;323;321;326;179
+Logique;2;Quel nombre vient après : 9, 20, 42, 86 ?;174;172;176;130
+Logique;2;Quel nombre vient après : 10, 22, 46, 94 ?;190;188;192;142
+Logique;2;Quel nombre vient après : 3, 8, 18, 38 ?;78;76;80;58
+Logique;2;Quel nombre vient après : 14, 44, 134, 404 ?;1214;1212;1217;674
+Logique;2;Quel nombre vient après : 2, 5, 11, 23 ?;47;46;49;35
+Logique;2;Quel nombre vient après : 11, 21, 41, 81 ?;161;162;163;121
+Logique;2;Quel nombre vient après : 2, 7, 17, 37 ?;77;74;79;57
+Logique;2;Quel nombre vient après : 4, 14, 44, 134 ?;404;402;407;224
+Logique;2;Quel nombre vient après : 7, 24, 75, 228 ?;687;684;690;381
+Logique;2;Quel nombre vient après : 6, 15, 33, 69 ?;141;138;143;105
+Logique;2;Quel nombre vient après : 11, 23, 47, 95 ?;191;190;193;143
+Logique;2;Quel nombre vient après : 2, 9, 30, 93 ?;282;279;285;156
+Logique;2;Quel nombre vient après : 4, 15, 48, 147 ?;444;441;447;246
+Logique;2;Quel nombre vient après : 2, 6, 14, 30 ?;62;60;64;46
+Logique;2;Quel nombre vient après : 7, 15, 31, 63 ?;127;126;129;95
+Logique;2;Quel nombre vient après : 2, 8, 26, 80 ?;242;240;245;134
+Logique;2;Quel nombre vient après : 5, 12, 26, 54 ?;110;108;112;82
+Logique;2;Quel nombre vient après : 5, 14, 41, 122 ?;365;366;368;203
+Logique;2;Quel nombre vient après : 10, 32, 98, 296 ?;890;888;893;494
+Logique;2;Quel nombre vient après : 6, 13, 27, 55 ?;111;110;113;83
+Logique;2;Quel nombre vient après : 12, 27, 57, 117 ?;237;234;239;177
+Logique;2;Quel nombre vient après : 7, 23, 71, 215 ?;647;645;650;359
+Logique;2;Quel nombre vient après : 8, 15, 29, 57 ?;113;114;115;85
+Logique;2;Quel nombre vient après : 10, 33, 102, 309 ?;930;927;933;516
+Logique;2;Quel nombre vient après : 10, 21, 43, 87 ?;175;174;177;131
+Logique;2;Quel nombre vient après : 5, 9, 17, 33 ?;65;66;67;49
+Logique;2;Quel nombre vient après : 8, 18, 38, 78 ?;158;156;160;118
+Logique;2;Quel nombre vient après : 13, 38, 113, 338 ?;1013;1014;1016;563
+Logique;2;Quel nombre vient après : 4, 10, 22, 46 ?;94;92;96;70
+Logique;2;Quel nombre vient après : 2, 3, 5, 9 ?;17;18;19;13
+Logique;2;Quel nombre vient après : 4, 13, 40, 121 ?;364;363;367;202
+Logique;2;Quel nombre vient après : 3, 9, 21, 45 ?;93;90;95;69
+Logique;2;Quel nombre vient après : 4, 11, 25, 53 ?;109;106;111;81
+Logique;2;Quel nombre vient après : 7, 13, 25, 49 ?;97;98;99;73
+Logique;2;Quel nombre vient après : 5, 18, 57, 174 ?;525;522;528;291
+Logique;2;Quel nombre vient après : 13, 29, 61, 125 ?;253;250;255;189
+Logique;2;Quel nombre vient après : 9, 77, 13, 82, 17, 87 ?;21;92;91;17
+Logique;2;Quel nombre vient après : 6, 72, 9, 67, 12, 62 ?;15;57;65;12
+Logique;2;Quel nombre vient après : 4, 38, 8, 43, 12, 48 ?;16;53;52;17
+Logique;2;Quel nombre vient après : 11, 56, 15, 51, 19, 46 ?;23;41;50;27
+Logique;2;Quel nombre vient après : 5, 76, 11, 72, 17, 68 ?;23;64;74;19
+Logique;2;Quel nombre vient après : 7, 65, 9, 62, 11, 59 ?;13;56;61;11
+Logique;2;Quel nombre vient après : 2, 32, 6, 42, 10, 52 ?;14;62;56;10
+Logique;2;Quel nombre vient après : 7, 77, 12, 87, 17, 97 ?;22;107;102;21
+Logique;2;Quel nombre vient après : 9, 73, 11, 69, 13, 65 ?;15;61;67;18
+Logique;2;Quel nombre vient après : 9, 45, 13, 40, 17, 35 ?;21;30;39;19
+Logique;2;Quel nombre vient après : 3, 72, 8, 77, 13, 82 ?;18;87;17;24
+Logique;2;Quel nombre vient après : 3, 67, 6, 77, 9, 87 ?;12;97;90;11
+Logique;2;Quel nombre vient après : 14, 43, 19, 38, 24, 33 ?;29;28;38;30
+Logique;2;Quel nombre vient après : 4, 74, 6, 71, 8, 68 ?;10;65;70;14
+Logique;2;Quel nombre vient après : 3, 34, 9, 29, 15, 24 ?;21;19;30;17
+Logique;2;Quel nombre vient après : 11, 57, 16, 62, 21, 67 ?;26;72;25;28
+Logique;2;Quel nombre vient après : 2, 77, 5, 72, 8, 67 ?;11;62;70;7
+Logique;2;Quel nombre vient après : 13, 77, 17, 87, 21, 97 ?;25;107;101;27
+Logique;2;Quel nombre vient après : 9, 46, 13, 42, 17, 38 ?;21;34;42;17
+Logique;2;Quel nombre vient après : 8, 49, 11, 59, 14, 69 ?;17;79;72;14
+Logique;2;Quel nombre vient après : 1, 60, 6, 56, 11, 52 ?;16;48;57;15
+Logique;2;Quel nombre vient après : 11, 62, 13, 67, 15, 72 ?;17;77;74;19
+Logique;2;Quel nombre vient après : 8, 73, 14, 70, 20, 67 ?;26;64;73;25
+Logique;2;Quel nombre vient après : 10, 35, 16, 30, 22, 25 ?;28;20;31;30
+Logique;2;Quel nombre vient après : 14, 63, 18, 58, 22, 53 ?;26;48;57;25
+Logique;2;Quel nombre vient après : 6, 45, 12, 55, 18, 65 ?;24;75;71;28
+Logique;2;Quel nombre vient après : 14, 71, 18, 66, 22, 61 ?;26;56;65;25
+Logique;2;Quel nombre vient après : 14, 73, 19, 68, 24, 63 ?;29;58;68;33
+Logique;2;Quel nombre vient après : 14, 64, 19, 60, 24, 56 ?;29;52;61;28
+Logique;2;Quel nombre vient après : 4, 53, 6, 48, 8, 43 ?;10;38;45;6
+Logique;2;Quel nombre vient après : 10, 76, 12, 73, 14, 70 ?;16;67;72;14
+Logique;2;Quel nombre vient après : 9, 52, 15, 57, 21, 62 ?;27;67;68;23
+Logique;2;Quel nombre vient après : 15, 46, 18, 43, 21, 40 ?;24;37;43;23
+Logique;2;Quel nombre vient après : 2, 41, 6, 37, 10, 33 ?;14;29;37;20
+Logique;2;Quel nombre vient après : 8, 31, 10, 28, 12, 25 ?;14;22;27;12
+Logique;2;Quel nombre vient après : 14, 40, 19, 45, 24, 50 ?;29;55;32;28
+Logique;2;Quel nombre vient après : 5, 67, 8, 77, 11, 87 ?;14;97;90;10
+Logique;2;Quel nombre vient après : 15, 50, 19, 45, 23, 40 ?;27;35;44;29
+Logique;2;Quel nombre vient après : 12, 47, 15, 52, 18, 57 ?;21;62;60;22
+Logique;2;Quel nombre vient après : 14, 79, 17, 84, 20, 89 ?;23;94;92;20
+Logique;0;Quel nombre manque : 23, 31, 39, …, 55 ?;47;48;46;49
+Logique;0;Quel nombre manque : 32, 43, …, 65, 76 ?;54;55;53;60
+Logique;0;Quel nombre manque : 30, 39, 48, …, 66 ?;57;58;56;55
+Logique;0;Quel nombre manque : 38, 49, 60, …, 82 ?;71;72;70;73
+Logique;0;Quel nombre manque : 24, 33, 42, …, 60 ?;51;52;50;48
+Logique;0;Quel nombre manque : 19, 25, 31, …, 43 ?;37;38;36;33
+Logique;0;Quel nombre manque : 14, 20, 26, …, 38 ?;32;33;31;28
+Logique;0;Quel nombre manque : 2, 8, …, 20, 26 ?;14;15;13;20
+Logique;0;Quel nombre manque : 33, 42, 51, …, 69 ?;60;61;59;62
+Logique;0;Quel nombre manque : 40, 49, …, 67, 76 ?;58;59;57;62
+Logique;0;Quel nombre manque : 12, …, 20, 24, 28 ?;16;17;15;14
+Logique;0;Quel nombre manque : 36, 49, 62, …, 88 ?;75;76;74;81
+Logique;0;Quel nombre manque : 4, 17, …, 43, 56 ?;30;31;29;36
+Logique;0;Quel nombre manque : 37, …, 57, 67, 77 ?;47;48;46;49
+Logique;0;Quel nombre manque : 5, 16, 27, …, 49 ?;38;39;37;36
+Logique;0;Quel nombre manque : 24, 30, …, 42, 48 ?;36;37;35;40
+Logique;0;Quel nombre manque : 8, 21, 34, …, 60 ?;47;48;46;43
+Logique;0;Quel nombre manque : 28, 37, 46, …, 64 ?;55;56;54;51
+Logique;0;Quel nombre manque : 15, 23, …, 39, 47 ?;31;32;30;37
+Logique;0;Quel nombre manque : 21, …, 35, 42, 49 ?;28;29;27;30
+Logique;0;Quel nombre manque : 39, …, 45, 48, 51 ?;42;43;41;44
+Logique;0;Quel nombre manque : 9, …, 19, 24, 29 ?;14;15;13;12
+Logique;0;Quel nombre manque : 7, 16, …, 34, 43 ?;25;26;24;28
+Logique;0;Quel nombre manque : 10, 21, 32, …, 54 ?;43;44;42;46
+Logique;0;Quel nombre manque : 9, …, 29, 39, 49 ?;19;20;18;25
+Logique;0;Quel nombre manque : 33, 37, …, 45, 49 ?;41;42;40;47
+Logique;0;Quel nombre manque : 6, …, 12, 15, 18 ?;9;10;8;15
+Logique;0;Quel nombre manque : 31, 42, …, 64, 75 ?;53;54;52;59
+Logique;0;Quel nombre manque : 26, 31, …, 41, 46 ?;36;37;35;39
+Logique;0;Quel nombre manque : 17, 23, 29, …, 41 ?;35;36;34;32
+Logique;0;Quel nombre manque : 37, 50, …, 76, 89 ?;63;64;62;67
+Logique;0;Quel nombre manque : 26, 34, 42, …, 58 ?;50;51;49;47
+Logique;0;Quel nombre manque : 18, 28, 38, …, 58 ?;48;49;47;50
+Logique;0;Quel nombre manque : 35, 40, …, 50, 55 ?;45;46;44;43
+Logique;0;Quel nombre manque : 26, 34, …, 50, 58 ?;42;43;41;39
+Logique;0;Quel nombre manque : 35, 46, …, 68, 79 ?;57;58;56;61
+Logique;0;Quel nombre manque : 32, 37, 42, …, 52 ?;47;48;46;45
+Logique;0;Quel nombre manque : 35, 43, …, 59, 67 ?;51;52;50;47
+Logique;0;Quel nombre manque : 36, 43, …, 57, 64 ?;50;51;49;48
+Logique;0;Quel nombre manque : 29, 36, 43, …, 57 ?;50;51;49;52
+Logique;0;Quel nombre manque : 29, 42, 55, …, 81 ?;68;69;67;70
+Logique;0;Quel nombre manque : 6, …, 32, 45, 58 ?;19;20;18;21
+Logique;0;Quel nombre manque : 3, 7, 11, …, 19 ?;15;16;14;19
+Logique;0;Quel nombre manque : 27, …, 47, 57, 67 ?;37;38;36;43
+Logique;0;Quel nombre manque : 37, 45, …, 61, 69 ?;53;54;52;57
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-6, 1-2, 3-5, 5-1 ?;0-4;1-4;0-5;4-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-0, 5-6, 0-5, 2-4 ?;4-3;5-3;4-4;3-4
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-6, 4-2, 5-5, 6-1 ?;0-4;1-4;0-5;4-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-5, 3-1, 1-4, 6-0 ?;4-3;5-3;4-4;3-4
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-3, 2-5, 3-0, 4-2 ?;5-4;6-4;5-5;4-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-2, 4-5, 6-1, 1-4 ?;3-0;4-0;3-1;0-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 0-1, 6-4, 5-0, 4-3 ?;3-6;4-6;3-0;6-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-0, 1-5, 0-3, 6-1 ?;5-6;6-6;5-0;6-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-5, 1-1, 0-4, 6-0 ?;5-3;6-3;5-4;3-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-4, 1-5, 6-6, 4-0 ?;2-1;3-1;2-2;1-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-2, 4-0, 6-5, 1-3 ?;3-1;4-1;3-2;1-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-3, 5-2, 4-1, 3-0 ?;2-6;3-6;2-0;6-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-1, 2-3, 3-5, 4-0 ?;5-2;6-2;5-3;2-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 4-5, 3-3, 2-1, 1-6 ?;0-4;1-4;0-5;4-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-3, 0-2, 2-1, 4-0 ?;6-6;0-6;6-0;5-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-2, 1-0, 3-5, 5-3 ?;0-1;1-1;0-2;1-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-4, 6-3, 0-2, 1-1 ?;2-0;3-0;2-1;0-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 0-4, 1-2, 2-0, 3-5 ?;4-3;5-3;4-4;3-4
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 4-6, 3-0, 2-1, 1-2 ?;0-3;1-3;0-4;3-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-1, 0-0, 5-6, 3-5 ?;1-4;2-4;1-5;4-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-5, 3-1, 5-4, 0-0 ?;2-3;3-3;2-4;3-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 4-3, 2-1, 0-6, 5-4 ?;3-2;4-2;3-3;2-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-6, 4-0, 5-1, 6-2 ?;0-3;1-3;0-4;3-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-6, 2-2, 3-5, 4-1 ?;5-4;6-4;5-5;4-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-1, 4-4, 5-0, 6-3 ?;0-6;1-6;0-0;6-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-6, 0-4, 2-2, 4-0 ?;6-5;0-5;6-6;5-6
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-5, 0-0, 6-2, 5-4 ?;4-6;5-6;4-0;6-4
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 4-6, 6-1, 1-3, 3-5 ?;5-0;6-0;5-1;0-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-5, 1-1, 3-4, 5-0 ?;0-3;1-3;0-4;3-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 0-3, 1-5, 2-0, 3-2 ?;4-4;5-4;4-5;3-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-0, 0-5, 1-3, 2-1 ?;3-6;4-6;3-0;6-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-5, 0-3, 6-1, 5-6 ?;4-4;5-4;4-5;3-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-3, 0-4, 2-5, 4-6 ?;6-0;0-0;6-1;0-6
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-1, 6-3, 0-5, 1-0 ?;2-2;3-2;2-3;1-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-3, 5-5, 4-0, 3-2 ?;2-4;3-4;2-5;4-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-4, 5-0, 4-3, 3-6 ?;2-2;3-2;2-3;1-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-1, 4-0, 3-6, 2-5 ?;1-4;2-4;1-5;4-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-4, 4-6, 6-1, 1-3 ?;3-5;4-5;3-6;5-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-5, 1-3, 3-1, 5-6 ?;0-4;1-4;0-5;4-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 0-2, 5-4, 3-6, 1-1 ?;6-3;0-3;6-4;3-6
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-2, 0-5, 2-1, 4-4 ?;6-0;0-0;6-1;0-6
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-0, 0-5, 2-3, 4-1 ?;6-6;0-6;6-0;5-5
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-5, 3-3, 5-1, 0-6 ?;2-4;3-4;2-5;4-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 2-5, 0-6, 5-0, 3-1 ?;1-2;2-2;1-3;2-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 0-6, 6-0, 5-1, 4-2 ?;3-3;4-3;3-4;2-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 5-1, 6-0, 0-6, 1-5 ?;2-4;3-4;2-5;4-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-2, 4-0, 5-5, 6-3 ?;0-1;1-1;0-2;1-0
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 0-1, 5-0, 3-6, 1-5 ?;6-4;0-4;6-5;4-6
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 6-2, 0-4, 1-6, 2-1 ?;3-3;4-3;3-4;2-2
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-3, 0-5, 6-0, 5-2 ?;4-4;5-4;4-5;3-3
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 4-2, 5-5, 6-1, 0-4 ?;1-0;2-0;1-1;0-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 4-0, 5-6, 6-5, 0-4 ?;1-3;2-3;1-4;3-1
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-1, 0-2, 6-3, 5-4 ?;4-5;5-5;4-6;5-4
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 1-2, 0-0, 6-5, 5-3 ?;4-1;5-1;4-2;1-4
+Logique;2;Dominos (après 6 on revient à 0). Quel domino vient après : 3-1, 2-0, 1-6, 0-5 ?;6-4;0-4;6-5;4-6
+Logique;1;Qu'est-ce qui vient après : C5, D6, E7, F8 ?;G9;H9;G10;F9
+Logique;1;Qu'est-ce qui vient après : I2, K3, M4, O5 ?;Q6;R6;Q7;P6
+Logique;1;Qu'est-ce qui vient après : C7, F12, I17, L22 ?;O27;P27;O28;N27
+Logique;1;Qu'est-ce qui vient après : A1, B2, C3, D4 ?;E5;F5;E6;D5
+Logique;1;Qu'est-ce qui vient après : G3, J8, M13, P18 ?;S23;T23;S24;R23
+Logique;1;Qu'est-ce qui vient après : F6, G8, H10, I12 ?;J14;K14;J15;I14
+Logique;1;Qu'est-ce qui vient après : F2, G5, H8, I11 ?;J14;K14;J15;I14
+Logique;1;Qu'est-ce qui vient après : A8, D11, G14, J17 ?;M20;N20;M21;L20
+Logique;1;Qu'est-ce qui vient après : C2, E3, G4, I5 ?;K6;L6;K7;J6
+Logique;1;Qu'est-ce qui vient après : D3, E8, F13, G18 ?;H23;I23;H24;G23
+Logique;1;Qu'est-ce qui vient après : E9, H10, K11, N12 ?;Q13;R13;Q14;P13
+Logique;1;Qu'est-ce qui vient après : F4, H6, J8, L10 ?;N12;O12;N13;M12
+Logique;1;Qu'est-ce qui vient après : I9, J12, K15, L18 ?;M21;N21;M22;L21
+Logique;1;Qu'est-ce qui vient après : F5, G10, H15, I20 ?;J25;K25;J26;I25
+Logique;1;Qu'est-ce qui vient après : I3, J5, K7, L9 ?;M11;N11;M12;L11
+Logique;1;Qu'est-ce qui vient après : I4, L5, O6, R7 ?;U8;V8;U9;T8
+Logique;1;Qu'est-ce qui vient après : A1, B6, C11, D16 ?;E21;F21;E22;D21
+Logique;1;Qu'est-ce qui vient après : D4, G5, J6, M7 ?;P8;Q8;P9;O8
+Logique;1;Qu'est-ce qui vient après : G9, I10, K11, M12 ?;O13;P13;O14;N13
+Logique;1;Qu'est-ce qui vient après : E2, H3, K4, N5 ?;Q6;R6;Q7;P6
+Logique;1;Qu'est-ce qui vient après : D4, E5, F6, G7 ?;H8;I8;H9;G8
+Logique;1;Qu'est-ce qui vient après : D6, E7, F8, G9 ?;H10;I10;H11;G10
+Logique;1;Qu'est-ce qui vient après : A3, B6, C9, D12 ?;E15;F15;E16;D15
+Logique;1;Qu'est-ce qui vient après : F8, G10, H12, I14 ?;J16;K16;J17;I16
+Logique;1;Qu'est-ce qui vient après : A7, C12, E17, G22 ?;I27;J27;I28;H27
+Logique;1;Qu'est-ce qui vient après : A4, B6, C8, D10 ?;E12;F12;E13;D12
+Logique;1;Qu'est-ce qui vient après : I3, L5, O7, R9 ?;U11;V11;U12;T11
+Logique;1;Qu'est-ce qui vient après : F4, G6, H8, I10 ?;J12;K12;J13;I12
+Logique;1;Qu'est-ce qui vient après : D6, G7, J8, M9 ?;P10;Q10;P11;O10
+Logique;1;Qu'est-ce qui vient après : A1, C6, E11, G16 ?;I21;J21;I22;H21
+Logique;1;Qu'est-ce qui vient après : D1, G4, J7, M10 ?;P13;Q13;P14;O13
+Logique;1;Qu'est-ce qui vient après : G6, H8, I10, J12 ?;K14;L14;K15;J14
+Logique;1;Qu'est-ce qui vient après : H8, K10, N12, Q14 ?;T16;U16;T17;S16
+Logique;1;Qu'est-ce qui vient après : E5, H6, K7, N8 ?;Q9;R9;Q10;P9
+Logique;1;Qu'est-ce qui vient après : H3, K8, N13, Q18 ?;T23;U23;T24;S23
+Logique;1;Qu'est-ce qui vient après : G9, J12, M15, P18 ?;S21;T21;S22;R21
+Logique;1;Qu'est-ce qui vient après : I2, L3, O4, R5 ?;U6;V6;U7;T6
+Logique;1;Qu'est-ce qui vient après : E4, F6, G8, H10 ?;I12;J12;I13;H12
+Logique;1;Qu'est-ce qui vient après : H4, K9, N14, Q19 ?;T24;U24;T25;S24
+Logique;1;Qu'est-ce qui vient après : A7, C10, E13, G16 ?;I19;J19;I20;H19
+Logique;1;Qu'est-ce qui vient après : G2, I4, K6, M8 ?;O10;P10;O11;N10
+Logique;1;Qu'est-ce qui vient après : F7, I10, L13, O16 ?;R19;S19;R20;Q19
+Logique;1;Qu'est-ce qui vient après : A8, C9, E10, G11 ?;I12;J12;I13;H12
+Logique;1;Qu'est-ce qui vient après : B7, D12, F17, H22 ?;J27;K27;J28;I27
+Logique;1;Qu'est-ce qui vient après : E3, G6, I9, K12 ?;M15;N15;M16;L15
+Logique;1;Qu'est-ce qui vient après : I2, J5, K8, L11 ?;M14;N14;M15;L14
+Logique;1;Qu'est-ce qui vient après : G1, I4, K7, M10 ?;O13;P13;O14;N13
+Logique;1;Qu'est-ce qui vient après : F5, G7, H9, I11 ?;J13;K13;J14;I13
+Logique;1;Qu'est-ce qui vient après : H9, J11, L13, N15 ?;P17;Q17;P18;O17
+Logique;1;Qu'est-ce qui vient après : B1, C6, D11, E16 ?;F21;G21;F22;E21
+Logique;1;Qu'est-ce qui vient après : C5, E8, G11, I14 ?;K17;L17;K18;J17
+Logique;1;Qu'est-ce qui vient après : C3, E5, G7, I9 ?;K11;L11;K12;J11
+Logique;1;Qu'est-ce qui vient après : C9, E10, G11, I12 ?;K13;L13;K14;J13
+Logique;1;Qu'est-ce qui vient après : A2, B4, C6, D8 ?;E10;F10;E11;D10
+Logique;1;Qu'est-ce qui vient après : H5, K8, N11, Q14 ?;T17;U17;T18;S17
+Logique;2;Si PIED s'écrit SLHG, comment s'écrit VENT ?;YHQW;ZIRX;SBKQ;WQHY
+Logique;2;Si TOIT s'écrit WRLW, comment s'écrit BAL ?;EDO;FEP;YXI;ODE
+Logique;1;Si PIED s'écrit QJFE, comment s'écrit MUR ?;NVS;OWT;LTQ;SVN
+Logique;1;Si VIN s'écrit UHM, comment s'écrit LOUP ?;KNTO;LOUP;MPVQ;OTNK
+Logique;2;Si PONT s'écrit SRQW, comment s'écrit GARE ?;JDUH;KEVI;DXOB;HUDJ
+Logique;2;Si FEU s'écrit HGW, comment s'écrit CIEL ?;EKGN;FLHO;AGCJ;NGKE
+Logique;2;Si NUIT s'écrit PWKV, comment s'écrit SEL ?;UGN;VHO;QCJ;NGU
+Logique;1;Si PIED s'écrit OHDC, comment s'écrit SAC ?;RZB;SAC;TBD;BZR
+Logique;1;Si GARE s'écrit HBSF, comment s'écrit JOUR ?;KPVS;LQWT;INTQ;SVPK
+Logique;1;Si OURS s'écrit NTQR, comment s'écrit DENT ?;CDMS;DENT;EFOU;SMDC
+Logique;1;Si SEL s'écrit TFM, comment s'écrit SAC ?;TBD;UCE;RZB;DBT
+Logique;1;Si LUNE s'écrit MVOF, comment s'écrit CLE ?;DMF;ENG;BKD;FMD
+Logique;1;Si LIRE s'écrit KHQD, comment s'écrit MUR ?;LTQ;MUR;NVS;QTL
+Logique;2;Si NUIT s'écrit QXLW, comment s'écrit VIN ?;YLQ;ZMR;SFK;QLY
+Logique;2;Si BLEU s'écrit EOHX, comment s'écrit TOIT ?;WRLW;XSMX;QLFQ;WLRW
+Logique;1;Si TOIT s'écrit UPJU, comment s'écrit CIEL ?;DJFM;EKGN;BHDK;MFJD
+Logique;1;Si FEU s'écrit GFV, comment s'écrit DENT ?;EFOU;FGPV;CDMS;UOFE
+Logique;1;Si CHAT s'écrit DIBU, comment s'écrit LOUP ?;MPVQ;NQWR;KNTO;QVPM
+Logique;2;Si MAIN s'écrit PDLQ, comment s'écrit MIDI ?;PLGL;QMHM;JFAF;LGLP
+Logique;1;Si GARE s'écrit FZQD, comment s'écrit LUNE ?;KTMD;LUNE;MVOF;DMTK
+Logique;2;Si ROSE s'écrit URVH, comment s'écrit TOIT ?;WRLW;XSMX;QLFQ;WLRW
+Logique;1;Si OURS s'écrit PVST, comment s'écrit LOUP ?;MPVQ;NQWR;KNTO;QVPM
+Logique;2;Si CHAT s'écrit FKDW, comment s'écrit PORT ?;SRUW;TSVX;MLOQ;WURS
+Logique;1;Si PORT s'écrit QPSU, comment s'écrit OURS ?;PVST;QWTU;NTQR;TSVP
+Logique;1;Si JOUR s'écrit INTQ, comment s'écrit PIED ?;OHDC;PIED;QJFE;CDHO
+Logique;2;Si DENT s'écrit FGPV, comment s'écrit SAC ?;UCE;VDF;QYA;ECU
+Logique;2;Si SAC s'écrit UCE, comment s'écrit LOUP ?;NQWR;ORXS;JMSN;RWQN
+Logique;2;Si ROSE s'écrit URVH, comment s'écrit CLE ?;FOH;GPI;ZIB;HOF
+Logique;1;Si DENT s'écrit EFOU, comment s'écrit CLE ?;DMF;ENG;BKD;FMD
+Logique;2;Si JOUR s'écrit LQWT, comment s'écrit LIRE ?;NKTG;OLUH;JGPC;GTKN
+Logique;2;Si BLEU s'écrit EOHX, comment s'écrit MAIN ?;PDLQ;QEMR;JXFK;QLDP
+Logique;1;Si JOUR s'écrit KPVS, comment s'écrit LUNE ?;MVOF;NWPG;KTMD;FOVM
+Logique;2;Si NUIT s'écrit QXLW, comment s'écrit TOIT ?;WRLW;XSMX;QLFQ;WLRW
+Logique;2;Si ROSE s'écrit TQUG, comment s'écrit PIED ?;RKGF;SLHG;NGCB;FGKR
+Logique;2;Si LUNE s'écrit NWPG, comment s'écrit MIDI ?;OKFK;PLGL;KGBG;KFKO
+Logique;2;Si MUR s'écrit OWT, comment s'écrit VIN ?;XKP;YLQ;TGL;PKX
+Logique;2;Si SAC s'écrit UCE, comment s'écrit ROSE ?;TQUG;URVH;PMQC;GUQT
+Logique;1;Si NUIT s'écrit OVJU, comment s'écrit DENT ?;EFOU;FGPV;CDMS;UOFE
+Logique;1;Si NOIR s'écrit MNHQ, comment s'écrit FEU ?;EDT;FEU;GFV;TDE
+Logique;2;Si MUR s'écrit OWT, comment s'écrit VENT ?;XGPV;YHQW;TCLR;VPGX
+Logique;2;Si SEL s'écrit UGN, comment s'écrit MUR ?;OWT;PXU;KSP;TWO
+Logique;1;Si MUR s'écrit LTQ, comment s'écrit JOUR ?;INTQ;JOUR;KPVS;QTNI
+Logique;1;Si LOUP s'écrit MPVQ, comment s'écrit VENT ?;WFOU;XGPV;UDMS;UOFW
+Logique;2;Si NOIR s'écrit QRLU, comment s'écrit CIEL ?;FLHO;GMIP;ZFBI;OHLF
+Logique;1;Si CLE s'écrit DMF, comment s'écrit PORT ?;QPSU;RQTV;ONQS;USPQ
+Logique;1;Si VIN s'écrit WJO, comment s'écrit FEU ?;GFV;HGW;EDT;VFG
+Logique;2;Si BLEU s'écrit EOHX, comment s'écrit LOUP ?;ORXS;PSYT;ILRM;SXRO
+Logique;2;Si DENT s'écrit GHQW, comment s'écrit PIED ?;SLHG;TMIH;MFBA;GHLS
+Logique;1;Si BAL s'écrit AZK, comment s'écrit PIED ?;OHDC;PIED;QJFE;CDHO
+Logique;2;Si VIN s'écrit XKP, comment s'écrit PONT ?;RQPV;SRQW;NMLR;VPQR
+Logique;1;Si MUR s'écrit LTQ, comment s'écrit SEL ?;RDK;SEL;TFM;KDR
+Logique;2;Si GARE s'écrit ICTG, comment s'écrit JOUR ?;LQWT;MRXU;HMSP;TWQL
+Logique;1;Si BAL s'écrit CBM, comment s'écrit OURS ?;PVST;QWTU;NTQR;TSVP
+Logique;1;Si LOUP s'écrit MPVQ, comment s'écrit CIEL ?;DJFM;EKGN;BHDK;MFJD
+Logique;2;Si LUNE s'écrit OXQH, comment s'écrit LIRE ?;OLUH;PMVI;IFOB;HULO
+Logique;2;Si NUIT s'écrit QXLW, comment s'écrit SEL ?;VHO;WIP;PBI;OHV
+Logique;1;Si SEL s'écrit TFM, comment s'écrit LOUP ?;MPVQ;NQWR;KNTO;QVPM
+Logique;1;Si PONT s'écrit QPOU, comment s'écrit LIRE ?;MJSF;NKTG;KHQD;FSJM
+Logique;1;Si VIN s'écrit UHM, comment s'écrit NOIR ?;MNHQ;NOIR;OPJS;QHNM
+Logique;1;Si CLE s'écrit DMF, comment s'écrit JOUR ?;KPVS;LQWT;INTQ;SVPK
+Logique;1;Si NUIT s'écrit OVJU, comment s'écrit ROSE ?;SPTF;TQUG;QNRD;FTPS
+Logique;1;Si TOIT s'écrit UPJU, comment s'écrit OURS ?;PVST;QWTU;NTQR;TSVP
+Logique;1;Si VIN s'écrit UHM, comment s'écrit MUR ?;LTQ;MUR;NVS;QTL
+Logique;2;Si CLE s'écrit ENG, comment s'écrit JOUR ?;LQWT;MRXU;HMSP;TWQL
+Logique;2;Si MUR s'écrit OWT, comment s'écrit DENT ?;FGPV;GHQW;BCLR;VPGF
+Logique;1;Si SEL s'écrit TFM, comment s'écrit BAL ?;CBM;DCN;AZK;MBC
+Logique;1;Si SAC s'écrit TBD, comment s'écrit BAL ?;CBM;DCN;AZK;MBC
+Logique;2;Si LIRE s'écrit OLUH, comment s'écrit TOIT ?;WRLW;XSMX;QLFQ;WLRW
+Logique;2;Si PORT s'écrit RQTV, comment s'écrit PIED ?;RKGF;SLHG;NGCB;FGKR
+Logique;2;Si BLEU s'écrit DNGW, comment s'écrit MAIN ?;OCKP;PDLQ;KYGL;PKCO
+Logique;1;Si PIED s'écrit OHDC, comment s'écrit PONT ?;ONMS;PONT;QPOU;SMNO
+Logique;1;Si PONT s'écrit QPOU, comment s'écrit GARE ?;HBSF;ICTG;FZQD;FSBH
+Logique;1;Si BAL s'écrit CBM, comment s'écrit MIDI ?;NJEJ;OKFK;LHCH;JEJN
+Logique;1;Si MIDI s'écrit LHCH, comment s'écrit PORT ?;ONQS;PORT;QPSU;SQNO
+Logique;2;Si MAIN s'écrit OCKP, comment s'écrit MIDI ?;OKFK;PLGL;KGBG;KFKO
+Logique;1;Si JOUR s'écrit KPVS, comment s'écrit BAL ?;CBM;DCN;AZK;MBC
+Logique;1;Si BLEU s'écrit CMFV, comment s'écrit PAIN ?;QBJO;RCKP;OZHM;OJBQ
+Logique;2;Si GARE s'écrit ICTG, comment s'écrit VENT ?;XGPV;YHQW;TCLR;VPGX
+Logique;1;Si LUNE s'écrit KTMD, comment s'écrit TOIT ?;SNHS;TOIT;UPJU;SHNS
+Logique;1;Si NUIT s'écrit MTHS, comment s'écrit BLEU ?;AKDT;BLEU;CMFV;TDKA
+Logique;2;Bruno est plus rapide que Marius. Lola est moins rapide qu'Inès. Bruno est moins rapide que Lola. Qui est le plus rapide ?;Inès;Lola;Bruno;Marius
+Logique;2;Nina est plus âgée que Farid. Clara est plus âgée que Bruno. Nina est plus jeune que Bruno. Qui est le benjamin ?;Farid;Clara;Bruno;Nina
+Logique;2;Hugo est plus petit qu'Inès. Bruno est plus grand qu'Alice. Alice est plus grande qu'Inès. Qui est le plus grand ?;Bruno;Alice;Inès;Hugo
+Logique;0;Jules est plus grand que Nina. Nina est plus grande que Marius. Qui est le plus grand ?;Jules;Nina;Marius;On ne peut pas savoir
+Logique;0;Inès est plus grande que Lola. Lola est plus grande que Bruno. Qui est le plus grand ?;Inès;Lola;Bruno;On ne peut pas savoir
+Logique;0;Inès est plus rapide que Farid. Lola est plus rapide qu'Inès. Qui est le plus rapide ?;Lola;Inès;Farid;On ne peut pas savoir
+Logique;2;David est plus âgé que Farid. Jules est plus jeune que Farid. Oscar est plus âgé que David. Qui est l'aîné ?;Oscar;David;Farid;Jules
+Logique;0;Gina est plus âgée que Marius. Emma est plus jeune que Marius. Qui est le benjamin ?;Emma;Gina;Marius;On ne peut pas savoir
+Logique;0;Alice est plus âgée que Bruno. Farid est plus jeune que Bruno. Qui est le benjamin ?;Farid;Alice;Bruno;On ne peut pas savoir
+Logique;2;Farid est plus rapide que Jules. Karim est plus rapide que Paula. Jules est plus rapide que Karim. Qui est le moins rapide ?;Paula;Farid;Jules;Karim
+Logique;2;Farid est plus petit que Bruno. Marius est plus petit qu'Oscar. Marius est plus grand que Bruno. Qui est le plus petit ?;Farid;Oscar;Marius;Bruno
+Logique;0;Oscar est plus jeune que Paula. Oscar est plus âgé que Nina. Qui est le benjamin ?;Nina;Paula;Oscar;On ne peut pas savoir
+Logique;0;Emma est plus petite que Lola. Emma est plus grande que Karim. Qui est le plus petit ?;Karim;Lola;Emma;On ne peut pas savoir
+Logique;2;Lola est moins riche que Marius. Lola est plus riche que Paula. Nina est plus riche que Marius. Qui est le plus riche ?;Nina;Marius;Lola;Paula
+Logique;2;Alice est plus grande qu'Oscar. Marius est plus grand qu'Alice. Paula est plus petite qu'Oscar. Qui est le plus petit ?;Paula;Marius;Alice;Oscar
+Logique;0;Oscar est plus âgé qu'Hugo. Hugo est plus âgé que Marius. Qui est l'aîné ?;Oscar;Hugo;Marius;On ne peut pas savoir
+Logique;0;David est plus âgé que Jules. Jules est plus âgé que Clara. Qui est le benjamin ?;Clara;David;Jules;On ne peut pas savoir
+Logique;2;Nina est moins riche que Bruno. Hugo est moins riche que Nina. Clara est moins riche qu'Hugo. Qui est le moins riche ?;Clara;Bruno;Nina;Hugo
+Logique;0;Bruno est plus riche qu'Hugo. Emma est plus riche que Bruno. Qui est le plus riche ?;Emma;Bruno;Hugo;On ne peut pas savoir
+Logique;2;Lola est plus petite que Karim. Lola est plus grande que Nina. Hugo est plus grand que Karim. Qui est le plus grand ?;Hugo;Karim;Lola;Nina
+Logique;0;Oscar est plus petit qu'Hugo. David est plus petit qu'Oscar. Qui est le plus grand ?;Hugo;Oscar;David;On ne peut pas savoir
+Logique;0;Hugo est plus petit qu'Alice. Alice est plus petite qu'Oscar. Qui est le plus grand ?;Oscar;Alice;Hugo;On ne peut pas savoir
+Logique;2;Inès est plus petite que Jules. Inès est plus grande que Paula. Farid est plus grand que Jules. Qui est le plus petit ?;Paula;Farid;Jules;Inès
+Logique;2;Inès est plus petite que Clara. Jules est plus petit qu'Oscar. Oscar est plus petit qu'Inès. Qui est le plus petit ?;Jules;Clara;Inès;Oscar
+Logique;2;Gina est plus riche qu'Alice. Clara est moins riche qu'Alice. Inès est moins riche que Clara. Qui est le moins riche ?;Inès;Gina;Alice;Clara
+Logique;2;Inès est plus grande qu'Oscar. Farid est plus petit qu'Oscar. Clara est plus grande qu'Inès. Qui est le plus grand ?;Clara;Inès;Oscar;Farid
+Logique;0;Jules est plus âgé que Marius. Marius est plus âgé qu'Emma. Qui est le benjamin ?;Emma;Jules;Marius;On ne peut pas savoir
+Logique;0;Alice est plus petite que Bruno. Bruno est plus petit que Clara. Qui est le plus petit ?;Alice;Clara;Bruno;On ne peut pas savoir
+Logique;0;Jules est plus jeune qu'Oscar. Oscar est plus jeune que Nina. Qui est le benjamin ?;Jules;Nina;Oscar;On ne peut pas savoir
+Logique;0;Karim est plus âgé qu'Oscar. Karim est plus jeune qu'Alice. Qui est l'aîné ?;Alice;Karim;Oscar;On ne peut pas savoir
+Logique;0;Oscar est plus âgé qu'Emma. Emma est plus âgée que Lola. Qui est l'aîné ?;Oscar;Emma;Lola;On ne peut pas savoir
+Logique;0;Clara est plus jeune que David. Hugo est plus jeune que Clara. Qui est le benjamin ?;Hugo;David;Clara;On ne peut pas savoir
+Logique;0;Marius est plus grand que David. Inès est plus grande que Marius. Qui est le plus petit ?;David;Inès;Marius;On ne peut pas savoir
+Logique;0;Marius est plus jeune qu'Alice. Alice est plus jeune que Karim. Qui est l'aîné ?;Karim;Alice;Marius;On ne peut pas savoir
+Logique;0;Nina est plus rapide que Karim. Karim est plus rapide que Farid. Qui est le plus rapide ?;Nina;Karim;Farid;On ne peut pas savoir
+Logique;2;Karim est plus âgé qu'Oscar. Karim est plus jeune que Bruno. Inès est plus jeune qu'Oscar. Qui est le benjamin ?;Inès;Bruno;Karim;Oscar
+Logique;0;Marius est plus rapide qu'Alice. Jules est plus rapide que Marius. Qui est le moins rapide ?;Alice;Jules;Marius;On ne peut pas savoir
+Logique;2;Lola est plus riche qu'Oscar. Farid est plus riche que Lola. Oscar est plus riche qu'Emma. Qui est le moins riche ?;Emma;Farid;Lola;Oscar
+Logique;2;Karim est plus grand que Bruno. Bruno est plus grand que Jules. Karim est plus petit qu'Emma. Qui est le plus grand ?;Emma;Karim;Bruno;Jules
+Logique;0;Inès est moins riche qu'Emma. Inès est plus riche que Bruno. Qui est le moins riche ?;Bruno;Emma;Inès;On ne peut pas savoir
+Logique;0;Oscar est plus rapide que Bruno. Farid est plus rapide qu'Oscar. Qui est le plus rapide ?;Farid;Oscar;Bruno;On ne peut pas savoir
+Logique;2;Nina est plus rapide qu'Hugo. Farid est moins rapide qu'Hugo. Nina est moins rapide que David. Qui est le moins rapide ?;Farid;David;Nina;Hugo
+Logique;0;Emma est plus grande que Jules. Emma est plus petite que Karim. Qui est le plus grand ?;Karim;Emma;Jules;On ne peut pas savoir
+Logique;2;Jules est plus grand que Karim. Clara est plus petite qu'Emma. Karim est plus grand qu'Emma. Qui est le plus petit ?;Clara;Jules;Karim;Emma
+Logique;2;Hugo est plus grand qu'Alice. Emma est plus petite que Bruno. Bruno est plus petit qu'Alice. Qui est le plus petit ?;Emma;Hugo;Alice;Bruno
+Logique;0;Farid est plus rapide que Marius. Emma est plus rapide que Farid. Qui est le moins rapide ?;Marius;Emma;Farid;On ne peut pas savoir
+Logique;0;Marius est plus grand que Gina. Jules est plus grand que Marius. Qui est le plus petit ?;Gina;Jules;Marius;On ne peut pas savoir
+Logique;0;Karim est moins rapide qu'Hugo. Karim est plus rapide que Paula. Qui est le moins rapide ?;Paula;Hugo;Karim;On ne peut pas savoir
+Logique;0;Jules est plus riche qu'Alice. Alice est plus riche qu'Hugo. Qui est le plus riche ?;Jules;Alice;Hugo;On ne peut pas savoir
+Logique;0;Hugo est plus âgé que Clara. Paula est plus âgée qu'Hugo. Qui est l'aîné ?;Paula;Hugo;Clara;On ne peut pas savoir
+Logique;0;Hugo est plus rapide que David. Oscar est plus rapide qu'Hugo. Qui est le plus rapide ?;Oscar;Hugo;David;On ne peut pas savoir
+Logique;0;Bruno est plus riche qu'Alice. Marius est plus riche que Bruno. Qui est le moins riche ?;Alice;Marius;Bruno;On ne peut pas savoir
+Logique;0;Gina est plus riche que Bruno. Oscar est moins riche que Bruno. Qui est le moins riche ?;Oscar;Gina;Bruno;On ne peut pas savoir
+Logique;0;Clara est plus rapide que Marius. Marius est plus rapide qu'Hugo. Qui est le plus rapide ?;Clara;Marius;Hugo;On ne peut pas savoir
+Logique;2;Hugo est plus petit que Paula. Emma est plus petite qu'Hugo. Clara est plus petite qu'Emma. Qui est le plus petit ?;Clara;Paula;Hugo;Emma
+Logique;0;Marius est plus jeune qu'Hugo. Marius est plus âgé que Paula. Qui est le benjamin ?;Paula;Hugo;Marius;On ne peut pas savoir
+Logique;0;David est plus petit que Lola. Farid est plus grand que Lola. Qui est le plus grand ?;Farid;Lola;David;On ne peut pas savoir
+Logique;0;Hugo est plus âgé que Clara. Jules est plus âgé qu'Hugo. Qui est le benjamin ?;Clara;Jules;Hugo;On ne peut pas savoir
+Logique;0;Karim est plus grand que Clara. Alice est plus grande que Karim. Qui est le plus grand ?;Alice;Karim;Clara;On ne peut pas savoir
+Logique;2;Paula est plus âgée que Karim. David est plus âgé que Jules. Karim est plus âgé que David. Qui est l'aîné ?;Paula;Karim;David;Jules
+Logique;0;Bruno est plus rapide que Gina. Clara est moins rapide que Gina. Qui est le moins rapide ?;Clara;Bruno;Gina;On ne peut pas savoir
+Logique;0;Clara est moins rapide qu'Alice. Clara est plus rapide que Jules. Qui est le plus rapide ?;Alice;Clara;Jules;On ne peut pas savoir
+Logique;0;Gina est plus jeune qu'Emma. Emma est plus jeune que David. Qui est le benjamin ?;Gina;David;Emma;On ne peut pas savoir
+Logique;0;Farid est plus âgé que David. Gina est plus jeune que David. Qui est l'aîné ?;Farid;David;Gina;On ne peut pas savoir
+Logique;2;Clara est plus rapide que Lola. Nina est moins rapide qu'Hugo. Clara est moins rapide que Nina. Qui est le moins rapide ?;Lola;Hugo;Nina;Clara
+Logique;0;Emma est plus jeune que Clara. Emma est plus âgée que Marius. Qui est le benjamin ?;Marius;Clara;Emma;On ne peut pas savoir
+Logique;2;Paula est plus rapide qu'Oscar. Paula est moins rapide qu'Hugo. Hugo est moins rapide que David. Qui est le moins rapide ?;Oscar;David;Hugo;Paula
+Logique;0;Karim est plus riche que David. Inès est plus riche que Karim. Qui est le moins riche ?;David;Inès;Karim;On ne peut pas savoir
+Logique;0;David est moins rapide que Paula. David est plus rapide que Karim. Qui est le plus rapide ?;Paula;David;Karim;On ne peut pas savoir
+Logique;2;Hugo est plus jeune que Farid. Hugo est plus âgé que Paula. Marius est plus jeune que Paula. Qui est l'aîné ?;Farid;Hugo;Paula;Marius
+Logique;0;Hugo est plus rapide que Farid. Farid est plus rapide que Lola. Qui est le plus rapide ?;Hugo;Farid;Lola;On ne peut pas savoir
+Logique;0;Gina est plus grande qu'Oscar. Oscar est plus grand qu'Emma. Qui est le plus petit ?;Emma;Gina;Oscar;On ne peut pas savoir
+Logique;2;Clara est plus rapide qu'Hugo. Oscar est moins rapide que Jules. Hugo est plus rapide que Jules. Qui est le plus rapide ?;Clara;Hugo;Jules;Oscar
+Logique;0;Alice est plus âgée que Karim. Karim est plus âgé qu'Oscar. Qui est le benjamin ?;Oscar;Alice;Karim;On ne peut pas savoir
+Logique;2;David est plus jeune que Karim. Lola est plus jeune que David. Gina est plus âgée que Karim. Qui est le benjamin ?;Lola;Gina;Karim;David
+Logique;2;David est plus riche qu'Alice. Alice est plus riche que Jules. David est moins riche que Bruno. Qui est le plus riche ?;Bruno;David;Alice;Jules
+Logique;0;David est plus jeune que Clara. Alice est plus âgée que Clara. Qui est l'aîné ?;Alice;Clara;David;On ne peut pas savoir
+Logique;0;Clara est plus âgée qu'Oscar. Oscar est plus âgé que Bruno. Qui est l'aîné ?;Clara;Oscar;Bruno;On ne peut pas savoir
+Logique;0;Nina est plus rapide qu'Emma. Paula est plus rapide que Nina. Qui est le plus rapide ?;Paula;Nina;Emma;On ne peut pas savoir
+Logique;0;Lola est plus jeune que Bruno. Emma est plus jeune que Lola. Qui est le benjamin ?;Emma;Bruno;Lola;On ne peut pas savoir
+Logique;0;Jules est plus petit que Gina. Inès est plus petite que Jules. Qui est le plus grand ?;Gina;Jules;Inès;On ne peut pas savoir
+Logique;2;Emma est plus grande que Marius. David est plus grand qu'Emma. David est plus petit qu'Alice. Qui est le plus petit ?;Marius;Alice;David;Emma
+Logique;0;Nina est plus riche que Karim. Clara est plus riche que Nina. Qui est le moins riche ?;Karim;Clara;Nina;On ne peut pas savoir
+Logique;0;David est plus riche que Nina. Nina est plus riche que Karim. Qui est le moins riche ?;Karim;David;Nina;On ne peut pas savoir
+Logique;0;Bruno est plus grand qu'Alice. Alice est plus grande que David. Qui est le plus petit ?;David;Bruno;Alice;On ne peut pas savoir
+Logique;0;Gina est plus rapide qu'Emma. Emma est plus rapide que Karim. Qui est le moins rapide ?;Karim;Gina;Emma;On ne peut pas savoir
+Logique;2;Farid est plus rapide qu'Inès. Farid est moins rapide que Gina. Jules est plus rapide que Gina. Qui est le moins rapide ?;Inès;Jules;Gina;Farid
+Logique;0;Oscar est plus âgé que Karim. Farid est plus âgé qu'Oscar. Qui est le benjamin ?;Karim;Farid;Oscar;On ne peut pas savoir
+Logique;2;Karim est moins rapide que Lola. Paula est plus rapide qu'Hugo. Karim est plus rapide que Paula. Qui est le plus rapide ?;Lola;Karim;Paula;Hugo
+Logique;0;Paula est moins riche qu'Hugo. Paula est plus riche que Farid. Qui est le moins riche ?;Farid;Hugo;Paula;On ne peut pas savoir
+Logique;2;Vous regardez vers le sud. Vous faites un quart de tour à droite, puis un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à droite. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;0;Vous regardez vers le sud. Vous faites un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;0;Vous regardez vers l'est. Vous faites un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;1;Vous regardez vers le nord. Vous faites un demi-tour, puis un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Vous regardez vers le sud. Vous faites un demi-tour, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers l'ouest. Vous faites un quart de tour à droite, puis un demi-tour, puis un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;2;Vous regardez vers le nord. Vous faites un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;0;Vous regardez vers l'ouest. Vous faites un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Vous regardez vers l'ouest. Vous faites un demi-tour, puis un quart de tour à gauche, puis un quart de tour à gauche. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;0;Vous regardez vers le nord. Vous faites un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Vous regardez vers l'ouest. Vous faites un quart de tour à droite, puis un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;1;Vous regardez vers le sud. Vous faites un quart de tour à gauche, puis un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers l'est. Vous faites un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;0;Vous regardez vers le sud. Vous faites un quart de tour à droite, puis un quart de tour à gauche. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers l'ouest. Vous faites un quart de tour à droite, puis un demi-tour, puis un quart de tour à gauche, puis un quart de tour à gauche. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers l'est. Vous faites un demi-tour, puis un quart de tour à gauche, puis un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;0;Vous regardez vers le sud. Vous faites un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;0;Vous regardez vers le nord. Vous faites un quart de tour à gauche, puis un quart de tour à droite. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;1;Vous regardez vers le sud. Vous faites un quart de tour à gauche, puis un quart de tour à gauche, puis un quart de tour à gauche. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;1;Vous regardez vers le sud. Vous faites un quart de tour à gauche, puis un quart de tour à gauche, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;0;Vous regardez vers l'est. Vous faites un demi-tour, puis un quart de tour à gauche. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers l'est. Vous faites un quart de tour à droite, puis un demi-tour, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;1;Vous regardez vers le sud. Vous faites un demi-tour, puis un demi-tour, puis un quart de tour à gauche. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Vous regardez vers l'ouest. Vous faites un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers le sud. Vous faites un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à gauche. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers l'est. Vous faites un demi-tour, puis un demi-tour, puis un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;1;Vous regardez vers l'ouest. Vous faites un quart de tour à gauche, puis un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;2;Vous regardez vers l'est. Vous faites un quart de tour à gauche, puis un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Vous regardez vers le nord. Vous faites un demi-tour, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers l'ouest. Vous faites un quart de tour à gauche, puis un quart de tour à gauche, puis un quart de tour à gauche, puis un quart de tour à gauche. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;2;Vous regardez vers le sud. Vous faites un demi-tour, puis un demi-tour, puis un quart de tour à gauche, puis un quart de tour à gauche. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers le sud. Vous faites un quart de tour à gauche, puis un demi-tour, puis un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers le nord. Vous faites un demi-tour, puis un demi-tour, puis un quart de tour à droite, puis un quart de tour à gauche. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;1;Vous regardez vers l'ouest. Vous faites un quart de tour à droite, puis un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;2;Vous regardez vers le sud. Vous faites un demi-tour, puis un quart de tour à droite, puis un demi-tour, puis un demi-tour. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Vous regardez vers le nord. Vous faites un demi-tour, puis un demi-tour, puis un quart de tour à gauche. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;2;Vous regardez vers le nord. Vous faites un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers le sud. Vous faites un demi-tour, puis un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;0;Vous regardez vers l'ouest. Vous faites un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;1;Vous regardez vers le nord. Vous faites un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à gauche. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;2;Vous regardez vers le sud. Vous faites un demi-tour, puis un quart de tour à droite, puis un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers le nord. Vous faites un quart de tour à droite, puis un demi-tour, puis un quart de tour à gauche, puis un demi-tour. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;0;Vous regardez vers l'est. Vous faites un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;2;Vous regardez vers le nord. Vous faites un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à droite, puis un quart de tour à droite. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers le nord. Vous faites un demi-tour, puis un demi-tour, puis un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;l'ouest;le nord;l'est;le sud
+Logique;0;Vous regardez vers l'ouest. Vous faites un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;1;Vous regardez vers le nord. Vous faites un quart de tour à droite, puis un demi-tour, puis un demi-tour. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;2;Vous regardez vers le sud. Vous faites un quart de tour à gauche, puis un quart de tour à droite, puis un quart de tour à gauche, puis un quart de tour à droite. Vers où regardez-vous ?;le sud;le nord;l'est;l'ouest
+Logique;2;Vous regardez vers le sud. Vous faites un quart de tour à droite, puis un demi-tour, puis un quart de tour à droite, puis un demi-tour. Vers où regardez-vous ?;le nord;l'est;le sud;l'ouest
+Logique;0;Vous regardez vers le sud. Vous faites un demi-tour, puis un quart de tour à droite. Vers où regardez-vous ?;l'est;le nord;le sud;l'ouest
+Logique;1;Il est 8 h 20. Quelle heure sera-t-il dans 130 minutes ?;10 h 30;10 h 40;10 h 20;11 h 30
+Logique;1;Il est 7 h 10. Quelle heure sera-t-il dans 95 minutes ?;8 h 45;8 h 55;8 h 35;9 h 45
+Logique;0;Il est 15 h 25. Quelle heure sera-t-il dans 45 minutes ?;16 h 10;16 h 20;16 h 00;17 h 10
+Logique;0;Il est 14 h 55. Quelle heure sera-t-il dans 25 minutes ?;15 h 20;15 h 30;15 h 10;16 h 20
+Logique;0;Il est 16 h 05. Quelle heure sera-t-il dans 50 minutes ?;16 h 55;17 h 05;16 h 45;17 h 55
+Logique;1;Il est 3 h 10. Quelle heure sera-t-il dans 130 minutes ?;5 h 20;5 h 30;5 h 10;6 h 20
+Logique;0;Il est 18 h 45. Quelle heure sera-t-il dans 35 minutes ?;19 h 20;19 h 30;19 h 10;20 h 20
+Logique;0;Il est 11 h 50. Quelle heure sera-t-il dans 35 minutes ?;12 h 25;12 h 35;12 h 15;13 h 25
+Logique;1;Il est 21 h 25. Quelle heure sera-t-il dans 75 minutes ?;22 h 40;22 h 50;22 h 30;23 h 40
+Logique;1;Il est 11 h 45. Quelle heure sera-t-il dans 130 minutes ?;13 h 55;14 h 05;13 h 45;14 h 55
+Logique;0;Il est 8 h 25. Quelle heure sera-t-il dans 35 minutes ?;9 h 00;9 h 10;8 h 50;10 h 00
+Logique;0;Il est 6 h 45. Quelle heure sera-t-il dans 45 minutes ?;7 h 30;7 h 40;7 h 20;8 h 30
+Logique;0;Il est 20 h 45. Quelle heure sera-t-il dans 45 minutes ?;21 h 30;21 h 40;21 h 20;22 h 30
+Logique;1;Il est 10 h 20. Quelle heure sera-t-il dans 95 minutes ?;11 h 55;12 h 05;11 h 45;12 h 55
+Logique;0;Il est 7 h 50. Quelle heure sera-t-il dans 25 minutes ?;8 h 15;8 h 25;8 h 05;9 h 15
+Logique;1;Il est 5 h 25. Quelle heure sera-t-il dans 75 minutes ?;6 h 40;6 h 50;6 h 30;7 h 40
+Logique;1;Il est 11 h 10. Quelle heure sera-t-il dans 75 minutes ?;12 h 25;12 h 35;12 h 15;13 h 25
+Logique;0;Il est 10 h 20. Quelle heure sera-t-il dans 50 minutes ?;11 h 10;11 h 20;11 h 00;12 h 10
+Logique;1;Il est 16 h 50. Quelle heure sera-t-il dans 130 minutes ?;19 h 00;19 h 10;18 h 50;20 h 00
+Logique;0;Il est 19 h 50. Quelle heure sera-t-il dans 50 minutes ?;20 h 40;20 h 50;20 h 30;21 h 40
+Logique;1;Il est 9 h 50. Quelle heure sera-t-il dans 75 minutes ?;11 h 05;11 h 15;10 h 55;12 h 05
+Logique;1;Il est 7 h 50. Quelle heure sera-t-il dans 75 minutes ?;9 h 05;9 h 15;8 h 55;10 h 05
+Logique;1;Il est 17 h 20. Quelle heure sera-t-il dans 75 minutes ?;18 h 35;18 h 45;18 h 25;19 h 35
+Logique;0;Il est 6 h 25. Quelle heure sera-t-il dans 25 minutes ?;6 h 50;7 h 00;6 h 40;7 h 50
+Logique;0;Il est 12 h 45. Quelle heure sera-t-il dans 25 minutes ?;13 h 10;13 h 20;13 h 00;14 h 10
+Logique;0;Il est 13 h 10. Quelle heure sera-t-il dans 45 minutes ?;13 h 55;14 h 05;13 h 45;14 h 55
+Logique;0;Il est 14 h 40. Quelle heure sera-t-il dans 45 minutes ?;15 h 25;15 h 35;15 h 15;16 h 25
+Logique;0;Il est 13 h 20. Quelle heure sera-t-il dans 50 minutes ?;14 h 10;14 h 20;14 h 00;15 h 10
+Logique;0;Il est 19 h 55. Quelle heure sera-t-il dans 25 minutes ?;20 h 20;20 h 30;20 h 10;21 h 20
+Logique;0;Il est 2 h 50. Quelle heure sera-t-il dans 45 minutes ?;3 h 35;3 h 45;3 h 25;4 h 35
+Logique;0;Il est 17 h 45. Quelle heure sera-t-il dans 50 minutes ?;18 h 35;18 h 45;18 h 25;19 h 35
+Logique;0;Il est 20 h 35. Quelle heure sera-t-il dans 35 minutes ?;21 h 10;21 h 20;21 h 00;22 h 10
+Logique;1;Il est 18 h 05. Quelle heure sera-t-il dans 95 minutes ?;19 h 40;19 h 50;19 h 30;20 h 40
+Logique;1;Il est 5 h 40. Quelle heure sera-t-il dans 95 minutes ?;7 h 15;7 h 25;7 h 05;8 h 15
+Logique;1;Il est 13 h 40. Quelle heure sera-t-il dans 75 minutes ?;14 h 55;15 h 05;14 h 45;15 h 55
+Logique;0;Il est 19 h 25. Quelle heure sera-t-il dans 45 minutes ?;20 h 10;20 h 20;20 h 00;21 h 10
+Logique;1;Il est 6 h 55. Quelle heure sera-t-il dans 75 minutes ?;8 h 10;8 h 20;8 h 00;9 h 10
+Logique;0;Il est 13 h 20. Quelle heure sera-t-il dans 45 minutes ?;14 h 05;14 h 15;13 h 55;15 h 05
+Logique;1;Il est 4 h 20. Quelle heure sera-t-il dans 130 minutes ?;6 h 30;6 h 40;6 h 20;7 h 30
+Logique;1;Il est 1 h 40. Quelle heure sera-t-il dans 130 minutes ?;3 h 50;4 h 00;3 h 40;4 h 50
+Logique;0;Il est 16 h 50. Quelle heure sera-t-il dans 50 minutes ?;17 h 40;17 h 50;17 h 30;18 h 40
+Logique;1;Il est 9 h 40. Quelle heure sera-t-il dans 75 minutes ?;10 h 55;11 h 05;10 h 45;11 h 55
+Logique;1;Il est 1 h 40. Quelle heure sera-t-il dans 75 minutes ?;2 h 55;3 h 05;2 h 45;3 h 55
+Logique;1;Il est 18 h 40. Quelle heure sera-t-il dans 95 minutes ?;20 h 15;20 h 25;20 h 05;21 h 15
+Logique;0;Il est 16 h 10. Quelle heure sera-t-il dans 45 minutes ?;16 h 55;17 h 05;16 h 45;17 h 55
+Logique;1;Inès a 12 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 12 ans ?;60;48;96;24
+Logique;1;Farid a 12 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 10 ans ?;58;48;88;22
+Logique;1;Bruno a 12 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 6 ans ?;42;36;54;18
+Logique;1;Paula a 13 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 3 ans ?;42;39;48;16
+Logique;1;Bruno a 10 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 4 ans ?;34;30;42;14
+Logique;1;Lola a 11 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 12 ans ?;45;33;69;23
+Logique;1;Farid a 11 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 3 ans ?;47;44;56;14
+Logique;1;Oscar a 14 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 10 ans ?;52;42;72;24
+Logique;1;Alice a 11 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 5 ans ?;49;44;64;16
+Logique;1;Farid a 12 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 12 ans ?;60;48;96;24
+Logique;1;Karim a 14 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 12 ans ?;68;56;104;26
+Logique;1;Nina a 14 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 7 ans ?;63;56;84;21
+Logique;1;Oscar a 13 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 4 ans ?;56;52;68;17
+Logique;1;Nina a 12 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 11 ans ?;47;36;69;23
+Logique;1;Emma a 12 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 12 ans ?;48;36;72;24
+Logique;1;Gina a 10 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 3 ans ?;33;30;39;13
+Logique;1;Inès a 10 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 11 ans ?;41;30;63;21
+Logique;1;Jules a 11 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 12 ans ?;45;33;69;23
+Logique;1;Hugo a 12 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 9 ans ?;45;36;63;21
+Logique;1;Paula a 13 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 5 ans ?;44;39;54;18
+Logique;1;Lola a 11 ans et sa mère a 4 fois son âge. Quel âge aura sa mère dans 4 ans ?;48;44;60;15
+Logique;1;Gina a 12 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 8 ans ?;44;36;60;20
+Logique;1;Gina a 12 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 12 ans ?;48;36;72;24
+Logique;1;David a 14 ans et sa mère a 3 fois son âge. Quel âge aura sa mère dans 6 ans ?;48;42;60;20
+Logique;0;2 billets coûtent 16 €. Combien coûtent 8 billets ?;64 €;16 €;72 €;56 €
+Logique;0;3 cahiers coûtent 9 €. Combien coûtent 10 cahiers ?;30 €;33 €;27 €;31 €
+Logique;0;4 billets coûtent 16 €. Combien coûtent 13 billets ?;52 €;56 €;48 €;58 €
+Logique;0;6 billets coûtent 24 €. Combien coûtent 12 billets ?;48 €;72 €;52 €;44 €
+Logique;0;4 ampoules coûtent 12 €. Combien coûtent 15 ampoules ?;45 €;60 €;48 €;42 €
+Logique;0;2 croissants coûtent 10 €. Combien coûtent 12 croissants ?;60 €;24 €;65 €;55 €
+Logique;0;2 croissants coûtent 18 €. Combien coûtent 15 croissants ?;135 €;30 €;144 €;126 €
+Logique;0;2 cahiers coûtent 16 €. Combien coûtent 11 cahiers ?;88 €;22 €;96 €;80 €
+Logique;0;2 badges coûtent 16 €. Combien coûtent 9 badges ?;72 €;18 €;80 €;64 €
+Logique;0;2 mangues coûtent 6 €. Combien coûtent 15 mangues ?;45 €;30 €;48 €;42 €
+Logique;0;3 mangues coûtent 27 €. Combien coûtent 7 mangues ?;63 €;21 €;72 €;54 €
+Logique;0;4 mangues coûtent 20 €. Combien coûtent 11 mangues ?;55 €;44 €;60 €;50 €
+Logique;0;2 croissants coûtent 4 €. Combien coûtent 15 croissants ?;30 €;32 €;28 €;31 €
+Logique;0;6 cahiers coûtent 54 €. Combien coûtent 11 cahiers ?;99 €;66 €;108 €;90 €
+Logique;0;6 cahiers coûtent 12 €. Combien coûtent 8 cahiers ?;16 €;48 €;18 €;14 €
+Logique;0;5 ampoules coûtent 30 €. Combien coûtent 9 ampoules ?;54 €;45 €;60 €;48 €
+Logique;0;2 cahiers coûtent 6 €. Combien coûtent 13 cahiers ?;39 €;26 €;42 €;36 €
+Logique;0;6 badges coûtent 30 €. Combien coûtent 11 badges ?;55 €;66 €;60 €;50 €
+Logique;0;6 cahiers coûtent 24 €. Combien coûtent 15 cahiers ?;60 €;90 €;64 €;56 €
+Logique;0;2 badges coûtent 18 €. Combien coûtent 12 badges ?;108 €;24 €;117 €;99 €
+Logique;0;5 ampoules coûtent 10 €. Combien coûtent 11 ampoules ?;22 €;55 €;24 €;20 €
+Logique;0;4 ampoules coûtent 20 €. Combien coûtent 10 ampoules ?;50 €;40 €;55 €;45 €
+Logique;0;2 mangues coûtent 16 €. Combien coûtent 15 mangues ?;120 €;30 €;128 €;112 €
+Logique;0;2 billets coûtent 14 €. Combien coûtent 10 billets ?;70 €;20 €;77 €;63 €
+Logique;0;3 mangues coûtent 21 €. Combien coûtent 9 mangues ?;63 €;27 €;70 €;56 €
+Logique;0;2 croissants coûtent 16 €. Combien coûtent 13 croissants ?;104 €;26 €;112 €;96 €
+Logique;0;6 cahiers coûtent 30 €. Combien coûtent 10 cahiers ?;50 €;60 €;55 €;45 €
+Logique;0;2 mangues coûtent 14 €. Combien coûtent 15 mangues ?;105 €;30 €;112 €;98 €
+Logique;0;2 billets coûtent 10 €. Combien coûtent 8 billets ?;40 €;16 €;45 €;35 €
+Logique;0;2 ampoules coûtent 12 €. Combien coûtent 11 ampoules ?;66 €;22 €;72 €;60 €
+Logique;2;6 ouvriers mettent 8 jours à faire un travail. Au même rythme, combien de jours mettraient 4 ouvriers ?;12;8;5;10
+Logique;2;8 ouvriers mettent 9 jours à faire un travail. Au même rythme, combien de jours mettraient 6 ouvriers ?;12;9;6;11
+Logique;2;10 ouvriers mettent 6 jours à faire un travail. Au même rythme, combien de jours mettraient 12 ouvriers ?;5;6;7;4
+Logique;2;4 ouvriers mettent 9 jours à faire un travail. Au même rythme, combien de jours mettraient 6 ouvriers ?;6;9;13;7
+Logique;2;2 ouvriers mettent 12 jours à faire un travail. Au même rythme, combien de jours mettraient 6 ouvriers ?;4;12;36;8
+Logique;2;9 ouvriers mettent 4 jours à faire un travail. Au même rythme, combien de jours mettraient 6 ouvriers ?;6;4;2;7
+Logique;2;6 ouvriers mettent 10 jours à faire un travail. Au même rythme, combien de jours mettraient 15 ouvriers ?;4;10;25;1
+Logique;2;5 ouvriers mettent 18 jours à faire un travail. Au même rythme, combien de jours mettraient 15 ouvriers ?;6;18;54;8
+Logique;2;3 ouvriers mettent 8 jours à faire un travail. Au même rythme, combien de jours mettraient 4 ouvriers ?;6;8;10;7
+Logique;2;12 ouvriers mettent 5 jours à faire un travail. Au même rythme, combien de jours mettraient 10 ouvriers ?;6;5;4;7
+Logique;2;4 ouvriers mettent 15 jours à faire un travail. Au même rythme, combien de jours mettraient 12 ouvriers ?;5;15;45;7
+Logique;2;8 ouvriers mettent 6 jours à faire un travail. Au même rythme, combien de jours mettraient 4 ouvriers ?;12;6;3;10
+Logique;2;5 ouvriers mettent 12 jours à faire un travail. Au même rythme, combien de jours mettraient 10 ouvriers ?;6;12;24;7
+Logique;2;3 ouvriers mettent 20 jours à faire un travail. Au même rythme, combien de jours mettraient 5 ouvriers ?;12;20;33;18
+Logique;2;Après une hausse de 20 %, un article coûte 480 €. Quel était son prix de départ ?;400 €;384 €;460 €;410 €
+Logique;2;Après une baisse de 20 %, un article coûte 128 €. Quel était son prix de départ ?;160 €;153 €;148 €;170 €
+Logique;2;Après une baisse de 20 %, un article coûte 48 €. Quel était son prix de départ ?;60 €;57 €;68 €;70 €
+Logique;2;Après une hausse de 50 %, un article coûte 90 €. Quel était son prix de départ ?;60 €;45 €;40 €;70 €
+Logique;2;Après une baisse de 50 %, un article coûte 80 €. Quel était son prix de départ ?;160 €;120 €;130 €;170 €
+Logique;2;Après une hausse de 10 %, un article coûte 264 €. Quel était son prix de départ ?;240 €;237 €;254 €;250 €
+Logique;2;Après une baisse de 10 %, un article coûte 54 €. Quel était son prix de départ ?;60 €;59 €;64 €;70 €
+Logique;2;Après une hausse de 10 %, un article coûte 88 €. Quel était son prix de départ ?;80 €;79 €;78 €;90 €
+Logique;2;Après une hausse de 50 %, un article coûte 450 €. Quel était son prix de départ ?;300 €;225 €;400 €;310 €
+Logique;2;Après une baisse de 20 %, un article coûte 160 €. Quel était son prix de départ ?;200 €;192 €;180 €;210 €
+Logique;2;Après une hausse de 10 %, un article coûte 66 €. Quel était son prix de départ ?;60 €;59 €;56 €;70 €
+Logique;2;Après une baisse de 25 %, un article coûte 60 €. Quel était son prix de départ ?;80 €;75 €;85 €;90 €
+Logique;2;Après une hausse de 10 %, un article coûte 176 €. Quel était son prix de départ ?;160 €;158 €;166 €;170 €
+Logique;2;Après une baisse de 25 %, un article coûte 120 €. Quel était son prix de départ ?;160 €;150 €;145 €;170 €
+Logique;2;Après une hausse de 50 %, un article coûte 300 €. Quel était son prix de départ ?;200 €;150 €;250 €;210 €
+Logique;2;Après une baisse de 10 %, un article coûte 180 €. Quel était son prix de départ ?;200 €;198 €;190 €;210 €
+Logique;2;Après une hausse de 25 %, un article coûte 200 €. Quel était son prix de départ ?;160 €;150 €;175 €;170 €
+Logique;2;Après une hausse de 50 %, un article coûte 600 €. Quel était son prix de départ ?;400 €;300 €;550 €;410 €
+Logique;2;Tous les drubs sont des kratons, et aucun kraton n'est un vorpe. Que peut-on affirmer ?;Aucun drub n'est un vorpe;Tous les vorpes sont des drubs;Certains drubs sont des vorpes;Tous les kratons sont des drubs
+Logique;1;Tous les mirlons sont des drubs, et tous les drubs sont des kratons. Que peut-on affirmer ?;Tous les mirlons sont des kratons;Tous les kratons sont des mirlons;Aucun kraton n'est un mirlon;Tous les drubs sont des mirlons
+Logique;2;Tous les plocs sont des gromms, et certains zoubs sont des plocs. Que peut-on affirmer ?;Certains zoubs sont des gromms;Tous les zoubs sont des gromms;Aucun zoub n'est un gromm;Tous les gromms sont des plocs
+Logique;2;Tous les blips sont des glorfs, et certains mirlons sont des blips. Que peut-on affirmer ?;Certains mirlons sont des glorfs;Tous les mirlons sont des glorfs;Aucun mirlon n'est un glorf;Tous les glorfs sont des blips
+Logique;2;Tous les zoubs sont des taflons, et certains mirlons sont des zoubs. Que peut-on affirmer ?;Certains mirlons sont des taflons;Tous les mirlons sont des taflons;Aucun mirlon n'est un taflon;Tous les taflons sont des zoubs
+Logique;2;Tous les zoubs sont des gromms, et aucun gromm n'est un glorf. Que peut-on affirmer ?;Aucun zoub n'est un glorf;Tous les glorfs sont des zoubs;Certains zoubs sont des glorfs;Tous les gromms sont des zoubs
+Logique;2;Tous les gromms sont des glorfs, et aucun glorf n'est un zoub. Que peut-on affirmer ?;Aucun gromm n'est un zoub;Tous les zoubs sont des gromms;Certains gromms sont des zoubs;Tous les glorfs sont des gromms
+Logique;2;Tous les gromms sont des tulmes, et certains plocs sont des gromms. Que peut-on affirmer ?;Certains plocs sont des tulmes;Tous les plocs sont des tulmes;Aucun ploc n'est un tulme;Tous les tulmes sont des gromms
+Logique;2;Tous les vorpes sont des blips, et aucun blip n'est un kraton. Que peut-on affirmer ?;Aucun vorpe n'est un kraton;Tous les kratons sont des vorpes;Certains vorpes sont des kratons;Tous les blips sont des vorpes
+Logique;1;Tous les vorpes sont des gromms, et tous les gromms sont des tulmes. Que peut-on affirmer ?;Tous les vorpes sont des tulmes;Tous les tulmes sont des vorpes;Aucun tulme n'est un vorpe;Tous les gromms sont des vorpes
+Logique;2;Tous les taflons sont des gromms, et certains plocs sont des taflons. Que peut-on affirmer ?;Certains plocs sont des gromms;Tous les plocs sont des gromms;Aucun ploc n'est un gromm;Tous les gromms sont des taflons
+Logique;2;Tous les gromms sont des mirlons, et certains vorpes sont des gromms. Que peut-on affirmer ?;Certains vorpes sont des mirlons;Tous les vorpes sont des mirlons;Aucun vorpe n'est un mirlon;Tous les mirlons sont des gromms
+Logique;2;Tous les drubs sont des vorpes, et aucun vorpe n'est un ploc. Que peut-on affirmer ?;Aucun drub n'est un ploc;Tous les plocs sont des drubs;Certains drubs sont des plocs;Tous les vorpes sont des drubs
+Logique;2;Tous les kratons sont des vorpes, et certains zoubs sont des kratons. Que peut-on affirmer ?;Certains zoubs sont des vorpes;Tous les zoubs sont des vorpes;Aucun zoub n'est un vorpe;Tous les vorpes sont des kratons
+Logique;1;Tous les taflons sont des plocs, et tous les plocs sont des snarks. Que peut-on affirmer ?;Tous les taflons sont des snarks;Tous les snarks sont des taflons;Aucun snark n'est un taflon;Tous les plocs sont des taflons
+Logique;2;Tous les glorfs sont des kratons, et certains tulmes sont des glorfs. Que peut-on affirmer ?;Certains tulmes sont des kratons;Tous les tulmes sont des kratons;Aucun tulme n'est un kraton;Tous les kratons sont des glorfs
+Logique;2;Tous les plocs sont des zoubs, et aucun zoub n'est un taflon. Que peut-on affirmer ?;Aucun ploc n'est un taflon;Tous les taflons sont des plocs;Certains plocs sont des taflons;Tous les zoubs sont des plocs
+Logique;2;Tous les snarks sont des tulmes, et aucun tulme n'est un taflon. Que peut-on affirmer ?;Aucun snark n'est un taflon;Tous les taflons sont des snarks;Certains snarks sont des taflons;Tous les tulmes sont des snarks
+Logique;2;Tous les drubs sont des taflons, et certains zoubs sont des drubs. Que peut-on affirmer ?;Certains zoubs sont des taflons;Tous les zoubs sont des taflons;Aucun zoub n'est un taflon;Tous les taflons sont des drubs
+Logique;1;Tous les gromms sont des zoubs, et tous les zoubs sont des tulmes. Que peut-on affirmer ?;Tous les gromms sont des tulmes;Tous les tulmes sont des gromms;Aucun tulme n'est un gromm;Tous les zoubs sont des gromms
+Logique;1;Tous les zoubs sont des drubs, et tous les drubs sont des plocs. Que peut-on affirmer ?;Tous les zoubs sont des plocs;Tous les plocs sont des zoubs;Aucun ploc n'est un zoub;Tous les drubs sont des zoubs
+Logique;2;Tous les snarks sont des taflons, et certains glorfs sont des snarks. Que peut-on affirmer ?;Certains glorfs sont des taflons;Tous les glorfs sont des taflons;Aucun glorf n'est un taflon;Tous les taflons sont des snarks
+Logique;1;Tous les zoubs sont des tulmes, et tous les tulmes sont des plocs. Que peut-on affirmer ?;Tous les zoubs sont des plocs;Tous les plocs sont des zoubs;Aucun ploc n'est un zoub;Tous les tulmes sont des zoubs
+Logique;1;Tous les taflons sont des mirlons, et tous les mirlons sont des gromms. Que peut-on affirmer ?;Tous les taflons sont des gromms;Tous les gromms sont des taflons;Aucun gromm n'est un taflon;Tous les mirlons sont des taflons
+Logique;1;Tous les mirlons sont des kratons, et tous les kratons sont des vorpes. Que peut-on affirmer ?;Tous les mirlons sont des vorpes;Tous les vorpes sont des mirlons;Aucun vorpe n'est un mirlon;Tous les kratons sont des mirlons
+Logique;2;Tous les vorpes sont des kratons, et aucun kraton n'est un tulme. Que peut-on affirmer ?;Aucun vorpe n'est un tulme;Tous les tulmes sont des vorpes;Certains vorpes sont des tulmes;Tous les kratons sont des vorpes
+Logique;1;Tous les blips sont des snarks, et tous les snarks sont des vorpes. Que peut-on affirmer ?;Tous les blips sont des vorpes;Tous les vorpes sont des blips;Aucun vorpe n'est un blip;Tous les snarks sont des blips
+Logique;0;Quel mot n'a pas sa place : Jupiter, Vénus, Lune, Mars ?;Lune;Mars;Vénus;Jupiter
+Logique;0;Quel mot n'a pas sa place : Rome, Milan, Paris, Madrid ?;Milan;Paris;Rome;Madrid
+Logique;1;Quel mot n'a pas sa place : tulipe, bouleau, sapin, chêne ?;tulipe;chêne;sapin;bouleau
+Logique;1;Quel mot n'a pas sa place : losange, triangle, sphère, carré ?;sphère;carré;triangle;losange
+Logique;1;Quel mot n'a pas sa place : baleine, requin, dauphin, orque ?;requin;dauphin;baleine;orque
+Logique;1;Quel mot n'a pas sa place : faucon, aigle, chauve-souris, buse ?;chauve-souris;aigle;faucon;buse
+Logique;1;Quel mot n'a pas sa place : cuivre, verre, zinc, fer ?;verre;fer;cuivre;zinc
+Logique;1;Quel mot n'a pas sa place : clarinette, flûte, hautbois, violoncelle ?;violoncelle;flûte;clarinette;hautbois
+Logique;2;Quel mot n'a pas sa place : juillet, mars, janvier, avril ?;avril;janvier;mars;juillet
+Logique;0;Quel mot n'a pas sa place : basket, judo, handball, volley ?;judo;basket;handball;volley
+Logique;1;Quel mot n'a pas sa place : ivoire, saphir, rubis, émeraude ?;ivoire;rubis;émeraude;saphir
+Logique;2;Quel mot n'a pas sa place : lion, tigre, hyène, léopard ?;hyène;lion;tigre;léopard
+Logique;1;Quel mot n'a pas sa place : oxygène, hélium, eau, azote ?;eau;oxygène;azote;hélium
+Logique;1;Quel mot n'a pas sa place : fourmi, scorpion, tique, araignée ?;fourmi;araignée;scorpion;tique
+Logique;0;Quel mot n'a pas sa place : Danube, Amazone, Sahara, Nil ?;Sahara;Nil;Amazone;Danube
+Logique;0;Poisson est à aquarium ce qu'oiseau est à quoi ?;volière;niche;clapier;vivier
+Logique;0;Médecin est à hôpital ce qu'enseignant est à quoi ?;école;tribunal;usine;caserne
+Logique;0;Pinceau est à peintre ce que scalpel est à qui ?;chirurgien;sculpteur;boulanger;jardinier
+Logique;0;Heure est à montre ce que température est à quoi ?;thermomètre;boussole;balance;compas
+Logique;1;Abeille est à essaim ce que loup est à quoi ?;meute;troupeau;banc;nuée
+Logique;1;Poisson est à banc ce que mouton est à quoi ?;troupeau;meute;volée;harde
+Logique;0;Chaud est à froid ce que haut est à quoi ?;bas;grand;loin;large
+Logique;0;Clé est à serrure ce que mot de passe est à quoi ?;compte;clavier;écran;souris
+Logique;1;Kilomètre est à distance ce qu'hectare est à quoi ?;surface;volume;masse;durée
+Logique;1;Sculpteur est à marbre ce que potier est à quoi ?;argile;verre;bois;métal
+Logique;1;Cheval est à poulain ce que cerf est à quoi ?;faon;marcassin;agneau;chevreau
+Logique;1;Lion est à rugissement ce que corbeau est à quoi ?;croassement;hululement;bêlement;coassement
+Logique;2;Géologue est à roches ce qu'entomologiste est à quoi ?;insectes;champignons;étoiles;fossiles
+Logique;2;Claustrophobie est à espaces clos ce qu'arachnophobie est à quoi ?;araignées;serpents;hauteurs;foules
+Logique;2;3 est à 27 ce que 4 est à quoi ?;64;16;48;81
+Logique;1;6 est à 36 ce que 9 est à quoi ?;81;54;72;90
+Logique;2;2 est à 5 ce que 6 est à quoi, si l'on double puis ajoute 1 ?;13;12;11;14

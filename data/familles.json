@@ -1,0 +1,8 @@
+[
+ {"file":"1-geographie","name":"Géographie","short":"Géo","color":"#4a9be0","themes":["Géographie","Tourisme"]},
+ {"file":"2-histoire","name":"Histoire","short":"Histoire","color":"#eab23c","themes":["Histoire","Archéologie"]},
+ {"file":"3-divertissement","name":"Divertissement","short":"Spectacle","color":"#dc5a90","themes":["Cinéma","Télévision","Musique"]},
+ {"file":"4-arts-et-litterature","name":"Arts et littérature","short":"Arts","color":"#9069d0","themes":["Littérature","Arts","Bande dessinée","Mots croisés"]},
+ {"file":"5-sciences-et-nature","name":"Sciences et nature","short":"Sciences","color":"#46ad6f","themes":["Sciences","Nature","Animaux","Informatique","Web","Logique"]},
+ {"file":"6-sports-et-loisirs","name":"Sports et loisirs","short":"Sports","color":"#e2743f","themes":["Sports","Loisirs","Gastronomie"]}
+]

@@ -1,0 +1,600 @@
+
+/* ================= Trois univers ================= */
+/* Polices : celles du système, avec des équivalents en secours (le jeu reste un seul fichier hors ligne). */
+.brand{gap:12px}
+.brand svg{width:36px;height:36px;flex:none}
+.brand b{margin-left:.15em}
+
+/* ---------- Menu ---------- */
+body.menu{--display:"Futura","Century Gothic","Avenir Next",sans-serif;--bg:#0b0c1c;--amber:#ffd166;--cyan:#9aa5ff;font-family:"Avenir Next","Segoe UI",system-ui,sans-serif}
+body.menu .stage{background:radial-gradient(60% 55% at 12% 30%,rgba(255,46,77,.22),transparent),radial-gradient(60% 55% at 88% 65%,rgba(31,127,138,.34),transparent),var(--bg)}
+body.menu .beam,body.menu .floor{display:none}
+body.menu h1{letter-spacing:.02em}
+.games .g-chain{background:linear-gradient(170deg,#2a0d16,#12070c);border-color:rgba(255,46,77,.45)}
+.games .g-chain b{font-family:"DIN Condensed","Bahnschrift","Oswald",sans-serif;font-size:2.3rem}
+.games .g-chain span{color:#d9b9c0}
+.games .g-chain em{background:linear-gradient(180deg,#ff5169,#c9102f);color:#fff;font-family:"DIN Condensed","Bahnschrift",sans-serif;font-size:1.25rem}
+.games .g-board{background:#f4e8c8;border-color:#d9a441;color:#14263f}
+.games .g-board b{font-family:"Didot","Bodoni 72",Georgia,serif}
+.games .g-board span{color:#4d5a70}
+.games .g-board em{background:#0e6b74;color:#fdf6e3;font-family:"Didot","Bodoni 72",Georgia,serif}
+
+/* ---------- La Chaîne brisée : plateau télé, noir et rouge ---------- */
+body.chaine{--bg:#08060a;--panel:rgba(30,12,18,.84);--panel2:#21101a;--line:rgba(255,120,140,.2);--txt:#f7f3f4;--mut:#b99ca5;--cyan:#ff4f68;--amber:#ffcf5c;
+  --display:"DIN Condensed","Bahnschrift","Oswald","Avenir Next Condensed",sans-serif;font-family:"Avenir Next","Segoe UI",system-ui,sans-serif}
+body.chaine .stage{background:radial-gradient(110% 70% at 50% -10%,#4a0f1f 0,#1b0810 45%,var(--bg) 78%)}
+body.chaine .beam{background:linear-gradient(rgba(255,90,110,.2),transparent 85%)}
+body.chaine .floor{background:repeating-radial-gradient(ellipse,transparent 0 30px,rgba(255,46,77,.22) 31px 33px)}
+body.chaine .brand{font-size:1.35rem;letter-spacing:.14em}
+body.chaine .brand b{color:#ff2e4d}
+body.chaine h1{font-size:clamp(3.2rem,11vw,6.4rem);letter-spacing:.03em;line-height:.95}
+body.chaine h1 span{color:#ff2e4d;text-shadow:0 0 36px rgba(255,46,77,.65)}
+body.chaine h2{letter-spacing:.03em;text-transform:uppercase}
+body.chaine .panel{border-radius:8px;border-top:3px solid rgba(255,46,77,.65)}
+body.chaine button{border-radius:6px}
+body.chaine .icon{border-radius:50%}
+body.chaine .cta{background:linear-gradient(180deg,#ff5a70,#c2102e);color:#fff;box-shadow:0 0 34px rgba(255,46,77,.5),inset 0 -3px 0 rgba(0,0,0,.3);border-radius:6px;font-size:1.6rem}
+body.chaine input[type=text],body.chaine .players li,body.chaine .board li{background:#150910}
+body.chaine [aria-pressed=true]:not(.icon){border-color:#ff4f68;background:rgba(255,46,77,.2);box-shadow:0 0 0 1px #ff4f68 inset}
+body.chaine .banks button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 22%,#150910);box-shadow:0 0 0 1px var(--c) inset}
+body.chaine .clock{--c:#e9eefb;background:conic-gradient(var(--c) calc(var(--p)*1%),#3a1622 0)}
+body.chaine .clock.low{--c:#ff2e4d}
+body.chaine .clock>span{background:radial-gradient(#2a0f19,#0d0509);font-size:2.5rem}
+body.chaine .stat b{font-size:2.1rem}
+body.chaine .turnname{color:#fff;font-size:2rem}
+body.chaine .ladder li{border-color:#4a2430;background:#150910;font-size:1.25rem}
+body.chaine .ladder li.done{border-color:#e9eefb;background:#3b2b36}
+body.chaine .ladder li.next{border-color:#ffcf5c;color:#ffcf5c}
+body.chaine .pod span{background:#21101a}
+body.chaine .askbtn{background:linear-gradient(#fff,#cfd5e6);color:#1b0810}
+body.chaine .bankbtn{background:linear-gradient(#ffe08a,#e8a20c);color:#2a1800}
+body.chaine dialog{background:#1c0b12}
+body.chaine .big{color:#ffcf5c}
+
+/* ---------- Les Six Phares : carte marine, parchemin et laiton ---------- */
+body.archipel{--bg:#0a3240;--panel:#f4e8c8;--panel2:#fbf3dd;--line:rgba(122,88,32,.34);--txt:#14263f;--mut:#56617a;--cyan:#0e6b74;--amber:#a8481c;--ko:#b3261e;
+  --display:"Didot","Bodoni 72","Playfair Display",Georgia,serif;font-family:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif}
+body.archipel .stage{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='44'%3E%3Cpath d='M0 22q11-10 22 0t23 0 22 0 23 0' fill='none' stroke='%23bfe8e4' stroke-opacity='.11' stroke-width='2'/%3E%3C/svg%3E"),radial-gradient(120% 90% at 50% 0,#1c6f7b,#0d4553 50%,#082a37)}
+body.archipel .beam,body.archipel .floor{display:none}
+/* Ce qui est posé directement sur la mer reste clair. */
+body.archipel .top,body.archipel .hero,body.archipel footer{color:#fbf3dd}
+body.archipel .hero .sub,body.archipel footer{color:#cfe4de}
+body.archipel .startbar .error{color:#ffd1c2}
+body.archipel .icon{background:rgba(251,243,221,.1);border-color:rgba(217,164,65,.55);color:#fbf3dd}
+body.archipel .brand{font-size:1.15rem;letter-spacing:.14em}
+body.archipel .brand b{color:#ffd166}
+body.archipel h1{letter-spacing:.06em;font-weight:700}
+body.archipel h1 span{color:#ffd166;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+body.archipel .panel{border:1px solid #c9962f;box-shadow:0 18px 40px rgba(0,20,28,.45),inset 0 0 0 4px #f4e8c8,inset 0 0 0 5px rgba(122,88,32,.32),inset 0 0 60px rgba(150,110,40,.18)}
+body.archipel .setup h3{font-size:1rem;letter-spacing:.1em;color:#0e6b74;border-bottom:1px solid var(--line);padding-bottom:6px}
+body.archipel .back{background:#f4e8c8;color:#14263f}
+body.archipel button:hover:not(:disabled){border-color:#0e6b74;filter:brightness(1.04)}
+body.archipel input[type=text],body.archipel .players li{background:#fffaec}
+body.archipel [aria-pressed=true]:not(.icon){border-color:#0e6b74;background:#0e6b74;color:#fdf6e3;box-shadow:none}
+body.archipel [aria-pressed=true] small{color:#d8efe9}
+body.archipel .banks button[aria-pressed=true]{background:color-mix(in srgb,var(--c) 22%,#fffaec);color:#14263f;border-color:var(--c);box-shadow:0 0 0 1px var(--c) inset}
+body.archipel .banks [aria-pressed=true] small{color:#56617a}
+body.archipel .cta,body.archipel .bankbtn,body.archipel .askbtn{background:linear-gradient(180deg,#ffdf8a,#d99a26);color:#2b1a02;border:1px solid #7a5820;box-shadow:0 6px 18px rgba(0,20,28,.4),inset 0 1px 0 rgba(255,255,255,.6)}
+body.archipel .cta{display:inline-flex;align-items:center;gap:10px;font-size:1.2rem}
+body.archipel .crew li{background:#f4e8c8;border-color:#c9962f}
+body.archipel .crew li.on{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166,0 0 26px rgba(255,209,102,.55)}
+body.archipel .lamps i{background:#e6d6ae;border-color:color-mix(in srgb,var(--c) 75%,#14263f)}
+body.archipel .lamps svg{stroke:#14263f;opacity:.45}
+body.archipel .lamps i.lit{background:var(--c);border-color:#14263f;box-shadow:0 0 0 2px #fff6d8,0 0 10px var(--c)}
+body.archipel .lamps i.lit svg{stroke:#fff;opacity:1}
+body.archipel .who{color:#14263f;letter-spacing:.06em}
+body.archipel .famhead{color:#fff;border:1px solid rgba(0,0,0,.25);background:linear-gradient(100deg,color-mix(in srgb,var(--c) 82%,#000),color-mix(in srgb,var(--c) 58%,#0a3240))}
+body.archipel .card .q{font-weight:700}
+body.archipel .choices button{background:#fffaec;border-color:var(--line)}
+body.archipel .choices button b{background:#0e6b74;color:#fdf6e3}
+body.archipel .choices button.good{background:#1f7a4d;color:#fff;border-color:#14502f}
+body.archipel .choices button.bad{background:#a83a2c;color:#fff;border-color:#6e211a}
+body.archipel .answer{border-color:#1f7a4d;color:#1f6b45}
+body.archipel .dock .cap{background:#f4e8c8;border:1px solid #c9962f;border-left:8px solid var(--c)}
+body.archipel .cap svg{stroke:color-mix(in srgb,var(--c) 70%,#14263f)}
+body.archipel .cap.prize::after{color:#8a3b14}
+body.archipel kbd{opacity:.55}
+body.archipel dialog{background:#f4e8c8;color:#14263f;border:2px solid #c9962f}
+body.archipel .map{background:linear-gradient(135deg,#e9c56f,#9a6f22 45%,#e9c56f);border:0;padding:10px;box-shadow:0 22px 50px rgba(0,20,28,.55)}
+body.archipel .square{stroke:#f4e8c8}
+body.archipel .shore{stroke:#d9a441;stroke-opacity:.9}
+body.archipel .victory h2,body.archipel .victory .eyebrow{color:#14263f}
+body.archipel .banner{background:#f4e8c8;color:#14263f}
+body.archipel .banner small{color:#56617a}
+body.archipel .banner b{color:color-mix(in srgb,var(--c) 75%,#14263f)}
+
+/* Icônes des boutons d'action. */
+body.archipel #roll::before,body.archipel [data-a=go].cta::before,body.chaine button#bank::before,body.chaine #ask::before,body.chaine [data-a=go].cta::before{
+  content:"";width:24px;height:24px;flex:none;background:currentColor;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}
+body.archipel #roll,body.chaine button#bank,body.chaine #ask{display:flex;align-items:center;justify-content:center;gap:10px}
+body.chaine .cta[data-a=go]{display:inline-flex;align-items:center;gap:12px}
+body.archipel #roll{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='5'/%3E%3Cpath d='M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.500 3.500M15.500 15.500L19 19M19 5l-3.500 3.500M8.500 15.500L5 19'/%3E%3C/svg%3E")}
+body.archipel [data-a=go].cta{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='5' r='2.500'/%3E%3Cpath d='M12 7.500V21M8 11h8M4 14c0 4 3.500 7 8 7s8-3 8-7M2.500 15.500L4 13.500l2 1.500M21.500 15.500L20 13.500 18 15'/%3E%3C/svg%3E")}
+body.chaine button#bank{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Crect x='3' y='4' width='18' height='15' rx='2'/%3E%3Ccircle cx='12' cy='11.500' r='3.500'/%3E%3Cpath d='M12 8v2M6 19v2M18 19v2'/%3E%3C/svg%3E")}
+body.chaine #ask{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4 14h7l-1 8 10-13h-7z' fill='%23000'/%3E%3C/svg%3E")}
+body.chaine [data-a=go].cta{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 4l13 8-13 8z' fill='%23000'/%3E%3C/svg%3E")}
+
+@media(max-width:760px){body.chaine .brand,body.archipel .brand{font-size:.85rem;letter-spacing:.06em}.brand svg{width:28px;height:28px}
+  body.chaine button#bank::before,body.chaine #ask::before{width:18px;height:18px}}
+/* Sur téléphone, les grandes tailles de la Chaîne doivent céder la place. */
+@media(max-width:760px){
+  body.chaine .ladder li{font-size:.82rem;padding:4px 0;min-width:0}
+  body.chaine .stat b{font-size:1.45rem}
+  body.chaine .clock>span{font-size:1.8rem}
+  body.chaine .turnname{font-size:1.6rem}
+}
+/* Le décor (sol et projecteurs, plus larges que l'écran) ne doit pas élargir la page sur téléphone. */
+html{overflow-x:clip}
+.stage{contain:strict}
+@media(max-width:760px){.floor{width:100%}}
+
+/* ================= Organisation des écrans de départ ================= */
+/* En-tête sur une ligne, puis trois colonnes : qui joue, avec quoi, comment. */
+.setup.trois{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.setup.trois>.panel{padding:14px;align-self:stretch}
+.setup.trois h3{font-size:.95rem;margin-bottom:10px}
+.setup .banks{grid-template-columns:1fr;gap:6px}
+.setup .banks button{padding:5px 10px}
+.setup .banks small{font-size:.75rem}
+.setup .seg{gap:6px}
+.setup .seg button{padding:6px 10px;font-size:.86rem}
+.reglages h4{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin:10px 0 5px}
+.reglages h3+h4{margin-top:0}
+.reglages>.sub{margin:10px 0 5px!important;font-size:.8rem}
+.reglages details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.setup .players{max-height:max(150px,calc(100dvh - 390px));overflow:auto;gap:6px}
+.setup .addrow input{min-width:0}
+.setup details .chip{font-size:.78rem}
+
+.hero{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:18px;padding:0;text-align:left}
+.hero>svg{grid-row:span 2}
+.hero h1{margin:0}
+body.chaine .hero h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+body.archipel .hero.phares h1{font-size:clamp(1.9rem,4.5vw,2.9rem)}
+.hero.phares .scene{width:170px;margin:0;border-radius:12px}
+.back{position:absolute;margin-top:4px;z-index:3;font-size:.8rem;padding:5px 11px}
+.startbar{padding-top:8px}
+
+@media(max-width:1060px){.back{position:static;margin:0;align-self:flex-start}}
+@media(max-width:860px){.setup.trois{grid-template-columns:1fr 1fr}.setup.trois>.reglages{grid-column:1/-1}}
+@media(max-width:620px){
+  .setup.trois{grid-template-columns:1fr}
+  .hero{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .hero>svg{grid-row:auto}
+  .hero.phares .scene,.hero.phares p{display:none}
+  .setup .players{max-height:none}
+  .setup .banks{grid-template-columns:1fr 1fr}
+}
+/* Le bouton de départ reste toujours à l'écran, et tout est resserré pour les fenêtres basses. */
+.setup .startbar{position:fixed;left:0;right:0;bottom:0;padding:18px 16px calc(10px + env(safe-area-inset-bottom));z-index:4}
+.startbar .error:empty{display:none}
+body .setup .startbar .cta{padding:11px 34px;font-size:1.15rem}
+.wrap:has(.setup.trois){padding-bottom:84px}
+.wrap:has(.setup.trois),.wrap:has(.setup.trois) #app{gap:8px}
+.wrap:has(.setup.trois) footer{margin-top:6px}
+.setup .banks button{padding:3px 10px;min-height:0;line-height:1.25}
+.setup .banks b{font-size:.84rem}
+.setup .banks small{font-size:.7rem}
+.setup .banks svg{width:22px;height:22px}
+.setup .seg button{padding:4px 9px;font-size:.82rem}
+.setup .addrow input,.setup .addrow button{padding-top:7px;padding-bottom:7px}
+.setup .players{margin-top:8px}
+.setup .players li{padding-block:2px}
+.setup .players .av{width:32px;height:32px;font-size:.95rem}
+.setup .players li button{width:28px;height:28px}
+.setup details{margin-top:8px!important}
+.setup.trois>.panel{padding:12px}
+.setup.trois h3{margin-bottom:8px}
+.reglages h4{margin:8px 0 4px}
+.hero.phares .scene{width:132px}
+.hero>svg:not(.scene){width:96px;height:42px}
+body.chaine .hero h1{font-size:clamp(2.1rem,4.6vw,3.2rem)}
+body.archipel .hero.phares h1{font-size:clamp(1.8rem,3.8vw,2.5rem)}
+.hero .sub{font-size:.9rem}
+@media(min-width:901px){.back{position:absolute;margin-top:4px;align-self:flex-start}}
+@media(max-width:1060px){@media(min-width:901px){.hero{justify-content:end}}}
+
+/* Écran de jeu de la Chaîne sur une fenêtre basse : tout doit tenir, boutons compris. */
+@media(max-height:740px) and (min-width:761px){
+  body.chaine.playing .wrap{padding-block:8px}
+  body.chaine.playing .wrap,body.chaine.playing #app{gap:8px}
+  body.chaine.playing .clock{width:78px;height:78px}
+  body.chaine.playing .clock>span{width:66px;height:66px;font-size:1.7rem}
+  body.chaine.playing .stat{padding-block:4px}
+  body.chaine.playing .stat b{font-size:1.6rem}
+  body.chaine.playing .pod .av{width:32px;height:32px}
+  body.chaine.playing .pod span{padding-top:10px}
+  body.chaine.playing .pod i{height:10px}
+  body.chaine.playing .ladder li{font-size:.95rem;padding-block:1px}
+  body.chaine.playing .panel{padding:10px 16px}
+  body.chaine.playing .qcard{min-height:0;gap:8px}
+  body.chaine.playing .qcard .q{font-size:1.45rem}
+  body.chaine.playing .choices button{padding-block:8px}
+  body.chaine.playing .dock{padding-top:4px}
+  body.chaine.playing .dock button{min-height:48px}
+}
+/* Le menu garde son titre centré : la mise en ligne ne vaut que pour les écrans avec illustration. */
+.hero:not(:has(>svg)){display:block;text-align:center}
+
+/* ================= Verdict et victoires : tout à l'écran ================= */
+body.chaine .board li{border-radius:8px}
+@media(min-width:761px){
+  .panel:has(.board){max-width:900px;width:100%;margin-inline:auto}
+  .panel .board{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+  .board li{padding:5px 10px;gap:10px}
+  .board .av{width:34px;height:34px;font-size:1rem}
+}
+/* Les boutons du verdict restent sous la main, même si la liste est longue. */
+.panel:has(.board) .row{position:sticky;bottom:0;margin-top:10px;padding:8px 0;background:linear-gradient(transparent,var(--bg) 45%);z-index:2}
+/* Fenêtre basse : la victoire des Six Phares se resserre. */
+@media(max-height:760px) and (min-width:761px){
+  .victory{padding-block:12px}
+  .victory .scene{max-width:250px;margin:0 auto 6px}
+  .victory .av.xl{width:60px;height:60px;font-size:1.7rem;margin-bottom:4px}
+  .victory .bigLamps .lamps{scale:1.3;margin:8px 0}
+  .victory .row{margin-top:10px}
+  .victory h2{font-size:1.7rem}
+}
+/* « Lancer le dé » tient sur une ligne. */
+body.archipel button#roll{white-space:nowrap;letter-spacing:.06em;padding-inline:14px}
+/* « hidden » sur body empêchait tous les éléments collants (boutons du bas) de rester à l'écran. */
+body{overflow-x:clip}
+
+/* ================= Le plateau télé de la Chaîne ================= */
+/* Décor : projecteurs doux, mur de diodes, sol lumineux. */
+body.chaine .stage{background:radial-gradient(60% 45% at 50% 58%,rgba(255,46,77,.22),transparent 70%),radial-gradient(120% 70% at 50% -10%,#3d0c1b 0,#16060d 48%,#07050a 80%)}
+body.chaine .stage::before{content:"";position:absolute;inset:0;background:radial-gradient(rgba(255,120,145,.17) 1.2px,transparent 1.8px) 0 0/16px 16px;-webkit-mask:linear-gradient(transparent,#000 25%,transparent 75%);mask:linear-gradient(transparent,#000 25%,transparent 75%)}
+body.chaine .beam{filter:blur(22px);opacity:.5}
+body.chaine .floor{background:radial-gradient(ellipse at 50% 40%,rgba(255,60,90,.28),transparent 62%),repeating-radial-gradient(ellipse,transparent 0 46px,rgba(255,90,115,.16) 47px 48px)}
+
+/* Cagnotte, chrono, banque. */
+body.chaine .stat{border:0;border-radius:6px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),inset 4px 0 0 #ff2e4d}
+body.chaine .stat:last-child{background:linear-gradient(180deg,rgba(255,207,92,.2),rgba(255,207,92,.05));box-shadow:inset 0 0 0 1px rgba(255,207,92,.45),inset -4px 0 0 #ffcf5c}
+
+/* Candidats : la pastille au-dessus, le nom sur son pupitre, sans chevauchement. */
+body.chaine .pods{gap:10px;align-items:stretch}
+body.chaine .pod{translate:none;max-width:130px;gap:4px;justify-content:flex-end}
+body.chaine .pod .av{margin:0;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+body.chaine .pod span{padding:5px 4px;border:0;border-radius:4px;background:linear-gradient(#34202a,#1a0f15);box-shadow:inset 0 2px 0 rgba(255,255,255,.14)}
+body.chaine .pod i{display:none}
+body.chaine .pod.on .av{scale:1.12;box-shadow:0 0 0 3px #ffcf5c,0 0 28px #ffcf5c}
+body.chaine .pod.on span{color:#2a1800;background:linear-gradient(#ffe08a,#f0ac1c);box-shadow:0 0 22px rgba(255,207,92,.55)}
+
+/* La chaîne des gains : des marches nettes, régulières, qui s'illuminent. */
+body.chaine .arena{grid-template-columns:184px 1fr}
+body.chaine .panel.ladder{justify-content:stretch;gap:5px;padding:10px;background:rgba(10,4,8,.72)}
+body.chaine .ladder li,body.chaine .ladder li:nth-child(even){flex:1;display:flex;align-items:center;justify-content:center;margin:0;min-height:0;border:0;border-radius:4px;scale:none;background:#1d0f16;color:#8f707b;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,9px 100%,0 50%)}
+body.chaine .ladder li.done{background:linear-gradient(90deg,#8d0f27,#e0264a,#8d0f27);color:#fff}
+body.chaine .ladder li.next{background:linear-gradient(90deg,#f0ac1c,#ffe79a,#f0ac1c);color:#2a1800;box-shadow:none;font-size:1.45rem;animation:beat 1.6s infinite}
+
+/* Le pupitre central. */
+body.chaine .panel.qcard{position:relative;overflow:hidden;border:0;border-radius:10px;gap:12px;
+  background:radial-gradient(80% 60% at 50% 0,rgba(255,70,100,.22),transparent 70%),linear-gradient(180deg,#210d15,#0f070b);
+  box-shadow:inset 0 0 0 1px rgba(255,130,150,.28),0 24px 50px rgba(0,0,0,.55)}
+body.chaine .qcard::before,body.chaine .qcard::after{content:"";position:absolute;left:12%;right:12%;height:3px;background:linear-gradient(90deg,transparent,#ff4f68,#fff,#ff4f68,transparent)}
+body.chaine .qcard::before{top:0}
+body.chaine .qcard::after{bottom:0;opacity:.6}
+body.chaine .turnname{display:flex;align-self:center;align-items:center;gap:10px;font-size:1.35rem;padding:4px 18px 4px 4px;border-radius:40px;background:rgba(255,255,255,.07)}
+body.chaine .turnname .av{width:34px;height:34px;font-size:1rem}
+body.chaine .turnname em{font:700 .7rem system-ui,sans-serif;letter-spacing:.1em;color:#1b0810;background:#e9eefb;border-radius:3px;padding:1px 5px;vertical-align:middle}
+body.chaine .tag{background:#ff2e4d;color:#fff;border:0;border-radius:3px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;padding:3px 12px}
+body.chaine .choices button{background:linear-gradient(180deg,#2b1520,#1a0c13);border-color:rgba(255,130,150,.35)}
+body.chaine .choices button.good{background:linear-gradient(#1c9a5e,#0d6039);border-color:#7dffb8}
+body.chaine .choices button.bad{background:linear-gradient(#c0213d,#7a1024);border-color:#ff9aaa}
+
+/* La mise : le chiffre qui compte, en très grand. */
+.stake{display:flex;flex-direction:column;align-items:center;gap:2px}
+.stake small{font:700 1rem var(--display);letter-spacing:.34em;text-transform:uppercase;color:#b99ca5}
+.stake strong{font:800 clamp(4rem,15vh,8.5rem)/1 var(--display);color:#f7f3f4;text-shadow:0 0 34px rgba(255,255,255,.25)}
+.stake.hot strong{color:#ffcf5c;text-shadow:0 0 44px rgba(255,190,60,.65);animation:pop .5s cubic-bezier(.2,.8,.3,1.5) both}
+.stake span{color:#d9c3ca;font-size:1.05rem}
+.stake span b{color:#ffcf5c}
+.think i{display:inline-block;width:6px;height:6px;margin-left:5px;border-radius:50%;background:#ff4f68;animation:blink 1s infinite}
+.think i:nth-child(2){animation-delay:.2s}
+.think i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,100%{opacity:.2}40%{opacity:1}}
+body.chaine .note:empty{display:none}
+body.chaine .note.ok,body.chaine .note.ko{align-self:center;padding:5px 20px;border-radius:4px;font-weight:800}
+body.chaine .note.ok{background:rgba(60,220,140,.16);color:#7dffb8;box-shadow:inset 0 0 0 1px rgba(125,255,184,.5)}
+body.chaine .note.ko{background:rgba(255,46,77,.18);color:#ffb3bf;box-shadow:inset 0 0 0 1px rgba(255,120,140,.5)}
+
+@media(max-width:760px){
+  body.chaine .arena{grid-template-columns:1fr}
+  body.chaine .panel.ladder{gap:3px;padding:6px;justify-content:space-between}
+  body.chaine .ladder li,body.chaine .ladder li:nth-child(even){padding:6px 0;clip-path:none}
+  body.chaine .ladder li.next{font-size:.95rem}
+  body.chaine .pods{gap:4px}
+  .stake strong{font-size:4rem}
+  .stake span{font-size:.92rem}
+}
+@media(prefers-reduced-motion:reduce){body.chaine .ladder li.next,.stake.hot strong,.think i{animation:none}}
+@media(min-width:761px){body.chaine .dock{background:none}}
+
+/* ================= Le plateau des Six Phares ================= */
+/* Pions */
+body.archipel .ship text{font:900 13px system-ui,sans-serif;fill:#14263f}
+body.archipel .ship .here,body.archipel .ship .pin{display:none}
+body.archipel .ship.me .pin{display:block;fill:#ffd166;stroke:#14263f;stroke-width:2;stroke-linejoin:round}
+body.archipel .ship.me .here{display:block;fill:none;stroke:#ffd166;stroke-width:4;animation:beacon 1.5s ease-in-out infinite}
+body.archipel .ship.me .hullg{filter:drop-shadow(0 0 6px #ffd166)}
+
+/* Équipages : de vraies cartes, avec le score bien lisible. */
+body.archipel .crew li{min-width:220px;gap:12px;padding:6px 14px 6px 8px;border-radius:14px}
+body.archipel .crew li.on{background:linear-gradient(180deg,#fff3c4,#ffd978)}
+body.archipel .crew li>div:nth-child(2){flex:1}
+body.archipel .crew .score{font:700 1.5rem var(--display);color:#14263f;line-height:1}
+body.archipel .crew .score i{font-size:.85rem;font-style:normal;color:#56617a}
+
+/* Carnet de bord : rose des vents en filigrane et double filet. */
+body.archipel .panel.card{position:relative;isolation:isolate;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-100 -100 200 200' fill='none' stroke='%237a5820' stroke-opacity='.17'%3E%3Ccircle r='86'/%3E%3Ccircle r='78' stroke-dasharray='2 6' stroke-width='5'/%3E%3Ccircle r='46'/%3E%3Cpath d='M0-96L14-14 96 0 14 14 0 96-14 14-96 0-14-14z' fill='%237a5820' fill-opacity='.08'/%3E%3Cpath d='M48-48L12 0 48 48 0 12-48 48-12 0-48-48 0-12z'/%3E%3C/svg%3E") center/min(86%,330px) no-repeat,
+  radial-gradient(120% 100% at 50% 0,#fdf6e0,#efdfb4)}
+body.archipel .who{flex-direction:column;gap:6px;font-size:1.3rem}
+body.archipel .who .av{width:58px;height:58px;font-size:1.6rem;box-shadow:0 0 0 3px #fdf6e0,0 0 0 6px #c9962f,0 8px 18px rgba(20,38,63,.3)}
+body.archipel .card.ask .who,body.archipel .card.told .who,body.archipel .card.pick .who{flex-direction:row;font-size:1.05rem}
+body.archipel .card.ask .who .av,body.archipel .card.told .who .av,body.archipel .card.pick .who .av{width:30px;height:30px;font-size:.85rem;box-shadow:0 0 0 2px #c9962f}
+body.archipel .card.roll .q,body.archipel .card.rolling .q,body.archipel .card.move .q,body.archipel .card.sail .q{font-size:clamp(1.8rem,3vw,2.5rem)}
+.progress{display:flex;flex-direction:column;align-items:center;gap:2px}
+body.archipel .progress .lamps{scale:1.5;margin:8px 0 10px}
+body.archipel .progress small{color:#56617a;letter-spacing:.06em}
+body.archipel .note.ok,body.archipel .note.ko{align-self:center;padding:5px 18px;border-radius:30px;font-weight:700}
+body.archipel .note.ok{background:#1f7a4d;color:#fff}
+body.archipel .note.ko{background:#a83a2c;color:#fff}
+
+/* Le dé posé sur son compas de laiton. */
+body.archipel .dice{position:relative;isolation:isolate}
+body.archipel .dice::before{content:"";position:absolute;left:50%;top:50%;width:112px;height:112px;translate:-50% -50%;border-radius:50%;z-index:-1;
+  background:radial-gradient(circle,#0a3240 52%,transparent 53%),repeating-conic-gradient(#e9c56f 0 3deg,#8a621d 3deg 30deg);box-shadow:0 0 0 3px #e9c56f,0 10px 24px rgba(0,20,28,.55)}
+body.archipel .dice:not(:disabled)::after{content:"";position:absolute;left:50%;top:50%;width:122px;height:122px;translate:-50% -50%;border-radius:50%;border:2px solid #ffd166;animation:ripple 1.6s ease-out infinite;pointer-events:none}
+@keyframes ripple{from{scale:.9;opacity:1}to{scale:1.18;opacity:0}}
+body.archipel button#roll{font-size:1.25rem;min-height:56px}
+
+@media(max-width:860px){body.archipel .crew li{min-width:0}body.archipel .crew .score{font-size:1.1rem}}
+@media(min-width:861px) and (max-height:760px){
+  body.archipel .card .who .av{width:44px;height:44px;font-size:1.2rem}
+  body.archipel .card.roll,body.archipel .card.rolling{gap:6px;padding-block:10px}
+  body.archipel .side:has(.card.move) .dice::before,body.archipel .side:has(.card.sail) .dice::before{width:104px;height:104px}
+}
+@media(prefers-reduced-motion:reduce){body.archipel .ship.me .here,body.archipel .dice::after{animation:none}}
+body.archipel .side .dock #roll{flex:1 1 100%;width:100%;max-width:none}
+body.archipel .note:not(.ok):not(.ko){color:#56617a;font-style:italic}
+/* Fenêtre basse : la question, les quatre réponses et le résultat tiennent sans défiler. */
+@media(min-width:861px) and (max-height:760px){
+  body.archipel .side .card.ask,body.archipel .side .card.told{gap:6px;padding:8px 14px}
+  body.archipel .card.ask .who,body.archipel .card.told .who{font-size:.9rem}
+  body.archipel .card.ask .who .av,body.archipel .card.told .who .av{width:22px;height:22px;font-size:.7rem}
+  body.archipel .card .famhead{padding:5px 12px}
+  body.archipel .card .famhead svg{width:24px;height:24px}
+  body.archipel .card.ask .q,body.archipel .card.told .q{font-size:1.12rem;line-height:1.2}
+  body.archipel .card .choices{gap:5px}
+  body.archipel .card .choices button{padding:5px 12px;font-size:.95rem;min-height:0}
+  body.archipel .card .choices button b{width:22px;height:22px;font-size:.75rem}
+  body.archipel .card.told .note{margin:0;padding:3px 14px;min-height:0;font-size:.9rem}
+  body.archipel .card.told~.dock button{min-height:40px;padding-block:6px}
+}
+
+/* ================= Enchaînements et reprise rapide ================= */
+button.count{position:relative;overflow:hidden}
+button.count::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:5px;margin:0;background:currentColor;opacity:.55;transform-origin:left;animation:countdown var(--t) linear forwards}
+@keyframes countdown{to{transform:scaleX(0)}}
+.quick{text-align:center;display:flex;flex-direction:column;gap:6px}
+.quick small{color:var(--mut)}
+.quick div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.quick button{font-weight:800;border-radius:30px;padding:9px 20px}
+/* Menu : la reprise rapide tient au-dessus des deux jeux. */
+.quick{margin-top:-4px;gap:4px}
+.quick small{font-size:.8rem}
+/* Fenêtre basse : illustrations du menu réduites pour garder les boutons « Jouer » visibles. */
+@media(min-width:761px) and (max-height:760px){
+  .games button>svg{width:auto;max-width:100%;height:28vh;margin-inline:auto}
+}
+
+/* ================= Carte de question des Six Phares ================= */
+/* Bandeau en haut, question au centre en grand, quatre grandes réponses en bas : toute la carte sert. */
+body.archipel .side .card.ask,body.archipel .side .card.told{justify-content:flex-start;gap:12px;padding:14px;background:radial-gradient(120% 100% at 50% 0,#fdf6e0,#efdfb4)}
+body.archipel .card.ask .who,body.archipel .card.told .who{position:absolute;top:24px;right:24px;z-index:2;gap:7px;padding:3px 12px 3px 3px;border-radius:30px;background:#fdf6e3;font-size:.8rem;color:#14263f}
+body.archipel .card.ask .who .av,body.archipel .card.told .who .av{width:24px;height:24px;font-size:.75rem;box-shadow:none}
+body.archipel .card .famhead{flex:none;align-items:center;margin:0;padding:clamp(10px,2.4vh,20px) 16px;border-radius:14px;text-align:left;box-shadow:0 8px 18px rgba(20,38,63,.22)}
+body.archipel .card .famhead div{padding-right:92px}
+body.archipel .card .famhead svg{width:38px;height:38px;flex:none}
+body.archipel .card .famhead b{font-size:clamp(1rem,2.6vh,1.35rem);line-height:1.15}
+body.archipel .card.ask .q,body.archipel .card.told .q{flex:1;display:flex;align-items:center;justify-content:center;font-size:clamp(1.25rem,3.9vh,2.1rem);line-height:1.3;padding:6px 4px}
+body.archipel .card .choices{flex:none;grid-template-columns:1fr 1fr;gap:10px}
+body.archipel .card .choices button{min-height:clamp(52px,11vh,100px);padding:8px 12px;gap:10px;border-radius:14px;border-width:2px;font-size:clamp(.95rem,2.5vh,1.2rem);font-weight:700;line-height:1.2;box-shadow:0 3px 0 rgba(122,88,32,.28);transition:transform .12s,border-color .12s,box-shadow .12s}
+body.archipel .card .choices button b{width:28px;height:28px;font-size:.85rem}
+body.archipel .card .choices button:hover:not(:disabled){transform:translateY(-2px);border-color:#0e6b74;box-shadow:0 6px 12px rgba(14,107,116,.25)}
+body.archipel .card .choices button:disabled:not(.good):not(.bad){opacity:.55}
+body.archipel .card .answer{align-self:stretch;text-align:center;padding:14px;font-size:1.5rem;border-width:2px}
+body.archipel .card.told .note{flex:none;margin:0;align-self:stretch;text-align:center;border-radius:10px;padding:8px 14px}
+@media(min-width:861px) and (max-height:760px){
+  body.archipel .side .card.ask,body.archipel .side .card.told{gap:7px;padding:10px}
+  body.archipel .card.ask .who,body.archipel .card.told .who{top:17px;right:18px}
+  body.archipel .card .famhead{padding:7px 12px}
+  body.archipel .card .famhead svg{width:28px;height:28px}
+  body.archipel .card.ask .q,body.archipel .card.told .q{font-size:clamp(1.1rem,3.4vh,1.4rem)}
+  body.archipel .card .choices{gap:7px}
+  body.archipel .card .choices button{min-height:50px;padding:5px 10px}
+  body.archipel .card.told .note{padding:4px 12px}
+}
+@media(max-width:860px){
+  body.archipel .card .choices{grid-template-columns:1fr}
+  body.archipel .card .choices button{min-height:52px}
+}
+
+/* ================= Décors 3D ================= */
+#fx{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0}
+#fx.on{opacity:1;transition:opacity .9s ease}
+body.gl .beam,body.gl .floor,body.gl .stage::before{display:none}
+body.gl.archipel .stage{background:#0a3240}
+/* Panneaux en verre fumé pour laisser vivre le décor. */
+body.gl.chaine .panel{background:rgba(24,9,15,.66);backdrop-filter:blur(7px)}
+body.gl.chaine .panel.qcard{background:radial-gradient(80% 60% at 50% 0,rgba(255,70,100,.16),transparent 70%),rgba(18,8,12,.52);backdrop-filter:blur(3px)}
+body.gl.chaine .panel.ladder{background:rgba(10,4,8,.6)}
+body.gl.chaine .qcard .q,body.gl.chaine .stake{text-shadow:0 2px 14px rgba(0,0,0,.85)}
+body.gl.chaine .hero h1{text-shadow:0 4px 30px rgba(0,0,0,.8)}
+/* Relief sous le pointeur, avec un reflet. */
+.games button,body.archipel .map{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out,box-shadow .25s,filter .25s}
+.games button{position:relative;box-shadow:0 26px 50px rgba(0,0,0,.45)}
+.games button::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0),rgba(255,255,255,.22),transparent 45%)}
+.games button:hover::after{opacity:1}
+/* Calque des transitions et victoires : au-dessus de tout, sans gêner les clics. */
+#cine{position:fixed;inset:0;width:100%;height:100%;z-index:30;pointer-events:none}
+
+/* ================= Menu : les deux cartes ================= */
+.games{gap:24px}
+.games .g-chain,.games .g-board{gap:10px;padding:10px 10px 22px;border-radius:26px;border-width:1px}
+.games button:hover{filter:none}
+.games button.has3d>svg{display:none}
+.games canvas.art{display:block;width:100%;aspect-ratio:2/1;border-radius:18px}
+.games .g-chain canvas.art{background:radial-gradient(60% 90% at 50% 0,rgba(255,66,96,.42),transparent 70%),linear-gradient(105deg,transparent 14%,rgba(255,220,228,.09) 22%,transparent 33%,transparent 67%,rgba(255,220,228,.09) 78%,transparent 86%),linear-gradient(180deg,#220912,#0b0408);box-shadow:inset 0 0 0 1px rgba(255,120,140,.22)}
+.games .g-board canvas.art{background:linear-gradient(180deg,#06212f 0,#0d5161 52%,#2a8b93 68%,#14707f 100%);box-shadow:inset 0 0 0 1px rgba(217,164,65,.6)}
+.games .g-chain{background:linear-gradient(170deg,#321019,#110609 70%);border-color:rgba(255,90,115,.4);box-shadow:0 26px 50px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,200,210,.14)}
+.games .g-board{background:linear-gradient(170deg,#fbf3da,#eadab0);border-color:#c9973a;box-shadow:0 26px 50px rgba(0,0,0,.5),inset 0 0 0 4px #f8eed2,inset 0 0 0 5px rgba(201,151,58,.55)}
+.games .g-chain:hover{border-color:#ff6079;box-shadow:0 34px 70px rgba(0,0,0,.55),0 0 44px rgba(255,46,77,.3),inset 0 1px 0 rgba(255,200,210,.2)}
+.games .g-board:hover{border-color:#e8b955;box-shadow:0 34px 70px rgba(0,0,0,.55),0 0 44px rgba(232,185,85,.34),inset 0 0 0 4px #f8eed2,inset 0 0 0 5px rgba(201,151,58,.8)}
+/* Filet et losange sous chaque titre. */
+.games b{position:relative;margin-top:6px;padding-bottom:13px}
+.games b::before{content:"";position:absolute;left:50%;bottom:2px;width:96px;height:1px;translate:-50% 0;background:linear-gradient(90deg,transparent,currentColor,transparent);opacity:.45}
+.games b::after{content:"";position:absolute;left:50%;bottom:-1px;width:7px;height:7px;translate:-50% 0;rotate:45deg;background:#ff4a63}
+.games .g-board b::after{background:#c9973a}
+.games button::after{background:radial-gradient(380px circle at var(--mx,50%) var(--my,0),rgba(255,190,200,.12),transparent 50%)}
+.games .g-board::after{background:radial-gradient(380px circle at var(--mx,50%) var(--my,0),rgba(255,214,130,.16),transparent 50%)}
+.games em{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 16px rgba(0,0,0,.28);transition:letter-spacing .25s,padding .25s}
+.games button:hover em{padding-inline:40px;letter-spacing:.22em}
+@media(min-width:761px) and (max-height:760px){
+  .games canvas.art{height:28vh;width:auto;aspect-ratio:2/1;max-width:100%}
+  .games .g-chain,.games .g-board{gap:6px;padding-bottom:16px}
+}
+
+/* ================= La Chaîne : écran de jeu « plateau télé » ================= */
+/* Le décor s'efface pendant la manche pour ne jamais gêner la lecture. */
+body.chaine.playing #fx.on{opacity:.3;filter:blur(3px)}
+body.chaine.playing .qcard{position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto 1fr auto auto;gap:10px 12px;align-items:center;padding:14px 16px 12px;border-radius:20px;border:1px solid rgba(255,120,140,.28);background:radial-gradient(75% 55% at 50% 40%,rgba(255,62,94,.2),transparent 72%),linear-gradient(180deg,#220d16,#10070c);box-shadow:inset 0 1px 0 rgba(255,220,228,.16),inset 0 0 60px rgba(0,0,0,.45),0 18px 40px rgba(0,0,0,.45)}
+body.chaine.playing .qcard::before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,#ff5a74,#fff,#ff5a74,transparent)}
+body.chaine.playing .qcard>.turnname{grid-area:1/1;display:flex;align-items:center;gap:8px;margin:0;padding:3px 14px 3px 3px;border-radius:30px;background:rgba(255,255,255,.07);font-size:1.15rem}
+body.chaine.playing .qcard>.turnname .av{width:30px;height:30px;font-size:.85rem}
+body.chaine.playing .qcard>.tag{grid-area:1/3;margin:0;justify-self:end;border-radius:30px;padding:6px 14px}
+body.chaine.playing .qcard>.q{grid-column:1/-1;grid-row:2;align-self:center;font-size:clamp(1.35rem,4.4vh,2.4rem);line-height:1.25;text-wrap:balance;padding:0 3%}
+body.chaine.playing .qcard>.stake{grid-column:1/-1;grid-row:2/4;align-self:center}
+body.chaine.playing .qcard .stake strong{font-size:clamp(3.4rem,15vh,7rem);line-height:1;background:linear-gradient(180deg,#fff 25%,#ffb9c3);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 24px rgba(255,46,77,.45))}
+body.chaine.playing .qcard .stake.hot strong{background-image:linear-gradient(180deg,#fff0bd 20%,#f2a81d);filter:drop-shadow(0 8px 24px rgba(255,190,50,.45))}
+body.chaine.playing .qcard>.choices,body.chaine.playing .qcard>.answer{grid-column:1/-1;grid-row:3}
+body.chaine.playing .qcard>div:has(>[data-a=skip]),body.chaine.playing .qcard>.sub{grid-column:1/-1;grid-row:4}
+body.chaine.playing .qcard>.note{grid-column:1/-1;grid-row:4;margin:0;min-height:1.5em}
+body.chaine.playing .choices{gap:10px}
+body.chaine.playing .choices button{min-height:clamp(50px,11vh,88px);padding:8px 16px;gap:14px;border-radius:14px;border:1px solid rgba(255,150,165,.28);background:linear-gradient(180deg,#3a1a26,#22101a);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 4px 0 #0b0407;font-size:clamp(1rem,2.6vh,1.3rem);color:#fff;opacity:1;transition:transform .12s,border-color .12s,background .2s}
+body.chaine.playing .choices button b{width:32px;height:32px;border-radius:9px;background:linear-gradient(180deg,#ff6b81,#d51c3b);color:#fff;font-size:.95rem}
+body.chaine.playing .choices button:hover:not(:disabled){transform:translateY(-2px);border-color:#ff8294;background:linear-gradient(180deg,#4d2232,#2c1420)}
+body.chaine.playing .choices button.good{background:linear-gradient(180deg,#1d9a63,#0d5c3a);border-color:#57f2a0;box-shadow:0 0 28px rgba(87,242,160,.45)}
+body.chaine.playing .choices button.bad{background:linear-gradient(180deg,#b9233c,#6d0f20);border-color:#ff8294}
+body.chaine.playing .choices button.good b,body.chaine.playing .choices button.bad b{background:rgba(255,255,255,.22)}
+body.chaine.playing .choices:has(.good) button:not(.good):not(.bad){opacity:.4}
+
+@media(min-width:761px){
+  /* Tout l'écran de manche tient dans la fenêtre, sans défilement. */
+  body.chaine.playing .wrap{height:100vh;height:100dvh;min-height:500px;overflow:hidden}
+  body.chaine.playing #app:has(.arena){display:flex;flex-direction:column;justify-content:flex-start;gap:10px;flex:1;min-height:0;margin-top:-52px}
+  body.chaine.playing #app:has(.arena)>*{flex:none}
+  /* La cagnotte, le chrono et la banque partagent la ligne du titre. */
+  body.chaine.playing #app:has(.arena) .hud{padding:0 222px 0 200px;gap:10px}
+  body.chaine.playing .hud .stat{padding-block:3px}
+  body.chaine.playing .hud .stat b{font-size:1.6rem;line-height:1}
+  body.chaine.playing .clock{width:70px;height:70px}
+  body.chaine.playing .clock>span{width:60px;height:60px;font-size:1.55rem}
+  body.chaine.playing .pods{gap:8px}
+  body.chaine.playing .pod{flex-direction:row;justify-content:flex-start;align-items:center;gap:8px;max-width:150px;padding:4px 10px 4px 4px;border-radius:30px;background:linear-gradient(#2c1a23,#170d13);box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+  body.chaine.playing .pod .av{width:30px;height:30px;font-size:.85rem;scale:1}
+  body.chaine.playing .pod span{width:auto;padding:0;background:none;box-shadow:none;color:inherit}
+  body.chaine.playing .pod.on{background:linear-gradient(180deg,#ffe08a,#e7a21c);color:#2a1700;box-shadow:0 0 24px rgba(255,190,50,.45)}
+  body.chaine.playing .pod.on .av{box-shadow:0 0 0 2px #2a1700}
+  body.chaine.playing #app .arena{flex:1;min-height:0;grid-template-rows:minmax(0,1fr)}
+  body.chaine.playing .ladder{position:relative;justify-content:space-between;gap:4px;padding:10px;min-height:0;border-radius:20px;background:linear-gradient(180deg,#1c0c14,#0e060a)}
+  body.chaine.playing .ladder li,body.chaine.playing .ladder li:nth-child(even){flex:1;display:grid;place-items:center;margin:0;max-height:58px;min-height:0;padding:0;border:1px solid #3d1e2a;border-radius:30px;background:#180b12;font-size:clamp(.9rem,2.8vh,1.3rem);scale:1;clip-path:none}
+  body.chaine.playing .ladder li.done{border-color:#ff8294;background:linear-gradient(180deg,#8d2238,#56101f);color:#fff}
+  body.chaine.playing .ladder li.next{border-color:#ffe08a;background:linear-gradient(180deg,#ffe08a,#e7a21c);color:#2a1700;box-shadow:0 0 22px rgba(255,190,50,.55)}
+  body.chaine.playing #app .dock{margin:0;padding-bottom:4px}
+}
+/* L'éclair de réponse reste un liseré, sans voiler l'écran. */
+.flash.ok,.flash.ko,.flash.bank{box-shadow:inset 0 0 70px 6px var(--ok)}
+.flash.ko{box-shadow:inset 0 0 70px 6px var(--ko)}
+.flash.bank{box-shadow:inset 0 0 90px 10px var(--amber)}
+@media(min-width:761px){
+  body.chaine.playing #app:has(.arena) .hud{padding:0 222px 0 248px}
+  body.chaine.playing .hud .stat small{white-space:nowrap}
+}
+@media(max-width:760px){
+  body.chaine.playing .qcard{gap:8px;padding:10px}
+  body.chaine.playing .qcard>.q{font-size:1.3rem;padding:4px 0}
+  body.chaine.playing .choices{gap:8px}
+  body.chaine.playing .choices button{min-height:46px;padding-block:6px;font-size:1rem}
+}
+
+/* ================= Marque discrète des joueurs IA : une étincelle ================= */
+.av.ai{position:relative}
+.av.ai::after{content:"";position:absolute;right:-4px;bottom:-3px;width:42%;height:42%;min-width:13px;min-height:13px;max-width:28px;max-height:28px;border-radius:50%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 16 16'%3E%3Ccircle r='7.500' fill='%23130d18' stroke='%23ffffff' stroke-opacity='.35' stroke-width='.8'/%3E%3Cpath fill='%23bfeaff' d='M0-5C.6-1.6 1.6-.6 5 0C1.6.6.6 1.6 0 5C-.6 1.6-1.6.6-5 0C-1.6-.6-.6-1.6 0-5Z'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation:aiglow 3.6s ease-in-out infinite}
+@keyframes aiglow{50%{filter:drop-shadow(0 0 4px #8fdcff)}}
+.ship .aimark circle{fill:#130d18;stroke:#fdf6e3;stroke-width:1}
+.ship .aimark path{fill:#bfeaff;stroke:none}
+@media(prefers-reduced-motion:reduce){.av.ai::after{animation:none}}
+.count-qs{margin:0;text-align:center;font-size:.72rem;letter-spacing:.12em;color:var(--mut);opacity:.7}
+
+/* Prénom modifiable : se lit comme du texte, le crayon signale qu'on peut cliquer. */
+.players .pname{flex:1;min-width:0;width:100%;font:inherit;font-weight:700;color:inherit;border:1px solid transparent;border-radius:8px;padding:3px 26px 3px 6px;cursor:text;text-overflow:ellipsis;box-shadow:none;min-height:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-4L16 5l3 3L8 19z'/%3E%3C/svg%3E") right 6px center/14px no-repeat transparent}
+.players .pname:hover{border-color:rgba(136,136,136,.45)}
+.players .pname:focus{outline:2px solid #ffcf5c;outline-offset:1px;background-color:rgba(136,136,136,.14)}
+
+/* Score du duel : les noms d'un côté, les points en grand au centre. */
+.final-score{display:grid;grid-template-columns:1fr auto auto auto 1fr;align-items:center;gap:12px;margin:6px 0}
+.final-score span{font-weight:700;color:var(--mut);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.final-score span:last-child{text-align:left}
+.final-score b{min-width:1.7em;padding:2px 8px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);font:800 1.6rem var(--display);text-align:center;font-variant-numeric:tabular-nums}
+.final-score i{font-style:normal;color:var(--mut)}
+
+/* Port central : les six catégories sur deux colonnes, pour tenir à l'écran. */
+.side:has(.card.pick) .dock{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.side:has(.card.pick) .dock .cap{min-height:48px;gap:8px;padding:6px 8px;font-size:.86rem;line-height:1.2;text-align:left}
+
+/* Cinq ou six équipages : une seule rangée de cartes compactes, le plateau et le dé restent à l'écran. */
+@media(min-width:861px){
+  body.archipel .crew:has(li:nth-child(5)){display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+  body.archipel .crew:has(li:nth-child(5)) li{min-width:0;gap:6px;padding:4px 7px 4px 5px;border-radius:12px}
+  body.archipel .crew:has(li:nth-child(5)) .av{width:26px;height:26px;font-size:.72rem}
+  body.archipel .crew:has(li:nth-child(5)) li>div:nth-child(2){min-width:0}
+  body.archipel .crew:has(li:nth-child(5)) li>div>span:not(.lamps){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.84rem}
+  body.archipel .crew:has(li:nth-child(5)) .lamps{display:grid!important;grid-template-columns:repeat(6,minmax(0,13px));gap:1px}
+  body.archipel .crew:has(li:nth-child(5)) .lamps i{width:auto;height:auto;aspect-ratio:1;border-width:1px}
+  body.archipel .crew:has(li:nth-child(5)) .lamps svg{width:8px;height:8px}
+  body.archipel .crew:has(li:nth-child(5)) .score{font-size:1.15rem}
+  body.archipel .crew:has(li:nth-child(5)) .score i{display:block;font-size:.66rem;text-align:right}
+}
+
+/* Partie en cours : la reprise passe avant « nouvelle partie ». */
+.quick.resume button{border:2px solid #ffd166;box-shadow:0 0 18px rgba(255,209,102,.3)}
+.quick.resume button span{display:block;font-weight:400;font-size:.78rem;opacity:.75}
+
+/* Huit catégories (la Chaîne) : deux colonnes, pour ne pas glisser sous le bouton de départ. */
+@media(min-width:861px){
+  .banks:has(button:nth-child(7)){display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .banks:has(button:nth-child(7)) button{gap:8px;padding:6px 8px;min-width:0}
+  .banks:has(button:nth-child(7)) svg{width:20px;height:20px}
+  .banks:has(button:nth-child(7)) b{font-size:.8rem}
+  .banks:has(button:nth-child(7)) small{font-size:.7rem}
+}
+
+/* Onglets « Catégories » / « Soirée à thème ». */
+.seg.modes{margin-bottom:10px}
+
+/* Soirée à thème aux Six Phares : la légende des couleurs, au réglage et pendant la partie. */
+.key{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;margin:8px 0 0;padding:0;width:100%;text-align:left}
+.key li{border-left:8px solid var(--c);border-radius:6px;padding:2px 8px;font-size:.78rem;line-height:1.25;background:color-mix(in srgb,var(--c) 16%,transparent)}
+.progress .key li{font-size:.85rem;padding:5px 9px}
+.progress .key li.lit{background:var(--c);color:#06101f;font-weight:700}
+.progress .key li.lit::after{content:' ✓'}
+body.archipel .banks:has(~ .key) small{display:none}
+.key li{display:flex;align-items:center;gap:6px}
+.key svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.progress .key svg{width:19px;height:19px}
+.progress .key li.lit::after{margin-left:auto}

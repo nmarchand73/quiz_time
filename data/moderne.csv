@@ -1,0 +1,225 @@
+theme;niveau;question;reponse;fausse1;fausse2;fausse3
+Informatique;0;Que signifie le sigle « IA » ?;Intelligence artificielle;Interface automatique;Information avancée;Internet accéléré
+Informatique;0;Quelle entreprise a créé l'assistant ChatGPT ?;OpenAI;Google;Meta;Apple
+Informatique;0;Quelle entreprise développe l'assistant Claude ?;Anthropic;Microsoft;Amazon;IBM
+Informatique;0;Comment s'appelle l'assistant d'intelligence artificielle de Google ?;Gemini;Copilot;Siri;Alexa
+Informatique;0;Quel est le nom de l'assistant vocal d'Apple ?;Siri;Alexa;Cortana;Bixby
+Informatique;0;Quel est le nom de l'assistant vocal d'Amazon ?;Alexa;Siri;Cortana;Bixby
+Informatique;0;Comment appelle-t-on le texte que l'on écrit pour demander quelque chose à une IA ?;Un prompt;Un cookie;Un pixel;Un pare-feu
+Informatique;0;Comment appelle-t-on un programme qui dialogue avec les internautes ?;Un agent conversationnel;Un navigateur;Un antivirus;Un tableur
+Informatique;0;Comment nomme-t-on une vidéo truquée par intelligence artificielle imitant une personne ?;Un deepfake;Un spam;Un podcast;Un hashtag
+Informatique;0;Quel assistant d'IA Microsoft a-t-il intégré à Windows ?;Copilot;Clippy Pro;Watson;Gemini
+Informatique;0;Quel champion d'échecs a été battu par l'ordinateur Deep Blue en 1997 ?;Garry Kasparov;Anatoli Karpov;Bobby Fischer;Magnus Carlsen
+Informatique;1;Quelle entreprise avait conçu l'ordinateur Deep Blue ?;IBM;Intel;Apple;Microsoft
+Informatique;1;À quel jeu le programme AlphaGo a-t-il battu Lee Sedol en 2016 ?;Le go;Les échecs;Le poker;Le shogi
+Informatique;1;Quel laboratoire a créé AlphaGo ?;DeepMind;OpenAI;Mistral AI;Boston Dynamics
+Informatique;1;Quel mathématicien britannique a proposé en 1950 un test de l'intelligence des machines ?;Alan Turing;Charles Babbage;John von Neumann;George Boole
+Informatique;2;En quelle année a eu lieu la conférence de Dartmouth, qui a popularisé l'expression « intelligence artificielle » ?;1956;1946;1969;1981
+Informatique;2;Qui est à l'origine de l'expression « intelligence artificielle » ?;John McCarthy;Alan Turing;Norbert Wiener;Claude Shannon
+Informatique;1;Comment s'appelle l'entreprise française d'IA qui propose l'assistant Le Chat ?;Mistral AI;Dassault Systèmes;Criteo;OVHcloud
+Informatique;1;Que désigne le sigle anglais « LLM » en intelligence artificielle ?;Un grand modèle de langage;Une mémoire à faible latence;Un réseau local sans fil;Un logiciel libre de montage
+Informatique;1;Comment appelle-t-on les erreurs inventées avec assurance par une IA ?;Des hallucinations;Des mirages numériques;Des bogues fantômes;Des rêveries
+Informatique;1;Comment nomme-t-on l'étape au cours de laquelle un modèle apprend à partir de données ?;L'entraînement;La compilation;La défragmentation;Le formatage
+Informatique;1;Comment appelle-t-on les éléments de base d'un réseau qui imite le cerveau ?;Des neurones artificiels;Des synapses logiques;Des transistors vivants;Des cellules virtuelles
+Informatique;1;Quelle entreprise conçoit les processeurs graphiques les plus utilisés pour entraîner les IA ?;Nvidia;Nokia;Logitech;Canon
+Informatique;2;Que signifie le « T » de « GPT » ?;Transformer;Texte;Traitement;Terminal
+Informatique;2;Quel article de 2017 a présenté l'architecture Transformer ?;Attention Is All You Need;The Master Algorithm;Computing Machinery and Intelligence;Deep Blue Rising
+Informatique;2;Quel système de DeepMind prédit la forme tridimensionnelle des protéines ?;AlphaFold;AlphaZero;AlphaStar;AlphaCode
+Informatique;2;Quel chercheur français a reçu le prix Turing 2018 pour ses travaux sur l'apprentissage profond ?;Yann Le Cun;Cédric Villani;Serge Abiteboul;Joseph Sifakis
+Sciences;2;Quel pionnier des réseaux de neurones a reçu le prix Nobel de physique 2024 ?;Geoffrey Hinton;Yoshua Bengio;Andrew Ng;Sam Altman
+Sciences;2;Quel dirigeant de DeepMind a partagé le prix Nobel de chimie 2024 ?;Demis Hassabis;Sam Altman;Satya Nadella;Jensen Huang
+Informatique;1;Qui est le directeur général d'OpenAI ?;Sam Altman;Sundar Pichai;Satya Nadella;Tim Cook
+Informatique;2;Qui est le cofondateur et patron de Nvidia ?;Jensen Huang;Lisa Su;Pat Gelsinger;Andy Jassy
+Informatique;1;Quel règlement européen adopté en 2024 encadre l'intelligence artificielle ?;L'AI Act;Le RGPD;Le Digital Markets Act;La directive e-commerce
+Informatique;1;Quel outil d'OpenAI génère des images à partir d'une description ?;DALL-E;Photoshop;Blender;Excel
+Informatique;1;Quel nom porte l'outil d'OpenAI capable de générer des vidéos ?;Sora;Whisper;Codex;Jukebox
+Informatique;2;Comment s'appelle le modèle d'OpenAI qui transcrit la parole en texte ?;Whisper;Sora;Midjourney;Llama
+Informatique;2;Quelle famille de modèles à poids ouverts Meta a-t-elle publiée ?;Llama;Gemma;Phi;Grok
+Informatique;2;Comment s'appelle l'assistant de l'entreprise xAI fondée par Elon Musk ?;Grok;Jarvis;Bard;Copilot
+Informatique;1;Comment appelle-t-on la branche de l'IA où un programme apprend à partir d'exemples ?;L'apprentissage automatique;La programmation linéaire;La virtualisation;La cryptographie
+Informatique;2;Dans l'apprentissage par renforcement, qu'est-ce qui guide la machine ?;Des récompenses;Des cookies;Des pare-feu;Des mots de passe
+Informatique;2;Comment nomme-t-on l'unité de texte que traite un modèle de langage ?;Un jeton;Un pixel;Un octet;Un paquet
+Informatique;2;Quel écrivain a formulé les « trois lois de la robotique » ?;Isaac Asimov;Arthur C. Clarke;Philip K. Dick;Jules Verne
+Informatique;1;Dans le film « 2001, l'Odyssée de l'espace », comment se nomme l'ordinateur de bord ?;HAL 9000;Skynet;Mother;WOPR
+Informatique;0;Dans la saga « Terminator », comment s'appelle l'intelligence artificielle hostile ?;Skynet;HAL;Matrix;Ultron
+Informatique;0;Comment appelle-t-on un véhicule capable de rouler sans conducteur ?;Un véhicule autonome;Un véhicule hybride;Un véhicule décapotable;Un véhicule amphibie
+Informatique;2;Quelle entreprise, filiale d'Alphabet, exploite des taxis sans chauffeur ?;Waymo;Uber;Lyft;Rivian
+Informatique;2;Quelle entreprise s'est fait connaître par son chien-robot Spot ?;Boston Dynamics;iRobot;Parrot;SoftBank Vision
+Informatique;0;Que signifie « Wi-Fi » dans l'usage courant ?;Un réseau sans fil;Un câble à fibre;Un disque dur externe;Une carte mémoire
+Informatique;0;Quelle technologie sans fil à courte portée relie souvent un casque au téléphone ?;Le Bluetooth;Le satellite;La fibre;Le minitel
+Informatique;0;Combien de bits contient un octet ?;8;4;16;32
+Informatique;0;Que veut dire « USB » ?;Universal Serial Bus;Ultra Speed Box;Unified System Backup;User Screen Board
+Informatique;0;Comment appelle-t-on le cerveau d'un ordinateur ?;Le processeur;L'écran;Le clavier;Le boîtier
+Informatique;0;Quelle entreprise fabrique l'iPhone ?;Apple;Samsung;Huawei;Sony
+Informatique;0;En quelle année le premier iPhone a-t-il été présenté ?;2007;2001;2010;2012
+Informatique;0;Quel système d'exploitation mobile est développé par Google ?;Android;iOS;HarmonyOS;Symbian
+Informatique;1;Qui a fondé Microsoft avec Paul Allen ?;Bill Gates;Steve Jobs;Larry Page;Michael Dell
+Informatique;1;Qui a créé le langage de programmation Python ?;Guido van Rossum;James Gosling;Bjarne Stroustrup;Brendan Eich
+Informatique;2;Quelle femme est souvent présentée comme la première programmeuse de l'histoire ?;Ada Lovelace;Grace Hopper;Hedy Lamarr;Marie Curie
+Informatique;1;Comment appelle-t-on un logiciel malveillant qui réclame de l'argent pour débloquer des fichiers ?;Un rançongiciel;Un tableur;Un pilote;Un pare-feu
+Informatique;0;Comment appelle-t-on la tentative de vol d'identifiants par un faux courriel ?;L'hameçonnage;Le minage;Le streaming;Le tramage
+Informatique;1;Que désigne le « cloud » en informatique ?;Des serveurs accessibles à distance;Un type d'écran;Un câble sous-marin;Un logiciel de dessin
+Sciences;1;Quelle unité de base remplace le bit dans un ordinateur quantique ?;Le qubit;Le téraoctet;Le hertz;Le photon-mètre
+Sciences;0;Quel métal est au cœur de la plupart des batteries de téléphones ?;Le lithium;Le plomb;Le mercure;L'étain
+Sciences;1;Sur quel matériau sont gravées la plupart des puces électroniques ?;Le silicium;Le cuivre;Le verre;Le carbone
+Sciences;0;Que mesure-t-on en gigahertz sur un processeur ?;Sa fréquence;Sa capacité de stockage;Sa température;Son poids
+Sciences;1;Que signifie « 5G » ?;La cinquième génération de réseau mobile;Cinq gigaoctets de données;Une puissance de cinq grammes;Un débit de cinq gigawatts
+Sciences;0;Quelle technique fabrique un objet en déposant de la matière couche par couche ?;L'impression 3D;La lithographie;La sérigraphie;La soudure à l'arc
+Sciences;1;Que signifie « GPS » ?;Global Positioning System;General Public Service;Global Phone Signal;Ground Pilot Station
+Sciences;2;Comment s'appelle le système européen de navigation par satellite ?;Galileo;GLONASS;BeiDou;Copernicus
+Web;0;Que signifie « www » ?;World Wide Web;World Wireless Way;Web World Window;Wide Web Work
+Web;1;Qui a inventé le World Wide Web ?;Tim Berners-Lee;Vint Cerf;Bill Gates;Mark Zuckerberg
+Web;1;Dans quel organisme le Web a-t-il été inventé ?;Le CERN;La NASA;Le MIT;L'INRIA
+Web;0;Comment appelle-t-on un petit fichier déposé par un site dans votre navigateur ?;Un cookie;Un widget;Un proxy;Un flux
+Web;1;Que signifie le « S » de « HTTPS » ?;Sécurisé;Simplifié;Standard;Serveur
+Web;0;Quelle encyclopédie en ligne est écrite par des bénévoles ?;Wikipédia;Larousse;Britannica;Universalis
+Sciences;0;Quels frères américains ont réalisé en 1903 le premier vol motorisé contrôlé d'un avion ?;Les frères Wright;Les frères Montgolfier;Les frères Lumière;Les frères Michelin
+Histoire;0;Quel aviateur a traversé la Manche en avion pour la première fois en 1909 ?;Louis Blériot;Roland Garros;Jean Mermoz;Santos-Dumont
+Histoire;0;Qui a réussi en 1927 la première traversée de l'Atlantique en solitaire sans escale ?;Charles Lindbergh;Howard Hughes;Amelia Earhart;Antoine de Saint-Exupéry
+Histoire;1;Quelle aviatrice a traversé l'Atlantique en solitaire en 1932 ?;Amelia Earhart;Maryse Bastié;Hélène Boucher;Jacqueline Auriol
+Histoire;1;Quel aviateur français a traversé le premier la Méditerranée en avion en 1913 ?;Roland Garros;Louis Blériot;Georges Guynemer;Henri Farman
+Histoire;2;Quel Français a fait voler en 1890 l'Éole, l'une des premières machines à quitter le sol ?;Clément Ader;Gustave Eiffel;Louis Bréguet;Gabriel Voisin
+Histoire;1;Quels frères ont fait s'élever les premiers ballons à air chaud en 1783 ?;Les frères Montgolfier;Les frères Wright;Les frères Caudron;Les frères Farman
+Histoire;1;Qui a franchi le mur du son en 1947 ?;Chuck Yeager;Neil Armstrong;John Glenn;Howard Hughes
+Histoire;2;Qui étaient Nungesser et Coli, disparus en 1927 ?;Des aviateurs tentant de traverser l'Atlantique;Des explorateurs du pôle Sud;Des pilotes de course automobile;Des aéronautes de la stratosphère
+Histoire;2;Pour quelle compagnie pionnière volaient Jean Mermoz et Saint-Exupéry ?;L'Aéropostale;Air Inter;UTA;La Pan Am
+Histoire;2;Comment se nommait le grand dirigeable allemand détruit par le feu en 1937 ?;Le Hindenburg;Le Graf Zeppelin;Le Dixmude;L'Akron
+Sciences;0;Quel avion de ligne supersonique franco-britannique a volé jusqu'en 2003 ?;Le Concorde;La Caravelle;Le Mercure;Le Comet
+Histoire;2;Quel avion à réaction français des années 1950 avait ses réacteurs à l'arrière du fuselage ?;La Caravelle;Le Concorde;Le Transall;Le Noratlas
+Sciences;0;Dans quelle ville française se trouve le principal site d'assemblage d'Airbus ?;Toulouse;Lyon;Bordeaux;Marseille
+Sciences;0;Quel constructeur américain fabrique le 747 ?;Boeing;Airbus;Embraer;Bombardier
+Sciences;0;Quel surnom porte le Boeing 747 ?;Le Jumbo Jet;Le Dreamliner;Le Beluga;La Caravelle
+Sciences;0;Quel est le plus gros avion de ligne construit par Airbus ?;L'A380;L'A320;L'A350;L'A220
+Sciences;1;Quel avion-cargo d'Airbus doit son nom à un cétacé ?;Le Beluga;L'Orque;Le Narval;Le Cachalot
+Sciences;1;Quel est le surnom du Boeing 787 ?;Dreamliner;Jumbo Jet;Skyliner;Starliner
+Sciences;1;Quel constructeur français fabrique l'avion de combat Rafale ?;Dassault Aviation;Airbus;Safran;Thales
+Sciences;1;Quel pays abrite le constructeur d'avions Embraer ?;Le Brésil;L'Espagne;Le Canada;Le Portugal
+Sciences;0;Comment appelle-t-on les parties mobiles ou fixes qui assurent la portance d'un avion ?;Les ailes;Les dérives;Les trains;Les hublots
+Sciences;1;Quelle force permet à un avion de se maintenir en l'air ?;La portance;La traînée;La friction;L'inertie
+Sciences;1;Quelle force aérodynamique freine un avion dans son avancée ?;La traînée;La portance;La poussée;La gravité
+Sciences;1;Comment appelle-t-on l'enregistreur de vol, souvent orange ?;La boîte noire;La boîte bleue;Le transpondeur;Le radôme
+Sciences;0;Quelle est la couleur réelle d'une « boîte noire » d'avion ?;Orange;Noire;Jaune pâle;Verte
+Sciences;1;Que signifie le verbe « décrocher » pour un avion ?;Perdre brutalement sa portance;Quitter la piste;Rentrer le train d'atterrissage;Couper la radio
+Sciences;1;Quel instrument indique l'altitude d'un avion ?;L'altimètre;L'anémomètre;Le variomètre;Le compas
+Sciences;2;Quel instrument indique la vitesse verticale d'un aéronef ?;Le variomètre;L'altimètre;Le gyrocompas;Le machmètre
+Sciences;2;Comment s'appellent les gouvernes placées sur les ailes qui commandent le roulis ?;Les ailerons;Les volets;Les spoilers;La profondeur
+Sciences;2;Quelle gouverne, placée sur la dérive, commande le mouvement de lacet ?;La direction;La profondeur;Les ailerons;Les volets
+Sciences;2;Quel dispositif en bout d'aile réduit la traînée due aux tourbillons ?;Un winglet;Un canard;Un aérofrein;Un karman
+Sciences;1;Que désigne « Mach 1 » ?;La vitesse du son;La vitesse de la lumière;La vitesse de décollage;La vitesse de la Terre
+Sciences;2;Quel carburant alimente la plupart des avions de ligne ?;Le kérosène;Le gazole;L'essence ordinaire;Le méthane
+Sciences;1;Quel appareil volant s'élève grâce à un rotor ?;L'hélicoptère;Le planeur;Le dirigeable;Le parapente
+Sciences;0;Comment appelle-t-on un avion sans moteur ?;Un planeur;Un biplan;Un hydravion;Un jet
+Sciences;0;Quel avion peut décoller et se poser sur l'eau ?;Un hydravion;Un bombardier furtif;Un planeur;Un autogire
+Sciences;0;Comment appelle-t-on un aéronef sans pilote à bord ?;Un drone;Un ULM;Un deltaplane;Un zeppelin
+Sciences;1;Que signifie « ULM » ?;Ultra-léger motorisé;Unité de liaison maritime;Ultra-long-courrier moderne;Union des libres moteurs
+Sciences;2;Quel avion solaire a bouclé un tour du monde en 2016 ?;Solar Impulse 2;Helios;Zephyr;E-Fan
+Sciences;2;Qui a lancé le projet Solar Impulse avec André Borschberg ?;Bertrand Piccard;Yves Rossy;Franky Zapata;Mike Horn
+Sciences;1;Quel Français a traversé la Manche sur une plateforme volante à réacteurs en 2019 ?;Franky Zapata;Yves Rossy;Bertrand Piccard;Thomas Pesquet
+Sciences;1;Comment se nomme le métier de la personne qui guide les avions depuis la tour ?;Contrôleur aérien;Chef d'escale;Mécanicien navigant;Agent de piste
+Tourisme;0;Quel est le principal aéroport international de Paris ?;Roissy-Charles-de-Gaulle;Orly;Beauvais;Le Bourget
+Tourisme;1;Quel aéroport parisien accueille le Salon international de l'aéronautique ?;Le Bourget;Orly;Roissy;Toussus-le-Noble
+Tourisme;1;Quelle compagnie aérienne est le transporteur national des Pays-Bas ?;KLM;Lufthansa;Swiss;SAS
+Tourisme;0;Quelle est la compagnie aérienne historique de l'Allemagne ?;Lufthansa;KLM;Iberia;Ryanair
+Tourisme;1;De quel pays la compagnie Qantas est-elle originaire ?;L'Australie;Le Qatar;La Nouvelle-Zélande;Le Canada
+Tourisme;2;Dans quelle ville se trouve le grand aéroport de Heathrow ?;Londres;Dublin;Manchester;Édimbourg
+Tourisme;1;Quel code désigne l'aéroport Paris-Charles-de-Gaulle ?;CDG;ORY;PAR;RCG
+Sciences;0;Quel fut en 1957 le premier satellite artificiel ?;Spoutnik 1;Explorer 1;Astérix;Telstar
+Histoire;0;Qui fut le premier homme dans l'espace en 1961 ?;Youri Gagarine;Neil Armstrong;Alan Shepard;Alexeï Leonov
+Histoire;0;Qui a marché le premier sur la Lune en 1969 ?;Neil Armstrong;Buzz Aldrin;Michael Collins;Youri Gagarine
+Sciences;0;Comment s'appelle la fusée européenne qui a succédé à Ariane 5 ?;Ariane 6;Vega Star;Europa 2;Falcon Europe
+Sciences;1;Quelle entreprise d'Elon Musk développe la fusée Starship ?;SpaceX;Blue Origin;Virgin Galactic;Rocket Lab
+Sciences;1;D'où décollent les fusées Ariane ?;Kourou, en Guyane;Toulouse;Cap Canaveral;Baïkonour
+Sciences;1;Quel astronaute français a commandé la Station spatiale internationale en 2021 ?;Thomas Pesquet;Jean-Loup Chrétien;Claudie Haigneré;Patrick Baudry
+Sciences;1;Quelle astronaute française a rejoint la Station spatiale internationale en 2026 ?;Sophie Adenot;Claudie Haigneré;Peggy Whitson;Samantha Cristoforetti
+Sciences;2;Quel petit hélicoptère de la NASA a volé sur Mars à partir de 2021 ?;Ingenuity;Curiosity;Perseverance;Dragonfly
+Informatique;0;Comment appelle-t-on l'IA capable de produire du texte ou des images ?;L'IA générative;L'IA analogique;L'IA mécanique;L'IA statique
+Informatique;0;Quelle fonction d'un smartphone permet de le déverrouiller avec son visage ?;La reconnaissance faciale;Le partage de connexion;Le mode avion;Le retour haptique
+Informatique;1;Comment appelle-t-on la technique qui permet à un logiciel de lire le texte d'une image ?;La reconnaissance optique de caractères;La synthèse vocale;La compression d'image;Le chiffrement
+Informatique;0;Comment appelle-t-on la technologie qui transforme un texte en parole ?;La synthèse vocale;La dictée inversée;La reconnaissance faciale;La modulation
+Informatique;1;Quelle discipline de l'IA s'intéresse aux images et aux vidéos ?;La vision par ordinateur;La robotique molle;La linguistique;La cryptanalyse
+Informatique;1;Comment nomme-t-on la discipline qui fait comprendre le langage humain aux machines ?;Le traitement automatique des langues;La domotique;La télémétrie;La virtualisation
+Informatique;2;Comment s'appelle le défaut d'une IA qui reproduit des préjugés présents dans ses données ?;Un biais;Un bogue mémoire;Une latence;Une fuite de courant
+Informatique;2;Comment dit-on qu'un modèle a trop mémorisé ses exemples et généralise mal ?;Le surapprentissage;La surchauffe;La surcompression;Le suréchantillonnage sonore
+Informatique;2;Comment appelle-t-on les valeurs ajustées pendant l'entraînement d'un réseau de neurones ?;Les poids;Les clés;Les ports;Les balises
+Informatique;2;Quel programme de DeepMind a appris les échecs en jouant contre lui-même ?;AlphaZero;Deep Blue;Stockfish;Watson
+Informatique;1;Quel ordinateur d'IBM a gagné au jeu télévisé « Jeopardy! » en 2011 ?;Watson;Deep Thought;Blue Gene;HAL
+Informatique;2;Quel programme des années 1960, écrit par Joseph Weizenbaum, imitait un psychothérapeute ?;ELIZA;PARRY;SHRDLU;ALICE
+Informatique;2;Comment s'appelle le premier modèle de neurone artificiel doté d'apprentissage, présenté par Frank Rosenblatt ?;Le perceptron;Le transformateur;Le capteur synaptique;L'automate de Turing
+Informatique;1;Quel outil génère des images et s'utilise notamment via Discord ?;Midjourney;PowerPoint;Audacity;WinRAR
+Informatique;2;Comment s'appelle le robot humanoïde développé par Tesla ?;Optimus;Atlas;Asimo;Nao
+Sciences;1;Quel robot humanoïde de Honda est devenu célèbre dans les années 2000 ?;Asimo;Aibo;Pepper;Curiosity
+Sciences;1;Quel nom porte le chien robot commercialisé par Sony en 1999 ?;Aibo;Spot;Paro;Tamagotchi
+Sciences;2;De quelle entreprise, d'origine française, est né le petit robot Nao ?;Aldebaran;Parrot;Meccano;Alstom
+Sciences;0;Quel appareil domestique autonome nettoie les sols ?;Le robot aspirateur;Le déshumidificateur;Le purificateur d'air;Le thermostat
+Sciences;1;D'où vient le mot « robot » ?;D'une pièce de théâtre tchèque;D'un roman français;D'une légende grecque;D'un brevet américain
+Sciences;2;Quel auteur tchèque a popularisé le mot « robot » en 1920 ?;Karel Čapek;Franz Kafka;Milan Kundera;Václav Havel
+Web;0;Quel moteur de recherche a été fondé par Larry Page et Sergey Brin ?;Google;Yahoo;Bing;Qwant
+Web;0;Qui a cofondé Facebook en 2004 ?;Mark Zuckerberg;Jack Dorsey;Evan Spiegel;Reed Hastings
+Web;1;De quel pays est originaire l'entreprise propriétaire de TikTok ?;La Chine;Le Japon;La Corée du Sud;Les États-Unis
+Web;1;Quelle entreprise possède Instagram et WhatsApp ?;Meta;Google;Microsoft;Amazon
+Web;0;Quelle plateforme de vidéos Google a-t-il rachetée en 2006 ?;YouTube;Dailymotion;Vimeo;Twitch
+Web;1;Quel moteur de recherche français met en avant le respect de la vie privée ?;Qwant;Baidu;Yandex;Bing
+Web;1;Que signifie « VPN » ?;Réseau privé virtuel;Version pro numérique;Volume de paquets nets;Vérification par nom
+Web;1;Comment appelle-t-on l'adresse numérique d'un appareil sur Internet ?;L'adresse IP;Le code PIN;L'IMEI;Le QR code
+Web;2;Quel système traduit un nom de site en adresse numérique ?;Le DNS;Le FTP;Le SMTP;Le HTML
+Web;2;Quel réseau, ancêtre d'Internet, a été mis en service en 1969 ?;ARPANET;Minitel;Usenet;BITNET
+Web;1;Quel service français de consultation en ligne a précédé le Web grand public ?;Le Minitel;Le Bi-Bop;Le Tatoo;Le Télétexte satellite
+Web;0;Quel langage structure le contenu des pages Web ?;HTML;Excel;JPEG;MP3
+Web;0;Que désigne un « spam » ?;Un courriel indésirable;Un site sécurisé;Un fichier compressé;Un mot de passe fort
+Web;1;Comment appelle-t-on la connexion à Internet par câble de verre ?;La fibre optique;L'ADSL;La 4G;Le Bluetooth
+Informatique;0;Quel périphérique sert à déplacer le curseur à l'écran ?;La souris;Le scanneur;L'onduleur;Le modem
+Informatique;0;Comment appelle-t-on la mémoire qui s'efface quand l'ordinateur s'éteint ?;La mémoire vive;Le disque dur;La clé USB;Le DVD
+Informatique;1;Que signifie « SSD » ?;Un disque sans pièce mobile;Un écran souple;Un processeur double;Un système de sauvegarde distant
+Informatique;1;Quel système de numération n'utilise que 0 et 1 ?;Le binaire;L'hexadécimal;Le décimal;L'octal
+Informatique;1;Comment appelle-t-on une suite d'instructions permettant de résoudre un problème ?;Un algorithme;Un pixel;Un protocole radio;Un répertoire
+Informatique;2;Quelle « loi » prévoit le doublement périodique du nombre de transistors sur une puce ?;La loi de Moore;La loi de Murphy;La loi d'Ohm;La loi de Metcalfe
+Informatique;2;Comment s'appelle l'un des premiers ordinateurs électroniques, mis en service aux États-Unis vers 1945 ?;L'ENIAC;Le Macintosh;Le Commodore;L'Altair
+Informatique;1;Quelle entreprise japonaise a créé la PlayStation ?;Sony;Nintendo;Sega;Panasonic
+Informatique;0;Quel accessoire porte-t-on sur la tête pour la réalité virtuelle ?;Un casque;Une tablette;Un stylet;Une webcam
+Sciences;1;Comment nomme-t-on les images numériques superposées au monde réel ?;La réalité augmentée;La réalité virtuelle;L'holographie laser;La stéréophonie
+Sciences;1;Quelle technologie permet le paiement sans contact avec un téléphone ?;Le NFC;Le GPS;L'infrarouge thermique;La FM
+Sciences;2;Sur quelle chaîne de blocs repose la monnaie ether ?;Ethereum;Bitcoin;Solana;Ripple
+Sciences;1;Quel pseudonyme désigne le créateur du bitcoin ?;Satoshi Nakamoto;Vitalik Buterin;Julian Assange;Kevin Mitnick
+Sciences;0;Que convertit un panneau photovoltaïque en électricité ?;La lumière;Le vent;La chaleur du sol;Les vagues
+Sciences;2;Quelle technologie d'écran utilise des diodes organiques ?;L'OLED;Le plasma;Le LCD;Le tube cathodique
+Sciences;1;Quel projet international construit un réacteur à fusion à Cadarache ?;ITER;LHC;CERN Fusion;Phénix
+Sciences;0;Comment appelle-t-on une voiture qui se recharge sur une prise et n'a pas de moteur thermique ?;Une voiture électrique;Une voiture diesel;Une voiture à vapeur;Une voiture à gaz
+Sciences;1;Combien de moteurs possède l'Airbus A380 ?;Quatre;Deux;Trois;Six
+Sciences;0;Combien de moteurs possède un Airbus A320 ?;Deux;Un;Trois;Quatre
+Sciences;1;Comment appelle-t-on l'habitacle où s'installent les pilotes ?;Le cockpit;La soute;La nacelle;Le fuselage
+Sciences;0;Comment nomme-t-on le corps principal d'un avion ?;Le fuselage;L'empennage;La voilure;La nacelle
+Sciences;2;Comment appelle-t-on l'ensemble des surfaces situées à la queue d'un avion ?;L'empennage;La voilure;Le carénage;Le fuselage
+Sciences;0;Que rentre un avion après le décollage pour réduire la résistance de l'air ?;Le train d'atterrissage;Les ailes;Les hublots;Le radar
+Sciences;1;Quelles surfaces les pilotes sortent-ils des ailes pour voler lentement ?;Les volets;Les dérives;Les nacelles;Les pitots
+Sciences;2;Quelle sonde mesure la vitesse de l'avion à partir de la pression de l'air ?;La sonde Pitot;La sonde Voyager;La sonde Lambda;La sonde Doppler
+Sciences;1;Quel système permet à un avion de voler sans que le pilote touche les commandes ?;Le pilote automatique;Le transpondeur;L'inverseur de poussée;Le dégivreur
+Sciences;2;Comment s'appellent les commandes de vol électriques, inaugurées en série sur l'A320 ?;Le fly-by-wire;Le head-up display;Le full glass;Le side-slip
+Sciences;2;Quel dispositif des réacteurs aide à freiner l'avion à l'atterrissage ?;L'inverseur de poussée;La postcombustion;Le démarreur;La tuyère supersonique
+Sciences;1;Quel gaz léger et ininflammable gonfle les dirigeables modernes ?;L'hélium;L'hydrogène;Le méthane;Le néon
+Sciences;1;Dans quel sens de vent un avion préfère-t-il décoller ?;Face au vent;Vent arrière;Vent de travers;Sans importance
+Sciences;2;Dans quelle unité exprime-t-on habituellement la vitesse en aéronautique ?;Le nœud;Le mille par jour;Le mètre par minute;Le parsec
+Sciences;2;En aéronautique, dans quelle unité exprime-t-on généralement l'altitude ?;Le pied;Le yard;La brasse;La toise
+Sciences;1;Quelle couche de l'atmosphère se trouve juste au-dessus de la troposphère ?;La stratosphère;La mésosphère;La thermosphère;L'exosphère
+Sciences;1;Comment appelle-t-on les traînées blanches laissées par les avions en altitude ?;Des traînées de condensation;Des aurores;Des nuages lenticulaires;Des mirages
+Sciences;0;Quel bruit entend-on au sol quand un avion dépasse la vitesse du son ?;Un bang supersonique;Un écho de Doppler;Un sifflement continu;Aucun bruit
+Sciences;2;Quel motoriste français coproduit le réacteur LEAP avec GE ?;Safran;Thales;Dassault;Matra
+Sciences;1;Quelle entreprise américaine a fabriqué l'avion de combat F-16 à l'origine ?;General Dynamics;Cessna;Piper;Airbus
+Sciences;2;Comment s'appelle l'avion-cargo militaire européen produit par Airbus ?;L'A400M;Le Transall C-160;Le C-130;L'Antonov 124
+Sciences;1;Quel est le nom de la patrouille acrobatique de l'armée de l'Air française ?;La Patrouille de France;Les Red Arrows;Les Blue Angels;Les Frecce Tricolori
+Sciences;1;De quel pays viennent les « Red Arrows » ?;Le Royaume-Uni;Le Canada;L'Italie;La Suisse
+Histoire;1;Qui a réussi le premier un vol en hélicoptère libre, près de Lisieux, en 1907 ?;Paul Cornu;Louis Bréguet;Igor Sikorsky;Henri Coandă
+Histoire;1;Quel as français de la Première Guerre mondiale a disparu en 1917 ?;Georges Guynemer;René Fonck;Charles Nungesser;Roland Garros
+Histoire;1;Quel surnom portait l'aviateur allemand Manfred von Richthofen ?;Le Baron rouge;L'Aigle noir;Le Faucon gris;Le Renard des airs
+Histoire;2;Qui fut en 1910 la première femme au monde à obtenir un brevet de pilote ?;Raymonde de Laroche;Adrienne Bolland;Maryse Hilsz;Élise Deroche-Blériot
+Histoire;2;Quelle aviatrice française a franchi la cordillère des Andes en 1921 ?;Adrienne Bolland;Hélène Boucher;Maryse Bastié;Jacqueline Auriol
+Histoire;2;Quels aviateurs français ont réussi en 1930 la traversée de l'Atlantique Nord de Paris à New York ?;Costes et Bellonte;Nungesser et Coli;Mermoz et Dabry;Alcock et Brown
+Histoire;2;Dans quel aéroport parisien Lindbergh s'est-il posé en 1927 ?;Le Bourget;Orly;Villacoublay;Issy-les-Moulineaux
+Histoire;1;Comment se nommait l'avion de Charles Lindbergh ?;Spirit of St. Louis;Enola Gay;Point d'Interrogation;Blériot XI
+Histoire;2;Quel constructeur d'origine russe a réalisé aux États-Unis des hélicoptères célèbres ?;Igor Sikorsky;Andreï Tupolev;Sergueï Korolev;Artem Mikoyan
+Histoire;1;En quelle année le Concorde a-t-il effectué son premier vol ?;1969;1959;1976;1981
+Histoire;2;Quel pilote d'essai était aux commandes du premier vol du Concorde à Toulouse ?;André Turcat;Jacques Rosay;Pierre Clostermann;Constantin Rozanoff
+Tourisme;2;De quel pays la compagnie Emirates est-elle originaire ?;Les Émirats arabes unis;Le Qatar;Oman;L'Arabie saoudite
+Tourisme;1;Comment s'appelle le second grand aéroport parisien, au sud de la capitale ?;Orly;Le Bourget;Beauvais;Villacoublay
+Tourisme;1;Comment appelle-t-on les bagages que l'on garde avec soi à bord ?;Les bagages cabine;Les bagages en soute;Le fret;Le ballast
+Tourisme;0;Quel document permet de monter à bord d'un avion ?;La carte d'embarquement;Le carnet de vol;La feuille de route;Le manifeste
+Tourisme;2;Quel aéroport suisse est situé en partie à la frontière française et dessert Bâle ?;L'EuroAirport;Zurich-Kloten;Genève-Cointrin;Berne-Belp

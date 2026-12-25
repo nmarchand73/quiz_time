@@ -1,0 +1,875 @@
+/* Décors 3D (three.js). Assemblé en fx.bundle.js, puis inséré dans index.html par build.py.
+   Trois ambiances : menu (voile de lumières), Chaîne (chaîne de métal brisée), Phares (mer de nuit).
+   Sans WebGL, le décor CSS reste en place. */
+import {
+  WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, Points, Sprite, Curve, Vector3, Color, Clock,
+  TubeGeometry, SphereGeometry, CylinderGeometry, ConeGeometry, PlaneGeometry, BufferGeometry, BufferAttribute,
+  MeshPhysicalMaterial, MeshStandardMaterial, MeshBasicMaterial, ShaderMaterial, SpriteMaterial,
+  DirectionalLight, PointLight, HemisphereLight, CanvasTexture, PMREMGenerator,
+  AdditiveBlending, DoubleSide, InstancedMesh, Object3D, Shape, ExtrudeGeometry, TorusGeometry, ACESFilmicToneMapping, SRGBColorSpace
+} from 'three';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+const small = () => innerWidth < 761;
+const stage = document.getElementById('stage');
+
+let renderer;
+try {
+  renderer = new WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' });
+} catch (e) { renderer = null; }
+
+
+  // Maillon : un tube qui suit une forme de stade ; « from/to » permet d'en ouvrir un.
+  class Stadium extends Curve {
+    constructor(from = 0, to = 1) { super(); this.from = from; this.to = to; }
+    getPoint(u, out = new Vector3()) {
+      const L = 1.1, R = .62, arc = Math.PI * R, total = 2 * L + 2 * arc;
+      let d = (this.from + (this.to - this.from) * u) % 1 * total;
+      if (d < L) return out.set(-L / 2 + d, R, 0);
+      d -= L;
+      if (d < arc) { const a = Math.PI / 2 - d / R; return out.set(L / 2 + Math.cos(a) * R, Math.sin(a) * R, 0); }
+      d -= arc;
+      if (d < L) return out.set(L / 2 - d, -R, 0);
+      d -= L;
+      const a = -Math.PI / 2 - d / R;
+      return out.set(-L / 2 + Math.cos(a) * R, Math.sin(a) * R, 0);
+    }
+  }
+const LEFT = [.635, 1.045], RIGHT = [.135, .545];
+function init() {
+  const canvas = renderer.domElement;
+  canvas.id = 'fx';
+  stage.append(canvas);
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.6));
+  renderer.outputColorSpace = SRGBColorSpace;
+  renderer.toneMapping = ACESFilmicToneMapping;
+  document.body.classList.add('gl');
+
+  const camera = new PerspectiveCamera(40, 1, .1, 400);
+  const pointer = { x: 0, y: 0, sx: 0, sy: 0 };
+
+  /* ---------- Pastille de lumière réutilisée partout ---------- */
+  const glowMap = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 128;
+    const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.25, 'rgba(255,255,255,.55)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = r; g.fillRect(0, 0, 128, 128);
+    return new CanvasTexture(c);
+  })();
+  const glow = (color, size, opacity = 1) => {
+    const s = new Sprite(new SpriteMaterial({ map: glowMap, color, opacity, transparent: true, depthWrite: false, blending: AdditiveBlending }));
+    s.scale.set(size, size, 1);
+    return s;
+  };
+
+  /* ---------- Poussières / étoiles : points doux qui scintillent ---------- */
+  const motes = (count, place, color, size, amp = 0) => {
+    const pos = new Float32Array(count * 3), seed = new Float32Array(count);
+    for (let i = 0; i < count; i++) { pos.set(place(i), i * 3); seed[i] = Math.random(); }
+    const g = new BufferGeometry();
+    g.setAttribute('position', new BufferAttribute(pos, 3));
+    g.setAttribute('seed', new BufferAttribute(seed, 1));
+    const m = new ShaderMaterial({
+      transparent: true, depthWrite: false, blending: AdditiveBlending,
+      uniforms: { t: { value: 0 }, color: { value: new Color(color) }, size: { value: size * renderer.getPixelRatio() }, amp: { value: amp } },
+      vertexShader: `attribute float seed; uniform float t, size, amp; varying float a;
+        void main(){ vec3 p = position; p.y += sin(t*.25 + seed*40.) * amp; p.x += cos(t*.18 + seed*70.) * amp;
+          vec4 mv = modelViewMatrix * vec4(p,1.); gl_Position = projectionMatrix * mv;
+          a = .25 + .75 * pow(.5 + .5*sin(t*(.6+seed) + seed*90.), 2.);
+          gl_PointSize = size * (.4 + seed) * 20. / -mv.z; }`,
+      fragmentShader: `uniform vec3 color; varying float a;
+        void main(){ float d = length(gl_PointCoord - .5); gl_FragColor = vec4(color, a * smoothstep(.5, .05, d)); }`
+    });
+    return new Points(g, m);
+  };
+  const rnd = (a, b) => a + Math.random() * (b - a);
+
+  /* ================= La Chaîne brisée ================= */
+  function chainScene() {
+    const scene = new Scene();
+    const pmrem = new PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), .04).texture;
+    scene.environmentIntensity = .55;
+
+    const steel = new MeshPhysicalMaterial({ color: 0xd9dbe4, metalness: 1, roughness: .22, clearcoat: 1, clearcoatRoughness: .2 });
+    const ruby = new MeshPhysicalMaterial({ color: 0xff2e4d, metalness: .85, roughness: .2, clearcoat: 1, emissive: 0x5a0010, emissiveIntensity: .7 });
+    const whole = new TubeGeometry(new Stadium(), 140, .17, 24, true);
+    const halfA = new TubeGeometry(new Stadium(...LEFT), 90, .17, 24, false);
+    const halfB = new TubeGeometry(new Stadium(...RIGHT), 90, .17, 24, false);
+    const cap = new SphereGeometry(.17, 20, 14);
+    const open = (geo, from, to) => {
+      const g = new Group(), c = new Stadium(from, to);
+      g.add(new Mesh(geo, ruby));
+      [0, 1].forEach(u => { const s = new Mesh(cap, ruby); c.getPoint(u, s.position); g.add(s); });
+      return g;
+    };
+
+    const chain = new Group(), links = [], step = 1.75;
+    for (let i = -8; i <= 8; i++) {
+      if (i === 0) continue;
+      const m = new Mesh(whole, steel);
+      m.position.set(i * step + Math.sign(i) * .55, 0, 0);
+      m.userData.turn = i % 2 ? Math.PI / 2 : 0;
+      chain.add(m); links.push(m);
+    }
+    const left = open(halfA, ...LEFT), right = open(halfB, ...RIGHT);
+    chain.add(left, right);
+    const ember = glow(0xff4a5f, 2.6, .55);
+    const sparks = motes(90, () => [rnd(-.7, .7), rnd(-1.1, 1.1), rnd(-.6, .6)], 0xffb46a, 3, .25);
+    chain.add(ember, sparks);
+    scene.add(chain);
+
+    const key = new DirectionalLight(0xffffff, 1.6); key.position.set(-3, 5, 6);
+    const rim = new DirectionalLight(0xff2e4d, 4); rim.position.set(6, -2, -4);
+    const red = new PointLight(0xff3050, 30, 12); red.position.set(0, 0, 1.5);
+    scene.add(key, rim, red);
+
+    // Faisceaux de projecteurs, doux sur les bords.
+    const beamMat = color => new ShaderMaterial({
+      transparent: true, depthWrite: false, side: DoubleSide, blending: AdditiveBlending,
+      uniforms: { color: { value: new Color(color) }, k: { value: .2 } },
+      vertexShader: `varying float h; varying vec3 n, v;
+        void main(){ h = uv.y; vec4 mv = modelViewMatrix * vec4(position,1.); n = normalize(normalMatrix*normal); v = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
+      fragmentShader: `uniform vec3 color; uniform float k; varying float h; varying vec3 n, v;
+        void main(){ float edge = pow(abs(dot(normalize(n), normalize(v))), 2.2); gl_FragColor = vec4(color, k * edge * smoothstep(0., .9, h)); }`
+    });
+    const cone = new ConeGeometry(3.2, 16, 40, 1, true);
+    cone.translate(0, -8, 0);
+    const beams = [[-9, 0xff4060], [-3.5, 0xffd9de], [3.5, 0xff4060], [9, 0xffd9de]].map(([x, c], i) => {
+      const b = new Mesh(cone, beamMat(c)); b.position.set(x, 8, -7); b.userData.phase = i * 1.7; scene.add(b); return b;
+    });
+    const dust = motes(small() ? 160 : 420, () => [rnd(-14, 14), rnd(-8, 8), rnd(-9, 4)], 0xffc9d2, 3.2, .5);
+    scene.add(dust);
+
+    return {
+      scene,
+      update(t, tense) {
+        camera.position.set(pointer.sx * .9, -pointer.sy * .6, small() ? 19 : 13);
+        camera.lookAt(0, 0, 0);
+        chain.position.set(0, small() ? -.4 : -.35, -1.2);
+        chain.rotation.set(Math.sin(t * .13) * .12, Math.sin(t * .09) * .28, small() ? .62 : .2 + Math.sin(t * .07) * .05);
+        links.forEach((m, i) => { m.rotation.x = m.userData.turn + Math.sin(t * .5 + i * .6) * .16; m.position.y = Math.sin(t * .4 + i * .55) * .12; });
+        const gap = .55 + Math.sin(t * .6) * .12;
+        left.position.x = -gap; left.rotation.set(Math.sin(t * .5) * .2, 0, .12 + Math.sin(t * .37) * .05);
+        right.position.x = gap; right.rotation.set(-Math.sin(t * .45) * .2, 0, .12 - Math.sin(t * .41) * .05);
+        const beat = tense ? .5 + .5 * Math.sin(t * 6.3) : 0;
+        red.intensity = 22 + Math.sin(t * 1.3) * 6 + beat * 60;
+        ember.material.opacity = .4 + .15 * Math.sin(t * 2.1) + beat * .4;
+        sparks.material.uniforms.t.value = t * 3;
+        dust.material.uniforms.t.value = t;
+        beams.forEach(b => { b.rotation.z = Math.sin(t * .17 + b.userData.phase) * .38; b.material.uniforms.k.value = .13 + beat * .16; });
+      }
+    };
+  }
+
+  /* ================= Les Six Phares : la mer ================= */
+  function seaScene() {
+    const scene = new Scene();
+    const moonDir = new Vector3(-.42, .16, -1).normalize();
+
+    const water = new ShaderMaterial({
+      uniforms: { t: { value: 0 }, moon: { value: moonDir } },
+      vertexShader: `uniform float t; varying vec3 w; varying vec3 n;
+        void wave(vec2 p, vec2 d, float len, float amp, float speed, inout float h, inout vec2 g){
+          float k = 6.2831/len, ph = dot(normalize(d), p)*k + t*speed;
+          h += amp*sin(ph); g += normalize(d)*(amp*k*cos(ph)); }
+        void main(){ vec3 p = (modelMatrix*vec4(position,1.)).xyz; float h = 0.; vec2 g = vec2(0.);
+          wave(p.xz, vec2(.2,1.), 17., .34, .8, h, g);
+          wave(p.xz, vec2(.9,.6), 8.3, .15, 1.1, h, g);
+          wave(p.xz, vec2(-.7,.8), 4.7, .075, 1.5, h, g);
+          wave(p.xz, vec2(.5,-.3), 2.3, .032, 2.1, h, g);
+          p.y += h; w = p; n = normalize(vec3(-g.x, 1., -g.y));
+          gl_Position = projectionMatrix*viewMatrix*vec4(p,1.); }`,
+      fragmentShader: `uniform vec3 moon; uniform float t; varying vec3 w; varying vec3 n;
+        void main(){
+          // fines rides ajoutées au relief
+          vec3 N = normalize(n + vec3(sin(w.x*2.7 + w.z*1.3 + t*1.7)*.05 + sin(w.x*6.1 - t*2.3)*.025, 0., cos(w.z*3.1 - w.x*.8 + t*1.4)*.06));
+          vec3 V = normalize(cameraPosition - w);
+          float fres = pow(1. - max(dot(N,V),0.), 4.);
+          vec3 deep = vec3(.006,.070,.095), sky = vec3(.075,.300,.340);
+          vec3 c = mix(deep, sky, clamp(fres*1.1,0.,1.));
+          vec3 R = reflect(-V, N);
+          float s = max(dot(R, moon), 0.);
+          c += vec3(1.,.86,.55) * (pow(s, 380.)*2.4 + pow(s, 40.)*.16);
+          float d = length(w.xz - cameraPosition.xz);
+          float fog = smoothstep(30., 130., d);
+          c = mix(c, vec3(.040,.190,.225), fog);
+          gl_FragColor = vec4(c, 1.);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+        }`
+    });
+    const plane = new PlaneGeometry(360, 200, small() ? 140 : 260, small() ? 120 : 220);
+    plane.rotateX(-Math.PI / 2);
+    const sea = new Mesh(plane, water);
+    sea.position.z = -86;
+    scene.add(sea);
+
+    // Ciel : voile dégradé derrière l'horizon.
+    const sky = new Mesh(new PlaneGeometry(600, 120), new ShaderMaterial({
+      transparent: true, depthWrite: false,
+      vertexShader: `varying vec2 u; void main(){ u = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+      fragmentShader: `varying vec2 u; void main(){
+        vec3 low = vec3(.175,.470,.500), mid = vec3(.045,.215,.270), high = vec3(.012,.075,.125);
+        vec3 c = mix(low, mid, smoothstep(0.,.16,u.y)); c = mix(c, high, smoothstep(.14,.55,u.y));
+        gl_FragColor = vec4(c, 1.); }`
+    }));
+    sky.position.set(0, 60, -185);
+    scene.add(sky);
+
+    const moon = new Group();
+    const disc = new Mesh(new SphereGeometry(3.4, 40, 30), new MeshBasicMaterial({ color: 0xfff1c4, toneMapped: false }));
+    moon.add(glow(0xffe3a0, 46, .38), glow(0xfff0c8, 15, .7), disc);
+    moon.position.copy(moonDir).multiplyScalar(170);
+    scene.add(moon);
+
+    const stars = motes(small() ? 220 : 520, () => [rnd(-170, 170), rnd(8, 95), rnd(-178, -120)], 0xfff4d6, 17);
+    scene.add(stars);
+
+    // Le phare sur son îlot.
+    const house = new Group();
+    const std = (color, extra = {}) => new MeshStandardMaterial({ color, roughness: .75, ...extra });
+    const rock = new Mesh(new SphereGeometry(5.4, 9, 6), std(0x0b2a33, { flatShading: true }));
+    rock.scale.set(1, .32, .8);
+    house.add(rock);
+    for (let i = 0; i < 5; i++) {
+      const top = 1.55 - (i + 1) * .13, bottom = 1.55 - i * .13;
+      const s = new Mesh(new CylinderGeometry(top, bottom, 1.7, 32), std(i % 2 ? 0xc8452f : 0xf3e9d2));
+      s.position.y = 2.2 + i * 1.7;
+      house.add(s);
+    }
+    const lantern = new Mesh(new CylinderGeometry(.75, .75, 1.1, 20), new MeshBasicMaterial({ color: 0xffe7a3, toneMapped: false }));
+    lantern.position.y = 10.9;
+    const roof = new Mesh(new ConeGeometry(1.15, 1.3, 24), std(0xc8452f));
+    roof.position.y = 12.1;
+    const halo = glow(0xffd166, 9, .8); halo.position.y = 10.9;
+    house.add(lantern, roof, halo);
+
+    const lampMat = new ShaderMaterial({
+      transparent: true, depthWrite: false, side: DoubleSide, blending: AdditiveBlending,
+      vertexShader: `varying float h; void main(){ h = uv.y; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+      fragmentShader: `varying float h; void main(){ gl_FragColor = vec4(1.,.86,.52, .2*pow(h, 2.2)); }`
+    });
+    const ray = new ConeGeometry(4.2, 52, 36, 1, true);
+    ray.translate(0, -26, 0); ray.rotateZ(Math.PI / 2);
+    const lamp = new Group();
+    const r1 = new Mesh(ray, lampMat), r2 = new Mesh(ray, lampMat);
+    r2.rotation.y = Math.PI;
+    lamp.add(r1, r2);
+    lamp.position.y = 10.9;
+    house.add(lamp);
+    scene.add(house);
+
+    const sun = new DirectionalLight(0xffe3b0, 2.2); sun.position.set(-6, 5, 8);
+    scene.add(sun, new HemisphereLight(0x8fd8d4, 0x041a22, 1.2));
+
+    return {
+      scene,
+      update(t) {
+        water.uniforms.t.value = t;
+        stars.material.uniforms.t.value = t;
+        // Le point de vue ondule doucement, comme depuis le pont d'un bateau.
+        camera.position.set(pointer.sx * 2.2, 8.5 + Math.sin(t * .55) * .22 - pointer.sy, 18);
+        camera.lookAt(pointer.sx * .5, 6.6, -30);
+        const wide = Math.min(camera.aspect, 2);
+        house.position.set(25 * wide, -.4, -62);
+        lamp.rotation.y = t * .42;
+        halo.material.opacity = .55 + .45 * Math.pow(Math.abs(Math.sin(t * .42)), 12);
+      }
+    };
+  }
+
+  /* ================= Menu : voile de lumières aux couleurs des deux jeux ================= */
+  function menuScene() {
+    const scene = new Scene();
+    const cols = small() ? 90 : 190, rows = small() ? 46 : 70;
+    const pos = new Float32Array(cols * rows * 3);
+    for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++)
+      pos.set([(i / (cols - 1) - .5) * 46, 0, (j / (rows - 1) - .5) * 22], (i * rows + j) * 3);
+    const g = new BufferGeometry();
+    g.setAttribute('position', new BufferAttribute(pos, 3));
+    const veil = new ShaderMaterial({
+      transparent: true, depthWrite: false, blending: AdditiveBlending,
+      uniforms: { t: { value: 0 }, size: { value: renderer.getPixelRatio() } },
+      vertexShader: `uniform float t, size; varying vec3 c; varying float a;
+        void main(){ vec3 p = position;
+          float h = sin(p.x*.28 + t*.45) * 1.25 + sin(p.z*.5 - t*.33 + p.x*.11) * .95 + sin((p.x+p.z)*.19 + t*.21)*.8;
+          p.y += h; vec4 mv = modelViewMatrix*vec4(p,1.); gl_Position = projectionMatrix*mv;
+          float k = smoothstep(-14., 14., position.x);
+          c = mix(vec3(1.,.22,.34), vec3(.2,.85,.82), k); c = mix(c, vec3(1.,.82,.4), smoothstep(1.1, 2.7, h));
+          a = .18 + .5*smoothstep(-2., 2.5, h);
+          gl_PointSize = size * (26. + h*7.) / -mv.z; }`,
+      fragmentShader: `varying vec3 c; varying float a;
+        void main(){ float d = length(gl_PointCoord-.5); gl_FragColor = vec4(c, a*smoothstep(.5,.12,d)); }`
+    });
+    const points = new Points(g, veil);
+    points.position.y = -4.2;
+    const dust = motes(small() ? 90 : 220, () => [rnd(-18, 18), rnd(-7, 10), rnd(-8, 5)], 0xfff0d0, 3, .6);
+    scene.add(points, dust);
+    return {
+      scene,
+      update(t) {
+        veil.uniforms.t.value = t;
+        dust.material.uniforms.t.value = t;
+        camera.position.set(pointer.sx * 1.6, 2.2 - pointer.sy, 17);
+        camera.lookAt(0, -1.2, 0);
+      }
+    };
+  }
+
+  /* ---------- Choix de l'ambiance et boucle ---------- */
+  const cine = cinema({ glowMap, glow, rnd });
+
+  const cards = cardArt({ glowMap, glow, rnd });
+
+  const factories = { chain: chainScene, board: seaScene, home: menuScene };
+  const scenes = {};
+  let mode = '', started = false;
+  const pick = () => {
+    const c = document.body.classList;
+    const next = c.contains('archipel') ? 'board' : c.contains('chaine') ? 'chain' : 'home';
+    if (next === mode) return false;
+    mode = next;
+    scenes[mode] ||= factories[mode]();
+    if (started && mode !== 'home') cine?.play(mode === 'chain' ? 'enterChain' : 'enterSea');
+    started = true;
+    canvas.classList.remove('on');
+    requestAnimationFrame(() => requestAnimationFrame(() => canvas.classList.add('on')));
+    return true;
+  };
+
+  const clock = new Clock();
+  let time = 8, last = 0;
+  function draw(dt) {
+    time += dt;
+    pointer.sx += (pointer.x - pointer.sx) * Math.min(1, dt * 2.5);
+    pointer.sy += (pointer.y - pointer.sy) * Math.min(1, dt * 2.5);
+    scenes[mode].update(time, stage.classList.contains('tense'));
+    renderer.render(scenes[mode].scene, camera);
+    if (mode === 'home') cards?.draw(time);
+  }
+  function resize() {
+    renderer.setSize(innerWidth, innerHeight, false);
+    camera.aspect = innerWidth / innerHeight;
+    camera.updateProjectionMatrix();
+    if (mode) draw(0);
+  }
+  function loop(now) {
+    requestAnimationFrame(loop);
+    if (document.hidden) return;
+    if (still.matches) { if (mode === 'home') cards?.draw(2, true); return; }
+    // 40 images/s suffisent à un décor.
+    if (now - last < 24) return;
+    last = now;
+    draw(Math.min(.05, clock.getDelta()));
+  }
+
+  addEventListener('resize', resize);
+  addEventListener('pointermove', e => { pointer.x = e.clientX / innerWidth * 2 - 1; pointer.y = e.clientY / innerHeight * 2 - 1; tilt(e); }, { passive: true });
+  new MutationObserver(() => { if (pick()) draw(0); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); document.body.classList.remove('gl'); });
+  canvas.addEventListener('webglcontextrestored', () => document.body.classList.add('gl'));
+  pick(); resize(); requestAnimationFrame(loop);
+
+  /* ---------- Relief sous le pointeur : cartes du menu et plateau ---------- */
+  let tilted = null;
+  function tilt(e) {
+    if (still.matches || e.pointerType !== 'mouse') return;
+    const el = e.target.closest?.('.games button, .map');
+    if (tilted && tilted !== el) { tilted.style.removeProperty('--rx'); tilted.style.removeProperty('--ry'); }
+    tilted = el;
+    if (!el) return;
+    const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    const max = el.classList.contains('map') ? 4 : 7;
+    el.style.setProperty('--rx', (-y * max).toFixed(2) + 'deg');
+    el.style.setProperty('--ry', (x * max).toFixed(2) + 'deg');
+    el.style.setProperty('--mx', ((x + .5) * 100).toFixed(1) + '%');
+    el.style.setProperty('--my', ((y + .5) * 100).toFixed(1) + '%');
+  }
+}
+
+/* ================= Premier plan : transitions et victoires =================
+   Un second calque transparent, au-dessus de l'interface, qui ne capte aucun clic
+   et ne dessine que pendant une animation. */
+function cinema({ glowMap, glow, rnd }) {
+  let gl;
+  try { gl = new WebGLRenderer({ antialias: true, alpha: true }); } catch (e) { return null; }
+  const canvas = gl.domElement;
+  canvas.id = 'cine';
+  document.body.append(canvas);
+  gl.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+  gl.outputColorSpace = SRGBColorSpace;
+  gl.toneMapping = ACESFilmicToneMapping;
+
+  const scene = new Scene(), camera = new PerspectiveCamera(40, 1, .1, 100);
+  camera.position.z = 14;
+  scene.environment = new PMREMGenerator(gl).fromScene(new RoomEnvironment(), .04).texture;
+  const key = new DirectionalLight(0xffffff, 1.8); key.position.set(-4, 6, 8);
+  scene.add(key);
+
+  const halfH = () => Math.tan(20 * Math.PI / 180) * 14, halfW = () => halfH() * camera.aspect;
+  const out = k => 1 - Math.pow(1 - k, 3);
+  const back = k => 1 + 2.2 * Math.pow(k - 1, 3) + 1.2 * Math.pow(k - 1, 2);
+  const span = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+
+  const metal = (color, extra = {}) => new MeshPhysicalMaterial({ color, metalness: 1, roughness: .2, clearcoat: 1, transparent: true, ...extra });
+  const steel = () => metal(0xdfe2ea), gold = () => metal(0xffca58, { emissive: 0x3a2400 }), ruby = () => metal(0xff2e4d, { emissive: 0x50000e });
+  const whole = () => new TubeGeometry(new Stadium(), 120, .17, 20, true);
+  const link = mat => new Mesh(whole(), mat);
+  const half = (mat, from, to) => {
+    const g = new Group(), c = new Stadium(from, to);
+    g.add(new Mesh(new TubeGeometry(c, 70, .17, 20, false), mat));
+    [0, 1].forEach(u => { const s = new Mesh(new SphereGeometry(.17, 16, 12), mat); c.getPoint(u, s.position); g.add(s); });
+    return g;
+  };
+
+  /* Gerbe d'étincelles qui retombe. */
+  function sparks(colors, n, speed, size = 1) {
+    const pos = new Float32Array(n * 3), col = new Float32Array(n * 3), vel = [];
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * Math.PI * 2, v = rnd(.25, 1) * speed;
+      vel.push([Math.cos(a) * v, Math.sin(a) * v * .8 + 1.2, rnd(-.3, .3) * speed]);
+      new Color(colors[i % colors.length]).toArray(col, i * 3);
+    }
+    const g = new BufferGeometry();
+    g.setAttribute('position', new BufferAttribute(pos, 3));
+    g.setAttribute('tint', new BufferAttribute(col, 3));
+    const m = new ShaderMaterial({
+      transparent: true, depthWrite: false, blending: AdditiveBlending,
+      uniforms: { fade: { value: 0 }, size: { value: gl.getPixelRatio() * size } },
+      vertexShader: `attribute vec3 tint; uniform float size, fade; varying vec3 c;
+        void main(){ c = tint; vec4 mv = modelViewMatrix*vec4(position,1.); gl_Position = projectionMatrix*mv; gl_PointSize = size*170.*(.4+.6*fade)/-mv.z; }`,
+      fragmentShader: `uniform float fade; varying vec3 c; void main(){ float d = length(gl_PointCoord-.5); gl_FragColor = vec4(c, fade*smoothstep(.5,0.,d)); }`
+    });
+    const points = new Points(g, m);
+    points.frustumCulled = false;
+    points.userData.at = age => {
+      // Trajectoire calculée depuis l'âge : freinage de l'air puis chute.
+      const d = (1 - Math.exp(-age * 1.8)) / 1.8;
+      vel.forEach((v, i) => pos.set([v[0] * d, v[1] * d - age * age * .9, v[2] * d], i * 3));
+      g.attributes.position.needsUpdate = true;
+      m.uniforms.fade.value = age <= 0 ? 0 : Math.max(0, 1 - age / 1.6);
+    };
+    return points;
+  }
+
+  /* Pluie de confettis métallisés qui tournoient. */
+  function confetti(colors, n) {
+    const mesh = new InstancedMesh(new PlaneGeometry(.13, .24), new MeshStandardMaterial({ metalness: .55, roughness: .3, side: DoubleSide, transparent: true }), n);
+    const bits = [], o = new Object3D();
+    for (let i = 0; i < n; i++) {
+      bits.push({ x: rnd(-1, 1), y: rnd(0, 14), z: rnd(-3, 3), v: rnd(2, 3.6), s: rnd(2, 7), p: rnd(0, 6.3) });
+      mesh.setColorAt(i, new Color(colors[i % colors.length]));
+    }
+    mesh.frustumCulled = false;
+    mesh.userData.at = (t, end) => {
+      bits.forEach((b, i) => {
+        o.position.set(b.x * halfW() + Math.sin(t * 1.7 + b.p) * .5, halfH() + 1 + b.y * .55 - b.v * t, b.z);
+        o.rotation.set(t * b.s + b.p, t * b.s * .6, b.p);
+        o.updateMatrix(); mesh.setMatrixAt(i, o.matrix);
+      });
+      mesh.instanceMatrix.needsUpdate = true;
+      mesh.material.opacity = 1 - span(t, end - 1.2, end);
+    };
+    return mesh;
+  }
+
+  /* Joyau : un quartier de roue biseauté, aux couleurs d'une famille. */
+  function gem(color) {
+    const shape = new Shape();
+    shape.moveTo(0, 0); shape.absarc(0, 0, 1.5, -Math.PI / 6, Math.PI / 6, false); shape.lineTo(0, 0);
+    const g = new ExtrudeGeometry(shape, { depth: .35, bevelEnabled: true, bevelSize: .1, bevelThickness: .12, bevelSegments: 2, curveSegments: 14 });
+    g.translate(-.95, 0, -.17);
+    const m = new MeshPhysicalMaterial({ color, metalness: .55, roughness: .12, clearcoat: 1, emissive: color, emissiveIntensity: .22, transparent: true, flatShading: true });
+    return new Mesh(g, m);
+  }
+  const fade = (obj, k) => obj.traverse(o => { if (o.material && !o.isPoints) o.material.opacity = k; });
+
+  /* ---------- Les scènes : chacune renvoie sa durée et une fonction du temps ---------- */
+  const shows = {
+    // Entrée dans la Chaîne : des maillons traversent l'écran en frôlant l'objectif.
+    enterChain(root) {
+      const items = [...Array(14)].map((_, i) => {
+        const m = link(i === 7 ? ruby() : steel()); root.add(m);
+        m.userData = { x: rnd(-1, 1), y: rnd(-1, 1), d: rnd(0, .35), r: rnd(-3, 3) };
+        return m;
+      });
+      return { dur: 1.35, at: t => items.forEach(m => {
+        const u = m.userData, k = span(t, u.d, u.d + .95);
+        m.position.set(u.x * halfW() * (.3 + k * 1.3), u.y * halfH() * (.3 + k * 1.3), -30 + k * k * 46);
+        m.rotation.set(u.r * k, u.r * .7 * k, u.r + k * 2);
+        fade(m, k > 0 ? Math.min(1, k * 4) * (1 - span(k, .82, 1)) : 0);
+      }) };
+    },
+    // Entrée dans les Phares : une vague d'embruns lumineux balaie l'écran.
+    enterSea(root) {
+      const waves = [0, .14, .28].map((d, i) => {
+        const p = sparks([0x8ff5ea, 0xfff1c4, 0x58c8dc], 260, 5 + i * 1.5, .8); root.add(p); return { p, d };
+      });
+      return { dur: 1.6, at: t => waves.forEach(({ p, d }, i) => {
+        p.position.set(-halfW() + span(t, d, d + .9) * halfW() * 2, -2 + i * 1.6, 0);
+        p.userData.at(t - d);
+      }) };
+    },
+    // Ouverture de manche : deux moitiés de chaîne se rejoignent et le maillon claque.
+    round(root) {
+      const side = s => { const g = new Group(); [0, 1, 2, 3].forEach(i => { const m = link(steel()); m.position.x = s * (1.75 * i + 1.6); m.rotation.x = i % 2 ? Math.PI / 2 : 0; g.add(m); }); root.add(g); return g; };
+      const a = side(-1), b = side(1), mid = link(gold()), light = glow(0xffd27a, 7, 0), burst = sparks([0xffd27a, 0xff6a5a, 0xffffff], 170, 9);
+      mid.rotation.x = Math.PI / 2;
+      root.add(mid, light, burst);
+      root.position.y = halfH() * .45;
+      return { dur: 1.9, at: t => {
+        const k = out(span(t, 0, .55)), away = span(t, 1.35, 1.9);
+        a.position.x = -(1 - k) * 14; b.position.x = (1 - k) * 14;
+        mid.scale.setScalar(Math.max(.001, back(span(t, .45, .8))));
+        light.material.opacity = span(t, .5, .6) * (1 - span(t, .6, 1.3));
+        burst.userData.at(t - .55);
+        root.rotation.y = Math.sin(t * 1.3) * .18;
+        fade(root, 1 - away); light.material.opacity *= 1 - away;
+      } };
+    },
+    // Élimination : un maillon tremble, casse, et ses moitiés tombent.
+    out(root) {
+      const mat = ruby(), a = half(mat, ...LEFT), b = half(mat, ...RIGHT), light = glow(0xff3b55, 9, 0), burst = sparks([0xff3b55, 0xffb46a], 220, 10);
+      root.add(a, b, light, burst);
+      root.position.y = halfH() * .38;
+      root.scale.setScalar(Math.min(1.5, halfW() / 2.4));
+      return { dur: 2.3, at: t => {
+        const shake = t < .6 ? Math.sin(t * 70) * .06 * span(t, .1, .6) : 0, f = Math.max(0, t - .6);
+        const grow = back(span(t, 0, .35));
+        a.position.set(shake - f * 2.2, f * 1.2 - f * f * 4.2, f * 1.5);
+        b.position.set(shake + f * 2.2, f * .8 - f * f * 4.6, -f);
+        a.rotation.set(f * 1.4, f * .9, .1 + f * 2.2); b.rotation.set(-f * 1.1, -f * 1.3, .1 - f * 2);
+        a.scale.setScalar(Math.max(.001, grow)); b.scale.copy(a.scale);
+        light.material.opacity = f > 0 ? Math.max(0, .9 - f * 1.6) : .15 * t;
+        burst.userData.at(t - .6);
+        fade(root, 1 - span(t, 1.6, 2.2));
+      } };
+    },
+    // Duel : deux maillons se percutent.
+    duel(root) {
+      const a = link(steel()), b = link(ruby()), light = glow(0xffffff, 8, 0), burst = sparks([0xffffff, 0xff6a7a, 0xffd27a], 240, 11);
+      root.add(a, b, light, burst);
+      root.position.y = halfH() * .4;
+      return { dur: 2, at: t => {
+        const k = Math.pow(span(t, 0, .6), 2), rebound = out(span(t, .6, 1.1));
+        a.position.x = -halfW() * (1 - k) - .95 - rebound * .8; b.position.x = halfW() * (1 - k) + .95 + rebound * .8;
+        a.rotation.set(t * 5 * (1 - k), rebound * .7, .25); b.rotation.set(-t * 5 * (1 - k), -rebound * .7, -.25);
+        light.material.opacity = span(t, .55, .62) * (1 - span(t, .62, 1.2));
+        burst.userData.at(t - .6);
+        fade(root, 1 - span(t, 1.45, 2));
+      } };
+    },
+    // Victoire de la Chaîne : la chaîne d'or se referme en couronne.
+    winChain(root) {
+      const ring = new Group(), n = 14, R = n * 1.62 / (2 * Math.PI);
+      for (let i = 0; i < n; i++) {
+        const holder = new Group(), m = link(gold()), a = i / n * Math.PI * 2;
+        m.rotation.x = i % 2 ? Math.PI / 2 : 0;
+        holder.add(m);
+        holder.userData = { a };
+        ring.add(holder);
+      }
+      const rain = confetti([0xffd166, 0xfff1c4, 0xff4a5f, 0xffffff], 420), light = glow(0xffc14d, 16, 0);
+      const works = [...Array(6)].map((_, i) => { const p = sparks([0xffd166, 0xffffff, 0xff6a7a], 150, rnd(6, 9)); p.userData.d = 1 + i * .55; root.add(p); return p; });
+      works.forEach((p, i) => p.userData.spot = [(i % 2 ? 1 : -1) * rnd(.45, .85), rnd(-.2, .75)]);
+      root.add(light, ring, rain);
+      return { dur: 6.5, at: t => {
+        const fit = Math.min(halfW(), halfH()) / (R + 1.1), grow = out(span(t, 1.7, 2.8));
+        ring.children.forEach((h, i) => {
+          const k = out(span(t, i * .045, .9 + i * .045)), a = h.userData.a, far = 1 + (1 - k) * 4;
+          h.position.set(Math.cos(a) * R * far, Math.sin(a) * R * far, (1 - k) * 9);
+          h.rotation.z = a + Math.PI / 2 + (1 - k) * 5;
+        });
+        // La couronne apparaît au centre puis s'écarte pour encadrer l'écran.
+        ring.scale.setScalar(fit * (.85 + grow * .75));
+        ring.rotation.set(Math.sin(t * .8) * .35 * (1 - grow), Math.sin(t * .6) * .4 * (1 - grow), t * .35);
+        fade(ring, 1 - span(t, 3, 4));
+        light.material.opacity = .5 * span(t, .8, 1.2) * (1 - span(t, 1.4, 2.6));
+        rain.userData.at(Math.max(0, t - .8), 5.7);
+        works.forEach(p => { p.position.set(p.userData.spot[0] * halfW(), p.userData.spot[1] * halfH(), 0); p.userData.at(t - p.userData.d); });
+      } };
+    },
+    // Phare allumé : son joyau jaillit, tournoie, puis rejoint la carte de l'équipage.
+    light(root, { color, target }) {
+      const jewel = gem(color), halo = glow(color, 7, 0), burst = sparks([color, 0xffffff], 200, 8);
+      root.add(halo, jewel, burst);
+      const to = () => {
+        const r = target?.getBoundingClientRect();
+        return r ? [(r.left + r.width / 2) / innerWidth * 2 * halfW() - halfW(), halfH() - (r.top + r.height / 2) / innerHeight * 2 * halfH()] : [0, halfH()];
+      };
+      return { dur: 2.3, at: t => {
+        const fly = out(span(t, 1.35, 2.1)), [x, y] = to();
+        jewel.position.set(x * fly, y * fly + (1 - fly) * .3, 0);
+        jewel.scale.setScalar(Math.max(.001, back(span(t, 0, .55)) * 1.5 * (1 - fly * .85)));
+        jewel.rotation.set(Math.sin(t * 2) * .35, t * 6.3 * (1 - span(t, .2, 1.3) * .5), Math.PI / 2);
+        halo.position.copy(jewel.position);
+        halo.material.opacity = .7 * span(t, 0, .2) * (1 - span(t, .9, 2));
+        burst.userData.at(t - .2);
+        fade(jewel, 1 - span(t, 2.05, 2.3));
+      } };
+    },
+    // Victoire aux Phares : les six joyaux forment la roue, puis feu d'artifice.
+    winSea(root, { colors }) {
+      const wheel = new Group();
+      const gems = colors.map((c, i) => { const g = gem(c); g.userData.a = i / 6 * Math.PI * 2; wheel.add(g); return g; });
+      const light = glow(0xffe3a0, 14, 0), rain = confetti(colors, 420);
+      const works = [...Array(9)].map((_, i) => { const p = sparks([colors[i % 6], 0xffffff], 170, rnd(6, 9.5)); p.userData = { at: p.userData.at, d: 1.5 + i * .42, x: (i % 2 ? 1 : -1) * rnd(.35, .85), y: rnd(-.25, .75) }; root.add(p); return p; });
+      root.add(light, wheel, rain);
+      return { dur: 6.8, at: t => {
+        const leave = out(span(t, 2.3, 3.3));
+        gems.forEach((g, i) => {
+          const k = out(span(t, i * .12, .8 + i * .12)), a = g.userData.a, r = .98 + (1 - k) * 12 + leave * 9;
+          g.position.set(Math.cos(a) * r, Math.sin(a) * r, (1 - k) * 6);
+          g.rotation.set((1 - k) * 4, (1 - k) * 6, a);
+          fade(g, Math.min(1, k * 3) * (1 - span(t, 2.7, 3.3)));
+        });
+        wheel.rotation.set(-.3 * span(t, .8, 1.4), Math.sin(t * 2.2) * .5 * span(t, 1, 1.6), t * .5);
+        wheel.scale.setScalar(Math.min(1.35, halfW() / 2.6));
+        light.material.opacity = .28 * span(t, .8, 1.3) * (1 - span(t, 2.2, 3.2));
+        rain.userData.at(Math.max(0, t - 1.4), 5.3);
+        works.forEach(p => { p.position.set(p.userData.x * halfW(), p.userData.y * halfH(), 0); p.userData.at(t - p.userData.d); });
+      } };
+    },
+    // Bonne réponse, erreur, mise en banque : une gerbe brève.
+    burst(root, { kind }) {
+      const color = { ok: 0x57f2a0, ko: 0xff3b55, bank: 0xffcc55 }[kind] || 0xffffff;
+      const p = sparks([color, color, 0xffffff], kind === 'bank' ? 240 : 110, kind === 'bank' ? 10 : 8);
+      root.add(p);
+      return { dur: 1.6, at: t => p.userData.at(t + .02) };
+    }
+  };
+
+  let live = [], running = false;
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const view = () => typeof lastView === 'string' ? lastView : '';
+  function drop(item) {
+    scene.remove(item.root);
+    item.root.traverse(o => { o.geometry?.dispose(); if (o.material) o.material.dispose(); });
+  }
+  function frame() {
+    const now = performance.now(); // même horloge que t0
+    live = live.filter(item => {
+      // Une animation s'efface dès qu'on passe à un autre écran.
+      const t = (now - item.t0) / 1000, gone = item.bound && view() !== item.view;
+      if (gone || t > item.dur) { drop(item); return false; }
+      item.at(Math.max(0, t));
+      return true;
+    });
+    gl.render(scene, camera);
+    if (live.length) requestAnimationFrame(frame);
+    else { running = false; canvas.style.display = 'none'; }
+  }
+  function play(name, opts = {}) {
+    if (still.matches || document.hidden) return;
+    canvas.style.display = 'block';
+    gl.setSize(innerWidth, innerHeight, false);
+    camera.aspect = innerWidth / innerHeight;
+    camera.updateProjectionMatrix();
+    const root = new Group();
+    scene.add(root);
+    const bound = !['burst', 'enterChain', 'enterSea'].includes(name);
+    live.push({ root, ...shows[name](root, opts), t0: performance.now(), bound, view: view() });
+    if (!running) { running = true; requestAnimationFrame(frame); }
+  }
+  canvas.style.display = 'none';
+  window.cine = play;
+  const original = window.flash;
+  if (original) window.flash = kind => { original(kind); play('burst', { kind }); };
+  return { play };
+}
+
+/* ================= Menu : les deux vignettes en volume =================
+   Un seul moteur dessine hors écran, puis recopie l'image dans chaque carte.
+   Le dessin SVG d'origine reste là si la 3D n'est pas disponible. */
+function cardArt({ glow, rnd }) {
+  let gl;
+  try { gl = new WebGLRenderer({ antialias: true, alpha: true }); } catch (e) { return null; }
+  gl.outputColorSpace = SRGBColorSpace;
+  gl.toneMapping = ACESFilmicToneMapping;
+  const env = new PMREMGenerator(gl).fromScene(new RoomEnvironment(), .04).texture;
+  const std = (color, extra = {}) => new MeshStandardMaterial({ color, roughness: .6, ...extra });
+  const phys = (color, extra = {}) => new MeshPhysicalMaterial({ color, roughness: .18, clearcoat: 1, ...extra });
+
+  function chain() {
+    const scene = new Scene(), camera = new PerspectiveCamera(30, 2, .1, 60);
+    scene.environment = env;
+    scene.environmentIntensity = .7;
+    const steel = phys(0xe6e9f2, { metalness: 1 }), ruby = phys(0xff2e4d, { metalness: .8, emissive: 0x60000f });
+    const tube = (from, to, closed) => new TubeGeometry(new Stadium(from, to), 120, .19, 28, closed);
+    const cap = new SphereGeometry(.19, 24, 16);
+    const half = (from, to) => {
+      const g = new Group(), c = new Stadium(from, to);
+      g.add(new Mesh(tube(from, to), ruby));
+      [0, 1].forEach(u => { const s = new Mesh(cap, ruby); c.getPoint(u, s.position); g.add(s); });
+      return g;
+    };
+    const trio = new Group();
+    const whole = new Mesh(tube(0, 1, true), steel), a = half(...LEFT), b = half(...RIGHT);
+    whole.position.x = -1.1; a.position.x = .62; b.position.x = 1.12;
+    // Plans presque perpendiculaires : les deux anneaux s'enfilent sans se traverser.
+    a.rotation.x = b.rotation.x = Math.PI / 2 - .55;
+    const spark = glow(0xff6a5a, 1.9, .8); spark.position.set(.87, 0, .3);
+    trio.add(whole, a, b, spark);
+    trio.position.y = .75;
+    trio.scale.setScalar(1.18);
+    scene.add(trio);
+
+    // Le plateau télé : un disque sombre, deux anneaux de lumière et cinq candidats.
+    const floor = new Mesh(new CylinderGeometry(3.5, 3.7, .22, 64), phys(0x180810, { metalness: .2, roughness: .4, envMapIntensity: .25, clearcoat: .4 }));
+    floor.position.y = -1.6;
+    const rim = new Mesh(new TorusGeometry(3.45, .025, 8, 120), new MeshBasicMaterial({ color: 0xff4a63 }));
+    rim.rotation.x = Math.PI / 2; rim.position.y = -1.47;
+    const inner = rim.clone(); inner.scale.setScalar(.7);
+    scene.add(floor, rim, inner);
+    const players = [0x5cc8ee, 0x6a63f0, 0xd45ce8, 0xee5f97, 0xee9355].map((color, i) => {
+      const g = new Group(), ang = (i - 2) * .52;
+      const desk = new Mesh(new CylinderGeometry(.24, .17, .5, 24), phys(0x46121f, { metalness: .7 }));
+      desk.position.y = .25;
+      const head = new Mesh(new SphereGeometry(.21, 32, 24), phys(color, { metalness: .25, emissive: color, emissiveIntensity: .25 }));
+      head.position.y = .78;
+      g.add(desk, head);
+      g.position.set(Math.sin(ang) * 2.75, -1.49, Math.cos(ang) * 2.1 - .5);
+      g.userData.head = head;
+      scene.add(g);
+      return g;
+    });
+    const dust = [...Array(26)].map(() => { const s = glow(0xffc2cc, rnd(.05, .14), rnd(.3, .8)); s.position.set(rnd(-4, 4), rnd(-1, 2.6), rnd(-2, 1)); scene.add(s); return s; });
+    const key = new DirectionalLight(0xffffff, 1.5); key.position.set(-3, 4, 5);
+    const back = new DirectionalLight(0xff2e4d, 5); back.position.set(4, 2, -4);
+    const red = new PointLight(0xff3050, 14, 7); red.position.set(.8, .6, 1.2);
+    scene.add(key, back, red);
+    return { scene, camera, at(t, px, py) {
+      camera.position.set(px * 1.9 + Math.sin(t * .25) * .35, 1.35 - py * .9, 8.6);
+      camera.lookAt(0, -.3, 0);
+      trio.rotation.set(Math.sin(t * .5) * .1, Math.sin(t * .37) * .32, .03);
+      const gap = Math.sin(t * 1.1) * .07;
+      b.position.x = 1.12 + gap;
+      b.rotation.z = -.04 - gap * .8;
+      spark.material.opacity = .45 + .4 * Math.pow(Math.sin(t * 2.3), 2);
+      players.forEach((g, i) => { g.userData.head.position.y = .78 + Math.sin(t * 1.6 + i * 1.3) * .035; });
+      dust.forEach((s, i) => { s.position.y += Math.sin(t * .6 + i) * .001; });
+    } };
+  }
+
+  function lighthouse() {
+    const scene = new Scene(), camera = new PerspectiveCamera(30, 2, .1, 80);
+    const sea = new PlaneGeometry(22, 12, 70, 44);
+    sea.rotateX(-Math.PI / 2);
+    const water = new Mesh(sea, phys(0x23a3ac, { metalness: .12, roughness: .2, flatShading: true, emissive: 0x06333d }));
+    water.position.set(0, -1.55, -1.5);
+    scene.add(water);
+    const base = sea.attributes.position.array.slice();
+
+    const isle = new Group();
+    const rock = new Mesh(new SphereGeometry(1.35, 9, 7), std(0x27405e, { flatShading: true, roughness: .9 }));
+    rock.scale.set(1.15, .42, .9);
+    isle.add(rock);
+    for (let i = 0; i < 5; i++) {
+      const s = new Mesh(new CylinderGeometry(.42 - (i + 1) * .032, .42 - i * .032, .4, 40), std(i % 2 ? 0xfbf3e0 : 0xe4503f, { roughness: .45 }));
+      s.position.y = .68 + i * .4;
+      isle.add(s);
+    }
+    const deck = new Mesh(new CylinderGeometry(.37, .37, .09, 32), std(0x1c2c47));
+    deck.position.y = 2.53;
+    const lantern = new Mesh(new CylinderGeometry(.2, .2, .34, 16), new MeshBasicMaterial({ color: 0xffefb8, toneMapped: false }));
+    lantern.position.y = 2.75;
+    const roof = new Mesh(new ConeGeometry(.33, .42, 32), std(0xe4503f, { roughness: .4 }));
+    roof.position.y = 3.13;
+    const knob = new Mesh(new SphereGeometry(.07, 16, 12), std(0xffd166, { metalness: .8, roughness: .25 }));
+    knob.position.y = 3.39;
+    const door = new Mesh(new PlaneGeometry(.17, .3), std(0x1c2c47));
+    door.position.set(0, .62, .43);
+    const halo = glow(0xffd873, 2.3, .85); halo.position.y = 2.75;
+    const ray = new ConeGeometry(.75, 6, 36, 1, true);
+    ray.translate(0, -3, 0); ray.rotateZ(Math.PI / 2);
+    const rayMat = new ShaderMaterial({
+      transparent: true, depthWrite: false, side: DoubleSide, blending: AdditiveBlending,
+      vertexShader: `varying float h; void main(){ h = uv.y; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+      fragmentShader: `varying float h; void main(){ gl_FragColor = vec4(1.,.88,.55, .34*pow(h, 1.8)); }`
+    });
+    const lamp = new Group(), r1 = new Mesh(ray, rayMat), r2 = new Mesh(ray, rayMat);
+    r2.rotation.y = Math.PI;
+    lamp.add(r1, r2); lamp.position.y = 2.75;
+    isle.add(deck, lantern, roof, knob, door, halo, lamp);
+    isle.position.set(.55, -1.45, 0);
+    scene.add(isle);
+
+    const boat = new Group();
+    const hull = new Mesh(new CylinderGeometry(.34, .2, .2, 4), phys(0xfdf8ec));
+    hull.scale.set(1.5, 1, .7); hull.rotation.y = Math.PI / 4;
+    const sail = (w, h, color, x) => {
+      const shape = new Shape(); shape.moveTo(0, 0); shape.lineTo(w, 0); shape.lineTo(0, h); shape.lineTo(0, 0);
+      const m = new Mesh(new ExtrudeGeometry(shape, { depth: .02, bevelEnabled: false }), std(color, { side: DoubleSide, emissive: color, emissiveIntensity: .18 }));
+      m.position.set(x, .13, 0); return m;
+    };
+    boat.add(hull, sail(-.5, .95, 0x55e3ea, -.03), sail(.36, .72, 0xffca55, .03));
+    boat.position.set(-2.1, -1.35, 1.1);
+    scene.add(boat);
+
+    const moon = new Group();
+    const disc = new Mesh(new SphereGeometry(.42, 32, 24), std(0xfff3cc, { emissive: 0xffe9a8, emissiveIntensity: .55, roughness: 1 }));
+    moon.add(glow(0xffe7a8, 2.6, .5), disc);
+    moon.position.set(3.4, 1.65, -3);
+    scene.add(moon);
+    const stars = [...Array(34)].map(() => { const s = glow(0xfff4d6, rnd(.07, .17), 1); s.position.set(rnd(-7, 7), rnd(.2, 3.2), rnd(-5, -3.5)); s.userData.p = rnd(0, 6.3); scene.add(s); return s; });
+    const sun = new DirectionalLight(0xfff0d0, 2.4); sun.position.set(3.5, 3, 4);
+    const fill = new DirectionalLight(0x5fd8e8, 1.4); fill.position.set(-5, 2, 1);
+    scene.add(sun, fill, new HemisphereLight(0x9fe0e0, 0x08303c, 1.1));
+    return { scene, camera, at(t, px, py) {
+      camera.position.set(px * 2.2 + Math.sin(t * .22) * .3, .95 - py * .8, 8.4);
+      camera.lookAt(0, .15, 0);
+      const p = sea.attributes.position;
+      for (let i = 0; i < p.count; i++) {
+        const x = base[i * 3], z = base[i * 3 + 2];
+        p.array[i * 3 + 1] = Math.sin(x * 1.4 + t * 1.2) * .06 + Math.sin(z * 2.1 - t * 1.6 + x * .6) * .055;
+      }
+      p.needsUpdate = true;
+      lamp.rotation.y = t * .7;
+      halo.material.opacity = .6 + .4 * Math.pow(Math.abs(Math.sin(t * .7)), 10);
+      boat.position.y = -1.34 + Math.sin(t * 1.4) * .045;
+      boat.rotation.set(0, .35, Math.sin(t * 1.1) * .07);
+      stars.forEach(s => { s.material.opacity = .35 + .65 * Math.pow(Math.sin(t * .9 + s.userData.p), 2); });
+    } };
+  }
+
+  const arts = { 'g-chain': chain, 'g-board': lighthouse }, made = {};
+  function draw(t, once) {
+    for (const [name, factory] of Object.entries(arts)) {
+      const card = document.querySelector('.games .' + name);
+      if (!card) continue;
+      let view = card.querySelector('canvas.art');
+      if (view && once) continue;
+      if (!view) {
+        view = document.createElement('canvas');
+        view.className = 'art';
+        view.setAttribute('aria-hidden', 'true');
+        card.prepend(view);
+        card.classList.add('has3d');
+      }
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+      const w = Math.round(view.clientWidth * dpr), h = Math.round(view.clientHeight * dpr);
+      if (!w || !h) continue;
+      if (view.width !== w || view.height !== h) { view.width = w; view.height = h; }
+      const art = made[name] ||= factory();
+      const px = parseFloat(card.style.getPropertyValue('--mx') || 50) / 100 - .5;
+      const py = parseFloat(card.style.getPropertyValue('--my') || 50) / 100 - .5;
+      const near = card.matches(':hover') ? 1 : 0;
+      // Le point de vue suit la souris en douceur.
+      art.px = (art.px || 0) + (px * near - (art.px || 0)) * .09;
+      art.py = (art.py || 0) + (py * near - (art.py || 0)) * .09;
+      art.camera.aspect = w / h;
+      art.camera.updateProjectionMatrix();
+      art.at(t, art.px, art.py);
+      gl.setSize(w, h, false);
+      gl.render(art.scene, art.camera);
+      const ctx = view.getContext('2d');
+      ctx.clearRect(0, 0, w, h);
+      ctx.drawImage(gl.domElement, 0, 0, w, h);
+    }
+  }
+  return { draw };
+}
+
+if (renderer && stage) init();
