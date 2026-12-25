@@ -947,6 +947,26 @@ body.archipel .banks:has(~ .key) small{display:none}
 .progress .key svg{width:19px;height:19px}
 .progress .key li.lit::after{margin-left:auto}
 
+/* Grand écran : les réglages sont centrés en hauteur, le bouton de départ suit les panneaux. */
+@media(min-width:861px) and (min-height:760px){
+  .wrap:has(.setup.trois){padding-bottom:24px}
+  #app:has(.setup.trois)>.hero{margin-top:auto}
+  #app:has(.setup.trois)>.setup{margin-bottom:auto}
+  .setup .startbar{position:static;grid-column:1/-1;background:none;padding:14px 0 0}
+  .setup .players{max-height:max(150px,calc(100dvh - 470px))}
+}
+@media(min-width:1380px) and (min-height:880px){
+  #app:has(.setup.trois)>.hero,#app>.setup.trois{zoom:1.12}
+  .setup .players{max-height:calc((100dvh - 190px) / 1.12 - 290px)}
+}
+@media(min-width:1700px) and (min-height:1000px){
+  #app:has(.setup.trois)>.hero,#app>.setup.trois{zoom:1.25}
+  .setup .players{max-height:calc((100dvh - 190px) / 1.25 - 290px)}
+}
+/* La largeur suit l'agrandissement. */
+@media(min-width:1380px) and (min-height:880px){.wrap:has(.setup.trois){max-width:1254px}}
+@media(min-width:1700px) and (min-height:1000px){.wrap:has(.setup.trois){max-width:1400px}}
+
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
