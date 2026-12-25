@@ -400,6 +400,15 @@ function botPick(bot, q) {
   const wrong = q.choices.map((c,i)=>i).filter(i => q.choices[i] !== q.good);
   return wrong[Math.floor(Math.random() * wrong.length)];
 }
+// Temps de réponse « humain » : lire la question et les propositions, puis chercher ;
+// plus long sur une question difficile ou quand on ne sait pas, avec quelques fulgurances et quelques blocages.
+function thinkTime(q, pick) {
+  const words = t => String(t).split(/\s+/).length;
+  const read = 900 + words(q.text) * 230 + q.choices.reduce((n, c) => n + words(c), 0) * 120;
+  const search = 700 + Math.max(0, LEVELS.indexOf(q.level)) * 800 + (q.choices[pick] === q.good ? 0 : 1600);
+  const mood = Math.random(), pace = mood < .1 ? .65 : mood > .9 ? 1.45 : .85 + Math.random() * .3;
+  return Math.round(Math.min(13000, Math.max(3500, (read + search) * pace)));
+}
 // Vote : surtout les erreurs, avec une part de hasard et parfois la rivalité.
 function botVote(voter, list) {
   const score = p => { const s = G.R.stats.get(p); return s.ko * 2 - s.ok - s.banked / 300 + Math.random() * 2.5; };
@@ -647,7 +656,7 @@ function update() {
   const R = G && G.R;
   if (!R || !R.running) return;
   const now = Date.now(), dt = now - R.last;
-  if (!R.paused && !R.locked) R.left -= R.botPlay ? dt / 2 : dt;
+  if (!R.paused && !R.locked) R.left -= R.botPlay ? dt / 3 : dt;
   R.last = now;
   const el = $('timer');
   if (el) {
@@ -774,8 +783,9 @@ function turnView() {
   };
   screen('turn', html, acts, keymap);
   if (bot && !R.paused && !R.locked) {
-    R.botWait = q ? 3200 + Math.random() * 1800 : 1800;
-    R.botPlay = q ? () => acts.choose(botPick(bot, q))
+    const pick = q ? botPick(bot, q) : null;
+    R.botWait = q ? thinkTime(q, pick) : 1400 + Math.random() * 1400;
+    R.botPlay = q ? () => acts.choose(pick)
       : () => R.step && R.step >= bot.bankAt ? acts.bank() : acts.ask();
   }
   update();
@@ -803,6 +813,49 @@ function answer(player, good) {
 const rate = s => s.ok + s.ko ? s.ok / (s.ok + s.ko) : 0;
 const ranking = () => [...G.R.stats.entries()].sort(([,a],[,b]) => b.ok - a.ok || a.ko - b.ko || b.banked - a.banked);
 
+/* ---------- La présentation : une pique à chaque vote ---------- */
+// Tournures sans accord en genre : les prénoms sont libres.
+const LINES = {
+  zero: ['Zéro euro. Il fallait oser.', 'Toute une manche pour rien. Bel esprit d’équipe.', 'La banque est vide. Elle s’est ennuyée, d’ailleurs.'],
+  low: ['Si peu ? Ce n’est pas une cagnotte, c’est un pourboire.', 'On ne va pas loin avec ça. Pas même en bus.', 'La prudence, c’est bien. Là, c’est de la timidité.'],
+  mid: ['Honorable. Ce qui, ici, n’est pas un compliment.', 'Vous pouviez mieux faire. Vous le savez. Moi aussi.', 'Une manche moyenne pour une table qui l’est tout autant.'],
+  top: ['La chaîne entière ! Qui êtes-vous, et qu’avez-vous fait de mon équipe ?', 'Sans faute jusqu’au sommet. Profitez-en, ça ne durera pas.'],
+  last: ['Vous n’êtes plus que deux. Les excuses aussi se font rares.', 'La cagnotte est faite. Reste à savoir qui ne la mérite pas.'],
+  vote: ['Qui a confondu ses réponses avec du hasard ?', 'Qui pèse le plus lourd au bout de la chaîne ?', 'Qui était là uniquement pour le décor ?', 'Qui ne mettrait pas deux euros en banque sans trembler ?', 'Allez, sans remords. Enfin, presque.'],
+  fair: ['Pour une fois, la table sait compter.', 'Un vote logique. Je suis presque déçu.', 'Difficile de contester. Essayez quand même.'],
+  betray: ['Vous chassez votre meilleur élément. Stratégie ou jalousie ?', 'La meilleure manche, et voilà la récompense. Charmant.', 'On n’aime pas les premiers de la classe, à cette table.'],
+  odd: ['Curieux choix. Il y avait pourtant pire, et pas loin.', 'Quelqu’un ici a eu beaucoup de chance. Suivez mon regard.', 'La logique n’a pas été invitée à ce vote.'],
+  unanimous: ['L’unanimité ! Vous n’avez jamais été aussi d’accord.', 'Pas une voix pour sauver les apparences. C’est net.'],
+  tie: ['Égalité. Vous n’arrivez même pas à vous mettre d’accord là-dessus.', 'Match nul au tribunal. Un seul avis va compter.'],
+  none: ['Pas une seule bonne réponse. La régularité, c’est une qualité.', 'Un parcours d’une grande pureté : rien.'],
+  bad: ['Plus d’erreurs que de bonnes réponses. La chaîne vous remercie.', 'Vous avez beaucoup essayé. C’est tout ce qu’on retiendra.'],
+  jealous: ['Trop de talent, c’est un défaut qui se paie comptant.', 'Vous jouiez bien. C’était votre erreur.'],
+  plain: ['Il fallait un coupable. La table vous a trouvé.', 'Rien de grave. Juste assez pour partir.'],
+  exit: ['Je reviendrai avec des fiches.', 'Ils regretteront. Enfin, j’espère.', 'Franchement, les questions n’étaient pas pour moi.', 'Je savais que je dérangeais.', 'Bonne chance. Vous en aurez besoin.'],
+};
+function line(kind) {
+  G.said = G.said || [];
+  const all = LINES[kind], fresh = all.filter(t => !G.said.includes(t));
+  const t = (fresh.length ? fresh : all)[Math.floor(Math.random() * (fresh.length || all.length))];
+  G.said.push(t);
+  return t;
+}
+const host = (text, reply) => `<blockquote class="host"><p>${text}</p>${reply ? `<p class="reply">${reply}</p>` : ''}</blockquote>`;
+const roundKind = won => isFinalRound() ? 'last' : !won ? 'zero' : G.R.bank >= G.cfg.chain.at(-1) ? 'top' : G.R.bank < (G.cfg.chain[3] || 0) ? 'low' : 'mid';
+// La présentation interroge quelqu'un sur son vote ; une IA répond, un humain se défend à voix haute.
+function grill(votes, target) {
+  const who = (votes.by || []).filter(([, p]) => p === target).map(([v]) => v);
+  if (!who.length) return ['', ''];
+  const v = who[Math.floor(Math.random() * who.length)], s = G.R.stats.get(target);
+  const q = `<b>${esc(v.name)}</b>, pourquoi ${esc(target.name)} ?`;
+  if (!v.bot) return [q, ''];
+  const why = target === ranking()[0][0] ? 'Trop fort. Autant s’en débarrasser maintenant.'
+    : s.ko > 1 ? `${s.ko} erreurs. Je n’ai rien à ajouter.`
+    : !s.banked ? 'Je n’ai pas vu un centime mis en banque.'
+    : ['Une intuition.', 'Il fallait bien choisir quelqu’un.', 'Son regard ne me revient pas.'][Math.floor(Math.random() * 3)];
+  return [q, `« ${why} »`];
+}
+
 function endRound(title) {
   clearInterval(tick);
   const R = G.R;
@@ -822,20 +875,22 @@ function showEnd() {
       <p class="eyebrow">Fin de la manche</p><h2>${title}</h2>
       <div class="big">+ ${money(won)}</div>
       <p class="sub">Cagnotte : ${money(G.total)}${final ? ' · gains de la manche triplés' : ''}</p>
-      ${R.q ? `<p class="sub" style="margin-top:14px">Dernière question : ${esc(R.q.text)}<br><b style="color:var(--ok)">${esc(R.q.good)}</b></p>` : ''}
+      ${host(R.said || (R.said = line(roundKind(won))))}
+      ${R.q ? `<p class="sub last-q" style="margin-top:14px">Dernière question : ${esc(R.q.text)}<br><b style="color:var(--ok)">${esc(R.q.good)}</b></p>` : ''}
       <div class="row"><button class="cta" data-a="go">${final ? 'Place au duel' : 'Passer au vote'}</button></div>
     </section>`, { go: () => final ? duelIntro(r[0][0]) : vote(0, new Map(), r) });
-  auto('[data-a=go]', 8000);
+  auto('[data-a=go]', 10000);
 }
 
 function vote(n, votes, r) {
   const list = alive();
   if (n >= list.length) return results(votes, r);
   const voter = list[n];
-  const cast = p => { votes.set(p, (votes.get(p)||0) + 1); vote(n+1, votes, r); };
+  const cast = p => { (votes.by || (votes.by = [])).push([voter, p]); votes.set(p, (votes.get(p)||0) + 1); vote(n+1, votes, r); };
   if (voter.bot) return cast(botVote(voter, list));
   const ask = () => screen('vote'+n, `<section class="panel center">
         <p class="eyebrow">${esc(voter.name)}, à l'abri des regards</p><h2>Qui brise la chaîne ?</h2>
+        ${host(line('vote'))}
         <div class="pick">${list.map((p,i)=>p===voter?'':`<button data-a="pick" data-v="${i}">${avatar(p)}<b>${esc(p.name)}</b></button>`).join('')}</div>
       </section>`, { pick: v => cast(list[Number(v)]) });
   if (soloHuman()) return ask();
@@ -859,16 +914,22 @@ function results(votes, r) {
   let options = tied.length === 1 ? tied : tied.filter(p => p !== strongest);
   // Un maillon fort IA tranche lui-même.
   if (tied.length > 1 && strongest.bot) options = [r.map(([p])=>p).reverse().find(p => options.includes(p))];
+  const target = tied.length === 1 ? tied[0] : null, weakest = r.at(-1)[0];
+  const kind = !target ? 'tie' : max >= alive().length - 1 ? 'unanimous' : target === strongest ? 'betray' : target === weakest ? 'fair' : 'odd';
+  const verdict = line(kind), [question, answer] = target ? grill(votes, target) : ['', ''];
   const btn = p => `<button class="ko" data-a="out" data-v="${alive().indexOf(p)}">Éliminer ${esc(p.name)}</button>`;
   screen('results', `<section class="panel center">
       <p class="eyebrow">Le verdict</p><h2>${tied.length === 1 ? 'La table a parlé' : `Égalité : ${esc(strongest.name)} tranche`}</h2>
+      ${host(verdict + (question ? ' ' + question : ''), answer)}
       ${board}<div class="row">${options.map(btn).join('')}</div>
     </section>`, { out: v => eliminate(alive()[Number(v)]) });
   // Quand il n'y a rien à trancher, le verdict s'applique tout seul.
-  if (options.length === 1) auto('[data-a=out]', 7000);
+  if (options.length === 1) auto('[data-a=out]', 11000);
 }
 
 function eliminate(player) {
+  const s = G.R.stats.get(player);
+  const why = line(player === ranking()[0][0] ? 'jealous' : !s.ok ? 'none' : s.ko > s.ok ? 'bad' : 'plain');
   player.out = true;
   logEvent({ out: player.name });
   G.starter = ranking().map(([p])=>p).find(p=>!p.out);
@@ -876,13 +937,14 @@ function eliminate(player) {
   screen('out', `<section class="panel center fall">
       <p class="eyebrow">Éliminé de la chaîne</p>
       ${avatar(player,'xl')}<h2>${esc(player.name)}</h2>
-      <p>La chaîne se brise avec vous. Au revoir !</p>
+      ${host(why, player.bot ? `<b>${esc(player.name)}</b> : « ${line('exit')} »` : '')}
+      <p class="adieu">Le maillon faible, c’est vous. Au revoir !</p>
       <div class="row">${G.players.some(p=>p.bot) && humans().every(p=>p.out)
         ? '<button class="cta" data-a="again">Nouvelle partie</button><button data-a="go">Regarder la fin</button>'
         : '<button class="cta" data-a="go">Manche suivante</button>'}</div>
     </section>`, { go: intro, again: replay });
   window.cine?.('out');
-  if (!app.querySelector('[data-a=again]')) auto('[data-a=go]', 4500);
+  if (!app.querySelector('[data-a=again]')) auto('[data-a=go]', 8000);
 }
 
 /* ---------- Duel final ---------- */
@@ -892,6 +954,7 @@ function duelIntro(strongest) {
   const list = alive();
   screen('duelintro', `<section class="panel center">
       <p class="eyebrow">Duel final</p><h2>${money(G.total)} à gagner</h2>
+      ${host(G.duelLine || (G.duelLine = line('last')))}
       <p class="sub">5 questions chacun, puis mort subite. ${esc(strongest.name)}, choisissez qui commence.</p>
       <div class="pick">${list.map((p,i)=>strongest.bot && p!==strongest ? '' : `<button data-a="first" data-v="${i}">${avatar(p)}<b>${esc(p.name)}</b></button>`).join('')}</div>
     </section>`, {
@@ -941,12 +1004,13 @@ function duelTurn() {
   view();
   if (bot) {
     const game = G, n = D.n;
+    const answer = botPick(bot, q);
     const play = () => {
       if (G !== game || D.n !== n || done) return;
       if (dlg.open) return setTimeout(play, 500);
-      pick(botPick(bot, q));
+      pick(answer);
     };
-    setTimeout(play, 3800);
+    setTimeout(play, thinkTime(q, answer));
   }
 }
 

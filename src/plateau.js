@@ -770,8 +770,9 @@ function plLater(phase, ms, fn) {
 // Les IA jouent seules ; la moindre action périme le minuteur précédent.
 function plBot(act) {
   const stamp = G.stamp = (G.stamp || 0) + 1, party = G, p = G.cur;
-  const wait = { roll: 1600, move: 2500, ask: 4500, told: 4500 }[G.phase];
-  if (!p.bot || !wait) return;
+  if (!p.bot || !['roll','move','ask','told'].includes(G.phase)) return;
+  const answer = G.phase === 'ask' ? botPick(p.bot, G.q) : null;
+  const wait = G.phase === 'ask' ? thinkTime(G.q, answer) : G.phase === 'told' ? 4500 : (G.phase === 'roll' ? 1200 : 1900) + Math.random() * 1200;
   const play = () => {
     if (G !== party || G.stamp !== stamp) return;
     if (dlg.open) return setTimeout(play, 500);
@@ -781,7 +782,7 @@ function plBot(act) {
       const worth = id => (goals.includes(id) ? 100 : 0) - Math.min(...goals.map(g => steps(id, g))) * 2 + (SEA.nodes[id].wind ? 3 : 0) + Math.random() * 3;
       return act.move([...G.dest.keys()].reduce((best, id) => worth(id) > worth(best) ? id : best));
     }
-    if (G.phase === 'ask') return act.choose(botPick(p.bot, G.q));
+    if (G.phase === 'ask') return act.choose(answer);
     act[G.phase === 'told' ? 'after' : G.phase]();
   };
   setTimeout(play, wait);
