@@ -596,8 +596,8 @@ function plView() {
     const told = G.phase === 'told';
     body = `<header class="famhead" ${famStyle(G.fam)}><svg viewBox="0 0 24 24"><path d="${iconAt(G.fam)}"/></svg><div><b>${famAt(G.fam).name}</b><small>${esc(q.cat)} · ${q.level}${G.final ? ' · question finale' : node.light && G.fam === node.fam && !p.lit.has(G.fam) ? ' · pour le phare' : ''}</small></div></header><div class="q">${esc(q.text)}</div>`;
     if (qcm) {
-      body += `<div class="choices">${q.choices.map((c,i) => `<button id="c${i}" data-a="choose" data-v="${i}" ${told||bot?'disabled':''} class="${told && c===q.good ? 'good' : told && i===G.picked ? 'bad' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>`;
-      if (!told && !bot) q.choices.forEach((_,i) => keymap[String(i+1)] = 'c'+i);
+      body += `<div class="choices">${q.choices.map((c,i) => `<button id="c${i}" data-a="choose" data-v="${i}" ${told||bot||q.cut?.includes(i)?'disabled':''} class="${told && c===q.good ? 'good' : told && i===G.picked ? 'bad' : q.cut?.includes(i) ? 'cut' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>`;
+      if (!told && !bot) { q.choices.forEach((_,i) => keymap[String(i+1)] = 'c'+i); body += jokerBar(p, q); Object.assign(keymap, jokerKeys); }
     } else if (!told) {
       body += `<div class="answer"><small>Réponse</small>${esc(q.good)}</div>`;
       dock = `<button class="ko" id="no" data-a="no">✕ Faux / passe<kbd>F</kbd></button><button class="ok" id="yes" data-a="yes">✓ Correct<kbd>C</kbd></button>`;
@@ -635,6 +635,8 @@ function plView() {
     },
     pick: v => { if (G.phase === 'pick') plAsk(Number(v), G.final); },
     choose: v => { if (G.phase !== 'ask') return; G.picked = Number(v); stampTime(q); plAnswer(q.choices[G.picked] === q.good); },
+    jhalf: () => { if (G.phase !== 'ask') return; halve(p, q); plView(); },
+    jskip: () => { if (G.phase !== 'ask') return; jokersOf(p).skip = true; plAsk(G.fam, G.final); },
     yes: () => plAnswer(true),
     no: () => plAnswer(false),
     after: () => plNext(!G.good)

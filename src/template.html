@@ -711,8 +711,9 @@ function turnView() {
     keymap[' '] = 'ask'; keymap.b = 'bank';
   } else if (qcm) {
     body = `<span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
-      <div class="choices">${q.choices.map((c,i)=>`<button id="c${i}" data-a="choose" data-v="${i}" ${R.locked||bot?'disabled':''} class="${R.locked && c===q.good ? 'good' : R.locked && i===R.picked ? 'bad' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>`;
+      <div class="choices">${q.choices.map((c,i)=>`<button id="c${i}" data-a="choose" data-v="${i}" ${R.locked||bot||q.cut?.includes(i)?'disabled':''} class="${R.locked && c===q.good ? 'good' : R.locked && i===R.picked ? 'bad' : q.cut?.includes(i) ? 'cut' : ''}"><b>${i+1}</b>${esc(c)}</button>`).join('')}</div>${R.locked ? '' : jokerBar(player, q)}`;
     q.choices.forEach((_,i)=>keymap[String(i+1)] = 'c'+i);
+    Object.assign(keymap, jokerKeys);
     dock = '';
   } else {
     body = `<span class="tag">${esc(q.cat)} · ${q.level}</span><div class="q">${esc(q.text)}</div>
@@ -757,6 +758,8 @@ function turnView() {
     yes: () => answer(player, true),
     no: () => answer(player, false),
     skip: () => { R.q = draw(); turnView(); },
+    jhalf: () => { halve(player, q); turnView(); },
+    jskip: () => { jokersOf(player).skip = true; R.q = draw(); R.message = 'Question passée.'; turnView(); },
     choose: v => {
       R.picked = Number(v); R.locked = true; stampTime(q);
       const good = q.choices[R.picked] === q.good;

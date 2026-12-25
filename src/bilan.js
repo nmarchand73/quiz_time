@@ -3,8 +3,11 @@
 const logEvent = e => { (G.log ||= []).push(e); };
 // Le temps de réponse s'arrête au clic, pas à la fin de la correction.
 const stampTime = q => { if (q && q.s === undefined && q.at) q.s = (Date.now() - q.at) / 1000; };
-const logAnswer = (player, q, ok, more = {}) => q && logEvent({ p: player.name, ok, cat: q.cat, lv: q.level, text: q.text, good: q.good,
-  s: q.s > 0 && q.s < 40 ? q.s : null, ...more });
+const logAnswer = (player, q, ok, more = {}) => {
+  if (!q) return;
+  logEvent({ p: player.name, ok, cat: q.cat, lv: q.level, text: q.text, good: q.good, s: q.s > 0 && q.s < 40 ? q.s : null, ...more });
+  celebrate(player, ok);
+};
 
 const PALMARES_KEY = 'quiz-palmares';
 const TROPHIES = {
@@ -174,4 +177,62 @@ function showPalmares(back = home) {
       $('wipeok').onclick = () => { drop(PALMARES_KEY); dlg.close(); showPalmares(back); };
     }
   });
+}
+
+/* ---------- Pour le plaisir : séries, jokers, IA qui chambrent ---------- */
+function pop(className, html, ms) {
+  document.querySelector('.' + className)?.remove();
+  const el = document.createElement('div');
+  el.className = className;
+  el.setAttribute('role', 'status');
+  el.innerHTML = html;
+  document.body.append(el);
+  setTimeout(() => el.remove(), ms);
+}
+
+// Répliques selon le caractère (indice de BOT_LEVELS) : quand quelqu'un se trompe, ou quand l'IA rate elle-même.
+const TAUNTS = [
+  ['Oh là… je n\'aurais pas osé répondre ça.', 'Ça arrive. Enfin, surtout à {nom}.', 'Je préfère ne rien dire.', 'Courage, {nom}, on y croit encore un peu.', 'Moi, j\'aurais passé.'],
+  ['Joli, {nom}. Vraiment joli.', 'Je le note pour le vote.', 'Celle-là, même mon grille-pain la connaissait.', '{nom}, tu révises quand ?', 'Intéressant, comme théorie.'],
+  ['Trop facile, {nom}.', 'On t\'a soufflé la mauvaise réponse ?', 'Je la connaissais avant la fin de la question.', 'Merci {nom}, tu m\'arranges.', 'À ce rythme, je joue seul.']
+];
+const EXCUSES = [
+  ['Pardon à tous…', 'J\'ai hésité, j\'ai eu tort.'],
+  ['La question était mal posée.', 'J\'avais la réponse sur le bout de la langue.'],
+  ['C\'était pour vous laisser une chance.', 'Une erreur. La seule de l\'année.']
+];
+const oneOf = list => list[Math.floor(Math.random() * list.length)];
+
+function banter(player) {
+  const others = G.players.filter(p => p.bot && !p.out && p !== player);
+  const own = player.bot && (!others.length || Math.random() < .3);
+  const bot = own ? player : others.length ? oneOf(others) : null;
+  if (!bot || Math.random() > .65) return;
+  const line = oneOf((own ? EXCUSES : TAUNTS)[bot.bot.level] || TAUNTS[1]).replaceAll('{nom}', player.name);
+  pop('taunt', `${avatar(bot)}<p><b>${esc(bot.name)}</b>${esc(line)}</p>`, 3800);
+}
+
+// Appelé après chaque réponse enregistrée.
+function celebrate(player, ok) {
+  if (!ok) return banter(player);
+  const mine = G.log.filter(e => e.p === player.name && 'ok' in e);
+  let run = 0;
+  while (run < mine.length && mine.at(-1 - run).ok) run++;
+  if (run < 3) return;
+  pop('streak' + (run >= 6 ? ' hot' : ''), `<span>🔥</span><b>${run} à la suite !</b><small>${esc(player.name)}</small>`, 2200);
+  [0, 1, 2, 3].slice(0, Math.min(4, run - 1)).forEach(k => tone(520 + k * 140, .09, 'triangle', k * .08, .07));
+}
+
+// Jokers : une fois chacun par joueur et par partie, avec réponses à choix.
+const jokersOf = player => ((G.jokers ||= {})[player.name] ||= {});
+function jokerBar(player, q) {
+  if (player.bot || G.cfg.mode !== 'qcm') return '';
+  const used = jokersOf(player);
+  return `<div class="jokers"><button id="jhalf" data-a="jhalf" ${used.half || q.cut ? 'disabled' : ''}>✂️ 50/50<kbd>J</kbd></button><button id="jskip" data-a="jskip" ${used.skip ? 'disabled' : ''}>⏭️ Passer<kbd>S</kbd></button></div>`;
+}
+const jokerKeys = { j: 'jhalf', s: 'jskip' };
+function halve(player, q) {
+  jokersOf(player).half = true;
+  q.cut = shuffle(q.choices.map((c, i) => i).filter(i => q.choices[i] !== q.good)).slice(0, 2);
+  tone(700, .08, 'sine', 0, .08); tone(460, .1, 'sine', .09, .08);
 }
