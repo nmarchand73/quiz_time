@@ -373,12 +373,14 @@ function plStart() {
   if (prefs.themeMode) {
     if (!packs.length) return plSetup('Choisissez au moins un thème.');
     G.packs = packs; G.slots = [0,1,2,3,4,5];
-    return plNext(false);
+    plNext(false);
+    return briefRules('board');
   }
   const chosen = [0,1,2,3,4,5].filter(k => BANK.qs.some((q,i) => familyOf(BANK.cats[q[0]]) === k && accepts(i, cats)));
   if (!chosen.length) return plSetup('Choisissez au moins une catégorie.');
   G.slots = [0,1,2,3,4,5].map(k => chosen.includes(k) ? k : chosen[k % chosen.length]);
   plNext(false);
+  briefRules('board');
 }
 
 /* ---------- Déroulé d'un tour ---------- */
@@ -402,12 +404,12 @@ function plAsk(fam, final = false) {
 function plAnswer(good) {
   const p = G.cur, node = SEA.nodes[p.at];
   if (G.cfg.mode === 'qcm' && !p.bot) learn(G.q.level, good);
-  SFX[good ? 'ok' : 'ko'](); flash(good ? 'ok' : 'ko');
+  flash(good ? 'ok' : 'ko');
   let note = good ? 'Bonne réponse, vous rejouez.' : 'Raté. La réponse était : ' + G.q.good;
   let lit = false;
   if (good && G.final) { logAnswer(p, G.q, good, { lit: p.lit.size }); return plWin(p); }
   if (good && node.light && G.fam === node.fam && !p.lit.has(node.fam)) {
-    p.lit.add(node.fam); SFX.bank(); lit = true;
+    p.lit.add(node.fam); lit = true;
     note = p.lit.size >= G.cfg.goal ? 'Tous vos phares brillent. Regagnez le port central, au compte exact.' : 'Le phare est à vous. Vous rejouez.';
   }
   logAnswer(p, G.q, good, { lit: p.lit.size });
@@ -426,7 +428,7 @@ function plPick() {
 }
 
 function plWin(p) {
-  SFX.win();
+
   closeGame('board', p.name);
   screen('pl-win', `<section class="panel center victory">
       ${scene()}
@@ -613,7 +615,6 @@ function plView() {
       G.phase = 'rolling'; G.note = ''; G.spin++;
       const [x, y] = DIE_TURN[G.die];
       $('cube').style.transform = `rotateX(${x + 720*G.spin}deg) rotateY(${y + 360*G.spin}deg)`;
-      [0,1,2,3,4].forEach(k => tone(300 + Math.random()*400, .05, 'square', k*.13, .05));
       plView();
       plLater('rolling', calm() ? 0 : 950, () => { G.phase = 'move'; G.dest = reachable(p.at, G.die); plView(); });
     },
@@ -622,7 +623,7 @@ function plView() {
       if (G.phase !== 'move' || !path) return;
       G.phase = 'sail'; G.dest = new Map(); plView();
       const hop = i => {
-        p.at = path[i]; placeShips(); tone(520 + i*60, .08, 'triangle', 0, .06);
+        p.at = path[i]; placeShips();
         if (i < path.length - 1) return plLater('sail', calm() ? 0 : 260, () => hop(i+1));
         plLater('sail', calm() ? 0 : 450, () => {
           const n = SEA.nodes[p.at];

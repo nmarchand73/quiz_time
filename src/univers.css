@@ -682,3 +682,6 @@ body.chaine.playing .qcard>.jokers{grid-column:1/-1;grid-row:4;margin:0}
 .taunt{bottom:8px;left:8px;max-width:min(300px,70vw)}
 body.chaine.playing .qcard:has(>.jokers)>.note{grid-row:5}
 body.archipel *,.games .g-board *{font-variant-numeric:lining-nums!important}
+.brief{list-style:none;margin:12px 0;padding:0;display:flex;flex-direction:column;gap:8px;text-align:left}
+.nomore{display:flex;align-items:center;justify-content:center;gap:8px;margin:6px 0 2px;cursor:pointer}
+.nomore input{width:18px;height:18px}

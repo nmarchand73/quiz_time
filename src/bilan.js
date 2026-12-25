@@ -6,7 +6,7 @@ const stampTime = q => { if (q && q.s === undefined && q.at) q.s = (Date.now() -
 const logAnswer = (player, q, ok, more = {}) => {
   if (!q) return;
   logEvent({ p: player.name, ok, cat: q.cat, lv: q.level, text: q.text, good: q.good, s: q.s > 0 && q.s < 40 ? q.s : null, ...more });
-  celebrate(player, ok);
+  celebrate(player, ok, q);
 };
 
 const PALMARES_KEY = 'quiz-palmares';
@@ -190,37 +190,93 @@ function pop(className, html, ms) {
   setTimeout(() => el.remove(), ms);
 }
 
-// Répliques selon le caractère (indice de BOT_LEVELS) : quand quelqu'un se trompe, ou quand l'IA rate elle-même.
-const TAUNTS = [
-  ['Oh là… je n\'aurais pas osé répondre ça.', 'Ça arrive. Enfin, surtout à {nom}.', 'Je préfère ne rien dire.', 'Courage, {nom}, on y croit encore un peu.', 'Moi, j\'aurais passé.'],
-  ['Joli, {nom}. Vraiment joli.', 'Je le note pour le vote.', 'Celle-là, même mon grille-pain la connaissait.', '{nom}, tu révises quand ?', 'Intéressant, comme théorie.'],
-  ['Trop facile, {nom}.', 'On t\'a soufflé la mauvaise réponse ?', 'Je la connaissais avant la fin de la question.', 'Merci {nom}, tu m\'arranges.', 'À ce rythme, je joue seul.']
-];
-const EXCUSES = [
-  ['Pardon à tous…', 'J\'ai hésité, j\'ai eu tort.'],
-  ['La question était mal posée.', 'J\'avais la réponse sur le bout de la langue.'],
-  ['C\'était pour vous laisser une chance.', 'Une erreur. La seule de l\'année.']
-];
+// Chaque personnage a sa voix : Camille la complicité, Julien le flegme, Manon les lettres, Théo le sport, Léa la science.
+// Situations : serie (belle série interrompue), joker (raté malgré le 50/50), facile, difficile, rate, moi (sa propre erreur), bravo.
+const VOICES = {
+  Camille: {
+    serie: ['{run} d\'affilée, {nom}… On commençait à s\'attacher.', 'Belle série. Elle nous manquera, à tous les deux.'],
+    joker: ['Même à deux choix, elle résistait. Elle avait du caractère.', 'Le 50/50 a fait sa part. Le hasard, moins.'],
+    facile: ['Je fais comme si je n\'avais rien entendu, {nom}.', 'Celle-là, on la garde entre nous.'],
+    difficile: ['Franchement, qui le savait ? Pas moi, en tout cas.', 'Question de traître. Tu t\'es bien battu contre elle.'],
+    rate: ['Tu y étais presque. Enfin, dans le voisinage.', 'J\'aimais bien ton assurance, {nom}.'],
+    moi: ['Bon. Vous n\'avez rien vu, d\'accord ?', 'J\'avais la bonne réponse. Je l\'ai juste gardée pour moi.'],
+    bravo: ['{run} de suite ! Je commence à te regarder autrement.', 'Tu nous laisses quelques miettes, {nom} ?']
+  },
+  Julien: {
+    serie: ['Toutes les bonnes choses, {nom}.', 'La série s\'achève. Sobrement.'],
+    joker: ['Une chance sur deux. Tu as choisi l\'autre.', 'Les statistiques te présentent leurs excuses.'],
+    facile: ['Audacieux.', 'Une réponse qui a le mérite d\'exister.'],
+    difficile: ['Personne ne t\'en voudra. Moi, à peine.', '« {rep} ». Évidemment. Comme chacun sait.'],
+    rate: ['Intéressant. Faux, mais intéressant.', 'On prend note.'],
+    moi: ['Je testais votre attention.', 'C\'est une erreur. Je préfère dire « un choix ».'],
+    bravo: ['{run}. Je ne dirai pas que c\'est suspect.', 'Continue, je fais semblant de ne pas compter.']
+  },
+  Manon: {
+    serie: ['Rideau sur une série de {run}. C\'était beau.', 'Les plus belles histoires ont une fin, {nom}.'],
+    joker: ['Deux portes, et tu as pris celle du placard.', 'Être ou ne pas être la bonne réponse…'],
+    facile: ['Un instant de poésie : la réponse était ailleurs.', 'La mémoire a ses caprices, {nom}.'],
+    difficile: ['Celle-ci méritait une thèse, pas trente secondes.', 'Perdre contre une telle question, c\'est presque élégant.'],
+    rate: ['Jolie version. Ce n\'est pas celle de l\'histoire.', 'J\'aurais aimé que tu aies raison.'],
+    moi: ['Je plaide la licence poétique.', 'Pardon. J\'ai suivi mon cœur, il connaît mal le sujet.'],
+    bravo: ['{run} à la suite… Tu écris ta légende, {nom}.', 'Je n\'interromps pas un artiste au travail.']
+  },
+  Théo: {
+    serie: ['Série de {run} arrêtée à un rien du record !', 'Beau parcours, {nom}. On repart à l\'échauffement.'],
+    joker: ['Poteau ! Avec le 50/50 en plus.', 'Deux choix, et la barre transversale.'],
+    facile: ['Faute de concentration, ça arrive aux plus grands.', 'On dira que le soleil te gênait.'],
+    difficile: ['Là, c\'était le col hors catégorie.', 'Rien à dire, la question était mieux préparée que nous.'],
+    rate: ['Joli geste, mais à côté du but.', 'Allez, la prochaine est pour toi.'],
+    moi: ['Celle-là, je la rejoue à l\'entraînement.', 'Mon capitaine va me parler.'],
+    bravo: ['{run} de suite, les tribunes se lèvent !', 'Quelqu\'un peut arrêter {nom} ?']
+  },
+  Léa: {
+    serie: ['Fin de série à {run}. La courbe était prometteuse.', 'Statistiquement, ça devait arriver. Dommage quand même.'],
+    joker: ['Probabilité : cinquante pour cent. Résultat : l\'autre moitié.', 'Protocole impeccable, conclusion discutable.'],
+    facile: ['Résultat inattendu. Il faudra reproduire l\'expérience.', 'Je note une petite anomalie, {nom}.'],
+    difficile: ['Aucune honte : « {rep} », ça ne s\'invente pas.', 'Celle-là sort du domaine du raisonnable.'],
+    rate: ['Hypothèse réfutée.', 'Tu avais une théorie, et c\'est déjà beaucoup.'],
+    moi: ['Erreur de mesure. La mienne.', 'Je retire ma publication.'],
+    bravo: ['{run} sur {run}. J\'aimerais étudier ton cas.', 'Échantillon remarquable, {nom}.']
+  }
+};
+// Les autres prénoms reprennent l'une de ces voix.
+const voiceOf = name => VOICES[name] || Object.values(VOICES)[[...name].reduce((t, c) => t + c.charCodeAt(0), 0) % 5];
 const oneOf = list => list[Math.floor(Math.random() * list.length)];
 
-function banter(player) {
+function streakOf(name, skipLast = 0) {
+  const mine = G.log.filter(e => e.p === name && 'ok' in e);
+  if (skipLast) mine.pop();
+  let run = 0;
+  while (run < mine.length && mine.at(-1 - run).ok) run++;
+  return run;
+}
+
+// Une IA réagit à la situation, sans se répéter dans la même partie.
+function react(player, situation, run, q, chance) {
   const others = G.players.filter(p => p.bot && !p.out && p !== player);
-  const own = player.bot && (!others.length || Math.random() < .3);
+  const own = player.bot && (!others.length || Math.random() < .35);
   const bot = own ? player : others.length ? oneOf(others) : null;
-  if (!bot || Math.random() > .65) return;
-  const line = oneOf((own ? EXCUSES : TAUNTS)[bot.bot.level] || TAUNTS[1]).replaceAll('{nom}', player.name);
-  pop('taunt', `${avatar(bot)}<p><b>${esc(bot.name)}</b>${esc(line)}</p>`, 3800);
+  if (!bot || Math.random() > chance) return;
+  const said = G.said ||= [];
+  const all = voiceOf(bot.name)[own ? 'moi' : situation];
+  const fresh = all.filter(l => !said.includes(l));
+  if (!fresh.length) return;
+  const line = oneOf(fresh);
+  said.push(line);
+  const text = line.replaceAll('{nom}', player.name).replaceAll('{run}', run).replaceAll('{rep}', q.good);
+  pop('taunt', `${avatar(bot)}<p><b>${esc(bot.name)}</b>${esc(text)}</p>`, 4200);
 }
 
 // Appelé après chaque réponse enregistrée.
-function celebrate(player, ok) {
-  if (!ok) return banter(player);
-  const mine = G.log.filter(e => e.p === player.name && 'ok' in e);
-  let run = 0;
-  while (run < mine.length && mine.at(-1 - run).ok) run++;
+function celebrate(player, ok, q) {
+  const run = streakOf(player.name, ok ? 0 : 1);
+  if (!ok) {
+    const situation = run >= 3 ? 'serie' : q.cut ? 'joker' : q.level === LEVELS[0] ? 'facile' : q.level === LEVELS[2] ? 'difficile' : 'rate';
+    return react(player, situation, run, q, situation === 'rate' ? .35 : .75);
+  }
   if (run < 3) return;
   pop('streak' + (run >= 6 ? ' hot' : ''), `<span>🔥</span><b>${run} à la suite !</b><small>${esc(player.name)}</small>`, 2200);
-  [0, 1, 2, 3].slice(0, Math.min(4, run - 1)).forEach(k => tone(520 + k * 140, .09, 'triangle', k * .08, .07));
+  if (run === 5 || run === 10) react(player, 'bravo', run, q, player.bot ? 0 : .8);
 }
 
 // Jokers : une fois chacun par joueur et par partie, avec réponses à choix.
@@ -234,5 +290,18 @@ const jokerKeys = { j: 'jhalf', s: 'jskip' };
 function halve(player, q) {
   jokersOf(player).half = true;
   q.cut = shuffle(q.choices.map((c, i) => i).filter(i => q.choices[i] !== q.good)).slice(0, 2);
-  tone(700, .08, 'sine', 0, .08); tone(460, .1, 'sine', .09, .08);
+}
+
+// Règles en bref au lancement d'une partie, tant que la case n'est pas cochée (une par jeu).
+const BRIEF = {
+  chain: ['La Chaîne brisée', ['⛓️ Chaque bonne réponse fait monter la chaîne, une erreur la brise.', '💰 <b>Banque</b> met les gains à l\'abri, avant de découvrir sa question.', '🗳️ Après chaque manche, un vote élimine un joueur.', '⚔️ Les deux derniers se départagent en duel.']],
+  board: ['Les Six Phares', ['🎲 Lancez le dé et choisissez votre cap.', '❓ La couleur de la case donne la catégorie. Juste : vous rejouez.', '🗼 Une bonne réponse sur un phare l\'allume.', '⚓ Tous les phares allumés, rentrez au port pour la question finale.']]
+};
+function briefRules(which) {
+  if (prefs.skipRules?.[which]) return;
+  const [title, lines] = BRIEF[which];
+  modal(`<h2>${title}</h2><ul class="brief">${lines.map(l => `<li>${l}</li>`).join('')}<li>✂️ Jokers « 50/50 » et « Passer » : une fois chacun.</li></ul>
+    <label class="nomore"><input type="checkbox" id="nomore"> Ne plus afficher</label><div class="row"><button class="cta" data-close>C'est parti</button></div>`);
+  const before = dlg.onclose;
+  dlg.onclose = () => { if ($('nomore')?.checked) { (prefs.skipRules ||= {})[which] = true; keep(); } before?.(); };
 }

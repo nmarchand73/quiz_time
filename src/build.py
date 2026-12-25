@@ -24,6 +24,10 @@ with (root / 'data/logique.csv').open(encoding='utf-8', newline='') as src:
 assert all(len(r) == 7 and r[1] in ('0', '1', '2') and len(set(r[3:])) == 4 for r in rows), 'logique.csv'
 bank['cats'].append('Logique')
 bank['qs'] += [[bank['cats'].index(r[0]), int(r[1]), *r[2:]] for r in rows]
+# Complément OpenQuizzDB (CC BY-SA 4.0) : questions absentes de la sélection d'origine, au format du fichier d'import.
+extra = json.loads((root / 'data/openquizzdb.json').read_text(encoding='utf-8'))
+assert all(len(r) == 7 and r[1] in (0, 1, 2) and len(set(r[3:])) == 4 for r in extra), 'openquizzdb.json'
+bank['qs'] += [[bank['cats'].index(r[0]), *r[1:]] for r in extra]
 # Soirées à thème (data/speciales.txt) : « =Nom » puis « niveau|question|réponse|fausse|fausse|fausse ».
 packs, pack = [], None
 for line in (root / 'data/speciales.txt').read_text(encoding='utf-8').splitlines():
@@ -63,6 +67,10 @@ for name, match in rules.items():
         if len(q) == 7 and q[2].lower() not in have and match(q) and not (name == 'Années 2000' and 'bitcoin en janvier 2018' in q[2]):
             have.add(q[2].lower())
             bank['qs'].append([cat, *q[1:]])
+# Questions tirées de Wikidata (CC0), ajoutées après le tri pour ne pas être recopiées dans les soirées à thème.
+wiki = json.loads((root / 'data/wikidata.json').read_text(encoding='utf-8'))
+assert all(len(r) == 7 and r[1] in (0, 1, 2) and len(set(r[3:])) == 4 for r in wiki), 'wikidata.json'
+bank['qs'] += [[bank['cats'].index(r[0]), *r[1:]] for r in wiki]
 # Questions récentes (2022-2026), rangées par thème et ajoutées après le tri : [niveau, question, réponse, 3 fausses].
 news = json.loads((root / 'data/actualite.json').read_text(encoding='utf-8'))
 extra = [[bank['cats'].index(theme), *r] for theme, rows in news.items() for r in rows]

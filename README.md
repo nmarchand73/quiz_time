@@ -23,6 +23,8 @@ Une partie des questions ajoutées (thèmes, logique, actualité) a été rédig
 
 ## Crédits et licences
 
+- `data/openquizzdb.json` : questions complémentaires d'[OpenQuizzDB](https://www.openquizzdb.org/) (CC BY-SA 4.0), reprises de la copie [Zeuh/OpenQuizzDB](https://github.com/Zeuh/OpenQuizzDB).
+- `data/wikidata.json` : questions générées à partir de [Wikidata](https://www.wikidata.org/) (données CC0), non relues une à une.
 - `data/bank.fr.json`, et les questions qui en sont reprises dans `banques/` et `index.html` : [OpenQuizzDB](https://www.openquizzdb.org/), licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr), via la sélection préparée par le projet [tiedenwerk](https://github.com/svenger87/tiedenwerk) ; modifiées ici (balises HTML et questions susceptibles d'être périmées retirées, reclassement), partagées sous la même licence.
 - [three.js](https://threejs.org/) (licence MIT), inclus dans `src/fx.bundle.js`. Copyright © 2010-2026 three.js authors.
 - Police [Alegreya](https://github.com/google/fonts/tree/main/ofl/alegreya) (licence SIL OFL 1.1, voir `src/polices/OFL.txt`), intégrée à `index.html`.

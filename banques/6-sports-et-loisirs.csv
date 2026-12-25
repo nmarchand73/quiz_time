@@ -106,6 +106,7 @@ Gastronomie;Expert;Avec la purée de quel fruit est fait le nectar arabe appelé
 Gastronomie;Expert;Combien de litres de lait sont nécessaires pour confectionner une meule de cantal ?;400;100;200;300
 Gastronomie;Expert;Comment est le chocolat des confiseries nommées « gianduiotti » en Italie ?;Aux noisettes;Aux amandes;Aux fruits confits;Au nougat
 Gastronomie;Expert;Dans quel pays la boisson gazeuse nommée 'Applesin' remporte-t-elle un franc succès ?;Islande;Canada;Argentine;Corée du Sud
+Gastronomie;Expert;Dans quel rayon BD peut-on trouver l'album 'Fraise et chocolat' ?;Érotique;Humour;Jeunesse;Aventure
 Gastronomie;Expert;Dans quelle région de France mange-t-on les treize desserts de Noël ?;Provence;Alsace;Auvergne;Bretagne
 Gastronomie;Expert;Dans quelle ville américaine la marque Minute Maid a-t-elle été créée en 1945 ?;Boston;Chicago;New York;Washington
 Gastronomie;Expert;Dans sa recette initiale, quel ingrédient le Coca-Cola contenait-il ?;De la cocaïne;De la marijuana;De l'héroïne;Du LSD
@@ -321,11 +322,15 @@ Sports;Débutant;Au tennis, quand une balle rebondit en dehors du terrain, on di
 Sports;Débutant;Au tennis, quel coup de volée puissant cherche à terminer le point ?;Smash;Service;Lift;Revers
 Sports;Débutant;Avec quel autre pays la Belgique a-t-elle organisé l'Euro 2000 ?;Pays-Bas;Allemagne;Luxembourg;Suisse
 Sports;Débutant;Avec quelle chanteuse américaine John McEnroe a-t-il a formé The Johnny Smyth Band ?;Patty Smyth;Debbie Harry;Anne Clark;Hazel O'Connor
+Sports;Débutant;Avec quelle célébrité Mike Horn a-t-il parcouru la jungle du Sri Lanka ?;M. Pokora;Shy'm;Michaël Youn;Laure Manaudou
+Sports;Débutant;Avec quelle célébrité Mike Horn a-t-il traversé le désert de Namibie ?;Michaël Youn;M. Pokora;Laure Manaudou;Shy'm
 Sports;Débutant;Avec quelle marque de raquette McEnroe a-t-il principalement joué ?;Dunlop;Prince;Wilson;Rossignol
 Sports;Débutant;Bien que remplies d'air, de quelle matière sont fabriquées les balles de tennis ?;Caoutchouc;Verre;Plastique;Carton
 Sports;Débutant;Breitner et Beckenbauer ont joué dans quel même club de football ?;Bayern Munich;Hambourg SV;FC Barcelone;Manchester United
+Sports;Débutant;Combien d'années a duré l'expédition Pangaea menée par Mike Horn ?;4 ans;3 ans;2 ans;5 ans
 Sports;Débutant;Combien de buts a inscrit Thierry Henry lors de la saison 2003-2004 ?;39;49;59;29
 Sports;Débutant;Combien de fois le Barça a-t-il pu conserver le trophée de la Liga ?;1;4;3;2
+Sports;Débutant;Combien de numéro d''À l'état sauvage' Mike Horn a-t-il tourné avant de décider d'arrêter ?;Huit;Quatre;Six;Dix
 Sports;Débutant;Combien de participants courent chaque année la finale de l'Ironman ?;2 000;3 000;5 000;4 000
 Sports;Débutant;Combien de pays sont à l'origine de la création de la FIFA en 1904 ?;8;12;10;14
 Sports;Débutant;Combien de points vaut un panier normal au basket-ball ?;Deux;Trois;Un;Quatre
@@ -349,6 +354,7 @@ Sports;Débutant;Comme quelle autre grande joueuse Sharapova ponctue-t-elle ses 
 Sports;Débutant;Comment appelle-t-on un arrêt de jeu au basket-ball ?;Un temps mort;Une zone press;Un entre-deux;Un dribble
 Sports;Débutant;Comment appelle-t-on une descente rapide en ski alpin ?;Un schuss;Un combiné;Un slalom;Un freestyle
 Sports;Débutant;Comment est dénommé le championnat de France de basket-ball depuis 1993 ?;Pro A;Super G;B Pro;CFA
+Sports;Débutant;Comment se prénommait la femme de Mike Horn, rencontrée en 1990 ?;Cathy;Sandra;Marie;Sophie
 Sports;Débutant;Comment se prénomment les sœurs Williams, joueuses de tennis américaines professionnelles ?;Venus et Serena;Martina et Kimi;Monica et Steffi;Sarah et Sabrina
 Sports;Débutant;Contre qui Maria Sharapova a-t-elle une nouvelle fois perdu à Winbledon en 2015 ?;Serena Williams;Elina Svitolina;Sabine Lisicki;Justine Henin
 Sports;Débutant;Dans quel alphabet le mot Golf est-il associé à la lettre G ?;Radio;Sémaphore;Gotique;Phonétique
@@ -359,10 +365,69 @@ Sports;Débutant;Dans quel pays se sont tenus les Jeux olympiques d'hiver de 202
 Sports;Débutant;Dans quel sport Johan Cruijff, dit le « Chevalier Blanc », est-il connu ?;Le football;La boxe;Le tennis;Le golf
 Sports;Débutant;Dans quel sport Usain Bolt a-t-il tenté la passe de trois pour l'or olympique à Rio en 2016 ?;L'athlétisme;Le cyclisme;La boxe;Le triathlon
 Sports;Débutant;Dans quel stade le FC Barcelone joue-t-il ses matchs à domicile ?;Camp Nou;Wembley;Maracana;Bernableu
+Sports;Débutant;Dans quelle expédition Mike Horn a-t-il fait le tour du monde par le cercle polaire ?;Arktos;Taris;Fabuloso;Free to Run
 Sports;Débutant;Dans quelle grande puissance économique se sont déroulés les JO d'hiver 2018 ?;Corée du Sud;France;Canada;Autriche
 Sports;Débutant;Dans quelle pays est né le joueur de basket-ball professionnel Tony Parker ?;La Belgique;La France;Les États-Unis;La Pologne
 Sports;Débutant;Dans quelle ville s'est jouée la finale du Mondial 2002 ?;Yokohama;Kobe;Séoul;Osaka
 Sports;Débutant;Dans quelle ville se dérouleront les Jeux olympiques de 2016, malgré son insécurité ?;Rio de Janeiro;Pékin;Tokyo;Londres
+Sports;Débutant;Dans quelle ville se trouve le stade « Allianz Arena » ?;Schwabing-Freimann;Deutz;Hambourg-Altona;Belgrade
+Sports;Débutant;Dans quelle ville se trouve le stade « Arena Cidade da Copa » ?;São Lourenço da Mata;Duisbourg centre;Johannesbourg;Lumiar
+Sports;Débutant;Dans quelle ville se trouve le stade « Arena Fonte Nova » ?;Salvador;Belo Horizonte;Illinois;Arnhem
+Sports;Débutant;Dans quelle ville se trouve le stade « Arena Pantanal » ?;Cuiabá;Tachkent;Kharkiv;Al-Aïn
+Sports;Débutant;Dans quelle ville se trouve le stade « Arena das Dunas » ?;Natal;Belgrade;Fair Park;Queen Elizabeth Olympic Park
+Sports;Débutant;Dans quelle ville se trouve le stade « Arrowhead Stadium » ?;Kansas City;La Plata;Saint-Denis;Al-Aïn
+Sports;Débutant;Dans quelle ville se trouve le stade « BC Place Stadium » ?;Vancouver;Mbombela;Lusail;Brasilia
+Sports;Débutant;Dans quelle ville se trouve le stade « BMO Field » ?;Toronto;Fair Park;Munich;Ōita
+Sports;Débutant;Dans quelle ville se trouve le stade « Cape Town Stadium » ?;Le Cap;Lumiar;Bruxelles;Pontiac
+Sports;Débutant;Dans quelle ville se trouve le stade « Carrow Road » ?;Norwich;São Domingos de Benfica;Liverpool;Orchard Park
+Sports;Débutant;Dans quelle ville se trouve le stade « Colisée » ?;Rome Capitale;Al Rayyan;Minsk;Toronto
+Sports;Débutant;Dans quelle ville se trouve le stade « Donbass Arena » ?;Donetsk;Bilbao;Helsingborg;Nijni Novgorod
+Sports;Débutant;Dans quelle ville se trouve le stade « Estadio da Luz » ?;São Domingos de Benfica;Maksimir;Downtown San Diego;Pittsburgh
+Sports;Débutant;Dans quelle ville se trouve le stade « FNB Stadium » ?;Johannesbourg;Buenos Aires;Indianapolis;Campanhã
+Sports;Débutant;Dans quelle ville se trouve le stade « Gillette Stadium » ?;Foxboro;Atlanta;Schwabing-Freimann;Viña del Mar
+Sports;Débutant;Dans quelle ville se trouve le stade « HDI-Arena » ?;Hanovre-Mitte;Watford;borough londonien de Richmond upon Thames;Burnley
+Sports;Débutant;Dans quelle ville se trouve le stade « Hampden Park » ?;Glasgow City;Leiria;Yokohama;Cagliari
+Sports;Débutant;Dans quelle ville se trouve le stade « Hard Rock Stadium » ?;Miami Gardens;Bilbao;Floride;Helsingborg
+Sports;Débutant;Dans quelle ville se trouve le stade « Ibrox Stadium » ?;Glasgow City;Nantes;Amsterdam;Coventry
+Sports;Débutant;Dans quelle ville se trouve le stade « Johan Cruijff Arena » ?;Amsterdam;Sydney;Natal;Bordeaux
+Sports;Débutant;Dans quelle ville se trouve le stade « Liberty Stadium » ?;pays de Galles;Anderlecht;Esgueira;Vérone
+Sports;Débutant;Dans quelle ville se trouve le stade « Lumen Field » ?;Seattle;Schwabing-Freimann;Illinois;Valence
+Sports;Débutant;Dans quelle ville se trouve le stade « MHPArena » ?;Bad Cannstatt;Ñuñoa;Toronto;San José
+Sports;Débutant;Dans quelle ville se trouve le stade « Mercedes-Benz Stadium » ?;Atlanta;Gijón;Amsterdam;Al-Aïn
+Sports;Débutant;Dans quelle ville se trouve le stade « MetLife Stadium » ?;East Rutherford;Coimbra;Mechtchanski;Bridgeview
+Sports;Débutant;Dans quelle ville se trouve le stade « Mineirão » ?;Belo Horizonte;Bordeaux;Tampa;Mechtchanski
+Sports;Débutant;Dans quelle ville se trouve le stade « Nelson Mandela Bay Stadium » ?;Port Elizabeth;Mechtchanski;Berne;Tennessee
+Sports;Débutant;Dans quelle ville se trouve le stade « Parken Stadium » ?;commune de Copenhague;Gijón;Klagenfurt;Alicante
+Sports;Débutant;Dans quelle ville se trouve le stade « Reliant Stadium » ?;Texas;Natal;Grenoble;Pontiac
+Sports;Débutant;Dans quelle ville se trouve le stade « SoFi Stadium » ?;Inglewood;Carson;Faro;Colombes
+Sports;Débutant;Dans quelle ville se trouve le stade « Turf Moor » ?;Burnley;Fortaleza;Centar;Riffa
+Sports;Débutant;Dans quelle ville se trouve le stade « Volksparkstadion » ?;Hambourg-Altona;Baltimore;Bridgeview;Rostov-sur-le-Don
+Sports;Débutant;Dans quelle ville se trouve le stade « stade 974 » ?;Doha;Tottenham;Brisbane;Kampala
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Ahmad-ben-Ali » ?;Al Rayyan;Bridgeview;Polokwane;Andorre-la-Vieille
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Al-Bayt » ?;Al-Khor;Vancouver;Kharkiv;Borough londonien de Hounslow
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Al-Janoub » ?;Al Wakrah;Almaty;Rostov-sur-le-Don;Kansas City
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Al-Thumama » ?;Doha;Samara;Esgueira;Schwabing-Freimann
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Bollaert-Delelis » ?;Lens;Chicago;Kansas City;Porto Alegre
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Education City » ?;Al Rayyan;East Rutherford;Hammersmith;pays de Galles
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Ernst-Happel » ?;Leopoldstadt;Bermondsey;Alicante;Djeddah
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Governador-Plácido-Castelo » ?;Fortaleza;Göteborg;Salt Lake City;Curitiba
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Joaquim-Américo-Guimarães » ?;Curitiba;Kallang;Colombie-Britannique;Vancouver
+Sports;Débutant;Dans quelle ville se trouve le stade « stade José-Pinheiro-Borba » ?;Praia de Belas;Foxboro;Natal;Détroit
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Luigi-Ferraris » ?;Gênes;Samara;Yokohama;Belo Horizonte
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Metalist » ?;Kharkiv;Almaty;Rome Capitale;Rostov-sur-le-Don
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Nissan » ?;Kozukue;Polokwane;Malmö;Le Cap
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Peter-Mokaba » ?;Polokwane;Seattle;Baltimore;Klagenfurt
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Rajko Mitić » ?;Belgrade;Charlton;Cincinnati;Watford
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Royal Bafokeng » ?;Phokeng;Anaheim;Radès;Eibar
+Sports;Débutant;Dans quelle ville se trouve le stade « stade Yubileyniy » ?;Saransk;Foxboro;Queen Elizabeth Olympic Park;Asuncion
+Sports;Débutant;Dans quelle ville se trouve le stade « stade de France » ?;Saint-Denis;commune de Copenhague;Andorre-la-Vieille;Accra métropolitain
+Sports;Débutant;Dans quelle ville se trouve le stade « stade de Mestalla » ?;Valence;Hambourg-Altona;Détroit;Edmonton
+Sports;Débutant;Dans quelle ville se trouve le stade « stade du Dragon » ?;Campanhã;Boston;Missouri;St. Petersburg
+Sports;Débutant;Dans quelle ville se trouve le stade « stade du Letzigrund » ?;canton de Zurich;Queens;commune de Copenhague;Duisbourg centre
+Sports;Débutant;Dans quelle ville se trouve le stade « stade du Wankdorf » ?;Berne;Seattle;Bordeaux;São Lourenço da Mata
+Sports;Débutant;Dans quelle ville se trouve le stade « stade départemental Yves-du-Manoir » ?;Colombes;Esgueira;Cleveland;Texas
+Sports;Débutant;Dans quelle ville se trouve le stade « stade international de Khalifa » ?;Al Rayyan;Helsinki;Anderlecht;Doha
+Sports;Débutant;Dans quelle émission Mike Horn a-t-il accompagné une célébrité en pleine nature ?;À l'état sauvage;X Factor;Pékin Express;Nouvelle Star
 Sports;Débutant;Dans un match de tennis professionnel, que change-t-on tous les neuf jeux ?;Balle;Raquette;Maillot;Arbitre
 Sports;Débutant;De combien de joueurs est composée une équipe de basket-ball sur le terrain ?;Cinq;Six;Sept;Onze
 Sports;Débutant;De combien de tournois majeurs est composé le Grand Chelem de tennis ?;Quatre;Cinq;Six;Trois
@@ -409,6 +474,7 @@ Sports;Débutant;Lequel de ces attaquants ne fut pas emmené par Aimé Jacquet �
 Sports;Débutant;Lequel de ces pays ne faisait pas partie du groupe de la France à l'Euro 2008 ?;Allemagne;Italie;Pays-Bas;Roumanie
 Sports;Débutant;Lequel de ces quartiers de la ville de Rio de Janeiro ne faisait pas partie des quartiers olympiques ?;Brasilia;Barra;Copacabana;Deodoro
 Sports;Débutant;Lequel des anneaux du drapeau olympique se retrouve le plus près du mât ?;Le bleu;Le vert;Le jaune;Le rouge
+Sports;Débutant;Lesquels de ces deux gardiens de but ont été contrôlés positifs au cannabis ?;Barthez et Lama;Audard et Nardi;Rust et Porato;Janin et Luzi
 Sports;Débutant;Maria Sharapova est la première joueuse de tennis russe à avoir remporté quel tournoi ?;Wimbledon;Open d'Australie;Roland-Garros;US Open
 Sports;Débutant;Mis à part les bosses, dans quel type de neige se pratique le monoski ?;Poudreuse;En grains;Noire;Mouillée
 Sports;Débutant;Où est positionné l'arbitre principal durant un match de tennis ?;Sur une chaise;Face au public;Derrière les joueurs;Dans un box
@@ -416,6 +482,7 @@ Sports;Débutant;Par quelle discipline débute le championnat du monde Ironman ?
 Sports;Débutant;Pour lequel de ces traits McEnroe était-il réputé durant son jeu ?;Mauvais caractère;Timide;Souriant;Silencieux
 Sports;Débutant;Pour quel pays David Rudisha a-t-il essayé de conserver sa médaille d'or sur 800m à Rio ?;Le Kenya;La France;Les Fidji;L'Australie
 Sports;Débutant;Qu'allez-vous chausser pour faire une randonnée sur de la neige molle ?;Raquettes;Espadrilles;Bottes;Rollers
+Sports;Débutant;Quand il n'est pas en expédition, dans quel pays réside l'explorateur Mike Horn ?;Suisse;Canada;France;Inde
 Sports;Débutant;Que dois-je suivre si je décide de n'utiliser que des prises de même couleur sur un mur ?;Voie;Chemin;Parcours;Tracé
 Sports;Débutant;Que réussit une équipe de rugby qui remporte les quatre matches du Tournoi des Six Nations ?;Le grand chelem;Le chardon;Les trois plumes;La rose rouge
 Sports;Débutant;Que siffle l'arbitre si un défenseur touche le ballon de la main dans les 16 mètres ?;Un penalty;Une touche;La mi-temps;Un coup-franc
@@ -458,6 +525,7 @@ Sports;Débutant;Quel milieu de terrain a longtemps porté un écureuil mort sur
 Sports;Débutant;Quel mouvement est effectué en haltérophilie en soulevant la barre en deux fois ?;Un épaulé-jeté;Un arraché;Un développé;Un lancé
 Sports;Débutant;Quel nageur français a gagné quatre titres individuels aux Jeux de Paris 2024 ?;Léon Marchand;Florent Manaudou;Yannick Agnel;Maxime Grousset
 Sports;Débutant;Quel noeud important doit-on au minimum savoir réaliser pour faire de l'escalade ?;Noeud en huit;Noeud papillon;Noeud plat;Noeud de chaise
+Sports;Débutant;Quel nom Mike Horn a-t-il donné à son tour du monde par l'équateur ?;Latitude Zero;Cap Zero;Land Zero;Ground Zero
 Sports;Débutant;Quel nom donne-t-on à la zone d'herbe située autour du trou au golf ?;Green;Pré-rough;Rough;Fairway
 Sports;Débutant;Quel nom porte la version « soft » du baseball aux États-Unis, aussi appelé « balle-molle » ?;Softball;Netball;Handball;Korfball
 Sports;Débutant;Quel nombre de coups standard est fixé pour terminer un trou au golf ?;Par;Birdie;Bogey;Eagle
@@ -473,6 +541,100 @@ Sports;Débutant;Quel pays a été suspendu de toutes les disciplines d'athléti
 Sports;Débutant;Quel pongiste belge a participé à ses septièmes Jeux olympiques à l'âge de 42 ans ?;Jean-Michel Saive;Grégory Obert;Martin Bratanov;Yannick Vostes
 Sports;Débutant;Quel problème médical touche très sévèrement le milieu haltérophile ?;Le dopage;Le SIDA;L’anémie;L’hémophilie
 Sports;Débutant;Quel produit un haltérophile utilise-t-il pour améliorer la prise de barre ?;La magnésie;La vaseline;La farine;La rouille
+Sports;Débutant;Quel sport a rendu célèbre Alan Turing ?;athlétisme;judo;ski;handball
+Sports;Débutant;Quel sport a rendu célèbre Albert Camus ?;football;judo;golf;ski
+Sports;Débutant;Quel sport a rendu célèbre Alberto Contador ?;cyclisme sur route;patinage artistique;boxe;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Alex Ferguson ?;football;basket-ball;athlétisme;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Amélie Mauresmo ?;tennis;ski;basket-ball;patinage artistique
+Sports;Débutant;Quel sport a rendu célèbre Ana Ivanović ?;tennis;natation sportive;escrime;handball
+Sports;Débutant;Quel sport a rendu célèbre Andre Agassi ?;tennis;escrime;football;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Andy Murray ?;tennis;boxe;ski;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Andy Roddick ?;tennis;ski;escrime;patinage artistique
+Sports;Débutant;Quel sport a rendu célèbre Angelique Kerber ?;tennis;ski;judo;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Anna Kournikova ?;tennis;football;rugby à XV;handball
+Sports;Débutant;Quel sport a rendu célèbre Arthur Ashe ?;tennis;basket-ball;natation sportive;judo
+Sports;Débutant;Quel sport a rendu célèbre Bettino Craxi ?;basket-ball;escrime;handball;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Billie Jean King ?;tennis;judo;boxe;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Björn Borg ?;tennis;ski;handball;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Bob Hope ?;boxe;escrime;natation sportive;judo
+Sports;Débutant;Quel sport a rendu célèbre Boris Becker ?;tennis;judo;cyclisme sur route;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Bruce Dickinson ?;escrime;rugby à XV;golf;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Buzz Aldrin ?;athlétisme;ski;boxe;escrime
+Sports;Débutant;Quel sport a rendu célèbre Caroline Wozniacki ?;tennis;natation sportive;ski;boxe
+Sports;Débutant;Quel sport a rendu célèbre Che Guevara ?;rugby à XV;basket-ball;football;boxe
+Sports;Débutant;Quel sport a rendu célèbre Chris Evert ?;tennis;basket-ball;escrime;golf
+Sports;Débutant;Quel sport a rendu célèbre Cristiano Ronaldo ?;football;judo;patinage artistique;handball
+Sports;Débutant;Quel sport a rendu célèbre Dean Martin ?;boxe;golf;natation sportive;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Diego Maradona ?;football;athlétisme;tennis;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Eddy Merckx ?;cyclisme sur route;tennis;natation sportive;golf
+Sports;Débutant;Quel sport a rendu célèbre Edi Rama ?;basket-ball;ski;natation sportive;judo
+Sports;Débutant;Quel sport a rendu célèbre Edward Norton ?;athlétisme;basket-ball;escrime;football
+Sports;Débutant;Quel sport a rendu célèbre Farrah Fawcett ?;tennis;ski;golf;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Floyd Mayweather Jr. ?;boxe;cyclisme sur route;ski;golf
+Sports;Débutant;Quel sport a rendu célèbre Franklin Delano Roosevelt ?;golf;escrime;handball;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Franz Beckenbauer ?;football;patinage artistique;tennis;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre George Foreman ?;boxe;natation sportive;golf;tennis
+Sports;Débutant;Quel sport a rendu célèbre George VI ?;tennis;athlétisme;judo;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Gianluigi Buffon ?;football;cyclisme sur route;boxe;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Gustave V de Suède ?;tennis;rugby à XV;patinage artistique;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Idi Amin Dada ?;boxe;handball;patinage artistique;football
+Sports;Débutant;Quel sport a rendu célèbre Jannik Sinner ?;tennis;natation sportive;ski;boxe
+Sports;Débutant;Quel sport a rendu célèbre Jesse Owens ?;athlétisme;ski;cyclisme sur route;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Joe Frazier ?;boxe;football;rugby à XV;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Johan Cruijff ?;football;athlétisme;golf;escrime
+Sports;Débutant;Quel sport a rendu célèbre John McEnroe ?;tennis;boxe;rugby à XV;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre José Mourinho ?;football;rugby à XV;boxe;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Julia Lipnitskaia ?;patinage artistique;judo;boxe;golf
+Sports;Débutant;Quel sport a rendu célèbre Justine Henin ?;tennis;golf;rugby à XV;patinage artistique
+Sports;Débutant;Quel sport a rendu célèbre Kim Clijsters ?;tennis;natation sportive;boxe;golf
+Sports;Débutant;Quel sport a rendu célèbre Li Na ?;tennis;basket-ball;boxe;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Luis Suárez ?;football;boxe;basket-ball;tennis
+Sports;Débutant;Quel sport a rendu célèbre Mahershalalhashbaz Ali ?;basket-ball;boxe;patinage artistique;judo
+Sports;Débutant;Quel sport a rendu célèbre Marat Safin ?;tennis;basket-ball;judo;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Maria Sharapova ?;tennis;ski;basket-ball;escrime
+Sports;Débutant;Quel sport a rendu célèbre Mark Spitz ?;natation sportive;judo;cyclisme sur route;boxe
+Sports;Débutant;Quel sport a rendu célèbre Martina Hingis ?;tennis;patinage artistique;golf;ski
+Sports;Débutant;Quel sport a rendu célèbre Martina Navrátilová ?;tennis;athlétisme;basket-ball;judo
+Sports;Débutant;Quel sport a rendu célèbre Matthew Perry ?;tennis;ski;rugby à XV;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Michael Clarke Duncan ?;basket-ball;patinage artistique;judo;football
+Sports;Débutant;Quel sport a rendu célèbre Mickey Rourke ?;boxe;cyclisme sur route;escrime;handball
+Sports;Débutant;Quel sport a rendu célèbre Mike Tyson ?;boxe;basket-ball;athlétisme;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Mohamed Ali ?;boxe;cyclisme sur route;golf;tennis
+Sports;Débutant;Quel sport a rendu célèbre Monica Seles ?;tennis;golf;athlétisme;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Naomi Ōsaka ?;tennis;athlétisme;boxe;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Neymar ?;football;golf;tennis;boxe
+Sports;Débutant;Quel sport a rendu célèbre Nick Nolte ?;basket-ball;tennis;cyclisme sur route;patinage artistique
+Sports;Débutant;Quel sport a rendu célèbre Novak Djoković ?;tennis;boxe;rugby à XV;patinage artistique
+Sports;Débutant;Quel sport a rendu célèbre Oscar Pistorius ?;athlétisme;tennis;basket-ball;ski
+Sports;Débutant;Quel sport a rendu célèbre Paavo Nurmi ?;athlétisme;escrime;boxe;football
+Sports;Débutant;Quel sport a rendu célèbre Pelé ?;football;handball;natation sportive;golf
+Sports;Débutant;Quel sport a rendu célèbre Pete Sampras ?;tennis;patinage artistique;handball;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Peter Ustinov ?;tennis;athlétisme;handball;patinage artistique
+Sports;Débutant;Quel sport a rendu célèbre Pierre de Coubertin ?;rugby à XV;basket-ball;cyclisme sur route;boxe
+Sports;Débutant;Quel sport a rendu célèbre R. Kelly ?;basket-ball;cyclisme sur route;natation sportive;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Rafael Nadal ?;tennis;patinage artistique;handball;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Reinhard Heydrich ?;escrime;handball;cyclisme sur route;golf
+Sports;Débutant;Quel sport a rendu célèbre Ronaldinho ?;football;boxe;cyclisme sur route;ski
+Sports;Débutant;Quel sport a rendu célèbre Ronaldo ?;football;boxe;athlétisme;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Sania Mirza ?;tennis;ski;athlétisme;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Serena Williams ?;tennis;athlétisme;cyclisme sur route;escrime
+Sports;Débutant;Quel sport a rendu célèbre Sergueï Bubka ?;athlétisme;ski;tennis;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Simona Halep ?;tennis;golf;basket-ball;escrime
+Sports;Débutant;Quel sport a rendu célèbre Stanislas Wawrinka ?;tennis;basket-ball;escrime;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Steffi Graf ?;tennis;rugby à XV;cyclisme sur route;golf
+Sports;Débutant;Quel sport a rendu célèbre Sylvester Stallone ?;boxe;football;escrime;handball
+Sports;Débutant;Quel sport a rendu célèbre Thomas Bach ?;escrime;cyclisme sur route;athlétisme;natation sportive
+Sports;Débutant;Quel sport a rendu célèbre Tzipi Livni ?;basket-ball;boxe;escrime;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Urho Kekkonen ?;athlétisme;judo;rugby à XV;boxe
+Sports;Débutant;Quel sport a rendu célèbre Usain Bolt ?;athlétisme;escrime;golf;rugby à XV
+Sports;Débutant;Quel sport a rendu célèbre Valdas Adamkus ?;athlétisme;ski;golf;basket-ball
+Sports;Débutant;Quel sport a rendu célèbre Venus Williams ?;tennis;escrime;rugby à XV;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Victoria Azarenka ?;tennis;ski;golf;handball
+Sports;Débutant;Quel sport a rendu célèbre Viktor Orbán ?;football;handball;rugby à XV;boxe
+Sports;Débutant;Quel sport a rendu célèbre Vitali Klitschko ?;boxe;golf;basket-ball;athlétisme
+Sports;Débutant;Quel sport a rendu célèbre Yelena Isinbayeva ?;athlétisme;escrime;football;tennis
+Sports;Débutant;Quel sport a rendu célèbre Zinedine Zidane ?;football;rugby à XV;handball;cyclisme sur route
+Sports;Débutant;Quel sport a rendu célèbre Zlatan Ibrahimović ?;football;athlétisme;basket-ball;escrime
 Sports;Débutant;Quel sport de raquette porte le nom de la ville anglaise où il fut inventé ?;Le badminton;Le padel;Le tennis;Le squash
 Sports;Débutant;Quel sport est pratiqué sur la glace avec de lourdes pierres en granite poli ?;Curling;Bobsleigh;Luge;Skeleton
 Sports;Débutant;Quel sportif a dominé le monde du golf masculin dans les années 2000 ?;Tiger Woods;Curtis Strange;Raymond Floyd;Payne Stewart
@@ -492,6 +654,7 @@ Sports;Débutant;Quelle activité Maria Sharapova a-t-elle exercé aux Jeux olym
 Sports;Débutant;Quelle association regroupe les équipes professionnelles de basket-ball en France ?;LNB;Pro A;Super G;B Pro
 Sports;Débutant;Quelle canadienne a interprété l'hymne intitulé « Força » lors de l'Euro 2004 ?;Nelly Furtado;Carly Rae Jepsen;Shania Twain;Céline Dion
 Sports;Débutant;Quelle compétition dérivée de l'Ironman est aussi appelée Half Ironman ?;Ironman 70.3;Embrunman;Roth Challenge;Hawaï KPR
+Sports;Débutant;Quelle docu-aventure est présentée par Mike Horn sur M6 depuis 2015 ?;The Island;Pékin Express;Koh-Lanta;Dropped
 Sports;Débutant;Quelle est a première action effectuée au début d'un match de tennis ?;Service;Lift;Smash;Volée
 Sports;Débutant;Quelle est généralement la couleur de la balle utilisée au tennis ?;Jaune;Rouge;Bleue;Verte
 Sports;Débutant;Quelle est la couleur de fond du drapeau olympique, célèbre pour ses cinq anneaux ?;Blanche;Verte;Bleue;Jaune
@@ -531,6 +694,39 @@ Sports;Débutant;Qui a disputé son dernier match avec les Bleus en même temps 
 Sports;Débutant;Qui a eu le tendon du genou broyé durant la finale Bordeaux-Bayern en 1996 ?;Bixente Lizarazu;Marcel Desailly;Lilian Thuram;Christophe Dugarry
 Sports;Débutant;Qui a organisé la Coupe du monde de football masculin en 2018 ?;FIFA;WSSA;CPO;RLIF
 Sports;Débutant;Qui a pris en 1997 le numéro 9 au joueur Ivan Zamorano de l'Inter de Milan ?;Ronaldo;Rivaldo;Klose;Rossi
+Sports;Débutant;Qui a remporté l'Euro de football 1960 ?;équipe d'Union soviétique de football;équipe de Tchécoslovaquie de football;équipe d'Italie de football;équipe du Danemark de football
+Sports;Débutant;Qui a remporté l'Euro de football 1964 ?;équipe d'Espagne de football;équipe d'Union soviétique de football;équipe de France de football;équipe d'Italie de football
+Sports;Débutant;Qui a remporté l'Euro de football 1968 ?;équipe d'Italie de football;équipe du Danemark de football;équipe de France de football;équipe d'Espagne de football
+Sports;Débutant;Qui a remporté l'Euro de football 1996 ?;équipe d'Allemagne de football;équipe d'Espagne de football;équipe d'Italie de football;équipe du Portugal de football
+Sports;Débutant;Qui a remporté l'Euro de football 2000 ?;équipe de France de football;équipe de Tchécoslovaquie de football;équipe du Danemark de football;équipe d'Espagne de football
+Sports;Débutant;Qui a remporté l'Euro de football 2008 ?;équipe d'Espagne de football;équipe du Portugal de football;équipe de France de football;équipe du Danemark de football
+Sports;Débutant;Qui a remporté l'Euro de football 2012 ?;équipe d'Espagne de football;équipe de France de football;équipe d'Union soviétique de football;équipe des Pays-Bas de football
+Sports;Débutant;Qui a remporté l'Euro de football 2016 ?;équipe du Portugal de football;équipe du Danemark de football;équipe d'Union soviétique de football;équipe de France de football
+Sports;Débutant;Qui a remporté l'Euro de football 2020 ?;équipe d'Italie de football;équipe des Pays-Bas de football;équipe du Danemark de football;équipe de France de football
+Sports;Débutant;Qui a remporté l'Euro de football 2024 ?;équipe d'Espagne de football;équipe des Pays-Bas de football;équipe du Danemark de football;équipe de France de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1930 ?;équipe d'Uruguay de football;équipe d'Allemagne de football;équipe d'Angleterre de football;équipe d'Italie de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1934 ?;équipe d'Italie de football;équipe de France de football;équipe d'Angleterre de football;équipe du Brésil de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1938 ?;équipe d'Italie de football;équipe d'Argentine de football;équipe d'Espagne de football;équipe d'Uruguay de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1950 ?;équipe d'Uruguay de football;équipe d'Angleterre de football;équipe d'Allemagne de football;équipe d'Espagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1954 ?;équipe d'Allemagne de football;équipe d'Espagne de football;équipe d'Angleterre de football;équipe d'Uruguay de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1958 ?;équipe du Brésil de football;équipe de France de football;équipe d'Uruguay de football;équipe d'Espagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1962 ?;équipe du Brésil de football;équipe d'Allemagne de football;équipe d'Uruguay de football;équipe d'Angleterre de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1966 ?;équipe d'Angleterre de football;équipe de France de football;équipe du Brésil de football;équipe d'Allemagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1970 ?;équipe du Brésil de football;équipe d'Espagne de football;équipe d'Uruguay de football;équipe d'Angleterre de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1974 ?;équipe d'Allemagne de football;équipe d'Italie de football;équipe du Brésil de football;équipe de France de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1978 ?;équipe d'Argentine de football;équipe de France de football;équipe du Brésil de football;équipe d'Espagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1982 ?;équipe d'Italie de football;équipe d'Argentine de football;équipe d'Angleterre de football;équipe d'Allemagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1986 ?;équipe d'Argentine de football;équipe d'Uruguay de football;équipe d'Italie de football;équipe de France de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1990 ?;équipe d'Allemagne de football;équipe d'Uruguay de football;équipe du Brésil de football;équipe de France de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1994 ?;équipe du Brésil de football;équipe d'Argentine de football;équipe d'Italie de football;équipe d'Angleterre de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 1998 ?;équipe de France de football;équipe d'Angleterre de football;équipe d'Uruguay de football;équipe du Brésil de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2002 ?;équipe du Brésil de football;équipe d'Espagne de football;équipe d'Uruguay de football;équipe d'Allemagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2006 ?;équipe d'Italie de football;équipe d'Uruguay de football;équipe d'Allemagne de football;équipe du Brésil de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2010 ?;équipe d'Espagne de football;équipe d'Italie de football;équipe d'Argentine de football;équipe du Brésil de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2014 ?;équipe d'Allemagne de football;équipe de France de football;équipe du Brésil de football;équipe d'Angleterre de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2018 ?;équipe de France de football;équipe du Brésil de football;équipe d'Espagne de football;équipe d'Allemagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2022 ?;équipe d'Argentine de football;équipe d'Uruguay de football;équipe du Brésil de football;équipe d'Allemagne de football
+Sports;Débutant;Qui a remporté la Coupe du monde de football 2026 ?;équipe d'Espagne de football;équipe du Brésil de football;équipe d'Uruguay de football;équipe d'Argentine de football
 Sports;Débutant;Qui a été élu en 2013 meilleur joueur de la Coupe des Confédérations ?;Neymar;Cavani;Ibrahimovic;Hazard
 Sports;Débutant;Qui a été élu joueur de la décennie 2000 suite à un sondage du site officiel NBA ?;Kobe Bryant;Derek Fisher;Ron Harper;Rick Fox
 Sports;Débutant;Qui a été élu « journaliste français le plus chauvin » des Jeux olympiques de 2012 ?;Nelson Monfort;Christian Jeanpierre;Michel Denisot;Georges Cazeneuve
@@ -589,7 +785,9 @@ Sports;Confirmé;Combien peut-on compter de cordes autour des rings de boxe ?;Tr
 Sports;Confirmé;Combien y a-t-il de joueurs sur le terrain à gazon d'une équipe de polo ?;Quatre;Sept;Six;Cinq
 Sports;Confirmé;Combien y a-t-il eu de sports au total lors des Jeux olympiques d'été de 2016 ?;28;20;24;32
 Sports;Confirmé;Comment appelle-t-on la période de quatre ans entre deux Jeux olympiques ?;Une olympiade;Une tierce;Un quinquennat;Un lustre
+Sports;Confirmé;Comment est aussi appelé le Gasherbrum I gravi par Mike Horn en 2007 ?;K5;K7;K2;K6
 Sports;Confirmé;Comment le barreur dirige-t-il ses coéquipiers en aviron ?;Au porte-voix;En musique;Au sifflet;Au tambour
+Sports;Confirmé;Comment se prénomme la première fille de l'explorateur Mike Horn ?;Annika;Tatiana;Francesca;Jessica
 Sports;Confirmé;Contre qui Doc Gynéco marque-t-il des buts dans le clip de « Passement de jambes » ?;Dino Zoff;Alberto Fontana;Giuseppe Casari;Luigi Sepe
 Sports;Confirmé;Contre qui la Russie a-t-elle joué le match d'ouverture du Mondial 2018 ?;Arabie Saoudite;Uruguay;Égypte;Suisse
 Sports;Confirmé;Dans combien de chapeaux furent réparties les équipes lors du tirage au sort ?;Quatre;Deux;Trois;Cinq
@@ -600,11 +798,100 @@ Sports;Confirmé;Dans quel film, sorti en 1999, Denzel Washington interprète-t-
 Sports;Confirmé;Dans quel film, sorti en 2001, Will Smith interprète-t-il le boxeur Mohammed Ali ?;Ali;Break Out;Bad Boys;Saving Face
 Sports;Confirmé;Dans quel livre sont répertoriées les voies d'escalade et leur difficulté ?;Topo-guide;Lunule;Sérac;Prussik
 Sports;Confirmé;Dans quel pays John McEnroe a-t-il vu le jour en 1959 ?;Allemagne;Suisse;Autriche;États-Unis
+Sports;Confirmé;Dans quel pays Mike Horn a-t-il commencé ses aventures en 1991 ?;Pérou;Brésil;Colombie;Bolivie
 Sports;Confirmé;Dans quel pays se situe la station skiable très prisée d'Innsbruck ?;Autriche;Suisse;France;Allemagne
 Sports;Confirmé;Dans quel sport est-il préférable d'avoir un bon « coup de pelle » ?;L'aviron;L'escrime;Le cricket;Le golf
 Sports;Confirmé;Dans quel sport frappe-t-on un palet avec une crosse de 135 cm ?;Hockey sur glace;Croquet;Cricket;Baseball
 Sports;Confirmé;Dans quel stade s'est joué la finale de la Coupe du monde 2018 ?;Stade Loujniki;Rostov Arena;Arena Baltika;Cosmos Arena
 Sports;Confirmé;Dans quel système de sécurité peut-on passer une corde lorsque l'on grimpe ?;Mousqueton;Piolet;Crash pad;Tamponnoir
+Sports;Confirmé;Dans quelle ville se trouve le stade « AAMI Park » ?;Ville de Melbourne;Yokohama;Douchanbé;Tachkent
+Sports;Confirmé;Dans quelle ville se trouve le stade « Acrisure Stadium » ?;Pittsburgh;Norrköping;Břevnov;Tennessee
+Sports;Confirmé;Dans quelle ville se trouve le stade « Air Albania Stadium » ?;Tirana;Inglewood;La Plata;Luton
+Sports;Confirmé;Dans quelle ville se trouve le stade « Amerant Bank Arena » ?;Sunrise;Le Plateau;Vérone;Djeddah
+Sports;Confirmé;Dans quelle ville se trouve le stade « Caesars Superdome » ?;La Nouvelle-Orléans;Mendoza;Nashville;Houston
+Sports;Confirmé;Dans quelle ville se trouve le stade « Camping World Stadium » ?;Orlando;Le Plateau;Borough londonien de Hounslow;Minsk
+Sports;Confirmé;Dans quelle ville se trouve le stade « Croke Park » ?;Dublin;Birmingham;Campanhã;Bridgeview
+Sports;Confirmé;Dans quelle ville se trouve le stade « Dignity Health Sports Park » ?;Carson;Hanovre-Mitte;Kallang;Tampa
+Sports;Confirmé;Dans quelle ville se trouve le stade « Dodger Stadium » ?;Los Angeles;Maracanã;Chūō-ku;Foxboro
+Sports;Confirmé;Dans quelle ville se trouve le stade « Estadi Nacional » ?;Andorre-la-Vieille;Cagliari;Natal;Halmstad
+Sports;Confirmé;Dans quelle ville se trouve le stade « Estádio José Alvalade XXI » ?;Lumiar;Tottenham;Amsterdam;Tampa
+Sports;Confirmé;Dans quelle ville se trouve le stade « Fenway Park » ?;Boston;Donetsk;Foxboro;Guimarães
+Sports;Confirmé;Dans quelle ville se trouve le stade « Ford Field » ?;Détroit;Chorzów;Nijni Novgorod;Maracanã
+Sports;Confirmé;Dans quelle ville se trouve le stade « Friends Arena » ?;Solna;Grenoble;Břevnov;Hong Kong
+Sports;Confirmé;Dans quelle ville se trouve le stade « GelreDome » ?;Arnhem;Le Cap;Strasbourg;Eibar
+Sports;Confirmé;Dans quelle ville se trouve le stade « Georgia Dome » ?;Atlanta;Valence;St. Petersburg;Saransk
+Sports;Confirmé;Dans quelle ville se trouve le stade « Giants Stadium » ?;East Rutherford;São Lourenço da Mata;Bilbao;Bruxelles
+Sports;Confirmé;Dans quelle ville se trouve le stade « Gtech Community Stadium » ?;Borough londonien de Hounslow;Houston;Anderlecht;Phokeng
+Sports;Confirmé;Dans quelle ville se trouve le stade « Lambeau Field » ?;Green Bay;Leiria;Kallang;Buenos Aires
+Sports;Confirmé;Dans quelle ville se trouve le stade « Lanxess Arena » ?;Deutz;dème de Thessalonique;Indianapolis;Tottenham
+Sports;Confirmé;Dans quelle ville se trouve le stade « Lotto Park » ?;Anderlecht;Kansas City;Sotchi;Rostov-sur-le-Don
+Sports;Confirmé;Dans quelle ville se trouve le stade « M&T Bank Stadium » ?;Baltimore;Chicago;Eibar;Al Rayyan
+Sports;Confirmé;Dans quelle ville se trouve le stade « Madejski Stadium » ?;Reading;Pyongyang;Liverpool;Illinois
+Sports;Confirmé;Dans quelle ville se trouve le stade « Michigan Stadium » ?;Ann Arbor;San Diego;Nantes;Schwabing-Freimann
+Sports;Confirmé;Dans quelle ville se trouve le stade « Murrayfield Stadium » ?;Ville d'Édimbourg;Brasilia;Houston;Tirana
+Sports;Confirmé;Dans quelle ville se trouve le stade « Nissan Stadium » ?;Nashville;Centar;Bruxelles;Guimarães
+Sports;Confirmé;Dans quelle ville se trouve le stade « O2 Arena » ?;borough royal de Greenwich;Salvador;Saint-Denis;Sunrise
+Sports;Confirmé;Dans quelle ville se trouve le stade « Olimpiisky Indoor Arena » ?;Mechtchanski;Anderlecht;Kampala;Bad Cannstatt
+Sports;Confirmé;Dans quelle ville se trouve le stade « Oracle Park » ?;San Francisco;Kansas City;Fortaleza;Kallang
+Sports;Confirmé;Dans quelle ville se trouve le stade « Pride Park Stadium » ?;Derby;Hammersmith;Atlanta;Campanhã
+Sports;Confirmé;Dans quelle ville se trouve le stade « Ralph Wilson Stadium » ?;Orchard Park;Ñuñoa;Queen Elizabeth Olympic Park;Lumiar
+Sports;Confirmé;Dans quelle ville se trouve le stade « Raymond James Stadium » ?;Tampa;São Lourenço da Mata;Schwabing-Freimann;Buenos Aires
+Sports;Confirmé;Dans quelle ville se trouve le stade « Robert F. Kennedy Memorial Stadium » ?;Washington;Al Rayyan;Glasgow City;Asuncion
+Sports;Confirmé;Dans quelle ville se trouve le stade « Soldier Field » ?;Chicago;Tirana;Le Cap;Schwabing-Freimann
+Sports;Confirmé;Dans quelle ville se trouve le stade « Sports Illustrated Stadium » ?;Harrison;Anderlecht;Praia de Belas;Andorre-la-Vieille
+Sports;Confirmé;Dans quelle ville se trouve le stade « St Andrew's » ?;Birmingham;Pyongyang;Tottenham;Chōfu
+Sports;Confirmé;Dans quelle ville se trouve le stade « Stade D. Afonso Henriques » ?;Guimarães;Klagenfurt;Abou Dabi;Bilbao
+Sports;Confirmé;Dans quelle ville se trouve le stade « Stade Olympique » ?;Amsterdam;Watford;Edmonton;Liverpool
+Sports;Confirmé;Dans quelle ville se trouve le stade « State Farm Stadium » ?;Glendale;Foxboro;Cincinnati;Volgograd
+Sports;Confirmé;Dans quelle ville se trouve le stade « Suncorp Stadium » ?;Brisbane;Amsterdam;Pittsburgh;Brescia
+Sports;Confirmé;Dans quelle ville se trouve le stade « Swedbank Stadion » ?;Malmö;Chicago;Columbus;Kampala
+Sports;Confirmé;Dans quelle ville se trouve le stade « Tele2 Arena » ?;Stockholm;Pittsburgh;Esgueira;Bordeaux
+Sports;Confirmé;Dans quelle ville se trouve le stade « The Den » ?;Bermondsey;Ñuñoa;Queen Elizabeth Olympic Park;Saransk
+Sports;Confirmé;Dans quelle ville se trouve le stade « The Valley » ?;Charlton;Toronto;Oslo;Strasbourg
+Sports;Confirmé;Dans quelle ville se trouve le stade « Ullevi » ?;Göteborg;Salt Lake City;Le Cap;Brisbane
+Sports;Confirmé;Dans quelle ville se trouve le stade « United Center » ?;Illinois;Ōita;dème de Thessalonique;Texas
+Sports;Confirmé;Dans quelle ville se trouve le stade « Vicarage Road » ?;Watford;Montpellier;Bologne;San José
+Sports;Confirmé;Dans quelle ville se trouve le stade « White City Stadium » ?;Hammersmith;Denver;borough londonien de Richmond upon Thames;Glasgow City
+Sports;Confirmé;Dans quelle ville se trouve le stade « Wrigley Field » ?;Chicago;Tottenham;Duisbourg centre;Kaboul
+Sports;Confirmé;Dans quelle ville se trouve le stade « Wörthersee Stadion » ?;Klagenfurt;Porto Alegre;Bad Cannstatt;Norwich
+Sports;Confirmé;Dans quelle ville se trouve le stade « palais des glaces Bolchoï » ?;Sotchi;Valladolid;Floride;San Diego
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Ajinomoto » ?;Chōfu;Sydney;Orchard Park;Vérone
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Chaban-Delmas » ?;Bordeaux;Radès;Missouri;Riffa
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Dinamo » ?;Minsk;Nashville;Leopoldstadt;Nantes
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Ecopa de Shizuoka » ?;Fukuroi;Green Bay;Vilnius;Glendale
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade El Molinón » ?;Gijón;Los Angeles;Minsk;Mechtchanski
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Ennio-Tardini » ?;Parme;Amman;Colombie-Britannique;Klagenfurt
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade José-Amalfitani » ?;Buenos Aires;Anaheim;Watford;Orchard Park
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade José-Rico-Pérez » ?;Alicante;St. Petersburg;San Francisco;Lusail
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade José-Zorrilla » ?;Valladolid;Bermondsey;Glasgow City;São Domingos de Benfica
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Malvinas Argentinas » ?;Mendoza;Port Elizabeth;Anaheim;Denver
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Marcantonio-Bentegodi » ?;Vérone;Cincinnati;Tottenham;Queens
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Mario Alberto Kempes » ?;Córdoba;Queen Elizabeth Olympic Park;Ōita;Ville de Melbourne
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Mario-Rigamonti » ?;Brescia;Bridgeview;Bilbao;Polokwane
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Mikheil-Meskhi » ?;Tbilissi;Illinois;Reading;Washington
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Mohammed-Bin-Zayed » ?;Abou Dabi;Hanovre-Mitte;Donetsk;Le Plateau
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Renato-Dall'Ara » ?;Bologne;Bordeaux;Sunrise;Salt Lake City
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Roi Baudouin » ?;Bruxelles;Bologne;Burnley;Riffa
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade San Mamés » ?;Bilbao;Kaboul;Stanford;Brescia
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Sheikh Zayed » ?;Abou Dabi;Parme;Belgrade;Tampa
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade Tohoku Denryoku » ?;Chūō-ku;Miami Gardens;Tirana;Minsk
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade central » ?;Almaty;Buenos Aires;Helsingborg;Guimarães
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de Bessa XXI » ?;Ramalde;Mendoza;Bruxelles;Carson
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de Bunyodkor » ?;Tachkent;Gijón;Al-Aïn;Ville d'Édimbourg
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de Silésie » ?;Chorzów;Ōita;Belo Horizonte;Pontiac
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de Twickenham » ?;borough londonien de Richmond upon Thames;Al Rayyan;commune de Copenhague;Indianapolis
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de l'Algarve » ?;Faro;Glasgow City;Phokeng;Donetsk
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de la Beaujoire » ?;Nantes;Halmstad;Cincinnati;Toronto
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de la Meinau » ?;Strasbourg;Seattle;Belo Horizonte;Chicago
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade de la Mosson » ?;Montpellier;Baltimore;Malmö;Hanovre-Mitte
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade du Bislett » ?;Oslo;Fortaleza;Brisbane;Atlanta
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade municipal d'Aveiro » ?;Esgueira;Yokohama;Kallang;Brasilia
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade municipal d'Ipurúa » ?;Eibar;Hanovre-Mitte;Seattle;Phokeng
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade national Toše Proeski » ?;Centar;Atlanta;La Plata;Maracanã
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade national de Singapour » ?;Kallang;Saransk;Baltimore;Liverpool
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade national du Jamor » ?;Algés, Linda-a-Velha e Cruz Quebrada-Dafundo;Pyongyang;Stanford;Al-Khor
+Sports;Confirmé;Dans quelle ville se trouve le stade « stade national » ?;Ñuñoa;Saransk;commune de Copenhague;Montpellier
+Sports;Confirmé;Dans quelle ville se trouve le stade « Östgötaporten » ?;Norrköping;Riffa;Vilnius;Samara
 Sports;Confirmé;Dans quelle épreuve olympique la star d'Internet Michelle Jenneke a-t-elle concouru à Rio ?;Les haies;Le marteau;Le disque;Le javelot
 Sports;Confirmé;Dans quelle épreuve olympique peut-on trouver des hommes couchés par terre ?;Le tir;Le softball;Le curling;Le croquet
 Sports;Confirmé;Dans une épreuve de saut en longueur, à combien d'essais chaque concurrent a-t-il droit ?;Trois;Cinq;Quatre;Deux
@@ -621,6 +908,8 @@ Sports;Confirmé;En France, combien de clubs professionnels se disputent chaque 
 Sports;Confirmé;En NBA, quel dunk a été rendu très populaire grâce à Dominique Wilkins ?;Windmill;Tomahawk;Rider;Poster dunk
 Sports;Confirmé;En NBA, quel meneur de Cleveland a été élu « meilleure révélation 2012 » ?;Kyrie Irving;Joe Harris;LeBron James;James Jones
 Sports;Confirmé;En basket-ball, une accumulation de deux statistiques à deux chiffres est un...;Double-double;Quadruple-double;Quintuple-double;Triple-double
+Sports;Confirmé;En combien de jours Mike Horn a-t-il traversé l'Antarctique en solitaire ?;57 jours;67 jours;47 jours;37 jours
+Sports;Confirmé;En combien de jours Mike Horn a-t-il traversé le Groenland ?;15 jours;45 jours;30 jours;60 jours
 Sports;Confirmé;En combien de temps Robert Lewandowski a-t-il inscrit 5 buts le 22 septembre 2015 ?;9 minutes;27 minutes;21 minutes;15 minutes
 Sports;Confirmé;En escalade sur roche, quel autre terme est utilisé pour mousquetonner ?;Clipper;Flasher;Corder;Brocher
 Sports;Confirmé;En escalade, que donne-t-on lorsque l'on assure son partenaire en tête ?;Du mou;De la résistance;Un panier;Un harnais
@@ -641,6 +930,7 @@ Sports;Confirmé;Grâce à quoi le joueur de football Jean-Marc Bosman est-il de
 Sports;Confirmé;Jusqu'à quel âge Maria Sharapova a-t-elle joué au tennis de la main gauche ?;11 ans;14 ans;17 ans;20 ans
 Sports;Confirmé;L'AS Nancy-Lorraine évolue dans un stade du nom de quel chapelier nancéen ?;Marcel Picot;André Flamart;Robert Diochon;Gaston Petit
 Sports;Confirmé;L'équipe olympique de quel pays la star d'Internet Michelle Jenneke a-t-elle rejoint en 2016 ?;L'Australie;La Russie;La Hongrie;L'Irlande
+Sports;Confirmé;Laquelle de ces activités Mike Horn n'a-t-il pas exercé ?;Pianiste;Bûcheron;Vendangeur;Barman
 Sports;Confirmé;Laquelle de ces disciplines olympiques s'est déroulée à la réserve de Marapendi en 2016 ?;Le golf;Le football;La boxe;Le basket-ball
 Sports;Confirmé;Laquelle de ces personnalités ne fait pas partie des nombreuses conquêtes de Maria Sharapova ?;Pharrell Williams;Andy Roddick;Adam Levine;Charlie Ebersol
 Sports;Confirmé;Laquelle de ces propositions ne correspond pas à une dénomination d'un club de golf ?;Eagle;Fer;Putter;Bois
@@ -672,6 +962,7 @@ Sports;Confirmé;Quel animal était censé représenter la mascotte Zakumi en 20
 Sports;Confirmé;Quel athlète Jamaïcain a marqué les Jeux olympiques de 2008 ?;Usain Bolt;Dexter Lee;Ray Stewart;Lerone Clarke
 Sports;Confirmé;Quel athlète a remporté six titres en huit participations à Ironman ?;Dave Scott;Pete Jacobs;Peter Reid;Greg Welch
 Sports;Confirmé;Quel athlète a été champion olympique du saut en longueur à Atlanta en 1996 ?;Carl Lewis;Dwight Phillips;Linford Christie;Michael Johnson
+Sports;Confirmé;Quel bateau à voile de 35m en aluminium Mike Horn a-t-il fait construire ?;Pangaea;Makalu;Arktos;Namib
 Sports;Confirmé;Quel brésilien a remporté le trophée de meilleur footballeur européen en 2005 ?;Ronaldinho;Ronaldo;Rivaldo;Romario
 Sports;Confirmé;Quel club a remporté le premier duel El Clasico en 1929 ?;Real Madrid;Athletic Bilbao;Barcelone;Valence
 Sports;Confirmé;Quel club de golf permet d'envoyer la balle assez loin avec une trajectoire tendue ?;Bois;Hybride;Fer;Putter
@@ -680,6 +971,7 @@ Sports;Confirmé;Quel club évolue au stade Bollaert-Delelis, initialement nomm�
 Sports;Confirmé;Quel consultant de luxe accompagnait Didier Roustan pour commenter le Mondial 1994 ?;Éric Cantona;Bixente Lizarazu;Didier Deschamps;Laurent Blanc
 Sports;Confirmé;Quel coureur slovène a réussi le doublé Giro - Tour de France en 2024 ?;Tadej Pogačar;Primož Roglič;Matej Mohorič;Jan Tratnik
 Sports;Confirmé;Quel célèbre boxeur a été marié à la talentueuse Édith Piaf ?;Marcel Cerdan;Thierry Jacob;Pierre Langlois;Raymond Grassi
+Sports;Confirmé;Quel désert Mike Horn a-t-il décidé d'explorer en 2016 ?;Namib;Nubie;Gobero;Kaouar
 Sports;Confirmé;Quel effet permet à une balle de golf d'être fortement ralentie à l'impact ?;Backspin;Stance;Topspin;Swing
 Sports;Confirmé;Quel entraîneur est passé du Benfica Lisbonne au Sporting Lisbonne ?;Jorge Jesus;Fernando Peres;Pedro Miguel;Paulo Alves
 Sports;Confirmé;Quel espagnol a fait connaître le golf en dehors de ses pays traditionnels ?;Ballesteros;Casper;Aaron;Coody
@@ -727,6 +1019,131 @@ Sports;Confirmé;Quel précurseur du golf moderne est surnommé The Golden Bear 
 Sports;Confirmé;Quel scandale politique a affecté l'image des Jeux de 2018 ?;Choigate;Corrigate;Colgate;Canigate
 Sports;Confirmé;Quel site a accueilli les compétitions de saut à ski des JO de 2018 ?;Alpensia;Hakuba;Igman;Pragela
 Sports;Confirmé;Quel slogan officiel a été choisi pour les Jeux olympiques d'hiver 2018 ?;Passion Connected;Yellow Snow;New Generation;Be on Top
+Sports;Confirmé;Quel sport a rendu célèbre Abebe Bikila ?;athlétisme;handball;boxe;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Agnieszka Radwańska ?;tennis;athlétisme;ski;handball
+Sports;Confirmé;Quel sport a rendu célèbre Allyson Felix ?;athlétisme;handball;ski;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Alysa Liu ?;patinage artistique;handball;escrime;football
+Sports;Confirmé;Quel sport a rendu célèbre Anastassia Myskina ?;tennis;golf;handball;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Arantxa Sánchez Vicario ?;tennis;judo;rugby à XV;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Armand Duplantis ?;athlétisme;judo;boxe;golf
+Sports;Confirmé;Quel sport a rendu célèbre Arvydas Sabonis ?;basket-ball;rugby à XV;golf;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Aryna Sabalenka ?;tennis;football;rugby à XV;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Asafa Powell ?;athlétisme;basket-ball;cyclisme sur route;judo
+Sports;Confirmé;Quel sport a rendu célèbre Bill Tilden ?;tennis;basket-ball;athlétisme;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Bob Cousy ?;basket-ball;natation sportive;cyclisme sur route;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Carlos Moyà ?;tennis;athlétisme;football;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Charlene Wittstock ?;natation sportive;football;athlétisme;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Christopher Froome ?;cyclisme sur route;ski;natation sportive;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Constantinos Stephanopoulos ?;natation sportive;handball;boxe;golf
+Sports;Confirmé;Quel sport a rendu célèbre Cori Gauff ?;tennis;boxe;basket-ball;handball
+Sports;Confirmé;Quel sport a rendu célèbre Daniil Medvedev ?;tennis;handball;patinage artistique;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre David Ferrer ?;tennis;rugby à XV;judo;golf
+Sports;Confirmé;Quel sport a rendu célèbre Derrick Rose ?;basket-ball;patinage artistique;judo;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Dieter Bohlen ?;tennis;handball;cyclisme sur route;golf
+Sports;Confirmé;Quel sport a rendu célèbre Dinara Safina ?;tennis;patinage artistique;handball;basket-ball
+Sports;Confirmé;Quel sport a rendu célèbre Dražen Petrović ?;basket-ball;athlétisme;boxe;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Edward White ?;athlétisme;cyclisme sur route;rugby à XV;football
+Sports;Confirmé;Quel sport a rendu célèbre Elaine Thompson-Herah ?;athlétisme;tennis;cyclisme sur route;golf
+Sports;Confirmé;Quel sport a rendu célèbre Elena Dementieva ?;tennis;football;cyclisme sur route;ski
+Sports;Confirmé;Quel sport a rendu célèbre Elena Rybakina ?;tennis;rugby à XV;golf;judo
+Sports;Confirmé;Quel sport a rendu célèbre Elina Svitolina ?;tennis;boxe;basket-ball;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Eliud Kipchoge ?;athlétisme;patinage artistique;cyclisme sur route;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Emil Zátopek ?;athlétisme;handball;basket-ball;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Emma Raducanu ?;tennis;judo;cyclisme sur route;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Estelle de Suède ?;ski;escrime;patinage artistique;golf
+Sports;Confirmé;Quel sport a rendu célèbre Flavia Pennetta ?;tennis;boxe;ski;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Florence Griffith-Joyner ?;athlétisme;handball;golf;basket-ball
+Sports;Confirmé;Quel sport a rendu célèbre Francesca Schiavone ?;tennis;ski;handball;football
+Sports;Confirmé;Quel sport a rendu célèbre Gabriela Sabatini ?;tennis;rugby à XV;boxe;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Garbiñe Muguruza ?;tennis;ski;golf;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Gaël Monfils ?;tennis;rugby à XV;athlétisme;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Giánnis Antetokoúnmpo ?;basket-ball;football;natation sportive;ski
+Sports;Confirmé;Quel sport a rendu célèbre Goran Ivanišević ?;tennis;golf;cyclisme sur route;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Guy Ritchie ?;judo;boxe;basket-ball;golf
+Sports;Confirmé;Quel sport a rendu célèbre Ian Thorpe ?;natation sportive;basket-ball;handball;golf
+Sports;Confirmé;Quel sport a rendu célèbre Iga Świątek ?;tennis;golf;athlétisme;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Ilie Năstase ?;tennis;judo;ski;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Ivan Lendl ?;tennis;handball;cyclisme sur route;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre J. Cole ?;basket-ball;football;ski;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Jack Palance ?;boxe;judo;patinage artistique;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Jacques Anquetil ?;cyclisme sur route;escrime;football;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Jacques Rogge ?;rugby à XV;athlétisme;natation sportive;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre James Naismith ?;basket-ball;golf;rugby à XV;judo
+Sports;Confirmé;Quel sport a rendu célèbre Jan Železný ?;athlétisme;cyclisme sur route;boxe;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Jana Novotná ?;tennis;basket-ball;boxe;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Jelena Janković ?;tennis;cyclisme sur route;patinage artistique;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Jennifer Capriati ?;tennis;ski;football;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Jerry West ?;basket-ball;escrime;rugby à XV;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Jigorō Kanō ?;judo;natation sportive;football;golf
+Sports;Confirmé;Quel sport a rendu célèbre Jim Caviezel ?;basket-ball;boxe;tennis;golf
+Sports;Confirmé;Quel sport a rendu célèbre Jim Courier ?;tennis;football;basket-ball;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Jimmy Connors ?;tennis;boxe;escrime;football
+Sports;Confirmé;Quel sport a rendu célèbre Jo-Wilfried Tsonga ?;tennis;escrime;handball;golf
+Sports;Confirmé;Quel sport a rendu célèbre Joe Louis ?;boxe;natation sportive;patinage artistique;football
+Sports;Confirmé;Quel sport a rendu célèbre John Stockton ?;basket-ball;escrime;tennis;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Joschka Fischer ?;athlétisme;boxe;escrime;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Joseph Campbell ?;athlétisme;natation sportive;basket-ball;handball
+Sports;Confirmé;Quel sport a rendu célèbre Juan Carlos Ferrero ?;tennis;rugby à XV;natation sportive;ski
+Sports;Confirmé;Quel sport a rendu célèbre Juan Martín del Potro ?;tennis;natation sportive;football;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Justin Gatlin ?;athlétisme;escrime;ski;basket-ball
+Sports;Confirmé;Quel sport a rendu célèbre Jüri Ratas ?;basket-ball;escrime;patinage artistique;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Karolína Plíšková ?;tennis;ski;athlétisme;golf
+Sports;Confirmé;Quel sport a rendu célèbre Katie Ledecky ?;natation sportive;football;escrime;golf
+Sports;Confirmé;Quel sport a rendu célèbre Kei Nishikori ?;tennis;football;basket-ball;judo
+Sports;Confirmé;Quel sport a rendu célèbre Kelvin Kiptum ?;athlétisme;escrime;ski;football
+Sports;Confirmé;Quel sport a rendu célèbre Kenenisa Bekele ?;athlétisme;ski;cyclisme sur route;handball
+Sports;Confirmé;Quel sport a rendu célèbre Kim Yu-na ?;patinage artistique;rugby à XV;judo;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Kirsty Coventry ?;natation sportive;judo;football;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Kyrie Irving ?;basket-ball;ski;golf;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Lindsay Davenport ?;tennis;boxe;natation sportive;football
+Sports;Confirmé;Quel sport a rendu célèbre Lleyton Hewitt ?;tennis;natation sportive;football;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Luka Dončić ?;basket-ball;patinage artistique;football;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Majlinda Kelmendi ?;judo;boxe;tennis;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Margaret Smith Court ?;tennis;rugby à XV;basket-ball;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Maria Kirilenko ?;tennis;ski;cyclisme sur route;judo
+Sports;Confirmé;Quel sport a rendu célèbre Marie Ire de Portugal ?;judo;escrime;handball;football
+Sports;Confirmé;Quel sport a rendu célèbre Marin Čilić ?;tennis;rugby à XV;judo;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Marion Bartoli ?;tennis;football;ski;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Mary Kom ?;boxe;judo;basket-ball;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Mats Wilander ?;tennis;cyclisme sur route;boxe;basket-ball
+Sports;Confirmé;Quel sport a rendu célèbre Michelle Kwan ?;patinage artistique;judo;basket-ball;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Miguel Indurain ?;cyclisme sur route;judo;athlétisme;ski
+Sports;Confirmé;Quel sport a rendu célèbre Mohamed Farah ?;athlétisme;basket-ball;tennis;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Nadia Petrova ?;tennis;football;natation sportive;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Neeraj Chopra ?;athlétisme;basket-ball;handball;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Nicholas Sparks ?;athlétisme;boxe;escrime;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Paul-Henri Spaak ?;tennis;judo;boxe;ski
+Sports;Confirmé;Quel sport a rendu célèbre Pete Hegseth ?;basket-ball;handball;judo;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Petra Kvitová ?;tennis;rugby à XV;athlétisme;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Philip J. Noel-Baker ?;athlétisme;patinage artistique;football;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Pompeu Fabra ?;tennis;patinage artistique;football;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Pál Schmitt ?;escrime;patinage artistique;football;cyclisme sur route
+Sports;Confirmé;Quel sport a rendu célèbre Rocky Marciano ?;boxe;judo;golf;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Rod Laver ?;tennis;natation sportive;cyclisme sur route;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Roger Bannister ?;athlétisme;ski;football;judo
+Sports;Confirmé;Quel sport a rendu célèbre Roland Garros ?;tennis;cyclisme sur route;football;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Roy Scheider ?;boxe;tennis;judo;handball
+Sports;Confirmé;Quel sport a rendu célèbre Ryan Lochte ?;natation sportive;rugby à XV;ski;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Samantha Stosur ?;tennis;ski;golf;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Scottie Pippen ?;basket-ball;escrime;boxe;football
+Sports;Confirmé;Quel sport a rendu célèbre Sebastian Coe ?;athlétisme;basket-ball;boxe;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Shelly-Ann Fraser-Pryce ?;athlétisme;patinage artistique;boxe;tennis
+Sports;Confirmé;Quel sport a rendu célèbre Sonja Henie ?;patinage artistique;judo;rugby à XV;golf
+Sports;Confirmé;Quel sport a rendu célèbre Stefan Edberg ?;tennis;ski;football;handball
+Sports;Confirmé;Quel sport a rendu célèbre Stefka Kostadinova ?;athlétisme;football;escrime;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Suzanne Lenglen ?;tennis;cyclisme sur route;escrime;boxe
+Sports;Confirmé;Quel sport a rendu célèbre Svetlana Kuznetsova ?;tennis;football;handball;basket-ball
+Sports;Confirmé;Quel sport a rendu célèbre Sákis Rouvás ?;athlétisme;patinage artistique;golf;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Tadao Andō ?;boxe;judo;patinage artistique;natation sportive
+Sports;Confirmé;Quel sport a rendu célèbre Tadej Pogačar ?;cyclisme sur route;natation sportive;handball;patinage artistique
+Sports;Confirmé;Quel sport a rendu célèbre Tony Parker ?;basket-ball;judo;boxe;ski
+Sports;Confirmé;Quel sport a rendu célèbre Vera Zvonareva ?;tennis;judo;rugby à XV;basket-ball
+Sports;Confirmé;Quel sport a rendu célèbre Vincenzo Nibali ?;cyclisme sur route;tennis;escrime;athlétisme
+Sports;Confirmé;Quel sport a rendu célèbre Wilma Rudolph ?;athlétisme;basket-ball;handball;rugby à XV
+Sports;Confirmé;Quel sport a rendu célèbre Wladimir Klitschko ?;boxe;handball;natation sportive;judo
+Sports;Confirmé;Quel sport a rendu célèbre Yannick Noah ?;tennis;cyclisme sur route;judo;escrime
+Sports;Confirmé;Quel sport a rendu célèbre Yao Ming ?;basket-ball;judo;football;handball
+Sports;Confirmé;Quel sport a rendu célèbre Yuzuru Hanyū ?;patinage artistique;natation sportive;handball;football
 Sports;Confirmé;Quel sport américain dérivé des mêmes racines que le cricket se pratique en neuf manches ?;Baseball;Basket-ball;Golf;Football américain
 Sports;Confirmé;Quel sportif, né le 30 juin 1985 à Towson, est le plus titré des Jeux olympiques ?;Michael Phelps;Mark Spitz;Andriy Serdinov;Ian Thorpe
 Sports;Confirmé;Quel tournoi de tennis du Grand Chelem se joue exclusivement sur gazon ?;Wimbeldon;Roland-Garros;US Open;Open d'Australie
@@ -770,9 +1187,55 @@ Sports;Confirmé;Quelle épreuve tennistique John McEnroe a-t-il contribué à r
 Sports;Confirmé;Quelle équipe a perdu la finale de la Coupe du monde de football 2026 ?;L'Argentine;La France;L'Angleterre;Le Portugal
 Sports;Confirmé;Quelle équipe a remporté en 2012 le titre NBA avec un succès étourdissant ?;Heat de Miami;Pistons de Détroit;Celtics de Boston;Nets de Brooklyn
 Sports;Confirmé;Quelle était la pointure des chaussures de Romario, talent de la World Cup 1994 ?;35;37;41;39
+Sports;Confirmé;Quelle île du Grand Nord canadien Mike Horn a-t-il traversé avec sa famille ?;Bylot;Cameron;Hans;Matty
 Sports;Confirmé;Quelles cartes vous permettent de vous repérer en montagne lors des randonnées ?;IGN;APK;PMU;DKV
 Sports;Confirmé;Qui a décroché l'or en 2006 au tournoi de l'Union européenne des moins de 63kg ?;Agnès Chiquet;Mélanie Bardis;Sabrina Richard;Manon Lorentz
 Sports;Confirmé;Qui a marqué un but de la main gauche en Coupe du Monde de football 1986 ?;Diego Maradona;Didier Deschamps;Fabio Cannavaro;Laurent Blanc
+Sports;Confirmé;Qui a remporté l'Euro de football 1972 ?;équipe d'Allemagne de football;équipe du Portugal de football;équipe des Pays-Bas de football;équipe du Danemark de football
+Sports;Confirmé;Qui a remporté l'Euro de football 1976 ?;équipe de Tchécoslovaquie de football;équipe d'Italie de football;équipe d'Allemagne de football;équipe du Portugal de football
+Sports;Confirmé;Qui a remporté l'Euro de football 1980 ?;équipe d'Allemagne de football;équipe d'Italie de football;équipe de Tchécoslovaquie de football;équipe des Pays-Bas de football
+Sports;Confirmé;Qui a remporté l'Euro de football 1984 ?;équipe de France de football;équipe du Danemark de football;équipe des Pays-Bas de football;équipe de Tchécoslovaquie de football
+Sports;Confirmé;Qui a remporté l'Euro de football 1988 ?;équipe des Pays-Bas de football;équipe de France de football;équipe d'Espagne de football;équipe d'Allemagne de football
+Sports;Confirmé;Qui a remporté l'Euro de football 1992 ?;équipe du Danemark de football;équipe d'Allemagne de football;équipe d'Italie de football;équipe de Tchécoslovaquie de football
+Sports;Confirmé;Qui a remporté la Ligue des champions 1955-1956 ?;Real Madrid CF;Bayern Munich;FCSB;Ajax Amsterdam
+Sports;Confirmé;Qui a remporté la Ligue des champions 1956-1957 ?;Real Madrid CF;Juventus FC;Étoile rouge Belgrade;Ajax Amsterdam
+Sports;Confirmé;Qui a remporté la Ligue des champions 1957-1958 ?;Real Madrid CF;PSV Eindhoven;Manchester City FC;Paris Saint-Germain FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 1990-1991 ?;Étoile rouge Belgrade;Chelsea FC;FC Barcelone;Paris Saint-Germain FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 1991-1992 ?;FC Barcelone;Liverpool FC;Juventus FC;Chelsea FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 1992-1993 ?;Olympique de Marseille;Aston Villa FC;Futebol Clube do Porto;Ajax Amsterdam
+Sports;Confirmé;Qui a remporté la Ligue des champions 1993-1994 ?;AC Milan;Bayern Munich;Chelsea FC;Juventus FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 1994-1995 ?;Ajax Amsterdam;Real Madrid CF;Manchester United FC;FC Internazionale Milano
+Sports;Confirmé;Qui a remporté la Ligue des champions 1995-1996 ?;Juventus FC;Hambourg SV;PSV Eindhoven;SL Benfica
+Sports;Confirmé;Qui a remporté la Ligue des champions 1996-1997 ?;BV 09 Borussia Dortmund;Olympique de Marseille;Hambourg SV;Futebol Clube do Porto
+Sports;Confirmé;Qui a remporté la Ligue des champions 1997-1998 ?;Real Madrid CF;FCSB;BV 09 Borussia Dortmund;Olympique de Marseille
+Sports;Confirmé;Qui a remporté la Ligue des champions 1998-1999 ?;Manchester United FC;Feyenoord Rotterdam;SL Benfica;Aston Villa FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 1999-2000 ?;Real Madrid CF;Aston Villa FC;Futebol Clube do Porto;Chelsea FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2000-2001 ?;Bayern Munich;FCSB;Celtic FC;Étoile rouge Belgrade
+Sports;Confirmé;Qui a remporté la Ligue des champions 2001-2002 ?;Real Madrid CF;Manchester City FC;Hambourg SV;FCSB
+Sports;Confirmé;Qui a remporté la Ligue des champions 2002-2003 ?;AC Milan;Futebol Clube do Porto;Nottingham Forest FC;Real Madrid CF
+Sports;Confirmé;Qui a remporté la Ligue des champions 2003-2004 ?;Futebol Clube do Porto;Paris Saint-Germain FC;FC Barcelone;BV 09 Borussia Dortmund
+Sports;Confirmé;Qui a remporté la Ligue des champions 2004-2005 ?;Liverpool FC;Real Madrid CF;Manchester City FC;PSV Eindhoven
+Sports;Confirmé;Qui a remporté la Ligue des champions 2005-2006 ?;FC Barcelone;BV 09 Borussia Dortmund;Bayern Munich;Ajax Amsterdam
+Sports;Confirmé;Qui a remporté la Ligue des champions 2006-2007 ?;AC Milan;BV 09 Borussia Dortmund;Real Madrid CF;Futebol Clube do Porto
+Sports;Confirmé;Qui a remporté la Ligue des champions 2007-2008 ?;Manchester United FC;BV 09 Borussia Dortmund;Ajax Amsterdam;FCSB
+Sports;Confirmé;Qui a remporté la Ligue des champions 2008-2009 ?;FC Barcelone;FCSB;Futebol Clube do Porto;Nottingham Forest FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2009-2010 ?;FC Internazionale Milano;SL Benfica;Liverpool FC;AC Milan
+Sports;Confirmé;Qui a remporté la Ligue des champions 2010-2011 ?;FC Barcelone;Celtic FC;AC Milan;Paris Saint-Germain FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2011-2012 ?;Chelsea FC;FC Barcelone;Real Madrid CF;Juventus FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2012-2013 ?;Bayern Munich;Nottingham Forest FC;Liverpool FC;Paris Saint-Germain FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2013-2014 ?;Real Madrid CF;FC Internazionale Milano;PSV Eindhoven;Futebol Clube do Porto
+Sports;Confirmé;Qui a remporté la Ligue des champions 2014-2015 ?;FC Barcelone;Chelsea FC;Ajax Amsterdam;PSV Eindhoven
+Sports;Confirmé;Qui a remporté la Ligue des champions 2015-2016 ?;Real Madrid CF;Olympique de Marseille;Juventus FC;Futebol Clube do Porto
+Sports;Confirmé;Qui a remporté la Ligue des champions 2016-2017 ?;Real Madrid CF;FC Barcelone;Juventus FC;PSV Eindhoven
+Sports;Confirmé;Qui a remporté la Ligue des champions 2017-2018 ?;Real Madrid CF;Celtic FC;Juventus FC;Olympique de Marseille
+Sports;Confirmé;Qui a remporté la Ligue des champions 2018-2019 ?;Liverpool FC;FC Internazionale Milano;BV 09 Borussia Dortmund;Nottingham Forest FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2019-2020 ?;Bayern Munich;SL Benfica;Chelsea FC;Manchester City FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2020-2021 ?;Chelsea FC;Bayern Munich;Manchester United FC;FC Barcelone
+Sports;Confirmé;Qui a remporté la Ligue des champions 2021-2022 ?;Real Madrid CF;FCSB;Aston Villa FC;Futebol Clube do Porto
+Sports;Confirmé;Qui a remporté la Ligue des champions 2022-2023 ?;Manchester City FC;FCSB;Chelsea FC;FC Internazionale Milano
+Sports;Confirmé;Qui a remporté la Ligue des champions 2023-2024 ?;Real Madrid CF;Juventus FC;Olympique de Marseille;Manchester City FC
+Sports;Confirmé;Qui a remporté la Ligue des champions 2024-2025 ?;Paris Saint-Germain FC;Futebol Clube do Porto;SL Benfica;Nottingham Forest FC
+Sports;Confirmé;Qui a réalisé 'Four Eight Thousands' sur l'expédition himalayenne de Mike Horn ?;David Ribeiro;Drew Brees;Raphaël Blanc;Jean Buhler
 Sports;Confirmé;Qui a réalisé en 1998 la pub Nike où la sélection brésilienne s'amuse dans un aéroport ?;John Woo;James Cameron;Steven Spielberg;Michael Bay
 Sports;Confirmé;Qui a réalisé le film « Looking for Eric », avec Éric Cantona ?;Ken Loach;Jack Rosenthal;Peter Lord;Alan Parker
 Sports;Confirmé;Qui a succédé à Pep Guardiola en 2008 en tant qu'entraîneur de l'équipe B de Barcelone ?;Luis Enrique;Andoni Zubizarreta;Patrick Kluivert;Luis Figo
@@ -801,6 +1264,7 @@ Sports;Confirmé;À qui Pep Guardiola a-t-il succédé en 2008 à la tête du Ba
 Sports;Expert;Après avoir joué à la Juventus, où David Trezeguet a-t-il signé ?;Allicante;Pune City;Baniyas;River Plate
 Sports;Expert;Avec combien de frères John McEnroe a-t-il grandi ?;Deux;Trois;Cinq;Quatre
 Sports;Expert;Avec quel club le stade Louis-Dugaugez a-t-il découvert la Ligue 1 en 2000 ?;CS Sedan Ardennes;ESTAC Troyes;RC Lens;Stade de Reims
+Sports;Expert;Avec quel explorateur norvégien Mike Horn est-il parti au Pole Nord en 2006 ?;Borge Ousland;Olav Bjaaland;Gunnar Horn;Otto Sverdrup
 Sports;Expert;Avec quelle marque de raquette joue Roger Federer, professionnel depuis 1998 ?;Wilson;Head;Lacoste;Babolat
 Sports;Expert;Avec quelle équipe Steve Nash, meneur des NBA Suns, a-t-il signé pour 3 ans en 2012 ?;Les Lakers;Les Suns;Les Nuggets;Les Clippers
 Sports;Expert;Avec qui John McEnroe a-t-il fait sa dernière apparition en Grand Chelem en double mixte ?;Steffi Graf;Serena Williams;Martina Navratilova;Chris Evert
@@ -838,9 +1302,13 @@ Sports;Expert;Dans quel championnat évolue le club de football de Palmeiras ?;B
 Sports;Expert;Dans quel club McEnroe a-t-il commencé à jouer au tennis avec ses frères ?;Douglaston;Robert Douglas;Kennedy;Princetown
 Sports;Expert;Dans quel club improbable le Brésilien Adriano a-t-il failli signer en décembre 2014 ?;Le Havre;Reims;Grenoble;Angers
 Sports;Expert;Dans quel club italien joua Alcides Ghiggia dans les années 50 ?;AS Roma;FC Rieti;SS Lazio;AC Milan
+Sports;Expert;Dans quel livre Mike Horn a-t-il dit : 'Chacun crée les conditions de sa propre liberté' ?;Libre !;Objectif Pole Nord;Grand Nord;Latitude zéro
 Sports;Expert;Dans quel mode d'ascension escalade-t-on une voie encore non testée ?;À vue;Flash;Trad;Urbaine
+Sports;Expert;Dans quel pays Mike Horn a-t-il créé le No Limits Outdoor Activity Center ?;Suisse;Norvège;Finlande;Canada
 Sports;Expert;Dans quel pays le golf a-t-il été pour la première fois codifié en 1754 ?;Écosse;Espagne;Australie;Allemagne
 Sports;Expert;Dans quel pays pourrez-vous utiliser la grand domaine skiable de Courmayeur ?;Italie;Autriche;Suisse;France
+Sports;Expert;Dans quel projet Mike Horn a-t-il combattu les stéréotypes associés aux requins ?;Shark Project;Apex;Charc;Ailerons
+Sports;Expert;Dans quel sport le père de Mike Horn a-t-il fait carrière ?;Rugby;Football;Tennis;Golf
 Sports;Expert;Dans quelle catégorie Marcel Cerdan fut-il jadis un grand boxeur ?;Moyens;Lourds;Légers;Mi-lourds
 Sports;Expert;Dans quelle discipline olympique le parcours est-il toujours triangulaire ?;La voile;Le canoë-kayak;Le triathlon;L'aviron
 Sports;Expert;Dans quelle station française peut-on skier sur une piste longue de 22 km ?;Alpe d'Huez;Chamrousse;Autrans;Grenoble
@@ -849,6 +1317,68 @@ Sports;Expert;Dans quelle série télé John McEnroe est-il apparu en 2006 et 20
 Sports;Expert;Dans quelle ville a eu lieu, en 2015, le tirage au sort des qualifications ?;Saint-Pétersbourg;Smolensk;Odessa;Mourmansk
 Sports;Expert;Dans quelle ville s'est installé en 1627 le premier fabricant de clubs de golf ?;Saint Andrews;Londres;Oslo;Dublin
 Sports;Expert;Dans quelle ville s'est tenu en 1887 le premier concours haltérophile ?;Londres;Madrid;Berlin;Bruxelles
+Sports;Expert;Dans quelle ville se trouve le stade « Arena do Grêmio » ?;Porto Alegre;Viña del Mar;Lahore;Birmingham
+Sports;Expert;Dans quelle ville se trouve le stade « Bangabandhu National Stadium » ?;Dacca;San Francisco;Lusail;dème de Thessalonique
+Sports;Expert;Dans quelle ville se trouve le stade « Bosuilstadion » ?;Anvers;Saint-Denis;Lens;Maracanã
+Sports;Expert;Dans quelle ville se trouve le stade « Centennial Olympic Stadium » ?;Atlanta;Cincinnati;Bruxelles;borough royal de Greenwich
+Sports;Expert;Dans quelle ville se trouve le stade « Coors Field » ?;Denver;Pontiac;Anderlecht;Buenos Aires
+Sports;Expert;Dans quelle ville se trouve le stade « Cotton Bowl » ?;Fair Park;Agadir;Osijek;East Rutherford
+Sports;Expert;Dans quelle ville se trouve le stade « Daikin Park » ?;Houston;Strasbourg;Los Angeles;Kharkiv
+Sports;Expert;Dans quelle ville se trouve le stade « Estadio Defensores del Chaco » ?;Asuncion;dème de Néa Filadélfia-Néa Chalkidóna;Osijek;Belgrade
+Sports;Expert;Dans quelle ville se trouve le stade « Estadio Olímpico Atahualpa » ?;Quito;Tottenham;Kansas City;Donetsk
+Sports;Expert;Dans quelle ville se trouve le stade « Estadio Sausalito » ?;Viña del Mar;dème de Néa Filadélfia-Néa Chalkidóna;Ramalde;Tachkent
+Sports;Expert;Dans quelle ville se trouve le stade « FedExForum » ?;Tennessee;Al Wakrah;Glendale;Esgueira
+Sports;Expert;Dans quelle ville se trouve le stade « FirstEnergy Stadium » ?;Cleveland;Curitiba;canton de Zurich;Al Rayyan
+Sports;Expert;Dans quelle ville se trouve le stade « Francis Field » ?;Missouri;Vancouver;Gijón;Miami Gardens
+Sports;Expert;Dans quelle ville se trouve le stade « Gaddafi Stadium » ?;Lahore;Djeddah;Lens;Inglewood
+Sports;Expert;Dans quelle ville se trouve le stade « Historic Crew Stadium » ?;Columbus;Córdoba;Kharkiv;Coventry
+Sports;Expert;Dans quelle ville se trouve le stade « Inter&Co Stadium » ?;Floride;Kaboul;San Francisco;Helsinki
+Sports;Expert;Dans quelle ville se trouve le stade « Kauffman Stadium » ?;Kansas City;Cleveland;Asuncion;Pontiac
+Sports;Expert;Dans quelle ville se trouve le stade « Kenilworth Road » ?;Luton;Cleveland;Tennessee;Fortaleza
+Sports;Expert;Dans quelle ville se trouve le stade « Lucas Oil Stadium » ?;Indianapolis;Anvers;Johannesbourg;Bad Cannstatt
+Sports;Expert;Dans quelle ville se trouve le stade « Nationals Park » ?;Washington;Norwich;Daegu;Esgueira
+Sports;Expert;Dans quelle ville se trouve le stade « Ohene Djan Stadium » ?;Accra métropolitain;Dacca;Houston;Leopoldstadt
+Sports;Expert;Dans quelle ville se trouve le stade « Olympia » ?;Helsingborg;Norrköping;Almaty;Hambourg-Altona
+Sports;Expert;Dans quelle ville se trouve le stade « Oriole Park at Camden Yards » ?;Baltimore;Natal;Nantes;Cincinnati
+Sports;Expert;Dans quelle ville se trouve le stade « PETCO Park » ?;Downtown San Diego;Kaliningrad;Saransk;Anvers
+Sports;Expert;Dans quelle ville se trouve le stade « PNC Park » ?;Pittsburgh;Montpellier;Faro;Bermondsey
+Sports;Expert;Dans quelle ville se trouve le stade « Paycor Stadium » ?;Cincinnati;Watford;Ann Arbor;Fortaleza
+Sports;Expert;Dans quelle ville se trouve le stade « Qualcomm Stadium » ?;San Diego;Burnley;Anvers;Douchanbé
+Sports;Expert;Dans quelle ville se trouve le stade « Rice-Eccles Stadium » ?;Salt Lake City;Asuncion;Elbasan;Luton
+Sports;Expert;Dans quelle ville se trouve le stade « Riverbank Arena » ?;Queen Elizabeth Olympic Park;Bad Cannstatt;Norrköping;Cleveland
+Sports;Expert;Dans quelle ville se trouve le stade « Schauinsland-Reisen-Arena » ?;Duisbourg centre;Glasgow City;Liverpool;Solna
+Sports;Expert;Dans quelle ville se trouve le stade « Silverdome » ?;Pontiac;San Diego;Seattle;São Lourenço da Mata
+Sports;Expert;Dans quelle ville se trouve le stade « Sporting Park » ?;Kansas City;Djeddah;San Diego;Sunrise
+Sports;Expert;Dans quelle ville se trouve le stade « Stade Hazza-ben-Zayed » ?;Al-Aïn;Houston;Leiria;Fukuroi
+Sports;Expert;Dans quelle ville se trouve le stade « Stadio Brianteo » ?;Monza;Kozukue;Lusail;La Haye
+Sports;Expert;Dans quelle ville se trouve le stade « T-Mobile Park » ?;Seattle;Deutz;Pittsburgh;Samara
+Sports;Expert;Dans quelle ville se trouve le stade « Toyota Park » ?;Bridgeview;Dacca;Belo Horizonte;Yokohama
+Sports;Expert;Dans quelle ville se trouve le stade « Tropicana Field » ?;St. Petersburg;Rome Capitale;Gênes;Kozukue
+Sports;Expert;Dans quelle ville se trouve le stade « Unipol Domus » ?;Cagliari;Pyongyang;Johannesbourg;Sunrise
+Sports;Expert;Dans quelle ville se trouve le stade « WerkTalent Stadion » ?;La Haye;Bordeaux;Chicago;Stanford
+Sports;Expert;Dans quelle ville se trouve le stade « parc olympique de Whistler » ?;Colombie-Britannique;Minsk;São Domingos de Benfica;Inglewood
+Sports;Expert;Dans quelle ville se trouve le stade « stade Abdullah bin Khalifa » ?;Doha;Al-Khor;Texas;Johannesbourg
+Sports;Expert;Dans quelle ville se trouve le stade « stade Adrar » ?;Agadir;Stockholm;Chorzów;East Rutherford
+Sports;Expert;Dans quelle ville se trouve le stade « stade Agia Sophia » ?;dème de Néa Filadélfia-Néa Chalkidóna;Missouri;Malmö;Nijni Novgorod
+Sports;Expert;Dans quelle ville se trouve le stade « stade Arthur-Ashe » ?;Queens;Chicago;Andorre-la-Vieille;Charlton
+Sports;Expert;Dans quelle ville se trouve le stade « stade Diego Armando Maradona » ?;La Plata;Colombie-Britannique;Tirana;Ville d'Édimbourg
+Sports;Expert;Dans quelle ville se trouve le stade « stade Dr. Magalhães Pessoa » ?;Leiria;Indianapolis;Gênes;Lusail
+Sports;Expert;Dans quelle ville se trouve le stade « stade Félix-Houphouët-Boigny » ?;Le Plateau;Malmö;Strasbourg;Dacca
+Sports;Expert;Dans quelle ville se trouve le stade « stade Ghazi » ?;Kaboul;Johannesbourg;borough londonien de Richmond upon Thames;Quito
+Sports;Expert;Dans quelle ville se trouve le stade « stade Gradski vrt » ?;Osijek;Texas;Stockholm;Malmö
+Sports;Expert;Dans quelle ville se trouve le stade « stade Kaftantzoglio » ?;dème de Thessalonique;Cagliari;Indianapolis;Green Bay
+Sports;Expert;Dans quelle ville se trouve le stade « stade Kim Il-sung » ?;Pyongyang;Valence;Harrison;Duisbourg centre
+Sports;Expert;Dans quelle ville se trouve le stade « stade LFF » ?;Vilnius;Chorzów;Kallang;Douchanbé
+Sports;Expert;Dans quelle ville se trouve le stade « stade Pamir » ?;Douchanbé;Abou Dabi;Faro;Inglewood
+Sports;Expert;Dans quelle ville se trouve le stade « stade de Strahov » ?;Břevnov;Bilbao;Pittsburgh;Agadir
+Sports;Expert;Dans quelle ville se trouve le stade « stade des Alpes » ?;Grenoble;Le Plateau;Faro;Yokohama
+Sports;Expert;Dans quelle ville se trouve le stade « stade du Commonwealth » ?;Edmonton;La Nouvelle-Orléans;Bermondsey;Strasbourg
+Sports;Expert;Dans quelle ville se trouve le stade « stade du Prince Abdullah Al-Faisal » ?;Djeddah;Norwich;Seattle;São Lourenço da Mata
+Sports;Expert;Dans quelle ville se trouve le stade « stade international Cheikh-Khalifa » ?;Al-Aïn;La Nouvelle-Orléans;Alicante;Córdoba
+Sports;Expert;Dans quelle ville se trouve le stade « stade national Mandela » ?;Kampala;Centar;Kaliningrad;Phokeng
+Sports;Expert;Dans quelle ville se trouve le stade « stade national de Bahreïn » ?;Riffa;Green Bay;borough londonien de Richmond upon Thames;Charlton
+Sports;Expert;Dans quelle ville se trouve le stade « stade national du Costa Rica » ?;San José;Saint-Denis;Toronto;Guimarães
+Sports;Expert;Dans quelle ville se trouve le stade « Örjans Vall » ?;Halmstad;Guimarães;Orchard Park;Anaheim
 Sports;Expert;Dans quelle équipe nationale a évolué le footballeur Jesper Kristensen ?;Danemark;Suède;Norvège;Finlande
 Sports;Expert;De quel autre sport l'attaquant Zlatan Ibrahimovic est-il ceinture noire ?;Taekwondo;Budo;Judo;Karaté
 Sports;Expert;De quel club Gerardo Martino a-t-il renoncé à son poste d'entraîneur pour le Barça en 2013 ?;Newell's Old Boys;Santos;AC Milan;Villareal
@@ -906,6 +1436,7 @@ Sports;Expert;Où jouait l'OGC Nice avant d'utiliser l'Allianz Riviera depuis 20
 Sports;Expert;Où les premiers jeux Olympiques d'hiver ont-ils eu lieu en 1924 ?;Chamonix;Grenoble;Oslo;Innsbruck
 Sports;Expert;Où se jouent les matchs internationaux de rugby dans le Grand Londres ?;Twickenham;Rectory Field;Edgeley Park;Madejski Stadium
 Sports;Expert;Pour quel problème Loïc Rémy n'a-t-il pu rejoindre Liverpool en juillet 2014 ?;Cardiaque;Pulmonaire;Cervical;Dentaire
+Sports;Expert;Quand Mike Horn a-t-il reçu le Laureus Award du meilleur sportif alternatif de l'année ?;2001;2003;2005;2007
 Sports;Expert;Quel ancien joueur de basket-ball américain était surnommé « Big dog » ?;Glenn Robinson;Bobby Jackson;Brian Evans;Brian Cook
 Sports;Expert;Quel ancien joueur de football roux du PSG avait pour prénom Igor ?;Igor Yanovski;Igor Akinfeïev;Igor Chalimov;Igor Denissov
 Sports;Expert;Quel ancien joueur de tennis était surnommé « le Terrible » ?;Ivan Lendl;John McEnroe;Pete Sampras;Boris Becker
@@ -962,9 +1493,104 @@ Sports;Expert;Quel numéro fallait-il taper pour accéder à la page foot du té
 Sports;Expert;Quel opérateur français payant a retransmis l'intégralité de la compétition ?;BeIn Sports;Mediaset;Sport TV;BFM Sport
 Sports;Expert;Quel ours noir fut la mascotte paralympique des Jeux de 2018 ?;Bandabi;Aster;Vinicius;Proteas
 Sports;Expert;Quel pesticide très utilisé sur les terrains de golf a été interdit aux États-Unis ?;Diazinon;Firponil;Novaluron;Spinosad
+Sports;Expert;Quel profond canyon du Pérou Mike Horn a-t-il descendu en hydrospeed ?;Colca;Apurimac;Cotahuasi;Manseriche
 Sports;Expert;Quel rappeur français est le frère aîné du joueur de basket-ball Mamoutou Diarra ?;Oxmo Puccino;Fabe;Joe Dalton;Busta Flex
 Sports;Expert;Quel romancier américain raconte un combat de boxe dans 'Cinquante mille dollars' ?;Ernest Hemingway;Joshua Slocum;Samuel Engel;Rudyard Kipling
+Sports;Expert;Quel sommet de l'Himalaya Mike Horn a-t-il atteint en 2014 ?;Makalu;Annapurna;Manaslu;K2
 Sports;Expert;Quel sport a rapporté le plus de médailles à la France aux Jeux d'hiver de 2026 ?;Le biathlon;Le ski alpin;Le patinage artistique;Le snowboard
+Sports;Expert;Quel sport a rendu célèbre Alina Zagitova ?;patinage artistique;judo;basket-ball;rugby à XV
+Sports;Expert;Quel sport a rendu célèbre Anastasia Pavlyuchenkova ?;tennis;basket-ball;golf;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Anita Włodarczyk ?;athlétisme;ski;patinage artistique;football
+Sports;Expert;Quel sport a rendu célèbre Anthony Joshua ?;boxe;judo;tennis;football
+Sports;Expert;Quel sport a rendu célèbre Arnold Palmer ?;golf;tennis;cyclisme sur route;ski
+Sports;Expert;Quel sport a rendu célèbre Basil Rathbone ?;escrime;boxe;football;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Belinda Bencic ?;tennis;boxe;handball;natation sportive
+Sports;Expert;Quel sport a rendu célèbre Ben Johnson ?;athlétisme;natation sportive;judo;basket-ball
+Sports;Expert;Quel sport a rendu célèbre Bernard Hinault ?;cyclisme sur route;escrime;handball;golf
+Sports;Expert;Quel sport a rendu célèbre Bianca Andreescu ?;tennis;athlétisme;escrime;handball
+Sports;Expert;Quel sport a rendu célèbre Blake Griffin ?;basket-ball;judo;cyclisme sur route;golf
+Sports;Expert;Quel sport a rendu célèbre Blanka Vlašić ?;athlétisme;rugby à XV;patinage artistique;boxe
+Sports;Expert;Quel sport a rendu célèbre Brittney Griner ?;basket-ball;athlétisme;football;boxe
+Sports;Expert;Quel sport a rendu célèbre Camille Muffat ?;natation sportive;football;cyclisme sur route;golf
+Sports;Expert;Quel sport a rendu célèbre Carlos Sastre ?;cyclisme sur route;boxe;natation sportive;judo
+Sports;Expert;Quel sport a rendu célèbre Cathy Freeman ?;athlétisme;judo;basket-ball;tennis
+Sports;Expert;Quel sport a rendu célèbre Chris Bosh ?;basket-ball;golf;boxe;escrime
+Sports;Expert;Quel sport a rendu célèbre Cléanthe ?;boxe;athlétisme;natation sportive;escrime
+Sports;Expert;Quel sport a rendu célèbre Conchita Martínez ?;tennis;football;athlétisme;boxe
+Sports;Expert;Quel sport a rendu célèbre Daniela Hantuchová ?;tennis;golf;escrime;handball
+Sports;Expert;Quel sport a rendu célèbre David Walliams ?;natation sportive;patinage artistique;ski;handball
+Sports;Expert;Quel sport a rendu célèbre Dikembe Mutombo ?;basket-ball;rugby à XV;golf;athlétisme
+Sports;Expert;Quel sport a rendu célèbre Dominika Cibulková ?;tennis;boxe;handball;natation sportive
+Sports;Expert;Quel sport a rendu célèbre Elena Vesnina ?;tennis;rugby à XV;ski;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Eugenie Bouchard ?;tennis;patinage artistique;rugby à XV;handball
+Sports;Expert;Quel sport a rendu célèbre Evander Holyfield ?;boxe;golf;patinage artistique;escrime
+Sports;Expert;Quel sport a rendu célèbre Evonne Goolagong ?;tennis;ski;escrime;golf
+Sports;Expert;Quel sport a rendu célèbre Fabian Cancellara ?;cyclisme sur route;football;patinage artistique;rugby à XV
+Sports;Expert;Quel sport a rendu célèbre Fanny Blankers-Koen ?;athlétisme;judo;boxe;cyclisme sur route
+Sports;Expert;Quel sport a rendu célèbre Fayçal II d'Irak ?;judo;boxe;basket-ball;football
+Sports;Expert;Quel sport a rendu célèbre Femke Bol ?;athlétisme;boxe;escrime;golf
+Sports;Expert;Quel sport a rendu célèbre Gino Bartali ?;cyclisme sur route;tennis;rugby à XV;boxe
+Sports;Expert;Quel sport a rendu célèbre Guillermo Vilas ?;tennis;cyclisme sur route;handball;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Gustavo Kuerten ?;tennis;rugby à XV;athlétisme;football
+Sports;Expert;Quel sport a rendu célèbre Hicham El Guerrouj ?;athlétisme;basket-ball;golf;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Irena Szewińska ?;athlétisme;golf;patinage artistique;tennis
+Sports;Expert;Quel sport a rendu célèbre Irina Rodnina ?;patinage artistique;golf;escrime;tennis
+Sports;Expert;Quel sport a rendu célèbre Jack Nicklaus ?;golf;football;judo;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Jake Paul ?;boxe;tennis;ski;cyclisme sur route
+Sports;Expert;Quel sport a rendu célèbre Javier Sotomayor ?;athlétisme;tennis;rugby à XV;golf
+Sports;Expert;Quel sport a rendu célèbre Jeffrey Dean Morgan ?;basket-ball;escrime;natation sportive;boxe
+Sports;Expert;Quel sport a rendu célèbre Jeremy Lin ?;basket-ball;tennis;golf;ski
+Sports;Expert;Quel sport a rendu célèbre Jetsun Pema ?;basket-ball;judo;ski;escrime
+Sports;Expert;Quel sport a rendu célèbre Jeļena Ostapenko ?;tennis;handball;rugby à XV;ski
+Sports;Expert;Quel sport a rendu célèbre John Isner ?;tennis;athlétisme;ski;basket-ball
+Sports;Expert;Quel sport a rendu célèbre John Turner ?;athlétisme;cyclisme sur route;handball;tennis
+Sports;Expert;Quel sport a rendu célèbre Katherine Langford ?;natation sportive;football;judo;cyclisme sur route
+Sports;Expert;Quel sport a rendu célèbre Leander Paes ?;tennis;boxe;athlétisme;escrime
+Sports;Expert;Quel sport a rendu célèbre Liu Xiang ?;athlétisme;football;escrime;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Louis Gossett Jr. ?;basket-ball;football;tennis;handball
+Sports;Expert;Quel sport a rendu célèbre Léon Marchand ?;natation sportive;tennis;golf;handball
+Sports;Expert;Quel sport a rendu célèbre Madison Keys ?;tennis;athlétisme;rugby à XV;football
+Sports;Expert;Quel sport a rendu célèbre Manu Ginóbili ?;basket-ball;ski;patinage artistique;football
+Sports;Expert;Quel sport a rendu célèbre Margherita Hack ?;athlétisme;patinage artistique;football;judo
+Sports;Expert;Quel sport a rendu célèbre Mary Pierce ?;tennis;handball;golf;escrime
+Sports;Expert;Quel sport a rendu célèbre Michael Chang ?;tennis;boxe;ski;golf
+Sports;Expert;Quel sport a rendu célèbre Mikkel Hansen ?;handball;golf;rugby à XV;ski
+Sports;Expert;Quel sport a rendu célèbre Milos Raonic ?;tennis;rugby à XV;football;ski
+Sports;Expert;Quel sport a rendu célèbre Nikolay Davydenko ?;tennis;judo;escrime;golf
+Sports;Expert;Quel sport a rendu célèbre Oleksandr Usyk ?;boxe;ski;golf;natation sportive
+Sports;Expert;Quel sport a rendu célèbre Patrick Rafter ?;tennis;boxe;judo;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Petula Clark ?;ski;patinage artistique;golf;basket-ball
+Sports;Expert;Quel sport a rendu célèbre Phil Jackson ?;basket-ball;athlétisme;boxe;football
+Sports;Expert;Quel sport a rendu célèbre Redfoo ?;tennis;golf;natation sportive;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Richard Gasquet ?;tennis;natation sportive;athlétisme;handball
+Sports;Expert;Quel sport a rendu célèbre Robin Söderling ?;tennis;rugby à XV;boxe;judo
+Sports;Expert;Quel sport a rendu célèbre Rūta Meilutytė ?;natation sportive;rugby à XV;judo;ski
+Sports;Expert;Quel sport a rendu célèbre Sabine Lisicki ?;tennis;patinage artistique;basket-ball;golf
+Sports;Expert;Quel sport a rendu célèbre Sara Errani ?;tennis;cyclisme sur route;football;handball
+Sports;Expert;Quel sport a rendu célèbre Sergueï Ivanov ?;basket-ball;football;athlétisme;golf
+Sports;Expert;Quel sport a rendu célèbre Sifan Hassan ?;athlétisme;judo;golf;basket-ball
+Sports;Expert;Quel sport a rendu célèbre Sloane Stephens ?;tennis;natation sportive;ski;football
+Sports;Expert;Quel sport a rendu célèbre Spyrídon Loúis ?;athlétisme;tennis;basket-ball;rugby à XV
+Sports;Expert;Quel sport a rendu célèbre Stéfanos Tsitsipás ?;tennis;boxe;ski;rugby à XV
+Sports;Expert;Quel sport a rendu célèbre Sugar Ray Robinson ?;boxe;tennis;rugby à XV;athlétisme
+Sports;Expert;Quel sport a rendu célèbre Tara Lipinski ?;patinage artistique;football;judo;natation sportive
+Sports;Expert;Quel sport a rendu célèbre Thomas Kretschmann ?;natation sportive;tennis;judo;boxe
+Sports;Expert;Quel sport a rendu célèbre Thomas Muster ?;tennis;football;judo;escrime
+Sports;Expert;Quel sport a rendu célèbre Timothy Olyphant ?;natation sportive;rugby à XV;boxe;ski
+Sports;Expert;Quel sport a rendu célèbre Tomáš Berdych ?;tennis;football;patinage artistique;athlétisme
+Sports;Expert;Quel sport a rendu célèbre Tracy Austin ?;tennis;golf;escrime;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Tyson Fury ?;boxe;ski;handball;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre Tyson Gay ?;athlétisme;basket-ball;football;handball
+Sports;Expert;Quel sport a rendu célèbre Vera Wang ?;patinage artistique;handball;cyclisme sur route;basket-ball
+Sports;Expert;Quel sport a rendu célèbre Victor McLaglen ?;boxe;football;patinage artistique;golf
+Sports;Expert;Quel sport a rendu célèbre Vlade Divac ?;basket-ball;ski;athlétisme;boxe
+Sports;Expert;Quel sport a rendu célèbre Walter von Reichenau ?;athlétisme;football;boxe;patinage artistique
+Sports;Expert;Quel sport a rendu célèbre William Hague ?;judo;handball;rugby à XV;tennis
+Sports;Expert;Quel sport a rendu célèbre Yanni ?;natation sportive;patinage artistique;basket-ball;golf
+Sports;Expert;Quel sport a rendu célèbre Yohan Blake ?;athlétisme;ski;cyclisme sur route;handball
+Sports;Expert;Quel sport a rendu célèbre Yusra Mardini ?;natation sportive;cyclisme sur route;handball;boxe
+Sports;Expert;Quel sport a rendu célèbre Yves Klein ?;judo;escrime;golf;ski
+Sports;Expert;Quel sport a rendu célèbre Zheng Jie ?;tennis;golf;boxe;athlétisme
 Sports;Expert;Quel sport collectif utilise un disque opposant deux équipes de sept joueurs ?;Ultimate;Fistball;Roller derby;Water-polo
 Sports;Expert;Quel sport d'équipe se pratique en patin à roulettes sur une piste de forme ovale ?;Roller derby;Ultimate;Fistball;Water-polo
 Sports;Expert;Quel sport de descente se pratique sur un engin muni d'un guidon ?;Snowscoot;Snowkite;Speed riding;Télémark
@@ -976,6 +1602,7 @@ Sports;Expert;Quel tennisman a causé la mort d'un arbitre par une de ses balles
 Sports;Expert;Quel triathlète vétéran a créé la World Triathlon Corporation ?;James P. Gills;Scott Tinley;Scott Molina;Greg Welch
 Sports;Expert;Quel type de skieur peut-on parfois voir virer en génuflexion ?;Télémarkeur;Snowboardeur;Pisteur;Freestyleur
 Sports;Expert;Quel ukrainien a trafiqué son passeport pour jouer à l'ASSE en Grèce ?;Maksym Levytsky;Bohdan Butko;Denys Holaydo;Artem Dovbyk
+Sports;Expert;Quel était le grade de Mike Horn dans les forces spéciales sud-africaines ?;Lieutenant;Général;Capitaine;Sergent
 Sports;Expert;Quel était le jour de départ de la flamme olympique pour le Brésil en 2016 ?;Le 27 avril;Le 16 juin;Le 4 juillet;Le 3 mai
 Sports;Expert;Quel était le montant du contrat passé par Maria Sharapova avec Nike en 2010 ?;70 millions;10 millions;50 millions;30 millions
 Sports;Expert;Quel était le précédent nom donné à la boxe française ?;La savate;Le pugilat;Le pancrace;La lutte
@@ -1015,6 +1642,38 @@ Sports;Expert;Qui a marqué un but sensationnel en finale de Coupe européenne �
 Sports;Expert;Qui a offert pour ses quatre ans sa première raquette de tennis à Maria Sharapova ?;Alexandre Kafelnikov;Andrey Rublev;Marat Safin;Igor Kunitsyn
 Sports;Expert;Qui a raté 3 penaltys dans le même match en 1999 en pleine Copa America ?;Palermo;Fuertes;Cardetti;Figueroa
 Sports;Expert;Qui a recommandé au père de Maria Sharapova de l'envoyer au camp de Nick Bollettieri ?;Martina Navratilova;Chris Evert;Margaret Smith;Steffi Graf
+Sports;Expert;Qui a remporté la Ligue des champions 1958-1959 ?;Real Madrid CF;Paris Saint-Germain FC;SL Benfica;FC Barcelone
+Sports;Expert;Qui a remporté la Ligue des champions 1959-1960 ?;Real Madrid CF;Étoile rouge Belgrade;Olympique de Marseille;Ajax Amsterdam
+Sports;Expert;Qui a remporté la Ligue des champions 1960-1961 ?;SL Benfica;Manchester City FC;FC Barcelone;Nottingham Forest FC
+Sports;Expert;Qui a remporté la Ligue des champions 1961-1962 ?;SL Benfica;Aston Villa FC;Feyenoord Rotterdam;Celtic FC
+Sports;Expert;Qui a remporté la Ligue des champions 1962-1963 ?;AC Milan;FC Internazionale Milano;Ajax Amsterdam;Bayern Munich
+Sports;Expert;Qui a remporté la Ligue des champions 1963-1964 ?;FC Internazionale Milano;Olympique de Marseille;SL Benfica;PSV Eindhoven
+Sports;Expert;Qui a remporté la Ligue des champions 1964-1965 ?;FC Internazionale Milano;SL Benfica;Real Madrid CF;Juventus FC
+Sports;Expert;Qui a remporté la Ligue des champions 1965-1966 ?;Real Madrid CF;Hambourg SV;Liverpool FC;Chelsea FC
+Sports;Expert;Qui a remporté la Ligue des champions 1966-1967 ?;Celtic FC;Manchester United FC;Hambourg SV;Aston Villa FC
+Sports;Expert;Qui a remporté la Ligue des champions 1967-1968 ?;Manchester United FC;FCSB;Feyenoord Rotterdam;FC Internazionale Milano
+Sports;Expert;Qui a remporté la Ligue des champions 1968-1969 ?;AC Milan;Manchester City FC;Chelsea FC;BV 09 Borussia Dortmund
+Sports;Expert;Qui a remporté la Ligue des champions 1969-1970 ?;Feyenoord Rotterdam;Manchester City FC;Nottingham Forest FC;Ajax Amsterdam
+Sports;Expert;Qui a remporté la Ligue des champions 1970-1971 ?;Ajax Amsterdam;BV 09 Borussia Dortmund;Manchester City FC;Étoile rouge Belgrade
+Sports;Expert;Qui a remporté la Ligue des champions 1971-1972 ?;Ajax Amsterdam;Bayern Munich;SL Benfica;FCSB
+Sports;Expert;Qui a remporté la Ligue des champions 1972-1973 ?;Ajax Amsterdam;Manchester United FC;Manchester City FC;Liverpool FC
+Sports;Expert;Qui a remporté la Ligue des champions 1973-1974 ?;Bayern Munich;FC Barcelone;Étoile rouge Belgrade;Feyenoord Rotterdam
+Sports;Expert;Qui a remporté la Ligue des champions 1974-1975 ?;Bayern Munich;BV 09 Borussia Dortmund;Paris Saint-Germain FC;Futebol Clube do Porto
+Sports;Expert;Qui a remporté la Ligue des champions 1975-1976 ?;Bayern Munich;Paris Saint-Germain FC;BV 09 Borussia Dortmund;SL Benfica
+Sports;Expert;Qui a remporté la Ligue des champions 1976-1977 ?;Liverpool FC;Manchester United FC;FC Internazionale Milano;FCSB
+Sports;Expert;Qui a remporté la Ligue des champions 1977-1978 ?;Liverpool FC;Nottingham Forest FC;Manchester United FC;PSV Eindhoven
+Sports;Expert;Qui a remporté la Ligue des champions 1978-1979 ?;Nottingham Forest FC;BV 09 Borussia Dortmund;Chelsea FC;Paris Saint-Germain FC
+Sports;Expert;Qui a remporté la Ligue des champions 1979-1980 ?;Nottingham Forest FC;Liverpool FC;Real Madrid CF;Manchester City FC
+Sports;Expert;Qui a remporté la Ligue des champions 1980-1981 ?;Liverpool FC;Olympique de Marseille;Aston Villa FC;BV 09 Borussia Dortmund
+Sports;Expert;Qui a remporté la Ligue des champions 1981-1982 ?;Aston Villa FC;BV 09 Borussia Dortmund;Juventus FC;Nottingham Forest FC
+Sports;Expert;Qui a remporté la Ligue des champions 1982-1983 ?;Hambourg SV;BV 09 Borussia Dortmund;Olympique de Marseille;Paris Saint-Germain FC
+Sports;Expert;Qui a remporté la Ligue des champions 1983-1984 ?;Liverpool FC;Paris Saint-Germain FC;Ajax Amsterdam;FC Barcelone
+Sports;Expert;Qui a remporté la Ligue des champions 1984-1985 ?;Juventus FC;Bayern Munich;Celtic FC;Olympique de Marseille
+Sports;Expert;Qui a remporté la Ligue des champions 1985-1986 ?;FCSB;Ajax Amsterdam;Chelsea FC;Étoile rouge Belgrade
+Sports;Expert;Qui a remporté la Ligue des champions 1986-1987 ?;Futebol Clube do Porto;Feyenoord Rotterdam;Manchester City FC;Nottingham Forest FC
+Sports;Expert;Qui a remporté la Ligue des champions 1987-1988 ?;PSV Eindhoven;Real Madrid CF;Manchester United FC;Hambourg SV
+Sports;Expert;Qui a remporté la Ligue des champions 1988-1989 ?;AC Milan;FC Barcelone;Olympique de Marseille;PSV Eindhoven
+Sports;Expert;Qui a remporté la Ligue des champions 1989-1990 ?;AC Milan;Ajax Amsterdam;FC Internazionale Milano;FC Barcelone
 Sports;Expert;Qui a réalisé le documentaire « McEnroe-Lendl : Le Crépuscule des Dieux » ?;Benjamin Rassat;Bernard Revon;Pierre Rehov;Bruno Romy
 Sports;Expert;Qui a trouvé la mort durant un match Cameroun-Colombie en 2003 ?;Marc-Vivien Foé;Modeste M'Bami;Timothée Atouba;Bill Tchato
 Sports;Expert;Qui a été le premier numéro un mondial lors de la création du classement ATP ?;Ilie Nastase;Björn Borg;Adriano Panatta;Jimmy Connors
@@ -1035,6 +1694,7 @@ Sports;Expert;Qui s'est reconverti au catch chez René Ben Chemoul dans les ann�
 Sports;Expert;Qui était à la tête de la Commission de coordination des JO de 2018 ?;Gunilla Lindberg;Nicole Hoevertsz;Rita Subowo;Angela Ruggiero
 Sports;Expert;Selon Zinedine Zidane, quel milieu de terrain était le meilleur du monde ?;Paul Scholes;Paul Robinson;Wayne Rooney;Frank Lampard
 Sports;Expert;Sur neige, quelle sensibilité ISO est la mieux adaptée pour la photographie ?;100 ISO;400 ISO;800 ISO;200 ISO
+Sports;Expert;Sur quel monocoque Mike Horn a-t-il battu un record du monde de traversée ?;Mari Cha III;Shamrock;Paul-Ricard;Rainbow
 Sports;Expert;À combien de décibels ont été mesurés les cris de Maria Sharapova poussés sur les courts ?;105 dbs;126 dbs;83 dbs;50 dbs
 Sports;Expert;À partir de quelle année Mourinho est-il devenu « A Special One » ?;2004;2008;2006;2002
 Sports;Expert;À quel âge Walt Stack a-t-il terminé sa course Ironman en 1981 ?;73 ans;84 ans;68 ans;91 ans
