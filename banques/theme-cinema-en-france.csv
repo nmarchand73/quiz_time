@@ -1,4 +1,6 @@
 ﻿theme;niveau;question;reponse;fausse1;fausse2;fausse3
+Cinéma en France;Débutant;Au cinéma, comment appelle-t-on un plan pendant lequel la caméra se déplace ?;Un travelling;Un zoom;Un panoramique;Un fondu
+Cinéma en France;Débutant;Au cinéma, comment nomme-t-on ce qui se passe en dehors du cadre de l'image ?;Le hors-champ;Le contrechamp;L'arrière-plan;La voix off
 Cinéma en France;Débutant;Au cinéma, quel acteur et directeur de théâtre français est surnommé « Bébel » ?;Jean-Paul Belmondo;Claude Brasseur;Michel Bouquet;Richard Bohringer
 Cinéma en France;Débutant;Avec quel acteur Philippe Noiret forme-t-il le duo des « Ripoux » ?;Thierry Lhermitte;Gérard Lanvin;Richard Anconina;Christophe Malavoy
 Cinéma en France;Débutant;Avec quel équivalent américain les César sont-ils souvent cités ?;Oscars;Lions;Grammy;Awards
@@ -17,12 +19,15 @@ Cinéma en France;Débutant;Dans quoi Bourvil et de Funès s'échappent-ils à l
 Cinéma en France;Débutant;Dans « Bienvenue chez les Ch'tis », quel métier exerce le personnage de Kad Merad ?;Directeur de bureau de poste;Instituteur;Commissaire de police;Chef de gare
 Cinéma en France;Débutant;Dans « Camping », quel nom porte le personnage joué par Franck Dubosc ?;Patrick Chirac;Paul Gatineau;Jacky Pic;Michel Saint-Josse
 Cinéma en France;Débutant;Dans « Fantômas », quel commissaire joué par de Funès traque le criminel ?;Juve;Maigret;Bertin;Ganimard
+Cinéma en France;Débutant;Dans « Jour de fête », quel métier exerce François, le personnage joué par Jacques Tati ?;Facteur;Instituteur;Garde champêtre;Boulanger
+Cinéma en France;Débutant;Dans « La Belle et la Bête » de Cocteau, quel acteur joue la Bête ?;Jean Marais;Jean-Louis Barrault;Gérard Philipe;Pierre Blanchar
 Cinéma en France;Débutant;Dans « La Grande Vadrouille », quel métier exerce le personnage de Louis de Funès ?;Chef d'orchestre;Peintre en bâtiment;Professeur de chant;Gendarme
 Cinéma en France;Débutant;Dans « La Vérité si je mens ! », dans quel milieu évoluent les héros ?;La confection au Sentier;La restauration;L'immobilier à Nice;La vente de voitures
 Cinéma en France;Débutant;Dans « Le Dîner de cons », quel acteur joue l'éditeur Pierre Brochant ?;Thierry Lhermitte;Daniel Prévost;Francis Huster;Gérard Lanvin
 Cinéma en France;Débutant;Dans « Les Aventures de Rabbi Jacob », comment se nomme l'industriel joué par de Funès ?;Victor Pivert;Léopold Saroyan;Stanislas Lefort;Ludovic Cruchot
 Cinéma en France;Débutant;Dans « Les Visiteurs », quel nom porte le personnage joué par Jean Reno ?;Godefroy de Montmirail;Jacquouille la Fripouille;Jacques-Henri Jacquart;Gonzague de Montfort
 Cinéma en France;Débutant;Dans « Podium », qui joue Bernard Frédéric, sosie de Claude François ?;Benoît Poelvoorde;Jean-Paul Rouve;Franck Dubosc;Antoine de Caunes
+Cinéma en France;Débutant;Dans « Pépé le Moko », dans quel quartier d'Alger le héros joué par Gabin se cache-t-il ?;La Casbah;Bab El Oued;Belcourt;Hydra
 Cinéma en France;Débutant;De quel curé indiscipliné Fernandel a-t-il revêtu la soutane ?;Don Camillo;Don Corleone;Don Diego de la Vega;Don Patillo
 Cinéma en France;Débutant;De quel curé indiscipliné Fernandel a-t-il souvent revêtu la soutane ?;Don Camillo;Don Patillo;Don Diego de la Vega;Don Corleone
 Cinéma en France;Débutant;De quelle matière le personnage de François Pignon fait-il des maquettes dans « Le Dîner de cons » ?;Des allumettes;Des cure-dents;Des bouchons;Des trombones
@@ -34,12 +39,15 @@ Cinéma en France;Débutant;Quel acteur a incarné Obélix au cinéma dans les p
 Cinéma en France;Débutant;Quel acteur est « Le Grand Blond avec une chaussure noire » ?;Pierre Richard;Jean Rochefort;Claude Brasseur;Guy Bedos
 Cinéma en France;Débutant;Quel acteur français double le dragon du film 'Cœur de Dragon' ?;Philippe Noiret;Tcheky Karyo;Jean Rochefort;André Dussolier
 Cinéma en France;Débutant;Quel acteur incarne Antoine Doinel chez Truffaut ?;Jean-Pierre Léaud;Jean-Claude Brialy;Charles Denner;Sami Frey
+Cinéma en France;Débutant;Quel acteur incarne César dans les films de la trilogie marseillaise de Pagnol ?;Raimu;Fernandel;Michel Simon;Charpin
 Cinéma en France;Débutant;Quel acteur incarne Fantômas et le journaliste Fandor dans les films des années 1960 ?;Jean Marais;Alain Delon;Jacques Charrier;Gérard Philipe
 Cinéma en France;Débutant;Quel acteur incarne l'inspecteur Émilien dans la saga « Taxi » ?;Frédéric Diefenthal;Samy Naceri;Bernard Farcy;José Garcia
 Cinéma en France;Débutant;Quel acteur incarne le gendarme Cruchot à Saint-Tropez ?;Louis de Funès;Bourvil;Fernandel;Michel Galabru
 Cinéma en France;Débutant;Quel acteur joue Fernand Naudin dans « Les Tontons flingueurs » ?;Lino Ventura;Jean Gabin;Bernard Blier;Francis Blanche
 Cinéma en France;Débutant;Quel acteur joue le père Verneuil dans « Qu'est-ce qu'on a fait au Bon Dieu ? » ?;Christian Clavier;Gérard Jugnot;Daniel Auteuil;Michel Blanc
 Cinéma en France;Débutant;Quel agent secret français Jean Dujardin incarne-t-il dans une parodie dès 2006 ?;OSS 117;SAS;Le Gorille;Le Tigre
+Cinéma en France;Débutant;Quel cinéaste signe « Casque d'or », sorti en 1952 ?;Jacques Becker;René Clément;Julien Duvivier;Claude Autant-Lara
+Cinéma en France;Débutant;Quel comique du cinéma est né à Marseille sous le nom de Fernand Contandin ?;Fernandel;Raimu;Rellys;Fernand Raynaud
 Cinéma en France;Débutant;Quel duo d'acteurs forme le tandem d'« Intouchables » ?;François Cluzet et Omar Sy;Daniel Auteuil et Jamel Debbouze;Vincent Lindon et Omar Sy;François Cluzet et Kad Merad
 Cinéma en France;Débutant;Quel est le métier de Korben Dallas dans le film 'Le Cinquième Élément' de Luc Besson ?;Chauffeur de taxi;Policier;Tueur à gage;Militaire
 Cinéma en France;Débutant;Quel est le prénom de l'héroïne jouée par Louane dans « La Famille Bélier » ?;Paula;Lola;Emma;Gigi
@@ -49,8 +57,10 @@ Cinéma en France;Débutant;Quel film de Dany Boon se déroule à un poste front
 Cinéma en France;Débutant;Quel film de Gilles Lellouche réunit des hommes en natation synchronisée ?;Le Grand Bain;L'Amour ouf;Les Infidèles;Narco
 Cinéma en France;Débutant;Quel film de Guillaume Canet réunit des amis en vacances au Cap-Ferret ?;Les Petits Mouchoirs;Les Infidèles;Barbecue;Le Cœur des hommes
 Cinéma en France;Débutant;Quel film de Gérard Oury réunit Louis de Funès et Bourvil en pleine Occupation ?;La Grande Vadrouille;Le Corniaud;Les Aventures de Rabbi Jacob;La Folie des grandeurs
+Cinéma en France;Débutant;Quel film de Jacques Tati remporte l'Oscar du meilleur film étranger en 1959 ?;Mon oncle;Les Vacances de M. Hulot;Jour de fête;Playtime
 Cinéma en France;Débutant;Quel film de Jean-Marie Poiré réunit Jean Reno et Christian Clavier en 1993 ?;Les Visiteurs;L'Opération Corned-Beef;Les Anges gardiens;Le Père Noël est une ordure
 Cinéma en France;Débutant;Quel film de Luc Besson met en scène un tueur à gages et la jeune Mathilda ?;Léon;Nikita;Subway;Angel-A
+Cinéma en France;Débutant;Quel film de René Clément, de 1952, montre deux enfants qui créent un cimetière pour animaux ?;Jeux interdits;La Guerre des boutons;Le Ballon rouge;Crin-Blanc
 Cinéma en France;Débutant;Quel film des Lumière montre un jardinier pris au piège de son tuyau ?;L'Arroseur arrosé;Le Jardinier;Le Repas de bébé;La Partie de cartes
 Cinéma en France;Débutant;Quel film presque muet de Michel Hazanavicius triomphe aux Oscars en 2012 ?;The Artist;Le Redoutable;The Search;OSS 117
 Cinéma en France;Débutant;Quel film réunit Alain Chabat en César et Jamel Debbouze en architecte ?;Astérix et Obélix : Mission Cléopâtre;Astérix aux Jeux olympiques;RRRrrrr!!!;Didier
@@ -59,6 +69,7 @@ Cinéma en France;Débutant;Quel nom porte le personnage de Louis de Funès dans
 Cinéma en France;Débutant;Quel nom porte le surveillant joué par Gérard Jugnot dans « Les Choristes » ?;Clément Mathieu;Pierre Morhange;Maxence Rachin;Lucien Chabert
 Cinéma en France;Débutant;Quel personnage des « Bronzés » est incarné par Michel Blanc ?;Jean-Claude Dusse;Popeye;Bernard Morin;Jérôme Tarayre
 Cinéma en France;Débutant;Quel personnage fétiche a été créé et interprété par Jacques Tati ?;Hulot;Cruchot;Ribouldingue;Charlot
+Cinéma en France;Débutant;Quelle actrice a servi de modèle au buste de Marianne choisi en 1985 ?;Catherine Deneuve;Brigitte Bardot;Mireille Mathieu;Sophie Marceau
 Cinéma en France;Débutant;Quelle actrice est révélée par « La Boum » ?;Sophie Marceau;Isabelle Adjani;Charlotte Gainsbourg;Emmanuelle Béart
 Cinéma en France;Débutant;Quelle actrice française a reçu 5 César de la meilleur actrice ?;Isabelle Adjani;Marion Cotillard;Carole Bouquet;Fanny Ardant
 Cinéma en France;Débutant;Quelle actrice joue Amélie Poulain ?;Audrey Tautou;Marion Cotillard;Cécile de France;Mélanie Laurent
@@ -69,9 +80,11 @@ Cinéma en France;Débutant;Quelle chanteuse Marion Cotillard incarne-t-elle dan
 Cinéma en France;Débutant;Quelle comédie a réuni sur les écrans Sophie Marceau et Jean-Paul Belmondo ?;Joyeuses Pâques;Descente aux Enfers;Marquise;Police
 Cinéma en France;Débutant;Quelle comédie de Claude Zidi met en scène les Charlots à l'armée ?;Les Bidasses en folie;Les Sous-doués;La Septième Compagnie;Les Fous du stade
 Cinéma en France;Débutant;Quelle comédie met en scène Louis de Funès déguisé en rabbin ?;Les Aventures de Rabbi Jacob;Oscar;L'Aile ou la Cuisse;Hibernatus
+Cinéma en France;Débutant;Quelle société de cinéma française a longtemps eu la marguerite pour emblème ?;Gaumont;Pathé;UGC;StudioCanal
 Cinéma en France;Débutant;Quelle société française a pour emblème un coq ?;Pathé;Gaumont;UGC;StudioCanal
 Cinéma en France;Débutant;Quelle troupe est à l'origine du film « Les Bronzés » ?;Le Splendid;Les Nuls;Les Inconnus;Les Robins des bois
 Cinéma en France;Débutant;Quelle ville accueille un célèbre festival où l'on remet la Palme d'or ?;Cannes;Deauville;Nice;Avignon
+Cinéma en France;Débutant;Quelle ville de Haute-Savoie accueille un grand festival international du film d'animation ?;Annecy;Chambéry;Thonon-les-Bains;Megève
 Cinéma en France;Débutant;Quels frères lyonnais organisent en 1895 la première projection publique payante de leur Cinématographe ?;Les frères Lumière;Les frères Pathé;Les frères Montgolfier;Les frères Prévert
 Cinéma en France;Débutant;Qui a créé « Kirikou et la sorcière » ?;Michel Ocelot;Sylvain Chomet;Jacques-Rémy Girerd;René Laloux
 Cinéma en France;Débutant;Qui a reçu l'Oscar du meilleur acteur pour « The Artist » ?;Jean Dujardin;Gérard Depardieu;Omar Sy;Daniel Auteuil
@@ -95,7 +108,11 @@ Cinéma en France;Débutant;Qui partage l'affiche avec Louis de Funès dans « L
 Cinéma en France;Débutant;Qui reçoit le César du meilleur acteur en 2012 pour « Intouchables » ?;Omar Sy;François Cluzet;Jean Dujardin;Kad Merad
 Cinéma en France;Débutant;Qui réalise « La Môme » ?;Olivier Dahan;Joann Sfar;Guillaume Canet;Diane Kurys
 Cinéma en France;Débutant;Qui se tient aux côtés de Christian Clavier dans 'Les anges gardiens' ?;Gérard Depardieu;Marie-Anne Chazel;Gérard Jugnot;Jean Reno
+Cinéma en France;Débutant;Sous quel nom de scène l'acteur né Moncorgé, en 1904, est-il devenu célèbre ?;Jean Gabin;Jean Marais;Bernard Blier;Paul Meurisse
+Cinéma en France;Confirmé;Avant de percer au cinéma, quel métier musical Louis de Funès a-t-il exercé ?;Pianiste de bar;Accordéoniste de rue;Batteur de jazz;Violoniste d'orchestre
 Cinéma en France;Confirmé;Avec qui Alain Delon a-t-il formé un couple dans 'La Piscine' de Jacques Deray ?;Romy Schneider;Brigitte Bardot;Simone Signoret;Mireille Darc
+Cinéma en France;Confirmé;Comment appelle-t-on les images brutes d'un tournage, visionnées avant le montage ?;Les rushes;Les raccords;Les génériques;Les teasers
+Cinéma en France;Confirmé;Comment appelle-t-on une prise de vue où la caméra regarde le sujet de bas en haut ?;La contre-plongée;La plongée;Le contrechamp;Le panoramique
 Cinéma en France;Confirmé;Comment nomme-t-on le mouvement de jeunes cinéastes de la fin des années 1950 ?;La Nouvelle Vague;Le Néoréalisme;Le Dogme;Le Réalisme poétique
 Cinéma en France;Confirmé;Dans quel film Michel Blanc et Gérard Depardieu forment-ils un couple improbable ?;Tenue de soirée;Chambre à part;Les Fugitifs;Monsieur Hire
 Cinéma en France;Confirmé;Dans quel film de 1960 Alain Delon joue-t-il Tom Ripley ?;Plein Soleil;La Piscine;Mélodie en sous-sol;Rocco et ses frères
@@ -103,7 +120,10 @@ Cinéma en France;Confirmé;Dans quel film de 1964 Belmondo est-il entraîné ju
 Cinéma en France;Confirmé;Dans quel film de 1971 Louis de Funès joue-t-il un ministre des Finances déchu au XVIIe siècle ?;La Folie des grandeurs;Les Mariés de l'an II;Le Tatoué;Hibernatus
 Cinéma en France;Confirmé;Dans quel film de 1981 Belmondo joue-t-il le commandant Joss Beaumont ?;Le Professionnel;L'As des as;Le Marginal;Flic ou Voyou
 Cinéma en France;Confirmé;Dans quel film de Claude Autant-Lara Gabin et Bourvil convoient-ils un cochon ?;La Traversée de Paris;Le Président;La Horse;L'Affaire Dominici
+Cinéma en France;Confirmé;Dans quel film de Jacques Becker, en 1954, Jean Gabin incarne-t-il Max, un truand vieillissant ?;Touchez pas au grisbi;Du rififi chez les hommes;Bob le flambeur;Razzia sur la chnouf
+Cinéma en France;Confirmé;Dans quel film de Jean Renoir, en 1938, Gabin incarne-t-il un mécanicien de locomotive ?;La Bête humaine;Les Bas-fonds;La Belle Équipe;Gueule d'amour
 Cinéma en France;Confirmé;Dans quel pays se déroule la toute première scène au début du film 'Le Grand Bleu' de Luc Besson ?;Grèce;France;Espagne;Sicile
+Cinéma en France;Confirmé;Dans quelle ville se tient chaque automne le festival Lumière, créé en 2009 ?;Lyon;La Ciotat;Besançon;Grenoble
 Cinéma en France;Confirmé;Dans un de ses films, Coluche est surnommé Inspecteur...;La Bavure;La Bévue;La Bêtise;La Banqueroute
 Cinéma en France;Confirmé;Dans « La Grande Illusion », qui joue le lieutenant Maréchal ?;Jean Gabin;Pierre Fresnay;Michel Simon;Louis Jouvet
 Cinéma en France;Confirmé;Dans « Le Placard » de Francis Veber, quel acteur fait croire qu'il est homosexuel ?;Daniel Auteuil;Thierry Lhermitte;Gad Elmaleh;Michel Aumont
@@ -122,6 +142,7 @@ Cinéma en France;Confirmé;Quel acteur a eu le privilège de remettre en 1980 u
 Cinéma en France;Confirmé;Quel acteur belge a tenu la vedette de « C'est arrivé près de chez vous » ?;Benoît Poelvoorde;François Damiens;Bouli Lanners;Olivier Gourmet
 Cinéma en France;Confirmé;Quel acteur des « Bronzés » joue le dragueur Popeye ?;Thierry Lhermitte;Gérard Jugnot;Michel Blanc;Christian Clavier
 Cinéma en France;Confirmé;Quel acteur est césarisé en 2007 pour « Ne le dis à personne » ?;François Cluzet;Guillaume Canet;Romain Duris;Gérard Depardieu
+Cinéma en France;Confirmé;Quel acteur est né sous le nom d'André Raimbourg ?;Bourvil;Fernandel;Darry Cowl;Noël-Noël
 Cinéma en France;Confirmé;Quel acteur incarne le contrôleur fiscal Cheval dans « Le Dîner de cons » ?;Daniel Prévost;Michel Aumont;Claude Brasseur;Ticky Holgado
 Cinéma en France;Confirmé;Quel acteur incarne le héros de « Le Samouraï » de Melville ?;Alain Delon;Jean-Paul Belmondo;Lino Ventura;Yves Montand
 Cinéma en France;Confirmé;Quel acteur incarne « La Tulipe » en 1952 dans « Fanfan la Tulipe » ?;Gérard Philipe;Jean Marais;Daniel Gélin;Georges Marchal
@@ -129,6 +150,8 @@ Cinéma en France;Confirmé;Quel acteur joue Blaze, le valet de Louis de Funès 
 Cinéma en France;Confirmé;Quel acteur joue Lagardère dans « Le Bossu » de Philippe de Broca, en 1997 ?;Daniel Auteuil;Vincent Perez;Gérard Lanvin;Lambert Wilson
 Cinéma en France;Confirmé;Quel acteur reçoit le César 2015 pour son rôle d'Yves Saint Laurent ?;Pierre Niney;Gaspard Ulliel;Louis Garrel;Romain Duris
 Cinéma en France;Confirmé;Quel acteur reçoit le premier César du meilleur acteur, pour « Le Vieux Fusil » ?;Philippe Noiret;Michel Galabru;Jean Rochefort;Jean Gabin
+Cinéma en France;Confirmé;Quel cinéaste réalise une célèbre fresque muette sur Napoléon, sortie en 1927 ?;Abel Gance;Marcel L'Herbier;Jean Epstein;Sacha Guitry
+Cinéma en France;Confirmé;Quel compositeur français a obtenu trois Oscars pour des films de David Lean ?;Maurice Jarre;Georges Delerue;Michel Legrand;Francis Lai
 Cinéma en France;Confirmé;Quel comédien joue François Pignon dans « Le Dîner de cons » ?;Jacques Villeret;Thierry Lhermitte;Pierre Richard;Daniel Auteuil
 Cinéma en France;Confirmé;Quel documentaire de Cousteau et Louis Malle reçoit la Palme d'or en 1956 ?;Le Monde du silence;Le Peuple migrateur;Océans;La Planète bleue
 Cinéma en France;Confirmé;Quel est le dernier film de la série du « Gendarme », sorti en 1982 ?;Le Gendarme et les Gendarmettes;Le Gendarme et les Extra-terrestres;Le Gendarme en balade;Le Gendarme se marie
@@ -145,8 +168,10 @@ Cinéma en France;Confirmé;Quel film de 2006 suit des soldats d'Afrique du Nord
 Cinéma en France;Confirmé;Quel film de Chatiliez met en scène une vieille dame odieuse ?;Tatie Danielle;Tanguy;Agathe Cléry;La Vieille qui marchait dans la mer
 Cinéma en France;Confirmé;Quel film de Claude Berri adapte Pagnol avec Yves Montand en Papet ?;Jean de Florette;La Gloire de mon père;Marius;La Femme du boulanger
 Cinéma en France;Confirmé;Quel film de Claude Berri, d'après Zola, sort en 1993 ?;Germinal;Nana;L'Assommoir;Uranus
+Cinéma en France;Confirmé;Quel film de Claude Chabrol est souvent tenu pour le premier long métrage de la Nouvelle Vague ?;Le Beau Serge;Les Cousins;À double tour;Les Bonnes Femmes
 Cinéma en France;Confirmé;Quel film de Claude Zidi de 1980 montre des cancres préparant le baccalauréat ?;Les Sous-doués;Les Diplômés du dernier rang;Les Surdoués;P.R.O.F.S
 Cinéma en France;Confirmé;Quel film de Clouzot de 1955 réunit Simone Signoret et Véra Clouzot ?;Les Diaboliques;Le Corbeau;La Vérité;Manon
+Cinéma en France;Confirmé;Quel film de Clouzot, de 1943, sur une vague de lettres anonymes, fit scandale ?;Le Corbeau;Quai des Orfèvres;Les Espions;L'assassin habite au 21
 Cinéma en France;Confirmé;Quel film de Francis Veber réunit Depardieu et Jean Reno en 2003 ?;Tais-toi !;Le Placard;Les Fugitifs;La Doublure
 Cinéma en France;Confirmé;Quel film de Jacques Audiard obtient la Palme d'or en 2015 ?;Dheepan;Un prophète;De rouille et d'os;Les Olympiades
 Cinéma en France;Confirmé;Quel film de Jacques Demy adapte un conte de Perrault avec Deneuve ?;Peau d'âne;Cendrillon;La Belle au bois dormant;Lady Oscar
@@ -160,12 +185,16 @@ Cinéma en France;Confirmé;Quel film de Louis Malle remporte le César du meill
 Cinéma en France;Confirmé;Quel film de Luc Besson a été nommé treize fois aux César ?;Subway;Léon;Le Grand Bleu;Nikita
 Cinéma en France;Confirmé;Quel film de Melville de 1970 réunit Delon, Bourvil et Montand ?;Le Cercle rouge;Un flic;Le Doulos;Le Deuxième Souffle
 Cinéma en France;Confirmé;Quel film de Patrice Leconte, César 1997, se déroule à la cour de Versailles ?;Ridicule;Beaumarchais, l'insolent;Le Bossu;La Fille sur le pont
+Cinéma en France;Confirmé;Quel film de René Clément, de 1946, rend hommage aux cheminots résistants ?;La Bataille du rail;Le Silence de la mer;La Bête humaine;Le Père tranquille
 Cinéma en France;Confirmé;Quel film de Truffaut a remporté dix César dont le quintuplé majeur ?;Le dernier métro;La Peau douce;Jules et Jim;Une Visite
 Cinéma en France;Confirmé;Quel film de Truffaut, avec Jacqueline Bisset, décrit un tournage à Nice ?;La Nuit américaine;Fahrenheit 451;La Sirène du Mississipi;La Femme d'à côté
 Cinéma en France;Confirmé;Quel film remporte le César du meilleur film en 1986 ?;Trois Hommes et un couffin;Subway;L'Effrontée;Péril en la demeure
 Cinéma en France;Confirmé;Quel humoriste a réalisé « Un p'tit truc en plus », triomphe français de 2024 ?;Artus;Jérôme Commandeur;Kev Adams;Jonathan Cohen
 Cinéma en France;Confirmé;Quel magicien devenu cinéaste réalise « Le Voyage dans la Lune » en 1902 ?;Georges Méliès;Louis Lumière;Max Linder;Abel Gance
+Cinéma en France;Confirmé;Quel nom porte l'école nationale supérieure parisienne qui forme aux métiers du cinéma ?;La Fémis;Le Fresnoy;L'ENSATT;Les Gobelins
 Cinéma en France;Confirmé;Quel réalisateur signe « Un singe en hiver » avec Gabin et Belmondo ?;Henri Verneuil;Claude Autant-Lara;Georges Lautner;Jacques Becker
+Cinéma en France;Confirmé;Quel réalisateur tourne à partir de 1915 le feuilleton « Les Vampires » ?;Louis Feuillade;Georges Méliès;Max Linder;Léonce Perret
+Cinéma en France;Confirmé;Quel sport de combat Lino Ventura pratiquait-il en professionnel avant de devenir acteur ?;La lutte et le catch;La boxe anglaise;Le judo;L'escrime
 Cinéma en France;Confirmé;Quelle actrice a reçu un César en 1991 pour « Nikita » ?;Anne Parillaud;Sophie Marceau;Béatrice Dalle;Carole Bouquet
 Cinéma en France;Confirmé;Quelle actrice américaine est la partenaire de Belmondo dans « À bout de souffle » ?;Jean Seberg;Jane Fonda;Audrey Hepburn;Jayne Mansfield
 Cinéma en France;Confirmé;Quelle actrice chante « Le Tourbillon » dans « Jules et Jim » ?;Jeanne Moreau;Anna Karina;Catherine Deneuve;Brigitte Bardot
@@ -177,9 +206,14 @@ Cinéma en France;Confirmé;Quelle actrice joue Thérèse, la bénévole maladro
 Cinéma en France;Confirmé;Quelle actrice joue dans « Pierrot le Fou » aux côtés de Belmondo ?;Anna Karina;Anne Wiazemsky;Mireille Darc;Macha Méril
 Cinéma en France;Confirmé;Quelle actrice obtient le César 1998 pour « Marius et Jeannette » ?;Ariane Ascaride;Karin Viard;Sandrine Kiberlain;Miou-Miou
 Cinéma en France;Confirmé;Quelle actrice reçoit le premier César de la meilleure actrice en 1976 ?;Romy Schneider;Catherine Deneuve;Annie Girardot;Simone Signoret
+Cinéma en France;Confirmé;Quelle actrice tient le rôle-titre de « Casque d'or » en 1952 ?;Simone Signoret;Michèle Morgan;Danielle Darrieux;Martine Carol
 Cinéma en France;Confirmé;Quelle comédie dramatique française de Claire Simon a pour décor la RATP ?;Gare du Nord;Gare de l'Est;Gare de l'Ouest;Gare du Sud
 Cinéma en France;Confirmé;Quelle est la couleur des yeux d'Anthony Delon, fils d'Alain et de Nathalie Delon ?;Verte;Bleue;Brune;Noire
 Cinéma en France;Confirmé;Quelle est la nationalité de Pierre Boulle, auteur du roman « La Planète des singes » ?;Française;Canadienne;Suisse;Belge
+Cinéma en France;Confirmé;Quelle section parallèle de Cannes est organisée par la Société des réalisateurs de films ?;La Quinzaine des cinéastes;La Semaine de la critique;Un certain regard;Cannes Classics
+Cinéma en France;Confirmé;Quelle station balnéaire normande accueille un festival du film aux couleurs romantiques ?;Cabourg;Trouville;Honfleur;Étretat
+Cinéma en France;Confirmé;Quelle ville d'Auvergne accueille un grand festival international du court métrage ?;Clermont-Ferrand;Vichy;Aurillac;Le Puy-en-Velay
+Cinéma en France;Confirmé;Quelle ville de Charente accueille depuis 2008 un festival du film francophone ?;Angoulême;Cognac;Confolens;Ruffec
 Cinéma en France;Confirmé;Quelle ville normande accueille un festival du cinéma américain ?;Deauville;Cabourg;Honfleur;Trouville
 Cinéma en France;Confirmé;Qui a cofondé la Cinémathèque française en 1936 et l'a longtemps dirigée ?;Henri Langlois;André Bazin;Georges Sadoul;Louis Delluc
 Cinéma en France;Confirmé;Qui a réalisé le film 'Olé!', avec Gad Elmaleh et Gérard Depardieu ?;Florence Quentin;Josiane Balasko;Marie-France Pisier;Agnès Jaoui
@@ -224,10 +258,14 @@ Cinéma en France;Confirmé;Qui réalise « Un éléphant ça trompe énormémen
 Cinéma en France;Confirmé;Qui réalise « À bout de souffle » en 1960 ?;Jean-Luc Godard;François Truffaut;Claude Chabrol;Louis Malle
 Cinéma en France;Confirmé;Qui écrit les dialogues des « Tontons flingueurs » ?;Michel Audiard;Francis Veber;Jacques Prévert;Henri Jeanson
 Cinéma en France;Confirmé;Sur quel quai Michèle Morgan et Jean Gabin ont-il fait craquer le public au cinéma ?;Quai des brumes;Quai des dieux;Quai des anges;Quai des soupirs
+Cinéma en France;Confirmé;Sur un tournage, qui veille à la continuité des raccords entre les prises ?;Le ou la scripte;Le ou la scénariste;Le ou la chef opératrice;Le ou la régisseuse
+Cinéma en France;Confirmé;À Cannes, quelle récompense distingue le meilleur premier film ?;La Caméra d'or;La Palme d'or;Le Grand Prix;L'Œil d'or
 Cinéma en France;Confirmé;À quel réalisateur et producteur français doit-on le film « Les Visiteurs », sorti en 1993 ?;Jean-Marie Poiré;Claude Zidi;Alexandre Astier;Patrick Braoudé
 Cinéma en France;Expert;Avec ses 9 millions d'entrées en France, quel prix le film 'Le Grand Bleu' a-t-il remporté à Cannes ?;Aucun;Prix du scénario;Grand prix;Prix du jury
 Cinéma en France;Expert;Combien de comédies Pierre Richard et Gérard Depardieu ont-ils jouées ensemble ?;Trois;Cinq;Quatre;Six
 Cinéma en France;Expert;Comment s'appelle l'institution parisienne qui conserve et projette les films anciens ?;La Cinémathèque française;La Géode;L'Institut Lumière de Lyon;Le Forum des images
+Cinéma en France;Expert;Dans quel film de Duvivier, en 1936, des chômeurs gagnent-ils à la loterie et ouvrent-ils une guinguette ?;La Belle Équipe;Le Crime de monsieur Lange;La Vie est à nous;Partie de campagne
+Cinéma en France;Expert;Dans quel film de Marcel Carné, de 1942, deux envoyés du diable arrivent-ils dans un château ?;Les Visiteurs du soir;La Beauté du diable;L'Éternel Retour;Juliette ou la clef des songes
 Cinéma en France;Expert;Dans quel film de Truffaut Catherine Deneuve tombe-t-elle amoureuse de Gérard Depardieu ?;Le Dernier Métro;Jules et Jim;Belle de Jour;Le Sauvage
 Cinéma en France;Expert;Dans quel village français Brad Pitt se rend-il dans le film « Inglorious Basterds » ?;Nadine;Simone;Josephine;Claudine
 Cinéma en France;Expert;Dans quelle marque de voiture Gérard Depardieu se déplace-t-il dans « Les Compères » ?;BMW;Mercedes;Audi;Renault
@@ -257,6 +295,7 @@ Cinéma en France;Expert;Quel acteur incarne le chef d'entreprise Barnier confro
 Cinéma en France;Expert;Quel acteur incarne le commandant allemand von Rauffenstein dans « La Grande Illusion » ?;Erich von Stroheim;Curd Jürgens;Conrad Veidt;Emil Jannings
 Cinéma en France;Expert;Quel acteur incarne le notaire Maître Folace dans « Les Tontons flingueurs » ?;Francis Blanche;Bernard Blier;Jean Lefebvre;Robert Dalban
 Cinéma en France;Expert;Quel acteur joue Joffrey de Peyrac dans la série des « Angélique » ?;Robert Hossein;Jean Rochefort;Sami Frey;Giuliano Gemma
+Cinéma en France;Expert;Quel cascadeur français a réglé des poursuites en voiture dans des centaines de productions ?;Rémy Julienne;Gil Delamare;Claude Carliez;Yvan Chiffre
 Cinéma en France;Expert;Quel dialoguiste et poète a collaboré avec Carné pour « Les Enfants du paradis » ?;Jacques Prévert;Henri Jeanson;Jean Cocteau;Michel Audiard
 Cinéma en France;Expert;Quel documentaire de 1996 observe le monde des insectes dans une prairie ?;Microcosmos;Himalaya;Genesis;Le Peuple singe
 Cinéma en France;Expert;Quel film avec Bruce Willis a été réalisé par le français Florent Emilio-Siri ?;Otage;Clones;Sans Issue;Braqueurs
@@ -266,10 +305,15 @@ Cinéma en France;Expert;Quel film de Cyril Collard obtient le César du meilleu
 Cinéma en France;Expert;Quel film de Marcel Camus obtient la Palme d'or en 1959 ?;Orfeu Negro;Les Quatre Cents Coups;Hiroshima mon amour;Mon oncle
 Cinéma en France;Expert;Quel film de Maurice Pialat reçoit une Palme d'or sifflée en 1987 ?;Sous le soleil de Satan;À nos amours;Van Gogh;Police
 Cinéma en France;Expert;Quel film de Melville de 1969 évoque la Résistance avec Lino Ventura ?;L'Armée des ombres;Le Silence de la mer;La Bataille du rail;Léon Morin, prêtre
+Cinéma en France;Expert;Quel film de René Clair, de 1931, raille le travail à la chaîne et le monde de l'usine ?;À nous la liberté;Le Million;Toni;Zéro de conduite
+Cinéma en France;Expert;Quel film de René Clair, sorti en 1930, porte dans son titre les toits d'une capitale ?;Sous les toits de Paris;Le ciel est à vous;Sous le ciel de Paris;Les Portes de la nuit
 Cinéma en France;Expert;Quel film de Tonie Marshall remporte le César du meilleur film en 2000 ?;Vénus Beauté (Institut);Est-Ouest;La Fille sur le pont;Les Enfants du marais
 Cinéma en France;Expert;Quel mime Jean-Louis Barrault incarne-t-il dans « Les Enfants du paradis » ?;Baptiste Debureau;Frédérick Lemaître;Lacenaire;Pierrot le Fou
 Cinéma en France;Expert;Quel organisme public français soutient la production cinématographique ?;Le CNC;Le CSA;L'INA;La SACEM
 Cinéma en France;Expert;Quel personnage à la pipe et à l'imperméable Jacques Tati incarne-t-il ?;Monsieur Hulot;Monsieur Klein;Monsieur Hire;Monsieur Batignole
+Cinéma en France;Expert;Quel prix, au nom du réalisateur de « L'Atalante », salue l'indépendance d'esprit d'un cinéaste ?;Le prix Jean-Vigo;Le prix Louis-Delluc;Le prix René-Clair;Le prix Jacques-Prévert
+Cinéma en France;Expert;Quel prix, créé en 2008, distingue un jeune acteur, en hommage à une vedette des « Valseuses » ?;Le prix Patrick-Dewaere;Le prix Jean-Gabin;Le prix Gérard-Philipe;Le prix Bourvil
+Cinéma en France;Expert;Quel prix, portant le nom d'un critique mort en 1924, distingue chaque année un film français ?;Le prix Louis-Delluc;Le prix Jean-Vigo;Le prix Georges-Sadoul;Le prix André-Bazin
 Cinéma en France;Expert;Quel producteur et réalisateur a fondé la société EuropaCorp ?;Luc Besson;Claude Berri;Thomas Langmann;Alain Terzian
 Cinéma en France;Expert;Quel quatuor de chanteurs comiques a régné sur la comédie française des années 1970 ?;Les Charlots;Les Rigolos;Les Marrants;Les Frères Jacques
 Cinéma en France;Expert;Quel réalisateur de cinéma est très souvent appelé le « Spielberg français » ?;Luc Besson;Guillaume Canet;Bertrand Tavernier;Patrice Leconte
@@ -278,10 +322,13 @@ Cinéma en France;Expert;Quel réalisateur français a suggéré à Sophie Marce
 Cinéma en France;Expert;Quel sociétaire de la Comédie-Française incarne le mage Eusæbius dans « Les Visiteurs » ?;Pierre Vial;Gérard Séty;Jean-Paul Muel;Didier Pain
 Cinéma en France;Expert;Quel écrivain, dramaturge et cinéaste a réalisé « Le Schpountz » en 1938 ?;Marcel Pagnol;Marcel Aboulker;Marcel Carné;Marcel Achard
 Cinéma en France;Expert;Quelle actrice a été césarisée en 1994 pour « Trois Couleurs : Bleu » ?;Juliette Binoche;Irène Jacob;Julie Delpy;Emmanuelle Béart
+Cinéma en France;Expert;Quelle actrice détient le record féminin de nominations aux César ?;Isabelle Huppert;Catherine Deneuve;Juliette Binoche;Nathalie Baye
+Cinéma en France;Expert;Quelle actrice est la partenaire de Gérard Philipe dans « Le Diable au corps », en 1947 ?;Micheline Presle;Danielle Darrieux;Michèle Morgan;Edwige Feuillère
 Cinéma en France;Expert;Quelle actrice française et ancienne « James Bond girl » est la fille de Marlène Jobert ?;Eva Green;Eva Mendes;Rosario Dawson;Rachel Weisz
 Cinéma en France;Expert;Quelle actrice française obtient un Oscar en 1997 pour « Le Patient anglais » ?;Juliette Binoche;Isabelle Huppert;Emmanuelle Béart;Fanny Ardant
 Cinéma en France;Expert;Quelle actrice porte une célèbre robe noire très décolletée dans « Le Grand Blond » ?;Mireille Darc;Jane Birkin;Marlène Jobert;Dany Carrel
 Cinéma en France;Expert;Quelle autre et ancienne récompense les César ont-ils remplacé ?;Étoile de cristal;Prix Jean-Vigo;Prix Lumières;Hot d'or
+Cinéma en France;Expert;Quelle cinéaste, née en Belgique, a reçu un Oscar d'honneur en 2017 ?;Agnès Varda;Chantal Akerman;Marion Hänsel;Claire Denis
 Cinéma en France;Expert;Quelle revue de cinéma cofondée par André Bazin a nourri la Nouvelle Vague ?;Les Cahiers du cinéma;Positif;Première;Studio
 Cinéma en France;Expert;Quelle réalisatrice française a proposé en 2005 'Le Plus Beau Jour de ma vie' ?;Julie Lipinski;Christine Laurent;Isabelle Montoya;Justine Triet
 Cinéma en France;Expert;Quelle réalisatrice reçoit la Palme d'or en 2021 pour « Titane » ?;Julia Ducournau;Céline Sciamma;Justine Triet;Mati Diop

@@ -15,9 +15,9 @@ body.menu h1{letter-spacing:.02em}
 .games .g-chain span{color:#d9b9c0}
 .games .g-chain em{background:linear-gradient(180deg,#ff5169,#c9102f);color:#fff;font-family:"DIN Condensed","Bahnschrift",sans-serif;font-size:1.25rem}
 .games .g-board{background:#f4e8c8;border-color:#d9a441;color:#14263f}
-.games .g-board b{font-family:"Didot","Bodoni 72",Georgia,serif}
+.games .g-board b{font-family:"Alegreya Phares",Georgia,serif;font-variant-numeric:lining-nums}
 .games .g-board span{color:#4d5a70}
-.games .g-board em{background:#0e6b74;color:#fdf6e3;font-family:"Didot","Bodoni 72",Georgia,serif}
+.games .g-board em{background:#0e6b74;color:#fdf6e3;font-family:"Alegreya Phares",Georgia,serif;font-variant-numeric:lining-nums}
 
 /* ---------- La Chaîne brisée : plateau télé, noir et rouge ---------- */
 body.chaine{--bg:#08060a;--panel:rgba(30,12,18,.84);--panel2:#21101a;--line:rgba(255,120,140,.2);--txt:#f7f3f4;--mut:#b99ca5;--cyan:#ff4f68;--amber:#ffcf5c;
@@ -53,7 +53,7 @@ body.chaine .big{color:#ffcf5c}
 
 /* ---------- Les Six Phares : carte marine, parchemin et laiton ---------- */
 body.archipel{--bg:#0a3240;--panel:#f4e8c8;--panel2:#fbf3dd;--line:rgba(122,88,32,.34);--txt:#14263f;--mut:#56617a;--cyan:#0e6b74;--amber:#a8481c;--ko:#b3261e;
-  --display:"Didot","Bodoni 72","Playfair Display",Georgia,serif;font-family:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif}
+  --display:"Alegreya Phares",Georgia,serif;font-family:"Alegreya Phares",Georgia,serif;font-variant-numeric:lining-nums}
 body.archipel .stage{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='44'%3E%3Cpath d='M0 22q11-10 22 0t23 0 22 0 23 0' fill='none' stroke='%23bfe8e4' stroke-opacity='.11' stroke-width='2'/%3E%3C/svg%3E"),radial-gradient(120% 90% at 50% 0,#1c6f7b,#0d4553 50%,#082a37)}
 body.archipel .beam,body.archipel .floor{display:none}
 /* Ce qui est posé directement sur la mer reste clair. */
@@ -681,3 +681,4 @@ body.chaine .pcard .up{color:#6fe0a8}body.chaine .pcard .down{color:#ff8b8b}
 body.chaine.playing .qcard>.jokers{grid-column:1/-1;grid-row:4;margin:0}
 .taunt{bottom:8px;left:8px;max-width:min(300px,70vw)}
 body.chaine.playing .qcard:has(>.jokers)>.note{grid-row:5}
+body.archipel *,.games .g-board *{font-variant-numeric:lining-nums!important}

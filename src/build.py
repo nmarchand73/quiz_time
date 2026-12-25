@@ -1,4 +1,4 @@
-import csv, json, re, pathlib, unicodedata
+import base64, csv, json, re, pathlib, unicodedata
 
 root = pathlib.Path(__file__).resolve().parent.parent
 # La banque d'origine contient des octets Windows-1252 lus comme des caractères de contrôle (’ œ Œ € affichés en carré).
@@ -94,6 +94,9 @@ for mark, name in (('/*__PLATEAU_CSS__*/', 'plateau.css'), ('//__PLATEAU_JS__', 
     text = (here / name).read_text(encoding='utf-8')
     if name == 'plateau.css':
         text += (here / 'univers.css').read_text(encoding='utf-8')
+        # Police des Six Phares, intégrée pour rester jouable hors ligne (licence : polices/OFL.txt).
+        font = base64.b64encode((here / 'polices/Alegreya.ttf').read_bytes()).decode()
+        text = "@font-face{font-family:'Alegreya Phares';font-weight:400 900;src:url(data:font/ttf;base64," + font + ") format('truetype')}\n" + text
     else:
         text += (here / 'bilan.js').read_text(encoding='utf-8')
     template = template.replace(mark, text)

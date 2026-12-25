@@ -242,7 +242,68 @@
 1|Quel parc parisien consacré aux sciences, avec la Géode, ouvre ses portes en 1986 ?|La Villette|André-Citroën|Bercy|Montsouris
 2|Quel parc dédié à l'image et au cinéma ouvre près de Poitiers en 1987 ?|Le Futuroscope|Mirapolis|Zygofolis|Vulcania
 1|Quel jeu de questions au plateau en forme de roue fait fureur, avec ses « camemberts » ?|Trivial Pursuit|Monopoly|Scrabble|Risk
-
+1|Quelle Première ministre indienne est assassinée par ses propres gardes du corps en 1984 ?|Indira Gandhi|Benazir Bhutto|Golda Meir|Sirimavo Bandaranaike
+1|Quel président égyptien est assassiné pendant un défilé militaire en 1981 ?|Anouar el-Sadate|Hosni Moubarak|Gamal Abdel Nasser|Mouammar Kadhafi
+1|Quel Premier ministre suédois est abattu dans une rue de Stockholm en 1986 ?|Olof Palme|Ingvar Carlsson|Carl Bildt|Dag Hammarskjöld
+2|Quel volcan colombien provoque la destruction de la ville d'Armero en 1985 ?|Le Nevado del Ruiz|Le Cotopaxi|Le Popocatépetl|La montagne Pelée
+0|Au large de quelle région le pétrolier Exxon Valdez s'échoue-t-il en 1989 ?|L'Alaska|La Bretagne|La Galice|La Floride
+1|Dans quel pays se produit la catastrophe chimique de Bhopal en 1984 ?|En Inde|Au Pakistan|Au Mexique|En Indonésie
+0|Quel dictateur roumain est renversé puis exécuté en décembre 1989 ?|Nicolae Ceaușescu|Erich Honecker|Todor Jivkov|Enver Hoxha
+1|Dans quelle ville se tient en 1987 le procès de l'ancien chef de la Gestapo Klaus Barbie ?|Lyon|Paris|Bordeaux|Strasbourg
+1|Quel territoire français est au cœur des accords de Matignon signés en 1988 ?|La Nouvelle-Calédonie|La Corse|La Guadeloupe|La Polynésie française
+1|Dans quel État américain le mont Saint Helens entre-t-il en éruption en 1980 ?|L'État de Washington|La Californie|Hawaï|L'Alaska
+0|Quelle petite Peugeot, lancée en 1983, est vantée comme un « sacré numéro » ?|La 205|La 104|La 305|La 309
+0|Quel grand monospace Renault lance-t-il en 1984 avec l'aide de Matra ?|L'Espace|Le Scénic|La Fuego|Le Kangoo
+1|Quelle populaire petite Citroën voit sa production s'arrêter définitivement en 1990 ?|La 2CV|La Dyane|La Méhari|L'Ami 8
+0|Quelle carte à puce prépayée remplace les pièces dans les cabines téléphoniques ?|La télécarte|La carte Orange|La carte Bleue|La carte Vitale
+1|Quel jeu de pronostics sur le football est lancé en France en 1985 ?|Le Loto sportif|Le Tac-O-Tac|Le Keno|Le Millionnaire
+0|Quelle marque d'eau pétillante lance la publicité au slogan « C'est fou ! » ?|Perrier|Badoit|San Pellegrino|Salvetat
+0|Pour quelle marque de pâtes tourne-t-on la publicité « Reviens Léon ! » ?|Panzani|Barilla|Lustucru|Rivoire et Carret
+1|Comment surnomme-t-on le gros radiocassette portable des danseurs de rue ?|Le ghetto-blaster|Le juke-box|Le pick-up|Le phonographe
+2|Quel animateur présente l'émission « H.I.P. H.O.P. » sur TF1 en 1984 ?|Sidney|Dee Nasty|JoeyStarr|Lionel D
+0|Quelle marque italienne de vêtements affiche des publicités « United Colors » ?|Benetton|Fila|Sergio Tacchini|Diesel
+1|Quelle marque de vêtements prisée des jeunes a pour emblème un petit cochon ?|Naf Naf|Chipie|Kookaï|Creeks
+2|Contre le projet de quel ministre les étudiants manifestent-ils en masse en 1986 ?|Alain Devaquet|René Monory|Jean-Pierre Chevènement|Alain Savary
+1|Quel format de cassette vidéo, créé par JVC, s'impose face au Betamax de Sony ?|La VHS|Le V2000|La Video 8|Le LaserDisc
+1|Quel rembourrage élargit la carrure des vestes et des chemisiers dans les années 80 ?|Les épaulettes|Les jabots|Les revers|Les basques
+0|Comment appelle-t-on la coiffure courte sur le dessus et longue sur la nuque ?|La coupe mulet|La coupe en brosse|La banane|La choucroute
+1|Quel jeu de TF1, lancé en 1987, fait tourner une grande roue pour gagner de l'argent ?|La Roue de la fortune|Le Millionnaire|Tournez manège !|Les Mariés de l'A2
+2|Quel modèle Citroën aux lignes anguleuses est lancé en 1982 ?|La BX|La GSA|La Visa|L'AX
+0|Quel appareil de cuisine, réchauffant les plats en un instant, se répand dans les foyers ?|Le four à micro-ondes|La friteuse électrique|La cocotte-minute|Le gaufrier
+2|Quel ministre de l'Éducation fixe en 1985 l'objectif de 80 % d'une classe d'âge au niveau bac ?|Jean-Pierre Chevènement|Alain Savary|René Monory|Jack Lang
+2|Quel ministre de l'Éducation voit son projet retiré en 1984 après les défilés pour l'école libre ?|Alain Savary|Jean-Pierre Chevènement|Christian Beullac|Alain Devaquet
+2|En 1985, à combien de chiffres passent les numéros de téléphone en France ?|Huit|Six|Sept|Dix
+1|Quelle citadine Renault succède à la première R5 en 1984 ?|La Supercinq|La Clio|La Twingo|La R4
+2|Quelle pièce bicolore ornée du Génie de la Bastille est mise en circulation en 1988 ?|La pièce de 10 francs|La pièce de 5 francs|La pièce de 20 francs|La pièce de 2 francs
+1|Quelle marque lance au milieu des années 80 les baskets Air Jordan ?|Nike|Adidas|Reebok|Converse
+1|Quelle marque de soda change sa recette en 1985 avant de vite faire marche arrière ?|Coca-Cola|Pepsi|Fanta|Orangina
+0|Quel appareil permet d'enregistrer les programmes de télévision sur cassette ?|Le magnétoscope|Le caméscope|Le magnétophone à bobines|Le projecteur Super 8
+0|Quel acteur français est la vedette de « L'As des as » en 1982 ?|Jean-Paul Belmondo|Alain Delon|Lino Ventura|Thierry Lhermitte
+1|Pour quel pays Céline Dion remporte-t-elle l'Eurovision en 1988 ?|La Suisse|Le Canada|La France|Le Luxembourg
+0|Quelle actrice américaine lance en 1982 des cassettes d'aérobic à grand succès ?|Jane Fonda|Raquel Welch|Olivia Newton-John|Brooke Shields
+0|Quel prince britannique épouse Sarah Ferguson en 1986 ?|Andrew|Edward|Charles|Harry
+2|Quel journaliste du 13 heures de TF1 interroge François Mitterrand sur le « chébran » en 1985 ?|Yves Mourousi|Patrick Poivre d'Arvor|Roger Gicquel|Bruno Masure
+0|Quel pays remporte la Coupe du monde de football 1982 en Espagne ?|L'Italie|La RFA|Le Brésil|La Pologne
+0|Quel pays remporte la Coupe du monde de football 1986 au Mexique ?|L'Argentine|La RFA|Le Brésil|La France
+1|Quelle équipe remporte l'Euro de football 1988 en Allemagne de l'Ouest ?|Les Pays-Bas|L'URSS|La RFA|L'Italie
+2|Quel Néerlandais remporte le Tour de France 1980 ?|Joop Zoetemelk|Hennie Kuiper|Johan van der Velde|Jan Raas
+1|Qui devient en 1986 le premier Américain à gagner le Tour de France ?|Greg LeMond|Andrew Hampsten|Lance Armstrong|Davis Phinney
+2|Quel coureur espagnol remporte le Tour de France 1988 ?|Pedro Delgado|Miguel Indurain|Ángel Arroyo|Álvaro Pino
+1|Quel joueur de 17 ans remporte Roland-Garros en 1989 ?|Michael Chang|Stefan Edberg|Andre Agassi|Boris Becker
+1|Quel Allemand remporte Wimbledon en 1985 à seulement 17 ans ?|Boris Becker|Michael Stich|Stefan Edberg|Mats Wilander
+0|Quelle ville accueille les Jeux olympiques d'été de 1984 ?|Los Angeles|Atlanta|Montréal|Moscou
+1|Combien de médailles d'or Carl Lewis remporte-t-il aux Jeux olympiques de 1984 ?|Quatre|Deux|Trois|Six
+2|Quel skieur français est champion olympique de super-G à Calgary en 1988 ?|Franck Piccard|Luc Alphand|Jean-Luc Crétier|Edgar Grospiron
+1|Quelle équipe bat la France en finale de la première Coupe du monde de rugby, en 1987 ?|La Nouvelle-Zélande|L'Australie|L'Angleterre|L'Afrique du Sud
+2|Quel navigateur français remporte en 1990 le premier Vendée Globe ?|Titouan Lamazou|Loïck Peyron|Philippe Poupon|Éric Tabarly
+2|Quelle ville accueille les Jeux olympiques d'hiver de 1984 ?|Sarajevo|Calgary|Lake Placid|Innsbruck
+1|Quel boxeur américain devient en 1986 le plus jeune champion du monde des poids lourds ?|Mike Tyson|Evander Holyfield|Larry Holmes|George Foreman
+1|Quel pilote finlandais est champion du monde de Formule 1 en 1982 ?|Keke Rosberg|Mika Häkkinen|Ari Vatanen|Markku Alén
+0|Quel pilote brésilien décroche son premier titre mondial de Formule 1 en 1988 ?|Ayrton Senna|Nelson Piquet|Emerson Fittipaldi|Rubens Barrichello
+2|Quel pays remporte le tournoi olympique de football en 1984 ?|La France|Le Brésil|La Yougoslavie|L'Italie
+2|Quelle équipe remporte l'Euro de football 1980 disputé en Italie ?|La RFA|La Belgique|L'Italie|La Tchécoslovaquie
+0|Dans quel club italien Michel Platini joue-t-il de 1982 à 1987 ?|La Juventus de Turin|L'AC Milan|L'Inter de Milan|L'AS Rome
+1|Quelle joueuse réussit en 1988 le Grand Chelem et gagne aussi l'or olympique ?|Steffi Graf|Martina Navrátilová|Chris Evert|Gabriela Sabatini
 =Nos années 90
 0|Dans quel pays la France remporte-t-elle la Coupe du monde de football en 1998 ?|En France|Au Brésil|En Italie|Aux États-Unis
 0|Quel joueur marque deux buts de la tête en finale du Mondial 1998 ?|Zinédine Zidane|Thierry Henry|Emmanuel Petit|David Trezeguet
@@ -481,7 +542,58 @@
 0|Quel film d'animation Disney de 1998 raconte l'histoire d'une jeune Chinoise devenue guerrière ?|Mulan|Pocahontas|Anastasia|Hercule
 1|Quel est le titre du film de 1993 dans lequel Bill Murray revit sans cesse la même journée ?|Un jour sans fin|Retour vers hier|La Boucle|Demain ne meurt jamais
 0|Quelle série de 1999 montre le quotidien d'un couple joué par Jean Dujardin et Alexandra Lamy ?|Un gars, une fille|Caméra Café|Scènes de ménages|H
-
+1|Dans quel pays d'Afrique le génocide des Tutsis est-il perpétré en 1994 ?|Au Rwanda|En Somalie|Au Soudan|En Angola
+1|Quel dirigeant palestinien serre la main d'Yitzhak Rabin à Washington en 1993 ?|Yasser Arafat|Mahmoud Abbas|Hafez el-Assad|Le roi Hussein
+0|Quel territoire le Royaume-Uni rétrocède-t-il à la Chine en 1997 ?|Hong Kong|Macao|Taïwan|Singapour
+2|Quelle secte commet l'attentat au gaz sarin dans le métro de Tokyo en 1995 ?|Aum Shinrikyō|La secte Moon|L'Ordre du Temple solaire|Les Davidiens
+0|Quel spectacle céleste attire les regards en France le 11 août 1999 ?|Une éclipse totale de Soleil|Le passage de la comète de Halley|Une éclipse totale de Lune|Une pluie de météorites
+2|Dans quelle mer le ferry Estonia fait-il naufrage en 1994 ?|La mer Baltique|La mer du Nord|La mer Noire|La mer Adriatique
+1|Où Jacques Chirac fait-il reprendre les essais nucléaires français en 1995 ?|En Polynésie française|Au Sahara algérien|En Nouvelle-Calédonie|En Guyane
+1|Près de quelle ville une tribune du stade de Furiani s'effondre-t-elle en 1992 ?|Bastia|Ajaccio|Nice|Toulon
+2|Dans quelle ville le préfet Claude Érignac est-il assassiné en 1998 ?|Ajaccio|Bastia|Calvi|Corte
+1|Quel cap la population mondiale franchit-elle en 1999, selon l'ONU ?|6 milliards d'habitants|4 milliards d'habitants|5 milliards d'habitants|7 milliards d'habitants
+0|Quelle petite Renault à la bouille souriante est lancée en 1993 ?|La Twingo|La Clio|La Supercinq|La Modus
+1|Quel modèle Renault lancé en 1990 prend la relève de la Supercinq ?|La Clio|La Twingo|La Mégane|La Laguna
+1|Quelle console Nintendo, à la manette à trois branches, sort en Europe en 1997 ?|La Nintendo 64|La GameCube|La Super Nintendo|La Virtual Boy
+2|Comment s'appelle la dernière console de salon de Sega, lancée en 1998 au Japon ?|La Dreamcast|La Saturn|La Mega Drive|La Master System
+0|Quel format audio compressé fait circuler la musique sur Internet à la fin des années 90 ?|Le MP3|Le WAV|Le MIDI|Le JPEG
+1|Quel logiciel de partage de musique, lancé en 1999, inquiète les maisons de disques ?|Napster|Winamp|RealPlayer|iTunes
+1|Quel soutien-gorge pigeonnant fait sensation avec ses affiches en 1994 ?|Le Wonderbra|Le Playtex Cœur Croisé|Le Triumph Doreen|Le Dim Up
+0|Quel style de Seattle impose chemises à carreaux et jeans troués ?|Le grunge|Le punk|Le disco|La new wave
+2|Quelle marque est célèbre pour les baskets à semelles géantes des Spice Girls ?|Buffalo|Kickers|Pataugas|Dr. Martens
+2|Quelle messagerie instantanée de la fin des années 90 a une fleur pour logo ?|ICQ|MSN Messenger|Skype|Caramail
+0|Quel jeu de serpent rend célèbres les téléphones Nokia à la fin des années 90 ?|Snake|Tetris|Pong|Arkanoid
+1|Quel navigateur web domine le milieu des années 90 face à Internet Explorer ?|Netscape Navigator|Mozilla Firefox|Google Chrome|Safari
+1|Comment s'appelle l'encyclopédie sur CD-ROM éditée par Microsoft ?|Encarta|Wikipédia|Le Quid|Hachette Multimédia
+0|En 1996, à combien de chiffres passent les numéros de téléphone en France ?|Dix|Huit|Neuf|Douze
+2|Depuis 1992, que faut-il présenter pour vendre une voiture de plus de cinq ans ?|Un contrôle technique|Une vignette Crit'Air|Un certificat de non-pollution|Un permis de circulation
+0|Quelle souris blanche aux grands pieds orne la papeterie des écoliers ?|Diddl|Jerry|Minnie|Fievel
+2|Comment s'appelle la carte prépayée pour mobile lancée par France Télécom en 1997 ?|La Mobicarte|La Télécarte|La carte Pastel|La carte Kiwi
+2|Quelle société produit la série « Hélène et les Garçons » diffusée sur TF1 ?|AB Productions|Endemol|Marathon Productions|Gaumont Télévision
+0|Quel monospace compact Renault dérive-t-il de la Mégane en 1996 ?|Le Scénic|L'Espace|Le Kangoo|L'Avantime
+0|Quels patins à roulettes alignées deviennent une mode urbaine dans les années 90 ?|Les rollers|Les quads|Les skateboards|Les raquettes
+1|Quel écrivain figure sur le billet de 50 francs mis en circulation en 1993 ?|Antoine de Saint-Exupéry|Victor Hugo|Voltaire|Jules Verne
+0|Quel acteur incarne Jack Dawson dans le film « Titanic » ?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp
+1|Quel acteur et réalisateur italien triomphe aux Oscars avec « La vie est belle » ?|Roberto Benigni|Nanni Moretti|Giuseppe Tornatore|Marcello Mastroianni
+0|Quel footballeur anglais épouse Victoria Adams, des Spice Girls, en 1999 ?|David Beckham|Michael Owen|Ryan Giggs|Alan Shearer
+0|Quelle actrice fait sensation dans le thriller « Basic Instinct » en 1992 ?|Sharon Stone|Kim Basinger|Demi Moore|Michelle Pfeiffer
+0|De quel groupe britannique Freddie Mercury, mort en 1991, était-il le chanteur ?|Queen|Genesis|The Police|Dire Straits
+1|Quelle actrice française reçoit un Oscar en 1997 pour « Le Patient anglais » ?|Juliette Binoche|Catherine Deneuve|Emmanuelle Béart|Sophie Marceau
+1|Quel chanteur de raï connaît un succès international avec « Didi » au début des années 90 ?|Khaled|Cheb Mami|Faudel|Rachid Taha
+0|Quel comédien britannique incarne le gaffeur « Mr Bean » ?|Rowan Atkinson|Benny Hill|John Cleese|Hugh Laurie
+1|Quel chanteur quitte les Take That en 1995 puis triomphe en solo avec « Angels » ?|Robbie Williams|Gary Barlow|Mark Owen|Ronan Keating
+1|Quel mannequin français est choisi en 1999 pour prêter ses traits à Marianne ?|Laetitia Casta|Inès de La Fressange|Estelle Lefébure|Carla Bruni
+2|Quel mannequin allemand, égérie de Chanel, est l'un des grands « top models » ?|Claudia Schiffer|Naomi Campbell|Cindy Crawford|Linda Evangelista
+2|Quel animateur présente le magazine de débats « Ça se discute » sur France 2 ?|Jean-Luc Delarue|Christophe Dechavanne|Frédéric Lopez|Guillaume Durand
+1|Quel Américain remporte en 1992 à Wimbledon son premier titre du Grand Chelem ?|Andre Agassi|Pete Sampras|Jim Courier|Michael Chang
+1|Quelle équipe le XV de France élimine-t-il en demi-finale du Mondial de rugby 1999 ?|La Nouvelle-Zélande|L'Australie|L'Afrique du Sud|L'Angleterre
+1|Quel surnom porte l'équipe de France de handball championne du monde en 1995 ?|Les Barjots|Les Experts|Les Costauds|Les Bronzés
+1|Quel pays remporte l'Euro de football 1996 en Angleterre ?|L'Allemagne|La République tchèque|L'Angleterre|La France
+2|Quel Danois remporte le Tour de France 1996 ?|Bjarne Riis|Rolf Sørensen|Jan Ullrich|Tony Rominger
+1|Quelle navigatrice remporte la Route du Rhum en 1990 ?|Florence Arthaud|Isabelle Autissier|Catherine Chabaud|Ellen MacArthur
+1|Quel Brésilien crée la surprise en remportant Roland-Garros en 1997 ?|Gustavo Kuerten|Sergi Bruguera|Carlos Moyá|Marcelo Ríos
+2|Quelle joueuse de tennis est poignardée en plein match à Hambourg en 1993 ?|Monica Seles|Steffi Graf|Arantxa Sánchez|Gabriela Sabatini
+1|Quel grimpeur italien remporte le Tour de France 1998 ?|Marco Pantani|Claudio Chiappucci|Gianni Bugno|Mario Cipollini
 =Années 2000
 0|Quelle monnaie les Français ont-ils en poche à partir du 1er janvier 2002 ?|L'euro|L'écu|Le nouveau franc|Le franc suisse
 0|Quel événement frappe New York le 11 septembre 2001 ?|Des attentats contre le World Trade Center|Un tremblement de terre|Un ouragan|Une panne géante
@@ -637,7 +749,83 @@
 1|Quel chanteur britannique d'origine libanaise chante « Grace Kelly » en 2007 ?|Mika|James Blunt|Robbie Williams|Paolo Nutini
 1|Quel chanteur fait son grand retour sur scène en 2007, après plus de trente ans ?|Michel Polnareff|Renaud|Alain Souchon|Laurent Voulzy
 1|Quel chanteur signe son retour en 2002 avec « Manhattan-Kaboul » en duo avec Axelle Red ?|Renaud|Francis Cabrel|Alain Souchon|Bernard Lavilliers
-
+0|Dans quelle ville se dresse le stade surnommé « le Nid d'oiseau », cœur des JO de 2008 ?|Pékin|Shanghai|Tokyo|Séoul
+1|Quel gratte-ciel de Taïwan, achevé en 2004, devient alors le plus haut immeuble du monde ?|La tour Taipei 101|Les tours Petronas|La tour Jin Mao|La Willis Tower
+1|Quelle ville italienne des Abruzzes est dévastée par un séisme en avril 2009 ?|L'Aquila|Pérouse|Pescara|Ancône
+1|Dans quel pays la citadelle de Bam est-elle ravagée par un séisme en décembre 2003 ?|L'Iran|La Turquie|Le Pakistan|L'Afghanistan
+1|Quelle province chinoise est frappée par un séisme très meurtrier en mai 2008 ?|Le Sichuan|Le Yunnan|Le Hunan|Le Guangdong
+1|Quel pays d'Asie est ravagé par le cyclone Nargis en mai 2008 ?|La Birmanie|Le Bangladesh|Le Vietnam|Les Philippines
+1|Quel pays quitte son union avec la Serbie après un référendum d'indépendance en 2006 ?|Le Monténégro|La Macédoine|La Slovénie|La Bosnie-Herzégovine
+2|Quel État d'Asie du Sud-Est, ancienne colonie portugaise, devient indépendant en 2002 ?|Le Timor oriental|Le Brunei|La Papouasie-Nouvelle-Guinée|Le Laos
+0|En 2008, quel territoire des Balkans proclame son indépendance de la Serbie ?|Le Kosovo|La Voïvodine|La Macédoine|Le Monténégro
+1|Lequel de ces pays rejoint l'Union européenne le 1er mai 2004 ?|La Pologne|La Roumanie|La Bulgarie|La Croatie
+2|Parmi les entrants de 2004 dans l'Union européenne, lequel adopte l'euro le premier, en 2007 ?|La Slovénie|La Slovaquie|L'Estonie|La Lettonie
+2|Quel pays, longtemps attaché à sa neutralité, devient membre de l'ONU en 2002 ?|La Suisse|L'Autriche|La Suède|L'Irlande
+1|Quels deux pays le pont de l'Øresund, inauguré en 2000, relie-t-il ?|Le Danemark et la Suède|La Suède et la Norvège|Le Danemark et l'Allemagne|La Suède et la Finlande
+1|Dans quel pays le pont Rion-Antirion est-il mis en service en 2004 ?|En Grèce|En Turquie|En Italie|À Chypre
+0|Quelle capitale accueille la conférence des Nations unies sur le climat, la COP15, fin 2009 ?|Copenhague|Oslo|Stockholm|Bruxelles
+2|Dans quelle ville Jacques Chirac lance-t-il en 2002 « Notre maison brûle et nous regardons ailleurs » ?|Johannesburg|Rio de Janeiro|Kyoto|Nairobi
+0|Quel pays organise l'Euro de football en 2004 ?|Le Portugal|La Grèce|L'Espagne|L'Italie
+0|Dans quel pays se déroule la Coupe du monde de football de 2006 ?|En Allemagne|En Italie|En Espagne|En Afrique du Sud
+0|Avec quel pays la Suisse co-organise-t-elle l'Euro de football 2008 ?|L'Autriche|L'Allemagne|L'Italie|La Belgique
+1|Quelle ville italienne accueille les Jeux olympiques d'hiver de 2006 ?|Turin|Milan|Bolzano|Trente
+1|Quelle ville des États-Unis accueille les Jeux olympiques d'hiver de 2002 ?|Salt Lake City|Denver|Lake Placid|Seattle
+0|Quelle capitale européenne est frappée par des attentats dans des trains le 11 mars 2004 ?|Madrid|Londres|Rome|Lisbonne
+2|Dans quelle ville d'Ossétie du Nord une école est-elle prise en otage en septembre 2004 ?|Beslan|Vladikavkaz|Grozny|Naltchik
+1|Quelle métropole indienne est visée par une série d'attaques terroristes en novembre 2008 ?|Bombay|New Delhi|Calcutta|Madras
+1|Quelle ville du nord de la France est capitale européenne de la culture en 2004 ?|Lille|Amiens|Roubaix|Valenciennes
+0|Dans quel émirat a-t-on aménagé Palm Jumeirah, une île artificielle en forme de palmier ?|Dubaï|Abou Dabi|Charjah|Ajman
+1|Lequel de ces sites est élu parmi les « sept nouvelles merveilles du monde » en 2007 ?|Pétra|L'Acropole d'Athènes|Angkor Vat|La statue de la Liberté
+2|Quelle région de l'ouest du Soudan est le théâtre d'un conflit très meurtrier à partir de 2003 ?|Le Darfour|Le Kordofan|La Nubie|L'Ogaden
+1|Quel pays du Caucase affronte la Russie à propos de l'Ossétie du Sud en août 2008 ?|La Géorgie|L'Arménie|L'Azerbaïdjan|La Moldavie
+0|Sur quel fleuve bordant New York un Airbus amerrit-il sans faire de mort en janvier 2009 ?|L'Hudson|Le Potomac|Le Mississippi|Le Delaware
+0|Quel romancier américain signe le best-seller « Da Vinci Code », paru en 2003 ?|Dan Brown|John Grisham|Harlan Coben|Michael Crichton
+0|Quel auteur suédois signe la trilogie « Millénium », publiée après sa mort à partir de 2005 ?|Stieg Larsson|Henning Mankell|Camilla Läckberg|Jo Nesbø
+0|Qui est l'auteure de la saga de vampires « Twilight », lancée en 2005 ?|Stephenie Meyer|Anne Rice|Suzanne Collins|J. K. Rowling
+1|Quel écrivain obtient le prix Goncourt 2006 pour « Les Bienveillantes » ?|Jonathan Littell|Laurent Gaudé|Gilles Leroy|Atiq Rahimi
+1|Quel roman de Laurent Gaudé remporte le prix Goncourt en 2004 ?|Le Soleil des Scorta|La Mort du roi Tsongor|Eldorado|La Porte des Enfers
+1|Quelle romancière reçoit le prix Goncourt 2009 pour « Trois femmes puissantes » ?|Marie NDiaye|Delphine de Vigan|Véronique Ovaldé|Marie Nimier
+1|Qui a écrit « L'Élégance du hérisson », grand succès de librairie paru en 2006 ?|Muriel Barbery|Anna Gavalda|Katherine Pancol|Amélie Nothomb
+1|Quelle romancière publie « Ensemble, c'est tout » en 2004 ?|Anna Gavalda|Muriel Barbery|Katherine Pancol|Marie Darrieussecq
+2|Quel roman d'Irène Némirovsky reçoit à titre posthume le prix Renaudot en 2004 ?|Suite française|Le Bal|David Golder|Chaleur du sang
+0|Quel est le titre du septième et dernier tome de « Harry Potter », paru en 2007 ?|Les Reliques de la Mort|Le Prince de sang-mêlé|L'Ordre du Phénix|La Coupe de feu
+0|Quel écrivain français reçoit le prix Nobel de littérature en 2008 ?|J.M.G. Le Clézio|Patrick Modiano|Michel Tournier|Pascal Quignard
+2|Quel romancier turc obtient le prix Nobel de littérature en 2006 ?|Orhan Pamuk|Yaşar Kemal|Nedim Gürsel|Elif Shafak
+2|Quelle Autrichienne, auteure de « La Pianiste », reçoit le prix Nobel de littérature en 2004 ?|Elfriede Jelinek|Herta Müller|Ingeborg Bachmann|Christa Wolf
+1|Quel auteur d'origine afghane publie « Les Cerfs-volants de Kaboul » en 2003 ?|Khaled Hosseini|Atiq Rahimi|Yasmina Khadra|Salman Rushdie
+2|Quel romancier américain publie en 2006 « La Route », errance d'un père et de son fils ?|Cormac McCarthy|Philip Roth|Paul Auster|Jim Harrison
+1|Quel écrivain japonais est l'auteur de « Kafka sur le rivage », paru en 2002 ?|Haruki Murakami|Kenzaburō Ōe|Ryū Murakami|Yōko Ogawa
+1|Comment s'appelle le chat détective, héros d'une BD noire de Canales et Guarnido lancée en 2000 ?|Blacksad|Canardo|Inspecteur Bayard|Le Chat du rabbin
+2|Quel dessinateur signe « Le Combat ordinaire », dont le premier tome paraît en 2003 ?|Manu Larcenet|Joann Sfar|Lewis Trondheim|Christophe Blain
+2|Quel auteur crée en 2004 la série de bande dessinée « Lou ! » ?|Julien Neel|Zep|Midam|Boulet
+2|Quel album d'Astérix, signé Uderzo seul, paraît en 2005 ?|Le ciel lui tombe sur la tête|Astérix et Latraviata|La Galère d'Obélix|La Rose et le Glaive
+1|Quel architecte a conçu le musée du quai Branly, inauguré à Paris en 2006 ?|Jean Nouvel|Christian de Portzamparc|Dominique Perrault|Renzo Piano
+2|À quel architecte doit-on la tour londonienne surnommée « le Cornichon », ouverte en 2004 ?|Norman Foster|Richard Rogers|Renzo Piano|Zaha Hadid
+1|Quel architecte signe le Walt Disney Concert Hall, inauguré à Los Angeles en 2003 ?|Frank Gehry|Richard Meier|Santiago Calatrava|Daniel Libeskind
+1|Quel artiste américain expose ses œuvres au château de Versailles en 2008, non sans polémique ?|Jeff Koons|Paul McCarthy|Julian Schnabel|Richard Serra
+1|Quel artiste britannique présente en 2007 un crâne incrusté de diamants ?|Damien Hirst|Anish Kapoor|Lucian Freud|David Hockney
+2|Dans quel parc Christo et Jeanne-Claude installent-ils les portiques orange de « The Gates » en 2005 ?|Central Park, à New York|Hyde Park, à Londres|Le Tiergarten, à Berlin|Le parc Güell, à Barcelone
+1|Quel couturier annonce en janvier 2002 qu'il met fin à sa carrière dans la haute couture ?|Yves Saint Laurent|Christian Lacroix|Emanuel Ungaro|Paco Rabanne
+1|Quel créateur britannique assure la direction artistique de Dior pendant les années 2000 ?|John Galliano|Alexander McQueen|Paul Smith|Christopher Bailey
+1|Quel couturier inaugure en 2004 les collections de grands créateurs vendues chez H&M ?|Karl Lagerfeld|Jean Paul Gaultier|Sonia Rykiel|Stella McCartney
+0|Quels sabots en plastique percés, d'abord destinés au nautisme, envahissent les pieds vers 2006 ?|Les Crocs|Les Converse|Les Birkenstock|Les Méduses
+0|Quel romancier français se fait connaître en 2000 avec « Et si c'était vrai... » ?|Marc Levy|Guillaume Musso|Maxime Chattam|Bernard Werber
+1|Quel roman publié en 2004 lance le grand succès de Guillaume Musso ?|Et après...|La Fille de papier|L'Appel de l'ange|Central Park
+1|Qui publie en 2001 le polar « Pars vite et reviens tard », avec le commissaire Adamsberg ?|Fred Vargas|Daniel Pennac|Jean-Christophe Grangé|Thierry Jonquet
+2|Quel auteur obtient le prix Renaudot 2007 avec « Chagrin d'école » ?|Daniel Pennac|Philippe Claudel|Daniel Picouly|Christophe Donner
+0|Quel tableau d'Edvard Munch est volé à Oslo en 2004, puis retrouvé en 2006 ?|Le Cri|La Madone et l'Enfant|La Danse de la vie|L'Enfant malade
+0|Quel artiste de rue britannique, à l'identité secrète, publie le livre « Wall and Piece » en 2005 ?|Banksy|Invader|Shepard Fairey|Blek le rat
+0|Sur quelle planète les robots Spirit et Opportunity se posent-ils en 2004 ?|Mars|Vénus|Mercure|Jupiter
+0|Quel grand projet de séquençage de l'ADN humain est déclaré achevé en 2003 ?|Le projet Génome humain|Le projet Manhattan|Le programme Apollo|Le projet ITER
+0|Quel organisme met en service en 2008 le Grand collisionneur de hadrons, près de Genève ?|Le CERN|L'ESA|L'AIEA|Le CNRS
+1|Autour de quelle planète la sonde Cassini se met-elle en orbite en 2004 ?|Saturne|Jupiter|Uranus|Neptune
+2|Dans quel pays a été découvert en 2001 le crâne fossile surnommé « Toumaï » ?|Au Tchad|En Éthiopie|Au Kenya|En Tanzanie
+2|Sur quelle île indonésienne découvre-t-on en 2003 les restes d'un petit humain surnommé « le Hobbit » ?|Florès|Java|Sumatra|Bornéo
+2|Quel matériau, fait d'une seule couche d'atomes de carbone, est isolé en 2004 ?|Le graphène|Le fullerène|Le Kevlar|Le silicène
+2|Quel mathématicien russe démontre la conjecture de Poincaré au début des années 2000 ?|Grigori Perelman|Andrew Wiles|Cédric Villani|Stanislav Smirnov
+0|Dans quelle ville française est réalisée en 2005 la première greffe partielle du visage ?|Amiens|Lyon|Créteil|Toulouse
+2|Quel système d'exploitation de Google équipe un premier téléphone commercialisé en 2008 ?|Android|Symbian|BlackBerry OS|Windows Mobile
+1|Quelle planète naine, un peu plus massive que Pluton, est découverte en 2005 ?|Éris|Cérès|Sedna|Hauméa
 =Décennie 2010-2020
 0|Dans quel pays la France gagne-t-elle la Coupe du monde de football en 2018 ?|En Russie|Au Brésil|Au Qatar|En Afrique du Sud
 0|Quel jeune attaquant français marque en finale du Mondial 2018 ?|Kylian Mbappé|Ousmane Dembélé|Kingsley Coman|Olivier Giroud
@@ -684,7 +872,90 @@
 2|Quel judoka français domine les lourds pendant toute la décennie ?|Teddy Riner|David Douillet|Lucie Décosse|Clarisse Agbegnenou
 2|Quelle série française suit des agents d'artistes à Paris ?|Dix pour cent|Engrenages|Le Bureau des légendes|HPI
 2|Quelle série d'Éric Rochant suit l'agent « Malotru » ?|Le Bureau des légendes|Engrenages|Baron noir|Marseille
-
+1|Quel album d'Adele, sorti en 2011, contient « Rolling in the Deep » ?|21|19|25|30
+0|Quel artiste fait danser la planète avec « Happy », issu du film « Moi, moche et méchant 2 » ?|Pharrell Williams|Bruno Mars|Justin Timberlake|Usher
+0|Quel chanteur portoricain signe avec Daddy Yankee le tube « Despacito » en 2017 ?|Luis Fonsi|Enrique Iglesias|Ricky Martin|Maluma
+0|Quel chanteur britannique triomphe en 2017 avec « Shape of You » ?|Ed Sheeran|Sam Smith|Harry Styles|James Arthur
+1|Quel chanteur accompagne Mark Ronson sur le tube « Uptown Funk » ?|Bruno Mars|Pharrell Williams|Jason Derulo|CeeLo Green
+1|Quel album de Daft Punk, sorti en 2013, contient « Get Lucky » ?|Random Access Memories|Discovery|Homework|Human After All
+1|Quel artiste belgo-australien chante « Somebody That I Used to Know » ?|Gotye|Passenger|Asaf Avidan|Milow
+0|Quelle chanteuse canadienne devient célèbre en 2012 avec « Call Me Maybe » ?|Carly Rae Jepsen|Avril Lavigne|Alessia Cara|Nelly Furtado
+2|De quel pays vient la chanteuse Lorde, révélée en 2013 avec « Royals » ?|De Nouvelle-Zélande|D'Australie|Du Canada|D'Irlande
+0|Quelle jeune chanteuse américaine cartonne en 2019 avec « Bad Guy » ?|Billie Eilish|Ariana Grande|Halsey|Olivia Rodrigo
+1|Quel artiste canadien sort le tube « Blinding Lights » fin 2019 ?|The Weeknd|Drake|Shawn Mendes|Justin Bieber
+1|Quel rappeur américain mêle country et hip-hop avec « Old Town Road » en 2019 ?|Lil Nas X|Post Malone|Travis Scott|Lil Uzi Vert
+1|Quelle chanteuse française se fait connaître en 2010 avec « Je veux » ?|Zaz|Camille|Olivia Ruiz|Joyce Jonathan
+0|Quel jeune chanteur gitan remporte « The Voice » en France en 2014 ?|Kendji Girac|Slimane|Lilian Renaud|Yoann Fréget
+1|Quel est le titre du premier album de Christine and the Queens, paru en 2014 ?|Chaleur humaine|Chris|La Vita Nuova|Paranoïa
+1|Quel chanteur interprète « Sur ma route » en 2014 ?|Black M|Maître Gims|Soprano|Keen'V
+2|Quel candidat remporte « The Voice » en France en 2016 ?|Slimane|Amir|Vincent Vinel|MB14
+1|Quel chanteur représente la France à l'Eurovision 2016 avec « J'ai cherché » ?|Amir|Slimane|Vianney|Claudio Capéo
+0|Quelle drag-queen à barbe remporte l'Eurovision 2014 pour l'Autriche ?|Conchita Wurst|Netta|Dana International|Verka Serduchka
+1|Quelle chanteuse israélienne remporte l'Eurovision 2018 avec « Toy » ?|Netta|Eleni Foureira|Jamala|Loreen
+2|Quel chanteur offre au Portugal sa première victoire à l'Eurovision, en 2017 ?|Salvador Sobral|Duncan Laurence|Kristian Kostov|Måns Zelmerlöw
+2|Quel chanteur néerlandais remporte l'Eurovision 2019 avec « Arcade » ?|Duncan Laurence|Mahmood|Sergey Lazarev|Michael Rice
+1|Quelle chanteuse suédoise remporte l'Eurovision 2012 avec « Euphoria » ?|Loreen|Emmelie de Forest|Lena|Måns Zelmerlöw
+1|Quel chanteur représente la France à l'Eurovision 2019 avec « Roi » ?|Bilal Hassani|Amir|Alma|Barbara Pravi
+1|Quel auteur-compositeur américain reçoit le prix Nobel de littérature en 2016 ?|Bob Dylan|Leonard Cohen|Bruce Springsteen|Paul Simon
+0|Quelle chanteuse colombienne interprète « Waka Waka » pour le Mondial 2010 ?|Shakira|Jennifer Lopez|Rihanna|Paulina Rubio
+1|Quel DJ suédois signe le tube « Wake Me Up » en 2013 ?|Avicii|Martin Garrix|Alesso|Kygo
+2|Quel rappeur reçoit en 2018 le prix Pulitzer de musique pour l'album « DAMN. » ?|Kendrick Lamar|Kanye West|Jay-Z|J. Cole
+2|Quel est le titre du dernier album de David Bowie, paru deux jours avant sa mort en 2016 ?|Blackstar|The Next Day|Reality|Heathen
+2|Devant quel monument le duo PNL tourne-t-il le clip d'« Au DD » en 2019 ?|La tour Eiffel|L'Arc de triomphe|La pyramide du Louvre|Le Sacré-Cœur
+0|Quel groupe, formé en 2010 dans l'émission « The X Factor », compte Harry Styles parmi ses membres ?|One Direction|The Wanted|5 Seconds of Summer|Union J
+1|Quel rappeur normand sort l'album « La fête est finie » en 2017 ?|Orelsan|Nekfeu|Lomepal|Bigflo
+2|Quel chanteur publie en 2014 l'album « Idées blanches », avec le titre « Pas là » ?|Vianney|Julien Doré|Christophe Maé|Benjamin Biolay
+0|Quelle star américaine publie en 2011 l'album et la chanson « Born This Way » ?|Lady Gaga|Katy Perry|Miley Cyrus|Beyoncé
+2|Quel rappeur connaît un immense succès en 2015 avec la chanson « Est-ce que tu m'aimes ? » ?|Maître Gims|Black M|Soprano|La Fouine
+0|Dans la série « Breaking Bad », quelle matière enseigne Walter White avant de virer au crime ?|La chimie|La physique|La biologie|Les mathématiques
+1|Dans quelle petite ville fictive de l'Indiana se déroule la série « Stranger Things » ?|Hawkins|Riverdale|Derry|Twin Peaks
+2|Quel Britannique est le créateur de la série d'anthologie « Black Mirror » ?|Charlie Brooker|Steven Moffat|Ricky Gervais|Russell T Davies
+0|Quel cinéaste signe « Inception » en 2010, avec Leonardo DiCaprio ?|Christopher Nolan|Martin Scorsese|Denis Villeneuve|Ridley Scott
+1|Quel réalisateur sud-coréen obtient la Palme d'or en 2019 avec « Parasite » ?|Bong Joon-ho|Park Chan-wook|Kim Ki-duk|Hong Sang-soo
+1|Quel film d'Abdellatif Kechiche remporte la Palme d'or en 2013 ?|La Vie d'Adèle|La Graine et le Mulet|L'Esquive|Vénus noire
+0|Dans quelle comédie de 2014 Christian Clavier voit-il ses filles épouser des hommes d'origines diverses ?|Qu'est-ce qu'on a fait au Bon Dieu ?|Les Visiteurs : La Révolution|À bras ouverts|Momo
+1|Qui réalise la comédie musicale « La La Land », sortie en 2016 ?|Damien Chazelle|Baz Luhrmann|Tom Hooper|Rob Marshall
+1|Quelle actrice dérive dans l'espace aux côtés de George Clooney dans « Gravity » (2013) ?|Sandra Bullock|Julia Roberts|Jessica Chastain|Anne Hathaway
+2|Quelle série britannique, lancée en 2010, suit la famille Crawley et ses domestiques ?|Downton Abbey|The Crown|Poldark|Victoria
+0|Dans quelle série, lancée en 2010, Rick Grimes affronte-t-il des hordes de zombies ?|The Walking Dead|Z Nation|The Strain|The Last Ship
+1|Quelle mini-série de 2019 retrace la catastrophe nucléaire de 1986 en Ukraine ?|Chernobyl|The Hot Zone|Years and Years|Manhattan
+0|Quel acteur incarne le détective dans la série « Sherlock » de la BBC, lancée en 2010 ?|Benedict Cumberbatch|Martin Freeman|Jonny Lee Miller|Tom Hiddleston
+0|Quel acteur obtient l'Oscar en 2020 pour son rôle-titre dans « Joker » ?|Joaquin Phoenix|Jared Leto|Adam Driver|Leonardo DiCaprio
+1|Quel roman vaut à Michel Houellebecq le prix Goncourt en 2010 ?|La Carte et le Territoire|Soumission|La Possibilité d'une île|Plateforme
+1|Quel auteur reçoit le prix Goncourt 2018 pour « Leurs enfants après eux » ?|Nicolas Mathieu|David Diop|Jean-Paul Dubois|Éric Vuillard
+1|Quel roman de Pierre Lemaitre, prix Goncourt 2013, suit deux rescapés de la Grande Guerre ?|Au revoir là-haut|Couleurs de l'incendie|Cadres noirs|Trois jours et une vie
+0|Quelle romancière franco-marocaine obtient le prix Goncourt 2016 pour « Chanson douce » ?|Leïla Slimani|Kaouther Adimi|Gaël Faye|Yasmina Reza
+2|Quel récit d'Éric Vuillard remporte le prix Goncourt en 2017 ?|L'Ordre du jour|14 juillet|Tristesse de la terre|Congo
+2|Quel romancier reçoit le prix Goncourt 2015 pour « Boussole » ?|Mathias Énard|Boualem Sansal|Alexis Jenni|Jérôme Ferrari
+0|Quel écrivain français est lauréat du prix Nobel de littérature en 2014 ?|Patrick Modiano|J.M.G. Le Clézio|Michel Houellebecq|Pascal Quignard
+0|Quelle auteure britannique signe « Cinquante nuances de Grey » ?|E. L. James|Sylvia Day|Anna Todd|Paula Hawkins
+1|Quel ancien résistant publie en 2010 le petit livre à succès « Indignez-vous ! » ?|Stéphane Hessel|Edgar Morin|Raymond Aubrac|Daniel Cordier
+1|Quel écrivain suisse connaît le succès en 2012 avec « La Vérité sur l'affaire Harry Quebert » ?|Joël Dicker|Marc Voltenauer|Metin Arditi|Franck Thilliez
+2|Quelle romancière raconte sa mère dans « Rien ne s'oppose à la nuit » (2011) ?|Delphine de Vigan|Christine Angot|Annie Ernaux|Justine Lévy
+1|Quel historien israélien est l'auteur du best-seller « Sapiens » ?|Yuval Noah Harari|Shlomo Sand|Tom Segev|Benny Morris
+2|Quelle romancière lance en 2015 la trilogie « Vernon Subutex » ?|Virginie Despentes|Christine Angot|Marie Darrieussecq|Lydie Salvayre
+1|Quel album de 2013 est le premier Astérix signé par Ferri et Conrad ?|Astérix chez les Pictes|Le Papyrus de César|Astérix et la Transitalique|La Fille de Vercingétorix
+0|Dans quelle ville du Pas-de-Calais le Louvre ouvre-t-il une antenne en 2012 ?|Lens|Arras|Béthune|Liévin
+1|Dans quelle ville le premier centre Pompidou décentralisé ouvre-t-il en 2010 ?|Metz|Nancy|Strasbourg|Reims
+1|Quel architecte signe la Fondation Louis Vuitton, ouverte à Paris en 2014 ?|Frank Gehry|Jean Nouvel|Tadao Andō|Renzo Piano
+1|Dans quelle ville le musée des civilisations de l'Europe et de la Méditerranée ouvre-t-il en 2013 ?|Marseille|Toulon|Montpellier|Nice
+0|À quel peintre est attribué le « Salvator Mundi », vendu à un prix record en 2017 ?|Léonard de Vinci|Raphaël|Michel-Ange|Botticelli
+1|Quel artiste voit son tableau s'autodétruire en partie juste après sa vente aux enchères en 2018 ?|Banksy|Jeff Koons|Damien Hirst|Kaws
+2|Quel artiste italien expose en 2019 « Comedian », une banane scotchée à un mur ?|Maurizio Cattelan|Michelangelo Pistoletto|Francesco Vezzoli|Piero Manzoni
+1|Dans quel département ouvre en 2015 la réplique de la grotte Chauvet ?|L'Ardèche|La Dordogne|La Drôme|Le Lot
+2|Dans quel pays se trouve la cité antique de Palmyre, en partie détruite par Daech en 2015 ?|En Syrie|En Irak|En Jordanie|Au Liban
+2|Sur quel lac italien Christo installe-t-il les pontons orangés de « The Floating Piers » en 2016 ?|Le lac d'Iseo|Le lac de Côme|Le lac de Garde|Le lac Majeur
+2|Quel pays voit son « repas gastronomique » inscrit au patrimoine immatériel de l'UNESCO en 2010 ?|La France|L'Italie|Le Japon|Le Mexique
+0|Quelle application chinoise de courtes vidéos absorbe Musical.ly en 2018 ?|TikTok|Vine|Periscope|Likee
+1|Quelle application, fermée début 2017, limitait ses vidéos en boucle à six secondes ?|Vine|Periscope|Dubsmash|Snapchat
+1|Contre quelle maladie le défi viral « Ice Bucket Challenge » de 2014 récoltait-il des dons ?|La maladie de Charcot|La mucoviscidose|La maladie de Parkinson|La sclérose en plaques
+0|Quelle messagerie au logo vert Facebook rachète-t-il en 2014 ?|WhatsApp|Telegram|Viber|WeChat
+0|Sur quelle application de rencontres lancée en 2012 fait-on glisser les profils à droite ou à gauche ?|Tinder|Meetic|Grindr|Happn
+1|Quel fondateur de WikiLeaks se réfugie à l'ambassade d'Équateur à Londres en 2012 ?|Julian Assange|Edward Snowden|Kim Dotcom|Aaron Swartz
+2|Quel géant d'Internet rachète la plateforme de diffusion en direct Twitch en 2014 ?|Amazon|Google|Microsoft|Yahoo
+2|Quel studio a développé le jeu mobile « Candy Crush Saga », lancé en 2012 ?|King|Supercell|Rovio|Zynga
+0|Quelle console Nintendo, à la fois portable et de salon, sort en 2017 ?|La Switch|La Wii U|La 3DS|La Wii
+1|Quel ancien consultant révèle en 2013 la surveillance de masse pratiquée par la NSA ?|Edward Snowden|Julian Assange|Chelsea Manning|Kevin Mitnick
 =Star Wars
 0|Qui accompagne R2-D2, également appelé D2-R2, dans la saga 'Star Wars' ?|C-3PO|Daryl|Data|T-1000
 0|Dans l'univers de « Star Wars », quelle espèce vit sur la lune forestière de la planète Endor ?|Ewok|Sarlacc|Tusken|Wookiee
@@ -992,7 +1263,91 @@
 0|Comment appelle-t-on les immenses vaisseaux de guerre impériaux en forme de triangle ?|Les destroyers stellaires|Les corvettes corelliennes|Les cargos YT|Les navettes Lambda
 0|À qui Padmé donne-t-elle naissance à la fin de « La Revanche des Sith » ?|Des jumeaux|Un fils unique|Une fille unique|Des triplés
 2|Quel droïde chasseur de primes devient nounou dans « The Mandalorian » ?|IG-11|IG-88|K-2SO|4-LOM
-
+0|Comment s'appelle la technologie qui permet aux vaisseaux de Star Wars de voyager plus vite que la lumière ?|L'hyperpropulsion|La distorsion|La téléportation|Le saut quantique
+0|Grâce à quel équipement Boba Fett peut-il s'envoler ?|Un réacteur dorsal|Des ailes repliables|Des bottes antigravité|Une cape planante
+2|Quel est le modèle du pistolet blaster de Han Solo ?|Le DL-44|Le E-11|Le DC-15|Le WESTAR-34
+1|Quel est le modèle du Faucon Millenium ?|Un cargo léger YT-1300|Une navette de classe Lambda|Une corvette CR90|Un chasseur-bombardier BTL Y-wing
+0|Quel chasseur rebelle à deux longs réacteurs sert de bombardier lors de l'attaque de la première Étoile de la Mort ?|Le Y-wing|Le A-wing|Le B-wing|Le U-wing
+1|Quel chasseur rebelle, très rapide, a la forme d'une pointe de flèche et participe à la bataille d'Endor ?|Le A-wing|Le Y-wing|Le U-wing|Le N-1
+2|Dans « Rogue One », quel vaisseau rebelle aux ailes repliables sert au transport de troupes ?|Le U-wing|Le B-wing|Le A-wing|Le V-wing
+1|Quel chasseur jaune et chromé pilotent les forces de Naboo dans « La Menace fantôme » ?|Le N-1|Le X-wing|Le V-wing|Le Delta-7
+2|Avec quelle arme les rebelles neutralisent-ils un destroyer stellaire pendant l'évacuation de Hoth ?|Un canon à ions|Un superlaser|Une torpille à protons|Un rayon tracteur
+0|Qu'est-ce qui attire de force le Faucon Millenium à l'intérieur de l'Étoile de la Mort ?|Un rayon tracteur|Un filet magnétique géant|Un champ de gravité artificielle|Un câble de remorquage
+0|Avec quel type de projectile Luke détruit-il la première Étoile de la Mort ?|Des torpilles à protons|Des missiles à ions|Des détonateurs thermiques|Des bombes sismiques
+0|Avec quel objet Leia, déguisée en chasseur de primes, menace-t-elle Jabba ?|Un détonateur thermique|Une grenade à fragmentation|Un blaster|Un électro-bâton
+1|Comment s'appelle le gigantesque super destroyer commandé par Dark Vador ?|L'Executor|Le Devastator|Le Finalizer|La Main invisible
+1|Dans quel réservoir Luke est-il soigné après son séjour dans la neige de Hoth ?|Une cuve à bacta|Un caisson de carbonite|Une capsule d'hyper-sommeil|Une chambre de kolto
+1|Sur Hoth, quelle installation de la base rebelle les AT-AT viennent-ils détruire en priorité ?|Le générateur du bouclier|Le canon à ions|La parabole de communication|Le hangar des X-wing
+1|Quelles armes le chasseur de primes Jango Fett manie-t-il par paire ?|Des pistolets blasters|Des sabres laser|Des arbalètes laser|Des vibro-haches
+2|Quel est le nom du vaisseau amiral rebelle commandé par l'amiral Ackbar à Endor ?|Le Home One|Le Profundity|Le Raddus|Le Redemption
+1|Quel vaisseau Din Djarin pilote-t-il après la destruction du Razor Crest ?|Un chasseur N-1 modifié|Un X-wing d'occasion|Une navette Lambda|Un A-wing rafistolé
+0|Face à des tirs de blaster, à quoi un Jedi utilise-t-il surtout son sabre laser ?|À les dévier|À les absorber dans sa ceinture|À projeter un bouclier sphérique|À les transformer en glace
+2|Quelle arme les MagnaGardes du général Grievous manient-ils, capable de résister à un sabre laser ?|Des bâtons électriques|Des épées en bois|Des fouets à eau|Des boucliers en glace
+0|Sur quel genre d'engin Rey se déplace-t-elle sur Jakku au début du « Réveil de la Force » ?|Un speeder|Un module de course|Un tauntaun|Un marcheur AT-ST
+2|Quelle arme unique, forgée par le premier Jedi mandalorien, permet de revendiquer le pouvoir sur Mandalore ?|Le sabre noir|La lance en beskar|Le sabre de Revan|Le marteau de la Forge
+2|Comment s'appelle le destroyer stellaire du Premier Ordre que commande le général Hux dans « Le Réveil de la Force » ?|Le Finalizer|Le Supremacy|L'Executor|Le Steadfast
+2|Dans « Rogue One », sur quelle arme à la puissance destructrice travaille Galen Erso ?|L'Étoile de la Mort|La base Starkiller|Un canon à ions|Le Broyeur de soleils
+0|Comment s'appelle l'arme à feu à rayons la plus courante dans Star Wars ?|Le blaster|Le phaser|Le bolter|Le fuseur à pompe
+1|À bord de quelle navette impériale volée le commando rebelle atteint-il Endor ?|La navette Tydirium|La navette Cassio|Le Tantive IV|La navette Upsilon
+0|Quelle bataille voit la destruction de la seconde Étoile de la Mort ?|La bataille d'Endor|La bataille de Yavin|La bataille de Hoth|La bataille de Scarif
+0|Comment appelle-t-on le conflit qui oppose la République aux Séparatistes ?|La guerre des clones|La guerre civile galactique|La guerre des Mandaloriens|La guerre des Mille Ans
+0|Quel ancien Jedi mène les Séparatistes durant la guerre des clones ?|Le comte Dooku|Dark Maul|Le général Grievous|Nute Gunray
+1|Selon la règle établie par Dark Bane, combien de Sith peuvent exister à la fois ?|Deux|Trois|Sept|Douze
+1|Quel ancien apprenti Sith réapparaît à la tête d'une organisation criminelle à la fin de « Solo » ?|Dark Maul|Dark Tyranus|Dark Plagueis|Dark Bane
+0|Qu'est-ce que l'Ordre 66 déclenche à la fin de la prélogie ?|L'élimination des Jedi par les clones|La dissolution du Sénat|La destruction d'Alderaan|La reddition des Séparatistes
+0|Quel régime succède à la République galactique ?|L'Empire galactique|Le Premier Ordre|La Fédération du commerce|La Nouvelle République
+0|Quel gouvernement remplace l'Empire après sa chute ?|La Nouvelle République|L'Ancienne République|Le Premier Ordre|La Ligue de la Bordure extérieure
+1|Comment s'appelle la confédération séparatiste dirigée par le comte Dooku ?|La Confédération des systèmes indépendants|L'Union des planètes libres|La Ligue de la Bordure extérieure|L'Alliance pour la restauration
+1|Quel organisme dirige l'ordre Jedi à l'époque de la prélogie ?|Le Conseil Jedi|Le Sénat Jedi|La Loge des Sith|Le Directoire de la Force
+0|Où se trouve le Temple Jedi dans la prélogie ?|Sur Coruscant|Sur Naboo|Sur Dagobah|Sur Yavin 4
+1|Quelle prophétie Qui-Gon pense-t-il qu'Anakin doit accomplir ?|Rétablir l'équilibre de la Force|Détruire tous les droïdes|Devenir chancelier suprême|Ramener la paix à Mandalore
+1|Quel pouvoir de la Force permet à un Jedi d'influencer les esprits faibles ?|La persuasion mentale|La télékinésie|La prescience|La poussée de Force
+0|Quel chasseur de primes est le « fils » cloné de Jango Fett ?|Boba Fett|Din Djarin|Cad Bane|Bossk
+2|Quel maître Jedi a mystérieusement commandé l'armée des clones avant sa mort ?|Sifo-Dyas|Ki-Adi-Mundi|Plo Koon|Kit Fisto
+0|Que devient un maître Jedi comme Obi-Wan après sa mort, pour guider Luke ?|Un fantôme de Force|Un droïde de mémoire|Un hologramme enregistré|Un esprit enfermé dans un cristal
+1|Quel événement précipite la proclamation de l'Empire par Palpatine dans « La Revanche des Sith » ?|La tentative d'arrestation menée contre lui par les Jedi|La destruction d'Alderaan|La mort de Padmé|La bataille de Géonosis
+1|Quel personnage propose au Sénat de donner les pleins pouvoirs au chancelier dans « L'Attaque des clones » ?|Jar Jar Binks|Bail Organa|Padmé Amidala|Mon Mothma
+1|Quel peuple les Jedi ont-ils longtemps combattu et qui revendique l'armure en beskar ?|Les Mandaloriens|Les Wookiees|Les Gungans|Les Ewoks
+1|Quelle organisation impériale traque les Jedi survivants dans « Obi-Wan Kenobi » ?|Les Inquisiteurs|Les gardes rouges|Les chevaliers de Ren|Les Magnagardes
+2|Quelle organisation criminelle dirige Dryden Vos dans « Solo » ?|L'Aube écarlate|Le Soleil noir|Les Pykes|Le clan Hutt
+1|Quel groupe de guerriers masqués accompagne Kylo Ren ?|Les chevaliers de Ren|La Garde prétorienne|Les Inquisiteurs|Les Sœurs de la Nuit
+0|Sur quelle planète forestière les Wookiees vivent-ils dans de grands arbres ?|Kashyyyk|Endor|Takodana|Felucia
+1|Sur quelle planète se trouve le château de Maz Kanata dans « Le Réveil de la Force » ?|Takodana|Jakku|D'Qar|Ahch-To
+2|Sur quelle planète aux canaux et aux jeux de hasard Finn et Rose cherchent-ils un décrypteur dans « Les Derniers Jedi » ?|Cantonica (Canto Bight)|Coruscant|Bespin|Corellia
+0|Dans quelle ville de Tatooine se trouve le spatioport où Luke et Obi-Wan cherchent un pilote ?|Mos Eisley|Mos Espa|Anchorhead|Theed
+0|Comment s'appelle la capitale de Naboo, où se dresse le palais royal ?|Theed|Aldera|Otoh Gunga|Coronet City
+1|Comment s'appelle la cité sous-marine des Gungans ?|Otoh Gunga|Theed|Tipoca City|Cloud City
+2|Comment s'appelle la ville des cloneurs sur Kamino ?|Tipoca City|Mos Espa|Coronet|Niima
+0|Sur quelle lune se déroule la bataille finale du « Retour du Jedi » ?|La lune forestière d'Endor|Yavin 4|Jedha|La lune de Naboo
+1|Sur quelle lune sainte, ravagée par un tir de l'Étoile de la Mort, se déroule une partie de « Rogue One » ?|Jedha|Eadu|Lah'mu|Yavin 4
+0|Quelle planète aride voit débuter la série « The Book of Boba Fett » ?|Tatooine|Nevarro|Sorgan|Mandalore
+2|Sur quelle planète désertique du film « Solo » Han et son équipe doivent-ils traiter le coaxium ?|Savareen|Mimban|Vandor|Kessel
+1|Sur quelle planète minière d'épices Han, Qi'ra et Lando descendent-ils dans « Solo » ?|Kessel|Vandor|Savareen|Corellia
+0|Dans quelle région d'Italie, près d'un lac, Anakin et Padmé se marient-ils à l'écran ?|Au lac de Côme|Au lac de Garde|Au lac Majeur|Au lac d'Iseo
+1|Dans quel grand site hôtelier troglodyte tunisien a été tourné l'intérieur de la maison de Luke ?|L'hôtel Sidi Driss à Matmata|L'hôtel du Sahara à Douz|Le ksar Ouled Soltane|L'hôtel Dar Cheraït à Tozeur
+0|Dans quel pays ont été tournées les scènes désertiques de Jakku ?|Les Émirats arabes unis|La Jordanie|Le Maroc|La Namibie
+2|Près de quelle ville d'Arizona ont été tournées, côté californien, les scènes de dunes du sarlacc ?|Yuma|Tucson|Flagstaff|Phoenix
+1|Dans quel pays se trouve le barrage qui sert de décor à la garnison impériale d'Aldhani dans « Andor » ?|En Écosse|En Norvège|En Islande|En Irlande
+1|Dans quel État américain ont été filmées les forêts de séquoias d'Endor ?|La Californie|L'Oregon|Le Washington|Le Montana
+0|Comment surnomme-t-on les petits droïdes noirs sur roulettes qui filent dans les couloirs impériaux ?|Les droïdes souris|Les droïdes rats|Les droïdes scarabées|Les droïdes taupes
+1|Quel droïde impérial envoyé sur Hoth découvre la base rebelle ?|Un droïde sonde|Un droïde de combat B1|Un droïde souris|Un droïdéka
+2|Quel droïde médical s'occupe de Luke lorsqu'il reçoit sa main artificielle ?|2-1B|EV-9D9|8D8|R5-D4
+2|Quel droïde impitoyable affecte les droïdes à leur poste dans le palais de Jabba ?|EV-9D9|2-1B|R4-P17|IG-88
+1|Quel droïde rouge et blanc tombe en panne chez les Jawas, ce qui permet à R2-D2 d'être choisi ?|R5-D4|R4-P17|BB-9E|C1-10P
+2|Quel droïde astromécano râleur, surnommé Chopper, fait partie du Ghost ?|C1-10P|R5-D4|BD-1|D-O
+1|Quel petit droïde en forme de cône sur une roue apparaît dans « L'Ascension de Skywalker » ?|D-O|BB-8|BD-1|R2-Q5
+0|Quelle créature attrape Luke dans le broyeur à ordures de l'Étoile de la Mort ?|Le dianoga|Le sarlacc|Le wampa|Le rancor
+1|Quelle créature géante vit dans un astéroïde et manque d'avaler le Faucon Millenium ?|L'exogorth (ver de l'espace)|Le purrgil|Le krayt|Le summa-verminoth
+1|Quelles créatures volantes de grande envergure, semblables à des chauves-souris, rongent les câbles du Faucon ?|Les mynocks|Les porgs|Les neebrays|Les convorees
+1|Quel grand reptile à plumes sert de monture à Obi-Wan sur Utapau ?|Un varactyl|Un tauntaun|Un eopie|Un dewback
+0|Quel grand reptile les stormtroopers montent-ils pour chercher les droïdes sur Tatooine ?|Le dewback|Le bantha|Le ronto|L'eopie
+1|Quels monstres tentaculaires transportés par Han Solo s'échappent dans « Le Réveil de la Force » ?|Les rathtars|Les dianogas|Les rancors|Les mynocks
+2|Quel peuple à grosses têtes et aux yeux noirs forme l'orchestre de la cantina ?|Les Biths|Les Rodiens|Les Ithoriens|Les Sullustains
+1|Quelles créatures de cristal, ressemblant à des renards, guident les rebelles sur Crait ?|Les vulptex|Les porgs|Les fathiers|Les loth-cats
+1|Quelles grandes créatures de course sont montées à Canto Bight ?|Les fathiers|Les varactyls|Les orbaks|Les blurrgs
+0|Quelle attaque Dark Sidious lance-t-il avec ses mains pour torturer Luke dans « Le Retour du Jedi » ?|Des éclairs de Force|Des boules de feu|Des rayons de glace|Des ondes sonores
+2|Comment s'appellent les bombes en forme de cylindre que Jango Fett largue contre Obi-Wan dans les astéroïdes de Géonosis ?|Des charges sismiques|Des mines à protons|Des torpilles à ions|Des détonateurs thermiques
+2|Sur quelle planète volcanique se trouve la guilde de chasseurs de primes que dirige Greef Karga ?|Nevarro|Sorgan|Arvala-7|Corvus
 =Cinéma en France
 0|Quels frères lyonnais organisent en 1895 la première projection publique payante de leur Cinématographe ?|Les frères Lumière|Les frères Pathé|Les frères Montgolfier|Les frères Prévert
 0|Quelle ville accueille un célèbre festival où l'on remet la Palme d'or ?|Cannes|Deauville|Nice|Avignon
@@ -1233,7 +1588,53 @@
 1|Quel film d'Albert Dupontel obtient sept César en 2021 ?|Adieu les cons|Au revoir là-haut|9 mois ferme|Bernie
 1|Quel film d'Albert Dupontel adapte un roman de Pierre Lemaitre ?|Au revoir là-haut|Adieu les cons|Enfermés dehors|Le Vilain
 0|Dans « Podium », qui joue Bernard Frédéric, sosie de Claude François ?|Benoît Poelvoorde|Jean-Paul Rouve|Franck Dubosc|Antoine de Caunes
-
+0|Quel cinéaste signe « Casque d'or », sorti en 1952 ?|Jacques Becker|René Clément|Julien Duvivier|Claude Autant-Lara
+1|Quelle actrice tient le rôle-titre de « Casque d'or » en 1952 ?|Simone Signoret|Michèle Morgan|Danielle Darrieux|Martine Carol
+1|Dans quel film de Jacques Becker, en 1954, Jean Gabin incarne-t-il Max, un truand vieillissant ?|Touchez pas au grisbi|Du rififi chez les hommes|Bob le flambeur|Razzia sur la chnouf
+2|Quel film de René Clair, sorti en 1930, porte dans son titre les toits d'une capitale ?|Sous les toits de Paris|Le ciel est à vous|Sous le ciel de Paris|Les Portes de la nuit
+2|Quel film de René Clair, de 1931, raille le travail à la chaîne et le monde de l'usine ?|À nous la liberté|Le Million|Toni|Zéro de conduite
+0|Quel film de René Clément, de 1952, montre deux enfants qui créent un cimetière pour animaux ?|Jeux interdits|La Guerre des boutons|Le Ballon rouge|Crin-Blanc
+1|Quel film de René Clément, de 1946, rend hommage aux cheminots résistants ?|La Bataille du rail|Le Silence de la mer|La Bête humaine|Le Père tranquille
+0|Dans « Pépé le Moko », dans quel quartier d'Alger le héros joué par Gabin se cache-t-il ?|La Casbah|Bab El Oued|Belcourt|Hydra
+1|Dans quel film de Jean Renoir, en 1938, Gabin incarne-t-il un mécanicien de locomotive ?|La Bête humaine|Les Bas-fonds|La Belle Équipe|Gueule d'amour
+2|Dans quel film de Marcel Carné, de 1942, deux envoyés du diable arrivent-ils dans un château ?|Les Visiteurs du soir|La Beauté du diable|L'Éternel Retour|Juliette ou la clef des songes
+1|Quel film de Clouzot, de 1943, sur une vague de lettres anonymes, fit scandale ?|Le Corbeau|Quai des Orfèvres|Les Espions|L'assassin habite au 21
+0|Quel acteur incarne César dans les films de la trilogie marseillaise de Pagnol ?|Raimu|Fernandel|Michel Simon|Charpin
+0|Dans « La Belle et la Bête » de Cocteau, quel acteur joue la Bête ?|Jean Marais|Jean-Louis Barrault|Gérard Philipe|Pierre Blanchar
+2|Dans quel film de Duvivier, en 1936, des chômeurs gagnent-ils à la loterie et ouvrent-ils une guinguette ?|La Belle Équipe|Le Crime de monsieur Lange|La Vie est à nous|Partie de campagne
+2|Quelle actrice est la partenaire de Gérard Philipe dans « Le Diable au corps », en 1947 ?|Micheline Presle|Danielle Darrieux|Michèle Morgan|Edwige Feuillère
+1|Quel film de Claude Chabrol est souvent tenu pour le premier long métrage de la Nouvelle Vague ?|Le Beau Serge|Les Cousins|À double tour|Les Bonnes Femmes
+0|Quel film de Jacques Tati remporte l'Oscar du meilleur film étranger en 1959 ?|Mon oncle|Les Vacances de M. Hulot|Jour de fête|Playtime
+0|Dans « Jour de fête », quel métier exerce François, le personnage joué par Jacques Tati ?|Facteur|Instituteur|Garde champêtre|Boulanger
+1|Quel cinéaste réalise une célèbre fresque muette sur Napoléon, sortie en 1927 ?|Abel Gance|Marcel L'Herbier|Jean Epstein|Sacha Guitry
+1|Quel réalisateur tourne à partir de 1915 le feuilleton « Les Vampires » ?|Louis Feuillade|Georges Méliès|Max Linder|Léonce Perret
+0|Quelle société de cinéma française a longtemps eu la marguerite pour emblème ?|Gaumont|Pathé|UGC|StudioCanal
+2|Quel prix, portant le nom d'un critique mort en 1924, distingue chaque année un film français ?|Le prix Louis-Delluc|Le prix Jean-Vigo|Le prix Georges-Sadoul|Le prix André-Bazin
+2|Quel prix, au nom du réalisateur de « L'Atalante », salue l'indépendance d'esprit d'un cinéaste ?|Le prix Jean-Vigo|Le prix Louis-Delluc|Le prix René-Clair|Le prix Jacques-Prévert
+0|Quelle ville de Haute-Savoie accueille un grand festival international du film d'animation ?|Annecy|Chambéry|Thonon-les-Bains|Megève
+1|Quelle ville d'Auvergne accueille un grand festival international du court métrage ?|Clermont-Ferrand|Vichy|Aurillac|Le Puy-en-Velay
+1|Quelle ville de Charente accueille depuis 2008 un festival du film francophone ?|Angoulême|Cognac|Confolens|Ruffec
+1|Quelle station balnéaire normande accueille un festival du film aux couleurs romantiques ?|Cabourg|Trouville|Honfleur|Étretat
+1|Quel nom porte l'école nationale supérieure parisienne qui forme aux métiers du cinéma ?|La Fémis|Le Fresnoy|L'ENSATT|Les Gobelins
+0|Au cinéma, comment appelle-t-on un plan pendant lequel la caméra se déplace ?|Un travelling|Un zoom|Un panoramique|Un fondu
+0|Au cinéma, comment nomme-t-on ce qui se passe en dehors du cadre de l'image ?|Le hors-champ|Le contrechamp|L'arrière-plan|La voix off
+1|Comment appelle-t-on une prise de vue où la caméra regarde le sujet de bas en haut ?|La contre-plongée|La plongée|Le contrechamp|Le panoramique
+1|Comment appelle-t-on les images brutes d'un tournage, visionnées avant le montage ?|Les rushes|Les raccords|Les génériques|Les teasers
+1|Sur un tournage, qui veille à la continuité des raccords entre les prises ?|Le ou la scripte|Le ou la scénariste|Le ou la chef opératrice|Le ou la régisseuse
+2|Quel cascadeur français a réglé des poursuites en voiture dans des centaines de productions ?|Rémy Julienne|Gil Delamare|Claude Carliez|Yvan Chiffre
+1|Quel compositeur français a obtenu trois Oscars pour des films de David Lean ?|Maurice Jarre|Georges Delerue|Michel Legrand|Francis Lai
+1|Quel acteur est né sous le nom d'André Raimbourg ?|Bourvil|Fernandel|Darry Cowl|Noël-Noël
+0|Quel comique du cinéma est né à Marseille sous le nom de Fernand Contandin ?|Fernandel|Raimu|Rellys|Fernand Raynaud
+1|Quel sport de combat Lino Ventura pratiquait-il en professionnel avant de devenir acteur ?|La lutte et le catch|La boxe anglaise|Le judo|L'escrime
+0|Sous quel nom de scène l'acteur né Moncorgé, en 1904, est-il devenu célèbre ?|Jean Gabin|Jean Marais|Bernard Blier|Paul Meurisse
+1|Avant de percer au cinéma, quel métier musical Louis de Funès a-t-il exercé ?|Pianiste de bar|Accordéoniste de rue|Batteur de jazz|Violoniste d'orchestre
+0|Quelle actrice a servi de modèle au buste de Marianne choisi en 1985 ?|Catherine Deneuve|Brigitte Bardot|Mireille Mathieu|Sophie Marceau
+2|Quelle cinéaste, née en Belgique, a reçu un Oscar d'honneur en 2017 ?|Agnès Varda|Chantal Akerman|Marion Hänsel|Claire Denis
+2|Quelle actrice détient le record féminin de nominations aux César ?|Isabelle Huppert|Catherine Deneuve|Juliette Binoche|Nathalie Baye
+1|À Cannes, quelle récompense distingue le meilleur premier film ?|La Caméra d'or|La Palme d'or|Le Grand Prix|L'Œil d'or
+1|Quelle section parallèle de Cannes est organisée par la Société des réalisateurs de films ?|La Quinzaine des cinéastes|La Semaine de la critique|Un certain regard|Cannes Classics
+1|Dans quelle ville se tient chaque automne le festival Lumière, créé en 2009 ?|Lyon|La Ciotat|Besançon|Grenoble
+2|Quel prix, créé en 2008, distingue un jeune acteur, en hommage à une vedette des « Valseuses » ?|Le prix Patrick-Dewaere|Le prix Jean-Gabin|Le prix Gérard-Philipe|Le prix Bourvil
 =James Bond
 0|Qui incarne 007 face à la belle Sophie Marceau dans la saga des 'James Bond' ?|Pierce Brosnan|Sean Connery|Daniel Craig|Timothy Dalton
 2|Quelle actrice française et ancienne « James Bond girl » est la fille de Marlène Jobert ?|Eva Green|Eva Mendes|Rosario Dawson|Rachel Weisz
@@ -1550,7 +1951,110 @@
 1|Dans quel pays Bond et Wai Lin fuient-ils à moto dans « Demain ne meurt jamais » (dans l'histoire) ?|Au Vietnam|En Thaïlande|En Chine|Au Japon
 1|Dans quelle ville italienne Bond poursuit-il un traître pendant le Palio dans « Quantum of Solace » ?|Sienne|Florence|Pise|Vérone
 2|Dans quel film Bond pilote-t-il un minuscule avion à réaction dans la séquence d'ouverture ?|Octopussy|Moonraker|GoldenEye|Tuer n'est pas jouer
-
+0|Dans « Goldfinger », quelle voiture à la carrosserie en or permet au méchant de passer son métal en fraude ?|Une Rolls-Royce|Une Bentley|Une Cadillac|Une Mercedes
+2|Dans « Goldfinger », de quelle marque est la voiture de Tilly Masterson dont Bond déchiquette le flanc et les pneus ?|Ford|Triumph|Jaguar|Alfa Romeo
+0|Comment s'appelle le yacht d'Emilio Largo dans « Opération Tonnerre » ?|Le Disco Volante|Le Liparus|Le Wavekrest|L'Atlantis
+2|Dans « Au service secret de Sa Majesté », quelle voiture rouge conduit Tracy ?|Une Mercury Cougar|Une Ford Mustang|Une Alfa Romeo Spider|Une Jaguar Type E
+0|Sur quel engin Blofeld tente-t-il de fuir à la fin d'« Au service secret de Sa Majesté » ?|Un bobsleigh|Une motoneige|Un hélicoptère|Un téléphérique
+0|Dans « Les diamants sont éternels », quelle voiture Bond fait-il rouler sur deux roues dans une ruelle de Las Vegas ?|Une Ford Mustang|Une Chevrolet Corvette|Une Cadillac Eldorado|Une Aston Martin DBS
+0|Dans « Vivre et laisser mourir », quel véhicule conduit par Bond perd son étage en passant sous un pont ?|Un bus à impériale|Un camion de pompiers|Un camping-car|Un wagon de tramway
+1|Avec quel engin Bond effectue-t-il un saut record par-dessus une route dans les bayous de « Vivre et laisser mourir » ?|Un hors-bord|Une moto|Un aéroglisseur|Un buggy
+2|Avec quel engin Bond rejoint-il discrètement l'île de San Monique dans « Vivre et laisser mourir » ?|Un deltaplane|Un sous-marin de poche|Un parachute ascensionnel|Une montgolfière
+0|Dans « L'Homme au pistolet d'or », en quoi se transforme la voiture de Scaramanga pour lui permettre de fuir ?|En avion|En sous-marin|En hors-bord|En hélicoptère
+1|Quelle figure Bond réussit-il en voiture par-dessus une rivière dans « L'Homme au pistolet d'or » ?|Un saut en vrille|Un saut périlleux arrière|Un dérapage sur deux roues|Un demi-tour en marche arrière
+1|Quel surnom porte la Lotus amphibie de « L'Espion qui m'aimait » ?|Wet Nellie|Little Nellie|Blue Bessie|Sea Vixen
+2|Dans « L'Espion qui m'aimait », quel navire géant de Stromberg engloutit des sous-marins nucléaires ?|Le Liparus|Le Disco Volante|Le Wavekrest|Le Flying Saucer
+0|Au début de « Moonraker », quel avion transporte la navette spatiale qui est détournée ?|Un Boeing 747|Un Concorde|Un Antonov|Un Hercules C-130
+0|À bord de quel avion de ligne supersonique Bond se rend-il à Rio dans « Moonraker » ?|Le Concorde|Le Tupolev Tu-144|Le Boeing 747|La Caravelle
+1|Dans « Moonraker », avec quoi Bond quitte-t-il son bateau juste avant qu'il ne bascule dans les chutes d'eau ?|Un deltaplane|Un parachute|Un réacteur dorsal|Une montgolfière
+1|Au début de « Rien que pour vos yeux », à bord de quel appareil télécommandé à distance Bond se retrouve-t-il piégé ?|Un hélicoptère|Un planeur|Un hydravion|Un dirigeable
+0|Sous quelle apparence se cache le mini-submersible que Bond utilise pour approcher l'île d'Octopussy ?|Un crocodile|Un requin|Une tortue|Un dauphin
+0|Dans « Octopussy », à bord de quel véhicule Bond est-il pris dans une course-poursuite dans les rues indiennes ?|Un tuk-tuk|Un pousse-pousse à pied|Un side-car|Un bus à impériale
+2|Dans « Octopussy », de quelle marque est la voiture avec laquelle Bond roule sur une voie ferrée ?|Mercedes|BMW|Rolls-Royce|Volvo
+0|Dans « Octopussy », à bord de quel engin aux couleurs de l'Union Jack Q participe-t-il à l'assaut final ?|Une montgolfière|Un dirigeable|Un hélicoptère|Un aéroglisseur
+0|Quel engin volant Max Zorin utilise-t-il pour survoler San Francisco à la fin de « Dangereusement vôtre » ?|Un dirigeable|Un hélicoptère|Une montgolfière|Un hydravion
+1|Dans « Dangereusement vôtre », quelle voiture française réquisitionnée à Paris par Bond finit coupée en deux ?|Une Renault|Une Peugeot|Une Citroën|Une Simca
+0|Dans « Dangereusement vôtre », quel véhicule Bond vole-t-il pour échapper à la police de San Francisco ?|Un camion de pompiers|Une ambulance|Un tramway|Un camion-poubelle
+2|En quoi est camouflé le petit bateau qui récupère Bond en Sibérie au début de « Dangereusement vôtre » ?|En iceberg|En baleine|En radeau de glace habité par un ours|En bouée météo
+1|Quel modèle d'Aston Martin Bond conduit-il dans « Tuer n'est pas jouer » ?|Une V8 Vantage|Une DB5|Une DBS Superleggera|Une DB10
+1|Derrière quel engin Bond fait-il du ski nautique pieds nus dans « Permis de tuer » ?|Un hydravion|Un hors-bord|Un hélicoptère|Un aéroglisseur
+1|Dans « GoldenEye », quelle voiture de Xenia Onatopp rivalise avec l'Aston Martin de Bond sur une route de montagne ?|Une Ferrari|Une Porsche|Une Lamborghini|Une Maserati
+1|Quel type d'appareil ultramoderne Xenia Onatopp dérobe-t-elle à Monte-Carlo dans « GoldenEye » ?|Un hélicoptère|Un avion de chasse|Un sous-marin de poche|Un drone
+1|Dans « GoldenEye », à bord de quel moyen de transport blindé Alec Trevelyan se déplace-t-il en Russie ?|Un train|Un char|Un dirigeable|Un brise-glace
+1|Quelle particularité a le navire du magnat Carver dans « Demain ne meurt jamais » ?|Il est furtif et échappe aux radars|Il peut plonger à très grande profondeur|Il se transforme en avion|Il roule sur la terre ferme
+1|Dans « Demain ne meurt jamais », dans la vitrine de quelle enseigne la BMW télécommandée de Bond termine-t-elle sa chute ?|Avis|Hertz|Europcar|Sixt
+0|Sur quel fleuve Bond pilote-t-il le petit bateau à réaction de Q au début de « Le monde ne suffit pas » ?|La Tamise|La Seine|Le Danube|La Moskova
+1|Dans « Le monde ne suffit pas », comment la BMW Z8 de Bond est-elle détruite ?|Coupée en deux par les scies d'un hélicoptère|Écrasée par un char|Précipitée du haut d'un barrage|Soufflée par une mine sous-marine
+2|De quelle marque est la voiture de Zao, qui affronte l'Aston Martin de Bond sur la glace dans « Meurs un autre jour » ?|Jaguar|BMW|Porsche|Ferrari
+0|Comment Bond acquiert-il l'Aston Martin DB5 dans « Casino Royale » (2006) ?|Il la gagne au poker|Q la lui offre|Il l'achète aux enchères|Il en hérite de son père
+0|Dans « Skyfall », quel engin Bond manœuvre-t-il sur un train en marche dans la séquence d'ouverture ?|Une pelleteuse|Un chariot élévateur|Un bulldozer|Une grue-araignée
+1|Quel modèle d'Aston Martin, créé spécialement pour « Spectre », finit dans le Tibre ?|La DB10|La DB9|La DB11|La Vanquish
+2|Quel pistolet M oblige-t-il Bond à abandonner dans « Dr No » ?|Un Beretta|Un Luger|Un Colt|Un Webley
+0|Dans « Dr No », quel appareil Bond utilise-t-il pour détecter la radioactivité de Crab Key ?|Un compteur Geiger|Un sismographe|Un sonar|Un détecteur de métaux
+1|Dans « Bons Baisers de Russie », quelle machine soviétique à décoder Bond cherche-t-il à s'approprier ?|Le Lektor|L'Enigma|L'ATAC|Le GoldenEye
+0|Quel objet fourni par Q à Bond dans « Bons Baisers de Russie » cache un couteau et des pièces d'or ?|Une mallette|Un parapluie|Une canne|Un étui à jumelles
+0|Avec quoi Red Grant compte-t-il étrangler ses victimes dans « Bons Baisers de Russie » ?|Un fil caché dans sa montre|Une corde de piano dans son stylo|Une ceinture lestée|Une chaîne dans sa chaussure
+1|Que fait l'Aston Martin DB5 de « Goldfinger » pour tromper d'éventuels poursuivants sur son identité ?|Ses plaques d'immatriculation pivotent|Elle change de couleur|Ses phares deviennent bleus|Elle devient transparente
+1|Où Bond cache-t-il un petit émetteur de repérage dans « Goldfinger » ?|Dans le talon de sa chaussure|Dans sa boucle de ceinture|Dans un bouton de manchette|Dans son nœud papillon
+2|Quelle substance les avions de Pussy Galore doivent-ils répandre sur Fort Knox ?|Un gaz neurotoxique|Une poudre radioactive|Un virus de la grippe|Un acide corrosif
+0|Qu'expulse l'arrière de l'Aston Martin DB5 au début d'« Opération Tonnerre » ?|De puissants jets d'eau|Des clous|Des flammes|Des filets
+1|Dans « Opération Tonnerre », quel petit appareil tenu en bouche permet à Bond de respirer sous l'eau ?|Un mini-respirateur|Un tuba télescopique|Des branchies artificielles|Une cloche gonflable
+1|Dans « Opération Tonnerre », qu'avale Bond pour que ses alliés puissent le localiser ?|Une pilule émettrice|Une capsule fluorescente|Un micro-film|Un comprimé radioactif visible à l'œil nu
+1|Dans « On ne vit que deux fois », quel objet apparemment banal tire un minuscule projectile-fusée ?|Une cigarette|Un stylo|Un bouton de veste|Une baguette
+1|Comment un tueur tente-t-il d'empoisonner Bond pendant son sommeil dans « On ne vit que deux fois » ?|Avec du poison glissant le long d'un fil|Avec un gaz soufflé sous la porte|Avec une araignée venimeuse|Avec une fléchette tirée d'une flûte
+2|Dans « Les diamants sont éternels », quel appareil permet à Blofeld d'imiter Willard Whyte au téléphone ?|Un modificateur de voix|Un magnétophone truqué|Un brouilleur d'ondes|Un téléphone à hologramme
+1|Grâce à quel accessoire Q gagne-t-il à coup sûr aux machines à sous dans « Les diamants sont éternels » ?|Une bague électromagnétique|Une pièce aimantée au fil|Une montre radio|Des lunettes à rayons X
+1|Dans « Vivre et laisser mourir », quel pouvoir possède la montre de Bond fournie par le service ?|C'est un puissant électro-aimant|Elle tire des fléchettes|Elle sert de caméra|Elle projette un hologramme
+0|Qu'a l'homme de main Tee Hee à la place d'une main dans « Vivre et laisser mourir » ?|Une pince métallique|Un crochet de boucher|Une main en or|Un pistolet greffé
+1|Lequel de ces objets entre dans l'assemblage du pistolet d'or de Scaramanga ?|Un briquet|Une montre|Une paire de lunettes|Une clé de voiture
+0|Combien de balles le pistolet d'or de Scaramanga tire-t-il avant de devoir être rechargé ?|Une seule|Deux|Six|Douze
+2|Comment se nomme le dispositif solaire que Bond doit récupérer dans « L'Homme au pistolet d'or » ?|L'agitateur Solex|Le prisme Helios|Le condensateur Ra|La cellule Apollo
+1|Dans « L'Espion qui m'aimait », comment la montre de Bond lui transmet-elle les messages du MI6 ?|En imprimant un ruban de papier|En projetant un hologramme|En émettant du morse sonore|En affichant une vidéo
+0|Quel accessoire de sport Bond utilise-t-il comme arme à feu au début de « L'Espion qui m'aimait » ?|Un bâton de ski|Une planche de surf|Une canne à pêche|Un club de golf
+1|Dans « Moonraker », où Bond porte-t-il le lance-fléchettes fourni par Q ?|Au poignet|À la cheville|Dans la boucle de sa ceinture|Sur la monture de ses lunettes
+1|De quelle plante Drax tire-t-il le poison destiné à anéantir l'humanité dans « Moonraker » ?|Une orchidée|Une belladone|Un laurier-rose|Une digitale
+1|Quel jouet transformé en scie circulaire sert d'arme à un tueur dans « Octopussy » ?|Un yo-yo|Un cerf-volant|Une toupie|Un diabolo
+0|Dans « Octopussy », que contient le stylo-plume fourni par Q, capable de ronger le métal ?|De l'acide|De la nitroglycérine|De l'azote liquide|Du mercure
+0|Dans « Dangereusement vôtre », quelle forme prend le robot espion télécommandé de Q ?|Un chien|Un chat|Un oiseau|Une araignée
+1|Quel appareil Q fait-il essayer dans « Tuer n'est pas jouer » pour y dissimuler un lance-roquettes ?|Un radiocassette|Un aspirateur|Un téléviseur portable|Un étui à violon
+1|Dans « Tuer n'est pas jouer », comment Bond déclenche-t-il le gaz de son porte-clés ?|En sifflant un air|En claquant des doigts|En le secouant trois fois|En prononçant son matricule
+2|Sous quel déguisement le tueur Necros lance-t-il des bouteilles explosives dans « Tuer n'est pas jouer » ?|En laitier|En facteur|En jardinier|En serveur
+0|Dans « Permis de tuer », quel produit de toilette cache en réalité un explosif plastique ?|Un dentifrice|Une mousse à raser|Un savon|Un déodorant
+1|Quelle sécurité possède le fusil déguisé en appareil photo que Q remet à Bond dans « Permis de tuer » ?|Il ne fonctionne qu'avec l'empreinte de sa main|Il ne fonctionne qu'à sa voix|Il exige un code à quatre chiffres|Il ne tire que de nuit
+1|Quel objet de bureau explosif Boris manipule-t-il nerveusement à la fin de « GoldenEye » ?|Un stylo|Une agrafeuse|Un presse-papiers|Une calculatrice
+1|Dans « GoldenEye », quel outil caché dans sa montre permet à Bond de découper le plancher du train ?|Un laser|Une scie miniature|Un chalumeau à gaz|Une mèche au diamant
+1|Dans « GoldenEye », quel accessoire porté par Bond cache un lance-grappin ?|Sa ceinture|Sa cravate|Sa chaussure|Son stylo
+1|Que permettent les lunettes que Bond porte au casino de Zukovsky dans « Le monde ne suffit pas » ?|Voir les armes cachées sous les vêtements|Lire les cartes à travers la table|Enregistrer les conversations|Voir à travers les murs blindés
+0|Dans « Le monde ne suffit pas », que fait la veste de ski de Bond lors d'une avalanche ?|Elle se gonfle en bulle protectrice|Elle émet un jet de chaleur|Elle se transforme en parachute|Elle déploie des patins
+1|Dans « Meurs un autre jour », quel bijou de Bond émet des ultrasons capables de briser le verre ?|Une bague|Un bracelet|Une épingle de cravate|Une gourmette
+2|Dans « Casino Royale » (2006), avec quel appareil rangé dans sa voiture Bond tente-t-il de sauver sa vie après un empoisonnement ?|Un défibrillateur|Un appareil de dialyse|Une bouteille d'oxygène|Un caisson portable
+1|Dans « Skyfall », quelle sécurité équipe le pistolet que Q remet à Bond ?|Seule la paume de Bond permet de tirer|Il ne tire qu'après un code vocal|Il se verrouille hors du Royaume-Uni|Il s'autodétruit si on le perd
+1|Qu'est-ce que Q injecte à Bond dans « Spectre » pour pouvoir suivre ses déplacements ?|Des nanoparticules dans le sang|Une puce dans une dent|Un isotope dans l'œil|Un émetteur sous un ongle
+1|Comment s'appelle l'arme à base de nanorobots ciblant l'ADN dans « Mourir peut attendre » ?|Héraclès|Prométhée|Méduse|Icare
+1|Dans « Mourir peut attendre », avec quel objet Bond fait-il exploser l'œil bionique du tueur Primo ?|Sa montre|Son stylo|Son téléphone|Son briquet
+1|Sur quel sommet suisse se trouve le restaurant Piz Gloria, vu dans « Au service secret de Sa Majesté » ?|Le Schilthorn|La Jungfrau|Le Pilatus|Le mont Titlis
+1|Dans quelle ville indienne aux palais sur un lac ont été tournées des scènes d'« Octopussy » ?|Udaipur|Jaipur|Varanasi|Mysore
+0|Devant quelles célèbres chutes d'Amérique du Sud certaines scènes de « Moonraker » ont-elles été tournées ?|Les chutes d'Iguaçu|Les chutes du Niagara|Le Salto Ángel|Les chutes Victoria
+1|Dans quel site grec aux monastères perchés se déroule le final de « Rien que pour vos yeux » ?|Les Météores|Le mont Athos|Delphes|Mystra
+2|Dans quelle station des Dolomites se déroulent les poursuites à ski de « Rien que pour vos yeux » ?|Cortina d'Ampezzo|Courmayeur|Val Gardena|Livigno
+0|Sur quel pont célèbre se déroule le combat final contre Zorin dans « Dangereusement vôtre » ?|Le Golden Gate Bridge|Le pont de Brooklyn|Le Tower Bridge|Le pont du port de Sydney
+0|Dans quelle capitale Bond emmène-t-il Kara sur la grande roue du Prater dans « Tuer n'est pas jouer » ?|Vienne|Prague|Budapest|Berlin
+2|Dans quel pays imaginaire Franz Sanchez a-t-il installé son empire dans « Permis de tuer » ?|La république d'Isthmus|San Monique|Le Sangala|La Cordina
+2|Quelle île japonaise abandonnée a inspiré le repaire de Silva dans « Skyfall » ?|Hashima|Okinawa|Miyajima|Sado
+0|Dans quel pays des Balkans se situe l'action de la partie de poker de « Casino Royale » (2006) ?|Le Monténégro|L'Albanie|La Slovénie|La Bulgarie
+1|Dans quelle station autrichienne se trouve la clinique de montagne de « Spectre » ?|Sölden|Kitzbühel|Ischgl|Lech
+1|Quel est le nom de la société britannique qui produit les films officiels de James Bond ?|Eon Productions|Hammer Films|Ealing Studios|Working Title
+0|Qui produit les films Bond avec Michael G. Wilson à partir de « GoldenEye » ?|Barbara Broccoli|Kathleen Kennedy|Amy Pascal|Gale Anne Hurd
+2|Quel cascadeur apparaît à la place de Sean Connery dans la première séquence du canon de pistolet ?|Bob Simmons|Vic Armstrong|Rick Sylvester|George Leech
+2|Quel cascadeur a réalisé le saut à ski avec parachute au début de « L'Espion qui m'aimait » ?|Rick Sylvester|Bob Simmons|Rémy Julienne|Wayne Michaels
+1|Combien de tonneaux l'Aston Martin de « Casino Royale » (2006) a-t-elle effectués, établissant un record ?|Sept|Trois|Cinq|Onze
+2|Quel inventeur pilotait réellement l'autogire Little Nellie dans « On ne vit que deux fois » ?|Ken Wallis|Ken Adam|Derek Meddings|Barnes Wallis
+0|Quelle entreprise américaine a obtenu en 2025 le contrôle créatif de la franchise James Bond ?|Amazon|Netflix|Apple|Disney
+1|Quel cinéaste québécois a été choisi en 2025 pour réaliser le Bond succédant à « Mourir peut attendre » ?|Denis Villeneuve|Xavier Dolan|Jean-Marc Vallée|Denys Arcand
+1|Quel graphiste a pris la relève de Maurice Binder pour les génériques à partir de « GoldenEye » ?|Daniel Kleinman|Saul Bass|Robert Brownjohn|Kyle Cooper
+1|Quel compositeur britannique signe la musique de cinq Bond, de « Demain ne meurt jamais » à « Quantum of Solace » ?|David Arnold|Thomas Newman|Hans Zimmer|John Powell
+0|Quel numéro porte « Mourir peut attendre » dans la série officielle des films James Bond ?|Le 25e|Le 21e|Le 23e|Le 27e
+1|Quel duo de scénaristes britanniques a coécrit les Bond de « Le monde ne suffit pas » à « Mourir peut attendre » ?|Neal Purvis et Robert Wade|Simon Pegg et Edgar Wright|Dick Clement et Ian La Frenais|Richard Maibaum et Michael Wilson
 =Gastronomie en France
 0|De quelle région vient la choucroute garnie ?|L'Alsace|La Bretagne|La Provence|La Corse
 0|Quelle région est la patrie des crêpes et des galettes de sarrasin ?|La Bretagne|L'Auvergne|L'Alsace|La Savoie
@@ -1836,3 +2340,113 @@
 0|Que contient traditionnellement un hachis parmentier sous sa purée ?|De la viande hachée|Du poisson fumé|Des champignons seuls|Des œufs durs
 1|Quelle soupe froide de poireaux et pommes de terre porte le nom d'une ville d'eaux ?|La vichyssoise|La parisienne|La lyonnaise|La Saint-Germain
 2|Quel légume est la base du potage Saint-Germain ?|Le pois|La carotte|L'asperge|Le cresson
+0|Dans « L'Aile ou la Cuisse », quel industriel de la malbouffe est l'ennemi de Charles Duchemin ?|Jacques Tricatel|Léopold Saroyan|Victor Pivert|Évariste Blaireau
+1|Quel acteur incarne l'industriel Tricatel dans « L'Aile ou la Cuisse » ?|Julien Guiomar|Michel Galabru|Claude Gensac|Bernard Blier
+0|Dans quel film de Marco Ferreri, sorti en 1973, quatre amis mangent-ils jusqu'à en mourir ?|La Grande Bouffe|Le Grand Restaurant|Le Festin chinois|La Grande Cuisine
+1|Dans « Les Saveurs du palais », qui incarne la cuisinière appelée à l'Élysée ?|Catherine Frot|Yolande Moreau|Josiane Balasko|Karin Viard
+2|La carrière de quelle cuisinière à l'Élysée a inspiré le film « Les Saveurs du palais » ?|Danièle Delpeuch|Ghislaine Arabian|Babette de Rozières|Reine Sammut
+1|Dans « La Passion de Dodin Bouffant », quelle actrice joue la cuisinière Eugénie ?|Juliette Binoche|Isabelle Huppert|Emmanuelle Béart|Sandrine Kiberlain
+1|Dans la comédie « Comme un chef », sortie en 2012, qui partage l'affiche avec Jean Reno ?|Michaël Youn|Franck Dubosc|Kad Merad|Gad Elmaleh
+2|Dans « Délicieux », d'Éric Besnard, qui incarne un cuisinier chassé par son maître avant 1789 ?|Grégory Gadebois|Benoît Magimel|Olivier Gourmet|Denis Podalydès
+1|Dans « Garçon ! » de Claude Sautet, quel acteur est chef de rang dans une brasserie ?|Yves Montand|Michel Piccoli|Jean Rochefort|Philippe Noiret
+1|Dans « Le Grand Restaurant », quel nom porte le patron tyrannique joué par Louis de Funès ?|Monsieur Septime|Monsieur Duchemin|Monsieur Saroyan|Monsieur Balduin
+2|Dans « La Cuisine au beurre », le restaurant tenu par Bourvil s'appelle « La … Normande ». Quel poisson ?|Sole|Raie|Truite|Limande
+1|Dans « Les Tontons flingueurs », dans quelle pièce se déroule la fameuse dégustation d'un alcool frelaté ?|La cuisine|La cave|Le salon|La buanderie
+0|Quel dessert Amélie Poulain aime-t-elle briser du bout de sa petite cuillère ?|La crème brûlée|La mousse au chocolat|Le flan|L'île flottante
+0|Dans « Les Bronzés font du ski », quel animal marine dans la bouteille de liqueur des montagnards ?|Un crapaud|Une vipère|Un scorpion|Un lézard
+0|Dans « Le père Noël est une ordure », quelles friandises M. Preskovitch offre-t-il ?|Des doubitchous|Des loukoums|Des calissons|Des pralines
+0|Quelle émission de M6, lancée en 2010, met en compétition des cuisiniers professionnels ?|Top Chef|MasterChef|Un dîner presque parfait|Le Meilleur Pâtissier
+2|Sur quelle chaîne l'émission « MasterChef » a-t-elle été lancée en France en 2010 ?|TF1|M6|France 2|Canal+
+1|Quelle blogueuse a été jurée du « Meilleur Pâtissier » sur M6 de 2012 à 2025 ?|Mercotte|Julie Andrieu|Ariane Grumbach|Babette de Rozières
+0|Quel chef présente la version française de « Cauchemar en cuisine » sur M6 ?|Philippe Etchebest|Cyril Lignac|Christian Constant|Yves Camdeborde
+1|Quelle émission télévisée Maïté animait-elle avec Micheline Banzet ?|La Cuisine des mousquetaires|Bon appétit bien sûr|Les Carnets de Julie|La Cuisine des gourmets
+2|Quel grand chef présentait « Bon appétit bien sûr » sur France 3 ?|Joël Robuchon|Paul Bocuse|Michel Guérard|Alain Senderens
+2|Quel chef animait avec Catherine Langeais l'émission « Art et magie de la cuisine » ?|Raymond Oliver|Michel Oliver|Gaston Lenôtre|Roger Vergé
+1|Quel chroniqueur à lunettes rondes, défenseur des bons produits, a marqué les débuts de Canal+ ?|Jean-Pierre Coffe|Pierre Bonte|Philippe Gildas|Henri Gault
+1|Qui a présenté sur France 5 « Les Escapades » gourmandes portant son nom ?|Jean-Luc Petitrenaud|François-Régis Gaudry|Gilles Pudlowski|Périco Légasse
+1|Quelle animatrice a présenté sur France 3 des « Carnets » consacrés aux cuisines de terroir ?|Julie Andrieu|Sophie Davant|Carole Gaessler|Laurence Boccolini
+2|Quel journaliste gastronomique anime l'émission « On va déguster » sur France Inter ?|François-Régis Gaudry|Jean-Luc Petitrenaud|Vincent Ferniot|Périco Légasse
+0|Dans la bande dessinée « Astérix », quel mets Obélix dévore-t-il par bêtes entières ?|Le sanglier|Le mouton|Le bœuf|Le cerf
+2|Dans « Le Tour de Gaule d'Astérix », quelle spécialité les héros achètent-ils à Lutèce ?|Du jambon|Des saucisses|Du fromage|Des huîtres
+0|Dans sa cuisine expérimentale, Gaston Lagaffe prépare de la morue aux… quoi ?|Fraises|Bananes|Pruneaux|Cerises
+2|Quel dessinateur a publié l'album « En cuisine avec Alain Passard » ?|Christophe Blain|Joann Sfar|Guillaume Long|Manu Larcenet
+2|Dans quelle BD Étienne Davodeau échange-t-il son savoir avec un vigneron ?|Les Ignorants|Lulu femme nue|Les Mauvaises Gens|Chroniques de la vigne
+0|Quel chanteur interprète la chanson « Les Cornichons » ?|Nino Ferrer|Jacques Dutronc|Antoine|Pierre Perret
+0|Quel acteur et chanteur a popularisé la chanson « Salade de fruits » en 1959 ?|Bourvil|Fernandel|Henri Salvador|Luis Mariano
+1|Quel artiste a écrit et chanté « Les Bonbons » ?|Jacques Brel|Georges Brassens|Charles Aznavour|Gilbert Bécaud
+0|Quel chanteur interprète « Le Petit Pain au chocolat », sorti en 1969 ?|Joe Dassin|Claude François|Michel Delpech|Michel Fugain
+1|Quelle artiste belge a chanté « Cho Ka Ka O » ?|Annie Cordy|Lio|Sœur Sourire|Maurane
+0|Quelle ville de la Côte d'Azur célèbre chaque hiver la Fête du citron ?|Menton|Antibes|Grasse|Cannes
+0|Quel plat accompagne traditionnellement la Braderie de Lille ?|Les moules-frites|La carbonade|Le welsh|Le potjevleesch
+0|Dans quelle ville se tient chaque année le Salon international de l'agriculture, porte de Versailles ?|Paris|Versailles|Boulogne-Billancourt|Rennes
+1|Quelle fête jurassienne célèbre l'ouverture des premiers tonneaux d'un célèbre vin ?|La Percée du vin jaune|La Saint-Vincent tournante|La Biou d'Arbois|La fête du Macvin
+1|Quelle ville normande organise chaque automne une foire aux harengs et à la coquille Saint-Jacques ?|Dieppe|Granville|Fécamp|Port-en-Bessin
+2|Quelle commune du Perche organise une célèbre foire au boudin ?|Mortagne-au-Perche|Nogent-le-Rotrou|Bellême|La Ferté-Bernard
+1|Quel industriel développa sous le Premier Empire une sucrerie de betterave à Passy ?|Benjamin Delessert|Louis Say|Émile Menier|François Cointreau
+1|Quel chimiste français a fait breveter la margarine en 1869 ?|Hippolyte Mège-Mouriès|Michel-Eugène Chevreul|Marcellin Berthelot|Jean-Baptiste Dumas
+0|Sous quel souverain fut établi le classement des vins de Bordeaux de 1855 ?|Napoléon III|Louis-Philippe|Charles X|Napoléon Ier
+0|Quel moine de l'abbaye d'Hautvillers a perfectionné l'assemblage des vins de Champagne ?|Dom Pérignon|Dom Calmet|Dom Mabillon|Dom Bédos
+1|Qui créa le Potager du roi à Versailles, à la demande de Louis XIV ?|La Quintinie|Le Nôtre|Le Vau|Mansart
+2|Quel agronome publia en 1600 « Le Théâtre d'agriculture » ?|Olivier de Serres|Charles Estienne|Bernard Palissy|Duhamel du Monceau
+1|Quel café parisien, fondé en 1686, est réputé comme l'un des plus anciens de la capitale ?|Le Procope|Le Café de Flore|Les Deux Magots|Le Café de la Paix
+2|Quel cuisinier ouvrit à Paris, à la fin du XVIIIe siècle, la « Grande Taverne de Londres » ?|Antoine Beauvilliers|Antonin Carême|Louis Véry|Urbain Dubois
+2|Quel pâtissier venu de la cour ouvrit en 1730 une boutique rue Montorgueil, à Paris ?|Nicolas Stohrer|Louis Dalloyau|Julien Fauchon|Ernest Ladurée
+1|Au XIXe siècle, quel service, plat après plat, remplace le service « à la française » ?|Le service à la russe|Le service à l'anglaise|Le service à l'italienne|Le service à l'autrichienne
+2|En quelle année est votée la grande loi française sur les fraudes et falsifications ?|1905|1848|1936|1958
+2|Dans quelle commune de Seine-et-Marne les Menier installèrent-ils leur célèbre chocolaterie ?|Noisiel|Meaux|Coulommiers|Chelles
+1|Dans quelle ville de l'Oise le maître d'hôtel Vatel se donna-t-il la mort en 1671 ?|Chantilly|Compiègne|Senlis|Beauvais
+2|Au ministère de quel homme d'État le jeune Antonin Carême a-t-il exercé son art de pâtissier ?|Talleyrand|Fouché|Colbert|Necker
+1|Avec quel hôtelier suisse Auguste Escoffier a-t-il formé un célèbre tandem ?|César Ritz|Johannes Badrutt|Franz Seiler|Alexandre Dufour
+0|En quelle année paraît le tout premier guide Michelin ?|1900|1889|1920|1933
+0|Comment s'appelait l'impôt sur le sel sous l'Ancien Régime ?|La gabelle|La dîme|La taille|Le cens
+1|Quelle taxe était perçue à l'entrée des villes sur les denrées et les boissons ?|L'octroi|La corvée|La capitation|Le champart
+1|La « guerre des Farines » de 1775 suit la libéralisation des grains voulue par quel ministre ?|Turgot|Necker|Calonne|Colbert
+0|Quel légume-tubercule est resté, avec le rutabaga, le symbole des privations sous l'Occupation ?|Le topinambour|L'asperge|L'artichaut|L'aubergine
+1|Pendant le siège de Paris, quels animaux célèbres du Jardin des Plantes, Castor et Pollux, fut-on manger ?|Deux éléphants|Deux girafes|Deux chameaux|Deux hippopotames
+1|Dans quel pays Parmentier, prisonnier de guerre, se nourrit-il de pommes de terre ?|La Prusse|L'Angleterre|La Russie|L'Irlande
+2|Quel officier de marine est connu pour avoir introduit le caféier en Martinique ?|Gabriel de Clieu|Bougainville|La Pérouse|Pierre Poivre
+1|Dans quelle commune de Sologne les sœurs Tatin tenaient-elles leur hôtel ?|Lamotte-Beuvron|Romorantin|Salbris|Nouan-le-Fuzelier
+1|Quels marchands étrangers ont largement favorisé la naissance du cognac en distillant le vin ?|Les Hollandais|Les Génois|Les Portugais|Les Écossais
+1|Quel nom les Anglais donnent-ils traditionnellement au vin rouge de Bordeaux ?|Claret|Sherry|Port|Hock
+2|Quel duc de Bourgogne ordonna au XIVe siècle d'arracher le gamay ?|Philippe le Hardi|Charles le Téméraire|Jean sans Peur|Philippe le Bon
+1|Quel savant et ministre a donné son nom à l'ajout de sucre dans le moût avant fermentation ?|Chaptal|Lavoisier|Gay-Lussac|Berthollet
+0|En 1969, vers quelle commune les Halles centrales de Paris sont-elles transférées ?|Rungis|Saint-Denis|Gennevilliers|Créteil
+2|Dans quelle ville du Bugey est né le gastronome Brillat-Savarin ?|Belley|Nantua|Oyonnax|Ambérieu
+1|Quel architecte a construit les célèbres pavillons des Halles de Paris au XIXe siècle ?|Victor Baltard|Charles Garnier|Gustave Eiffel|Jacques Hittorff
+2|Au cours de quelle décennie le guide Michelin commence-t-il à décerner des étoiles aux tables ?|Les années 1920|Les années 1900|Les années 1950|Les années 1970
+0|Chez Proust, quelle pâtisserie trempée dans le thé ravive les souvenirs du narrateur ?|La madeleine|Le financier|Le biscuit à la cuillère|La brioche
+0|Quel roman de Zola a pour décor principal les Halles de Paris ?|Le Ventre de Paris|L'Assommoir|Au Bonheur des Dames|Pot-Bouille
+1|Dans « L'Assommoir », quelle volaille est au centre du grand repas de fête de Gervaise ?|Une oie|Une dinde|Un chapon|Un canard
+0|Quel écrivain du XVIe siècle a créé les géants gloutons Gargantua et Pantagruel ?|Rabelais|Montaigne|Ronsard|Clément Marot
+2|Dans quelle pièce de Molière maître Jacques est-il à la fois cuisinier et cocher ?|L'Avare|Le Bourgeois gentilhomme|Tartuffe|Les Femmes savantes
+0|Dans « Cyrano de Bergerac », quel rôtisseur-pâtissier rimeur accueille les poètes ?|Ragueneau|Le Bret|Lignière|Montfleury
+1|Dans quelle nouvelle de Maupassant une voyageuse partage-t-elle ses provisions dans une diligence ?|Boule de suif|La Parure|La Maison Tellier|Mademoiselle Fifi
+1|Chez La Fontaine, dans quoi la cigogne sert-elle le repas au renard ?|Un vase à long col|Une assiette plate|Une marmite couverte|Un panier d'osier
+0|Dans une fable de La Fontaine, quel aliment le corbeau laisse-t-il tomber de son bec ?|Un fromage|Une noix|Un raisin|Un morceau de pain
+1|Quel auteur franco-suisse a écrit « La Vie et la passion de Dodin-Bouffant, gourmet » ?|Marcel Rouff|Curnonsky|Léon Daudet|Charles Monselet
+2|Quelle romancière a publié en 2000 « Une gourmandise », sur un critique culinaire mourant ?|Muriel Barbery|Amélie Nothomb|Anna Gavalda|Agnès Desarthe
+1|Quel écrivain est l'auteur du roman « La Soupe aux choux » ?|René Fallet|Alphonse Boudard|Antoine Blondin|Henri Vincenot
+0|Quel peintre a réalisé « Le Déjeuner sur l'herbe », qui fit scandale en 1863 ?|Édouard Manet|Claude Monet|Gustave Courbet|Edgar Degas
+1|Quel peintre du XVIIIe siècle a représenté « La Raie », exposée au Louvre ?|Chardin|Watteau|Fragonard|Boucher
+0|Quel peintre né à Aix-en-Provence est célèbre pour ses natures mortes aux pommes ?|Paul Cézanne|Vincent Van Gogh|Paul Gauguin|Henri Matisse
+1|Quel peintre a réalisé « Le Déjeuner des canotiers » ?|Auguste Renoir|Gustave Caillebotte|Alfred Sisley|Berthe Morisot
+1|Dans « Des glaneuses » de Millet, que ramassent les trois femmes ?|Des épis de blé|Des pommes de terre|Des châtaignes|Du bois mort
+2|Quel peintre a offert au collectionneur Charles Ephrussi un petit tableau d'une seule asperge ?|Édouard Manet|Claude Monet|Edgar Degas|Odilon Redon
+2|Les recettes de quel peintre ont été réunies dans le livre « L'Art de la cuisine » ?|Toulouse-Lautrec|Pierre Bonnard|Maurice Utrillo|Fernand Léger
+1|Quel livre de cuisine de Ginette Mathiot, paru en 1932, est devenu un classique des foyers ?|Je sais cuisiner|La Bonne Cuisine|La Cuisine en 10 minutes|Le Répertoire de la cuisine
+2|Quel chef est associé à la création du « Larousse gastronomique », paru en 1938 ?|Prosper Montagné|Joseph Favre|Édouard Nignon|Philéas Gilbert
+2|Quel auteur signa en 1746 « La Cuisinière bourgeoise », grand succès de librairie ?|Menon|Marin|La Chapelle|Viard
+2|Quel cuisinier publia en 1691 « Le Cuisinier roïal et bourgeois » ?|Massialot|La Varenne|Vatel|Pierre de Lune
+2|Quel médecin et vulgarisateur publia « La Cuisine en 10 minutes » ?|Édouard de Pomiane|Alfred Gottschalk|Austin de Croze|Paul Reboux
+2|Quel essayiste a signé « Un festin en paroles », histoire littéraire de la gastronomie ?|Jean-François Revel|Roland Barthes|Robert Courtine|Jean-Paul Aron
+2|Quel manuel du XIVe siècle, attribué à un bourgeois, instruit sa jeune épouse, cuisine comprise ?|Le Ménagier de Paris|Le Viandier|Le Roman de la Rose|Le Livre des métiers
+1|Quel chef du restaurant L'Arpège, à Paris, a mis les légumes à l'honneur ?|Alain Passard|Pierre Gagnaire|Guy Savoy|Yannick Alléno
+1|Quel pâtissier a signé l'Ispahan, dessert à la rose, au litchi et à la framboise ?|Pierre Hermé|Christophe Michalak|Philippe Conticini|Cédric Grolet
+1|Quel pâtissier a fondé à Plaisir, dans les Yvelines, une école portant son nom ?|Gaston Lenôtre|Lucien Peltier|Yves Thuriès|Pierre Hermé
+2|Quel chef a fait la gloire du restaurant La Pyramide, à Vienne, dans l'Isère ?|Fernand Point|Alexandre Dumaine|André Pic|Alain Chapel
+0|Quel chef a bâti une part de sa renommée sur une purée de pommes de terre ?|Joël Robuchon|Alain Senderens|Bernard Pacaud|Michel Rostang
+1|Pour quel président Paul Bocuse créa-t-il en 1975 une soupe aux truffes noires ?|Valéry Giscard d'Estaing|Georges Pompidou|François Mitterrand|Charles de Gaulle
+1|Quel chef a obtenu trois étoiles au Louis XV, à Monte-Carlo, en 1990 ?|Alain Ducasse|Joël Robuchon|Jacques Maximin|Roger Vergé
+2|Quel romancier a publié un « Traité des excitants modernes », évoquant notamment le café ?|Balzac|Stendhal|Théophile Gautier|Eugène Sue
+1|Dans quelle ville de Côte-d'Or le chef Bernard Loiseau a-t-il fait sa renommée ?|Saulieu|Beaune|Avallon|Semur-en-Auxois
+1|Quel chef de Cancale s'est reconverti dans le commerce des épices ?|Olivier Roellinger|Patrick Jeffroy|Jacques Thorel|Christian Le Squer
