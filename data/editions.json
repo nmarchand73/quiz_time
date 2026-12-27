@@ -15,5 +15,8 @@
  "Culture geek": ["Informatique","Internet","Langages et logiciels","Intelligence artificielle","Jeux vidéo","Univers cultes"],
  "BD": ["École franco-belge","Héros et personnages","Auteurs et dessinateurs","Mangas","Comics","BD à l'écran"],
  "Séries TV": ["Avant les années 80","Années 80","Années 90","Années 2000","Années 2010-2020","4e Dimension"],
- "Dessins animés": ["Grands classiques","Années 70-80","Des années 90 à nos jours","Animation japonaise","Cinéma d'animation","Voix et génériques"]
+ "Dessins animés": ["Grands classiques","Années 70-80","Des années 90 à nos jours","Animation japonaise","Cinéma d'animation","Voix et génériques"],
+ "Chanson et musiques": ["Chanson française","Pop et rock internationaux","Classique et opéra","Jazz, blues et rap","Instruments et solfège","Musiques de films et de scène"],
+ "Les marques": ["Logos et emblèmes","Slogans et publicités","Mode et luxe","Alimentation et boissons","Auto, tech et objets","Origines et fondateurs"],
+ "Bricolage": ["Outils","Bois et matériaux","Électricité","Plomberie et chauffage","Peinture et décoration","Maçonnerie et isolation"]
 }

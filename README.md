@@ -20,7 +20,7 @@ Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs au
 
 ## Soirées à thème
 
-17 thèmes, chacun avec ses six catégories. Aux Six Phares, on en choisit un et les couleurs du plateau suivent ses catégories ; dans la Chaîne brisée, on peut en combiner plusieurs.
+20 thèmes, chacun avec ses six catégories. Aux Six Phares, on en choisit un et les couleurs du plateau suivent ses catégories ; dans la Chaîne brisée, on peut en combiner plusieurs.
 
 | Thème | Catégories |
 |---|---|

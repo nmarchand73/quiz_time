@@ -117,6 +117,17 @@ const catLabel = i => { const name = BANK.cats[BANK.qs[i][0]]; return isPack(nam
 const chosenPacks = () => !prefs.themeMode ? [] : BANK.packs.filter(n => game === 'board' ? n === (prefs.boardPack || (prefs.packs || [])[0]) : (prefs.packs || []).includes(n));
 // Pictos des catégories à thème (traits, dans un carré de 24).
 const PICTO = {
+  blason: 'M4 3h16v9c0 5-4 8-8 9-4-1-8-4-8-9zM12 7l1.400 3 3.100.4-2.300 2.100.6 3.100-2.800-1.600-2.800 1.600.6-3.100-2.300-2.100 3.100-.4z',
+  ampoule: 'M9 18h6M10 21h4M8 14.500A6 6 0 1 1 16 14.500c-1 .9-1 2-1 3.500H9c0-1.500 0-2.600-1-3.500z',
+  micro: 'M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM6 11a6 6 0 0 0 12 0M12 17v4M8 21h8',
+  guitare: 'M14 10l6-6M18 3l3 3M13 9c-2-1-4 0-4.500 2-2 0-5 1-5 4.500S6 21 9 20s3-3 3.500-4.500c2-.5 3.500-2.500 2.500-4.500zM8.500 15a1 1 0 1 0 .01 0',
+  lyre: 'M7 3c-3 5-3 11 2 13h6c5-2 5-8 2-13M9 16l-1 5h8l-1-5M10 6v10M14 6v10M8 6h8',
+  marteau: 'M13 4l7 7-3 3-7-7zM11.500 8.500L3 17l4 4 8.500-8.500M13 4c-3-2-6-1-8 1l5 2',
+  scie: 'M3 8h14l4 4v4l-2-2-2 2-2-2-2 2-2-2-2 2-2-2-2 2-2-2zM3 8v6',
+  eclair: 'M13 2L4 14h7l-1 8 9-12h-7z',
+  goutte: 'M12 3c4 5 7 8 7 12a7 7 0 0 1-14 0c0-4 3-7 7-12zM9 15a3 3 0 0 0 3 3',
+  rouleau: 'M4 4h14v6H4zM18 6h3v7h-9v3M10.500 16h3v6h-3z',
+  briques: 'M3 5h18v14H3zM3 9.500h18M3 14.500h18M9 5v4.500M15 9.500v5M9 14.500V19',
   journal: 'M4 5h13v14H5a1 1 0 0 1-1-1zM17 9h3v8.500a1.500 1.500 0 0 1-3 0M7 8h7M7 12h7M7 15.500h4',
   tele: 'M3 7h18v12H3zM8 3l4 4 4-4M8 22h8',
   mode: 'M8 4L3 7l2 5 2-1v9h10v-9l2 1 2-5-5-3c-.5 2-2 3-4 3S8.500 6 8 4z',
@@ -187,6 +198,9 @@ const PICTO = {
   palais: 'M3 21V11l3-3 3 3v3l3-8 3 8v-3l3-3 3 3v10zM12 6V2l3 1-3 1M10.500 21v-3a1.500 1.500 0 0 1 3 0v3'
 };
 const PICTO_OF = {
+  'Logos et emblèmes': 'blason', 'Slogans et publicités': 'porteVoix', 'Mode et luxe': 'mode', 'Alimentation et boissons': 'assiette', 'Auto, tech et objets': 'voiture', 'Origines et fondateurs': 'ampoule',
+  'Chanson française': 'micro', 'Pop et rock internationaux': 'guitare', 'Classique et opéra': 'lyre', 'Jazz, blues et rap': 'casque', 'Instruments et solfège': 'note', 'Musiques de films et de scène': 'clap',
+  'Outils': 'marteau', 'Bois et matériaux': 'scie', 'Électricité': 'eclair', 'Plomberie et chauffage': 'goutte', 'Peinture et décoration': 'rouleau', 'Maçonnerie et isolation': 'briques',
   'Actualités': 'journal', 'Divertissement': 'tele', 'Divertissements': 'tele', 'La vie des années 80': 'mode', 'La vie des années 90': 'mode',
   'Célébrités': 'etoile', 'En musique': 'note', "C'est du sport": 'coupe',
   'Géographie': 'globe', 'Histoire': 'sablier', 'Art et littérature': 'palette', 'Arts et littérature': 'livre',
@@ -213,6 +227,9 @@ function activeCats() {
   return new Set(BANK.cats.map((c,i) => (prefs.themeMode ? packs.includes(c) : !isPack(c) && !prefs.off.includes(c)) ? i : -1).filter(i => i >= 0));
 }
 const PACK_STYLE = {
+  'Les marques': ['#2dd4bf', 'M3 12V4h8l10 10-7 7zM7.500 8.500h.01'],
+  'Chanson et musiques': ['#ff8fab', 'M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM6 11a6 6 0 0 0 12 0M12 17v4M8 21h8'],
+  'Bricolage': ['#d9a066', 'M14 6a4.500 4.500 0 0 1 6-1l-3 3 1 2 2 1 3-3a5 5 0 0 1-7 6L8 22l-4-4 8-8a5 5 0 0 1 2-4z'],
   'Nos années 80': ['#ff5fa2', 'M3 8h18v10H3zM7 13a1.500 1.500 0 1 0 .1 0M17 13a1.500 1.500 0 1 0 .1 0M8 8l9-4'],
   'Nos années 90': ['#7ddc5a', 'M5 3h12l3 3v15H5zM8 3v6h8V3M8 21v-6h9v6'],
   'Années 2000': ['#5bc8ff', 'M8 3h8v18H8zM10 6h4M12 17.500h.1'],
@@ -327,7 +344,8 @@ const PACK_GROUPS = [
   ['Les époques', ['Nos années 80', 'Nos années 90', 'Années 2000', 'Décennie 2010-2020']],
   ['Les écrans', ['Cinéma en France', 'Séries TV', 'Disney', 'Dessins animés', 'Star Wars', 'James Bond']],
   ['L\'imaginaire', ['Science-Fiction', 'Thrillers', 'BD', 'Culture geek']],
-  ['Savoirs et plaisirs', ['Histoire de France', 'Gastronomie en France', 'Vins']]
+  ['Savoirs et plaisirs', ['Histoire de France', 'Gastronomie en France', 'Vins']],
+  ['La vie de tous les jours', ['Chanson et musiques', 'Les marques', 'Bricolage']]
 ];
 const packCount = name => BANK.qs.reduce((n, q) => n + (BANK.cats[q[0]] === name), 0);
 const packTile = (name, detail) => `<svg viewBox="0 0 24 24"><path d="${packIcon(name)}"/></svg><span><b>${name}</b><small>${detail ? BANK.sub[name].join(' · ') : packCount(name) + ' questions'}</small></span>`;

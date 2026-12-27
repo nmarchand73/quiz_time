@@ -6051,3 +6051,1206 @@
 0|Comment s'appelle le texte qui raconte l'histoire et les dialogues d'un dessin animé avant sa fabrication ?|Le scénario|Le générique|Le storyboard sonore|Le catalogue
 1|Comment appelle-t-on le dessinateur qui trace les images intermédiaires entre deux poses principales ?|L'intervalliste|Le coloriste|Le décorateur|Le cadreur
 2|Quel terme désigne le montage provisoire des dessins du storyboard avec le son, avant l'animation ?|L'animatique|Le celluloïd|Le teaser|Le layout
+=Chanson et musiques
+0|Quelle chanteuse, surnommée « la Môme », a interprété « La Vie en rose » ?|Édith Piaf|Barbara|Juliette Gréco|Dalida
+0|Quel chanteur, surnommé « le Fou chantant », a composé « La Mer » ?|Charles Trenet|Tino Rossi|Maurice Chevalier|Yves Montand
+0|Quel était le nom de scène du rockeur né Jean-Philippe Smet ?|Johnny Hallyday|Eddy Mitchell|Dick Rivers|Claude François
+0|Quel chanteur, surnommé « Cloclo », est mort en 1978 ?|Claude François|Mike Brant|Joe Dassin|Michel Berger
+0|Qui chantait « Les Champs-Élysées » ?|Joe Dassin|Michel Delpech|Michel Fugain|Enrico Macias
+0|Quel artiste d'origine arménienne a chanté « La Bohème » ?|Charles Aznavour|Gilbert Bécaud|Georges Moustaki|Serge Reggiani
+0|Quel chanteur belge a interprété « Ne me quitte pas » ?|Jacques Brel|Salvatore Adamo|Arno|Frédéric François
+0|Quel Sétois moustachu a écrit « Les Copains d'abord » ?|Georges Brassens|Léo Ferré|Jean Ferrat|Boby Lapointe
+0|Quel artiste belge a sorti l'album « Racine carrée » en 2013 ?|Stromae|Loïc Nottet|Damso|Roméo Elvis
+0|Quelle chanteuse québécoise a enregistré l'album « D'eux » ?|Céline Dion|Isabelle Boulay|Lara Fabian|Garou
+0|Quelle interprète a chanté « Joe le taxi » à 14 ans ?|Vanessa Paradis|Elsa|Alizée|Priscilla
+0|Quelle chanteuse a connu le succès avec « Moi... Lolita » en 2000 ?|Alizée|Lorie|Jenifer|Nolwenn Leroy
+0|Quel chanteur au bandana rouge a signé « Mistral gagnant » ?|Renaud|Francis Cabrel|Alain Souchon|Hubert-Félix Thiéfaine
+0|Qui a chanté « Je l'aime à mourir » ?|Francis Cabrel|Yves Duteil|Gérard Lenorman|Alain Barrière
+0|Quelle chanteuse a popularisé « Bambino » en France ?|Dalida|Sheila|Sylvie Vartan|Mireille Mathieu
+0|Quelle chanteuse est surnommée la « Demoiselle d'Avignon » ?|Mireille Mathieu|Nicole Croisille|Rika Zaraï|Michèle Torr
+0|Quel groupe a connu la gloire avec « L'Aventurier » au début des années 1980 ?|Indochine|Téléphone|Noir Désir|Niagara
+0|Quelle chanteuse a remporté la première saison de la « Star Academy » en France ?|Jenifer|Élodie Frégé|Nolwenn Leroy|Magalie Vaé
+0|Quelle chanteuse belge a triomphé avec « Balance ton quoi » ?|Angèle|Clara Luciani|Juliette Armanet|Louane
+0|Quelle vedette des années 1960, en couettes, chantait « L'école est finie » ?|Sheila|France Gall|Françoise Hardy|Chantal Goya
+1|Avec quelle chanson France Gall a-t-elle gagné l'Eurovision en 1965 ?|Poupée de cire, poupée de son|Sacré Charlemagne|Les Sucettes|Laisse tomber les filles
+1|Qui a composé la chanson qui a fait gagner France Gall à l'Eurovision ?|Serge Gainsbourg|Michel Berger|Michel Legrand|Gilbert Bécaud
+1|Quel chanteur était surnommé « Monsieur 100 000 volts » ?|Gilbert Bécaud|Claude Nougaro|Henri Salvador|Sacha Distel
+1|Quel Toulousain a chanté « Toulouse » et « Cécile, ma fille » ?|Claude Nougaro|Pierre Perret|Art Mengo|Magyd Cherfi
+1|Quelle « dame en noir » a interprété « L'Aigle noir » ?|Barbara|Juliette Gréco|Catherine Sauvage|Colette Renard
+1|Quel auteur-compositeur a chanté « Avec le temps » ?|Léo Ferré|Jean Ferrat|Georges Moustaki|Charles Dumont
+1|Qui a chanté « Le Métèque » en 1969 ?|Georges Moustaki|Enrico Macias|Herbert Pagani|Serge Lama
+1|Quel artiste a enregistré l'album « Histoire de Melody Nelson » ?|Serge Gainsbourg|Alain Bashung|Christophe|Gérard Manset
+1|Quel chanteur a sorti l'album « Fantaisie militaire » en 1998 ?|Alain Bashung|Étienne Daho|Miossec|Dominique A
+1|Quel groupe de Jean-Louis Aubert chantait « Ça (c'est vraiment toi) » ?|Téléphone|Trust|Starshooter|Bijou
+1|Quel groupe bordelais avait pour chanteur Bertrand Cantat ?|Noir Désir|Eiffel|Luke|Gamine
+1|Dans quel groupe chantait Catherine Ringer aux côtés de Fred Chichin ?|Les Rita Mitsouko|Elli et Jacno|Lilicub|Brigitte
+1|Qui a écrit la plupart des musiques de la comédie musicale « Starmania » ?|Michel Berger|Richard Cocciante|Gérard Presgurvic|Pascal Obispo
+1|Quel parolier québécois a écrit le livret de « Starmania » ?|Luc Plamondon|Gilles Vigneault|Félix Leclerc|Robert Charlebois
+1|Quel chanteur a connu le succès avec « Les Lacs du Connemara » ?|Michel Sardou|Serge Lama|Michel Delpech|Hervé Vilard
+1|Qui chantait « Pour un flirt » et « Chez Laurette » ?|Michel Delpech|Michel Fugain|Michel Polnareff|Michel Jonasz
+1|Quel chanteur aux lunettes à monture blanche a chanté « Love me, please love me » ?|Michel Polnareff|Christophe|Antoine|Nino Ferrer
+1|Qui a interprété « Aline » en 1965 ?|Christophe|Hervé Vilard|Frank Alamo|Richard Anthony
+1|Qui a chanté « Capri, c'est fini » ?|Hervé Vilard|Christian Delagrange|Alain Barrière|Romuald
+1|Quel chanteur d'origine italienne a chanté « Tombe la neige » ?|Salvatore Adamo|Frédéric François|Umberto Tozzi|Toto Cutugno
+1|Qui chantait « Le Sud » en 1975 ?|Nino Ferrer|Maxime Le Forestier|Yves Simon|Dick Annegarn
+1|Qui a chanté « San Francisco » au début des années 1970 ?|Maxime Le Forestier|Julien Clerc|Yves Simon|Yves Duteil
+1|Quel chanteur a composé « Rockollection » ?|Laurent Voulzy|Alain Souchon|Alain Chamfort|Daniel Balavoine
+1|Qui chantait « L'Aziza » en 1985 ?|Daniel Balavoine|Jean-Jacques Goldman|Philippe Lavil|Jean-Pierre Mader
+1|Quel artiste a écrit pour Céline Dion « Pour que tu m'aimes encore » ?|Jean-Jacques Goldman|Pascal Obispo|David Hallyday|Erick Benzi
+1|Quelle chanteuse a enregistré l'album « Cendres de lune » ?|Mylène Farmer|Jeanne Mas|Guesch Patti|Étienne Daho
+1|Quel compositeur a longtemps été le principal complice musical de Mylène Farmer ?|Laurent Boutonnat|Romano Musumarra|Franck Langolff|Jacques Cardona
+1|Sous quel nom est plus connu le chanteur Hervé Forneri ?|Dick Rivers|Eddy Mitchell|Frank Alamo|Long Chris
+1|Dans quel groupe Eddy Mitchell a-t-il débuté ?|Les Chaussettes noires|Les Chats sauvages|Les Pirates|Les Surfs
+1|Quelle chanteuse a connu un immense succès avec « Ella, elle l'a » ?|France Gall|Véronique Sanson|Julie Pietri|Caroline Loeb
+2|En quelle année est mort Jacques Brel ?|1978|1975|1981|1984
+2|Dans quel cimetière repose Édith Piaf ?|Père-Lachaise|Montparnasse|Montmartre|Passy
+2|Quel était le nom de naissance d'Édith Piaf ?|Gassion|Maillard|Cerdan|Lamboukas
+2|Dans quelle ville est né Charles Trenet ?|Narbonne|Sète|Perpignan|Béziers
+2|Dans quel archipel Jacques Brel est-il enterré ?|Marquises|Tuamotu|Australes|Gambier
+2|Quel chanteur est né Lucien Ginsburg ?|Serge Gainsbourg|Serge Reggiani|Serge Lama|Jean Ferrat
+2|Qui a composé la musique de « Non, je ne regrette rien » ?|Charles Dumont|Marguerite Monnot|Louiguy|Norbert Glanzberg
+2|Qui a écrit les paroles du poème devenu la chanson « Les Feuilles mortes » ?|Jacques Prévert|Raymond Queneau|Boris Vian|Louis Aragon
+2|Qui a composé la musique des « Feuilles mortes » ?|Joseph Kosma|Georges Auric|Francis Lemarque|Paul Misraki
+2|Quel écrivain est l'auteur de la chanson « Le Déserteur » ?|Boris Vian|Jacques Prévert|Raymond Queneau|Antoine Blondin
+2|Quel poète Jean Ferrat a-t-il abondamment mis en musique ?|Louis Aragon|Paul Éluard|Robert Desnos|René Char
+2|Quel chansonnier du XIXe siècle tenait le cabaret Le Mirliton à Montmartre ?|Aristide Bruant|Théodore Botrel|Jean-Baptiste Clément|Xavier Privas
+2|Qui a écrit les paroles du « Temps des cerises » ?|Jean-Baptiste Clément|Eugène Pottier|Aristide Bruant|Pierre Dupont
+2|Dans quelle salle parisienne Gilbert Bécaud a-t-il déchaîné le public en 1954 ?|L'Olympia|Bobino|L'Alhambra|La Salle Pleyel
+2|Quel directeur a relancé l'Olympia en 1954 ?|Bruno Coquatrix|Eddie Barclay|Jacques Canetti|Johnny Stark
+2|Quel découvreur de talents dirigeait le cabaret des Trois Baudets ?|Jacques Canetti|Bruno Coquatrix|Eddie Barclay|Lucien Morisse
+2|Quelle chanson de Charles Trenet célèbre la route des vacances vers le Midi ?|Nationale 7|Douce France|Boum|Y'a d'la joie
+0|Quel groupe de Liverpool réunissait John, Paul, George et Ringo ?|Les Beatles|Les Rolling Stones|Les Kinks|Les Who
+0|Quel artiste est surnommé « le King » du rock'n'roll ?|Elvis Presley|Chuck Berry|Buddy Holly|Little Richard
+0|Quel chanteur est surnommé le « Roi de la pop » ?|Michael Jackson|Prince|George Michael|Justin Timberlake
+0|Quelle chanteuse est surnommée la « Reine de la pop » ?|Madonna|Cyndi Lauper|Kylie Minogue|Britney Spears
+0|Qui était le chanteur du groupe Queen ?|Freddie Mercury|Brian May|Roger Taylor|David Bowie
+0|Quel groupe suédois a chanté « Waterloo » et « Dancing Queen » ?|ABBA|Roxette|Europe|Ace of Base
+0|Qui est le chanteur des Rolling Stones ?|Mick Jagger|Keith Richards|Rod Stewart|Roger Daltrey
+0|Quel chanteur jamaïcain a popularisé le reggae avec les Wailers ?|Bob Marley|Jimmy Cliff|Burning Spear|Gregory Isaacs
+0|Quelle chanteuse britannique a sorti les albums « 19 », « 21 » et « 25 » ?|Adele|Amy Winehouse|Duffy|Lily Allen
+0|Quelle chanteuse originaire de la Barbade a chanté « Umbrella » ?|Rihanna|Beyoncé|Shakira|Alicia Keys
+0|Quelle chanteuse colombienne a chanté « Waka Waka » ?|Shakira|Jennifer Lopez|Gloria Estefan|Karol G
+0|Quel chanteur et pianiste britannique à lunettes a composé « Rocket Man » ?|Elton John|Billy Joel|Phil Collins|Rod Stewart
+0|Quel groupe irlandais a pour chanteur Bono ?|U2|The Cranberries|Simple Minds|The Script
+0|Dans quel groupe Beyoncé a-t-elle débuté ?|Destiny's Child|TLC|En Vogue|The Pussycat Dolls
+0|Quel chanteur britannique a sorti l'album « ÷ (Divide) » ?|Ed Sheeran|Sam Smith|Harry Styles|James Blunt
+0|Quel groupe de filles a chanté « Wannabe » ?|Spice Girls|All Saints|Sugababes|Little Mix
+0|Quelle chanteuse américaine a intitulé un album « 1989 » ?|Taylor Swift|Katy Perry|Miley Cyrus|Ariana Grande
+0|Quel duo casqué français a sorti l'album « Discovery » ?|Daft Punk|Justice|Air|Cassius
+0|Quelle chanteuse excentrique a chanté « Poker Face » ?|Lady Gaga|Katy Perry|Nicki Minaj|Kesha
+0|Quel groupe australien a pour guitariste Angus Young, en tenue d'écolier ?|AC/DC|INXS|Midnight Oil|Airbourne
+1|Quel album des Beatles montre les quatre musiciens sur un passage piéton ?|Abbey Road|Revolver|Let It Be|Rubber Soul
+1|Qui était le batteur des Beatles lors de leur succès mondial ?|Ringo Starr|Pete Best|Charlie Watts|Keith Moon
+1|Quel album de Michael Jackson, paru en 1982, contient « Billie Jean » ?|Thriller|Bad|Off the Wall|Dangerous
+1|Quel producteur a réalisé l'album « Thriller » ?|Quincy Jones|Phil Spector|George Martin|Nile Rodgers
+1|Quel groupe a enregistré « The Dark Side of the Moon » ?|Pink Floyd|Genesis|Yes|Deep Purple
+1|Quel groupe a enregistré le morceau « Stairway to Heaven » ?|Led Zeppelin|Black Sabbath|The Who|Cream
+1|Quel groupe américain a chanté « Hotel California » ?|Eagles|The Doors|America|Toto
+1|Quel était le chanteur du groupe The Doors ?|Jim Morrison|Jimi Hendrix|Iggy Pop|Lou Reed
+1|Quel groupe grunge de Seattle avait pour chanteur Kurt Cobain ?|Nirvana|Pearl Jam|Soundgarden|Alice in Chains
+1|Quel artiste a créé le personnage de Ziggy Stardust ?|David Bowie|Marc Bolan|Bryan Ferry|Alice Cooper
+1|Quel artiste de Minneapolis a chanté « Purple Rain » ?|Prince|Lenny Kravitz|Rick James|Terence Trent D'Arby
+1|Quel groupe a chanté « Sultans of Swing » ?|Dire Straits|Supertramp|The Police|Fleetwood Mac
+1|Qui chantait et jouait de la basse dans le groupe The Police ?|Sting|Stewart Copeland|Andy Summers|Mark King
+1|Quel album de Fleetwood Mac, sorti en 1977, est le plus célèbre ?|Rumours|Tusk|Mirage|Tango in the Night
+1|Quel album d'AC/DC a été le premier publié après la mort de Bon Scott ?|Back in Black|For Those About to Rock|Powerage|Let There Be Rock
+1|Quel duo a chanté « The Sound of Silence » ?|Simon and Garfunkel|The Everly Brothers|Hall and Oates|Peter and Gordon
+1|Quelle chanteuse a enregistré l'album « Back to Black » ?|Amy Winehouse|Joss Stone|Duffy|Estelle
+1|Quel groupe norvégien a chanté « Take On Me » ?|a-ha|Alphaville|Modern Talking|Europe
+1|Quel groupe allemand a chanté « Wind of Change » ?|Scorpions|Rammstein|Helloween|Accept
+1|Qui chantait « I Will Survive » en 1978 ?|Gloria Gaynor|Donna Summer|Diana Ross|Sister Sledge
+1|Quel groupe de frères a signé les tubes de « La Fièvre du samedi soir » ?|Bee Gees|Jackson Five|Osmonds|Isley Brothers
+1|Quel chanteur jouait aussi de la batterie dans Genesis ?|Phil Collins|Peter Gabriel|Mike Rutherford|Tony Banks
+1|Quel groupe britannique, mené par Chris Martin, a chanté « Yellow » ?|Coldplay|Keane|Travis|Snow Patrol
+1|Quels frères formaient le noyau du groupe Oasis ?|Les Gallagher|Les Davies|Les Followill|Les Hanson
+1|Quel chanteur canadien a signé « Hallelujah » ?|Leonard Cohen|Neil Young|Gordon Lightfoot|Bryan Adams
+1|Quel chanteur américain a reçu le prix Nobel de littérature en 2016 ?|Bob Dylan|Bruce Springsteen|Paul Simon|Patti Smith
+1|Qui est surnommé « The Boss » ?|Bruce Springsteen|Bob Seger|Tom Petty|John Mellencamp
+1|Quel groupe a chanté « Zombie » avec Dolores O'Riordan ?|The Cranberries|The Corrs|Garbage|Texas
+1|Quel duo britannique formait George Michael avec Andrew Ridgeley ?|Wham!|Erasure|Yazoo|Pet Shop Boys
+1|Quel Sud-Coréen a déclenché un phénomène mondial avec « Gangnam Style » ?|Psy|Rain|G-Dragon|Jungkook
+2|En quelle année les Beatles se sont-ils officiellement séparés ?|1970|1968|1972|1974
+2|Quel était le producteur attitré des Beatles ?|George Martin|Brian Epstein|Phil Spector|Glyn Johns
+2|Qui était le manager des Beatles, mort en 1967 ?|Brian Epstein|Allen Klein|Andrew Loog Oldham|Peter Grant
+2|Dans quelle ville allemande les Beatles ont-ils fait leurs armes avant la gloire ?|Hambourg|Berlin|Cologne|Francfort
+2|Dans quel club de Liverpool les Beatles se sont-ils fait connaître ?|Cavern Club|Marquee|Crawdaddy|UFO Club
+2|Quel studio de Memphis a vu débuter Elvis Presley ?|Sun Records|Stax|Chess|Motown
+2|Dans quelle ville Berry Gordy a-t-il fondé le label Motown ?|Détroit|Chicago|Memphis|Philadelphie
+2|En quelle année a eu lieu le festival de Woodstock ?|1969|1967|1970|1972
+2|En quelle année s'est tenu le concert Live Aid ?|1985|1983|1987|1990
+2|Quel guitariste des Rolling Stones est mort en 1969 ?|Brian Jones|Mick Taylor|Bill Wyman|Ian Stewart
+2|Quel était le vrai nom de famille de Freddie Mercury ?|Bulsara|Mistry|Kapadia|Dubash
+2|Sur quelle île est né Freddie Mercury ?|Zanzibar|Maurice|Ceylan|Chypre
+2|Quel était le premier single de Kate Bush, classé numéro 1 au Royaume-Uni ?|Wuthering Heights|Babooshka|Running Up That Hill|The Man with the Child
+2|Quel artiste a conçu la pochette à la banane du premier album du Velvet Underground ?|Andy Warhol|Roy Lichtenstein|Peter Blake|Keith Haring
+2|Quelle chanson a été le premier clip diffusé sur MTV en 1981 ?|Video Killed the Radio Star|Bohemian Rhapsody|Money for Nothing|Sledgehammer
+2|Quel groupe a enregistré l'album « London Calling » ?|The Clash|Sex Pistols|The Jam|The Damned
+2|Quel groupe allemand pionnier de l'électronique a sorti « Autobahn » ?|Kraftwerk|Tangerine Dream|Can|Neu!
+0|Quel compositeur est devenu sourd tout en continuant à composer ?|Beethoven|Mozart|Haydn|Schubert
+0|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Corelli|Albinoni|Scarlatti
+0|Quel enfant prodige né à Salzbourg a composé « La Flûte enchantée » ?|Mozart|Haydn|Liszt|Schubert
+0|Qui a composé l'opéra « Carmen » ?|Georges Bizet|Jules Massenet|Charles Gounod|Léo Delibes
+0|Quel Russe a composé le ballet « Le Lac des cygnes » ?|Tchaïkovski|Stravinsky|Prokofiev|Borodine
+0|Qui a composé le célèbre « Boléro » créé en 1928 ?|Maurice Ravel|Claude Debussy|Erik Satie|Paul Dukas
+0|Qui a composé l'« Ode à la joie », devenue hymne européen ?|Ludwig van Beethoven|Richard Wagner|Johannes Brahms|Franz Schubert
+0|Quel compositeur autrichien est célèbre pour « Le Beau Danube bleu » ?|Johann Strauss fils|Franz Lehár|Joseph Haydn|Gustav Mahler
+0|Quel compositeur polonais a surtout écrit pour le piano, avec valses et nocturnes ?|Frédéric Chopin|Franz Liszt|Robert Schumann|Karol Szymanowski
+0|Qui a composé « La Traviata » ?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Gaetano Donizetti
+0|Comment appelle-t-on la personne qui dirige un orchestre ?|Le chef d'orchestre|Le premier violon|Le soliste|Le répétiteur
+0|Quelle est la voix féminine la plus aiguë ?|Soprano|Mezzo-soprano|Alto|Contralto
+0|Quelle est la voix masculine la plus grave ?|Basse|Baryton|Ténor|Contre-ténor
+0|Quelle cantatrice grecque était surnommée « la Divine » ?|Maria Callas|Renata Tebaldi|Montserrat Caballé|Joan Sutherland
+0|Quel ténor italien barbu chantait aux côtés de Domingo et Carreras ?|Luciano Pavarotti|Andrea Bocelli|Enrico Caruso|Beniamino Gigli
+0|Qui a composé « Le Carnaval des animaux » ?|Camille Saint-Saëns|Francis Poulenc|Gabriel Fauré|Darius Milhaud
+0|Quel conte musical de Prokofiev associe chaque personnage à un instrument ?|Pierre et le Loup|Casse-Noisette|L'Apprenti sorcier|Ma mère l'Oye
+0|Dans quelle ville italienne se trouve le théâtre de la Scala ?|Milan|Naples|Venise|Rome
+0|De quel pays Johann Sebastian Bach était-il originaire ?|Allemagne|Autriche|Pays-Bas|Suisse
+0|Quel architecte a construit l'opéra parisien inauguré en 1875 ?|Charles Garnier|Victor Baltard|Gustave Eiffel|Eugène Viollet-le-Duc
+1|Dans quel opéra de Rossini entend-on l'air « Largo al factotum » ?|Le Barbier de Séville|La Pie voleuse|La Cenerentola|Guillaume Tell
+1|Qui a composé « La Bohème », « Tosca » et « Madame Butterfly » ?|Puccini|Verdi|Leoncavallo|Mascagni
+1|Quel compositeur a fondé le festival de Bayreuth ?|Richard Wagner|Richard Strauss|Anton Bruckner|Carl Maria von Weber
+1|Combien d'opéras compte le cycle « L'Anneau du Nibelung » ?|Quatre|Trois|Cinq|Six
+1|De quel opéra de Verdi est tiré le chœur des esclaves hébreux ?|Nabucco|Aïda|Ernani|Macbeth
+1|Quel opéra de Verdi se déroule dans l'Égypte des pharaons ?|Aïda|Otello|Rigoletto|Falstaff
+1|Dans quel opéra de Puccini entend-on l'air « Nessun dorma » ?|Turandot|Tosca|Manon Lescaut|Gianni Schicchi
+1|Dans « La Flûte enchantée » de Mozart, comment s'appelle l'oiseleur ?|Papageno|Tamino|Monostatos|Sarastro
+1|Qui a composé l'opéra « Don Giovanni » ?|Mozart|Salieri|Gluck|Cimarosa
+1|Quelle œuvre Mozart a-t-il laissée inachevée à sa mort ?|Le Requiem|La Messe du couronnement|La symphonie Jupiter|Les Noces de Figaro
+1|Comment surnomme-t-on la 6e symphonie de Beethoven ?|La Pastorale|L'Héroïque|La Pathétique|L'Italienne
+1|Quel surnom porte la 9e symphonie de Dvořák ?|Du Nouveau Monde|La Résurrection|La Titan|L'Écossaise
+1|Qui a composé « Le Messie », avec son célèbre Alléluia ?|Haendel|Bach|Purcell|Telemann
+1|Quel compositeur a écrit les « Concertos brandebourgeois » ?|Bach|Haendel|Vivaldi|Buxtehude
+1|Qui a composé les « Gymnopédies » ?|Erik Satie|Gabriel Fauré|Claude Debussy|Reynaldo Hahn
+1|Quel compositeur français a écrit « La Mer », trois esquisses symphoniques ?|Claude Debussy|Maurice Ravel|Vincent d'Indy|Albert Roussel
+1|Qui a composé « Le Sacre du printemps » ?|Stravinsky|Bartók|Prokofiev|Chostakovitch
+1|Dans quel ballet de Tchaïkovski danse la Fée Dragée ?|Casse-Noisette|La Belle au bois dormant|Le Lac des cygnes|La Fille mal gardée
+1|Quel compositeur français a écrit la « Symphonie fantastique » ?|Hector Berlioz|César Franck|Édouard Lalo|Ernest Chausson
+1|Qui a composé l'opérette « La Vie parisienne » ?|Jacques Offenbach|Franz Lehár|André Messager|Charles Lecocq
+1|Qui a composé l'opéra « Faust » créé à Paris en 1859 ?|Charles Gounod|Ambroise Thomas|Hector Berlioz|Jacques Halévy
+1|Quel compositeur hongrois a écrit les « Rhapsodies hongroises » pour piano ?|Franz Liszt|Béla Bartók|Zoltán Kodály|Ernő Dohnányi
+1|Quel compositeur a écrit la « Marche nuptiale » du « Songe d'une nuit d'été » ?|Mendelssohn|Wagner|Schumann|Weber
+1|Quel Norvégien a composé la musique de « Peer Gynt » ?|Edvard Grieg|Jean Sibelius|Carl Nielsen|Niels Gade
+1|Quel compositeur tchèque a écrit « La Moldau » ?|Smetana|Dvořák|Janáček|Martinů
+1|Qui a composé « Les Planètes » ?|Gustav Holst|Edward Elgar|Benjamin Britten|Ralph Vaughan Williams
+1|Quel compositeur de la cour de Louis XIV a collaboré avec Molière ?|Lully|Rameau|Couperin|Charpentier
+1|Comment appelle-t-on un air chanté seul par un soliste dans un opéra ?|Une aria|Un récitatif|Un leitmotiv|Une ouverture
+1|Comment nomme-t-on le texte d'un opéra ?|Le livret|La partition|Le conducteur|Le programme
+1|Quel compositeur a écrit plus de cent symphonies, dont « Les Adieux » ?|Joseph Haydn|Mozart|Michael Haydn|Boccherini
+2|Quel est le titre de l'unique opéra de Beethoven ?|Fidelio|Egmont|Euryanthe|Genoveva
+2|Quel compositeur italien du début du XVIIe siècle a écrit « L'Orfeo » ?|Monteverdi|Palestrina|Cavalli|Gesualdo
+2|Dans quelle ville Johann Sebastian Bach a-t-il été cantor à Saint-Thomas ?|Leipzig|Weimar|Dresde|Eisenach
+2|Quel catalogue numérote les œuvres de Mozart ?|Köchel|Deutsch|Hoboken|Ryom
+2|Sous quel surnom connaît-on la 8e symphonie de Schubert ?|L'Inachevée|La Tragique|La Grande|La Rhénane
+2|Qui a composé les « Tableaux d'une exposition » pour piano ?|Moussorgski|Rimski-Korsakov|Balakirev|Glinka
+2|Quel compositeur a orchestré les « Tableaux d'une exposition » en 1922 ?|Ravel|Debussy|Dukas|Roussel
+2|Quel était le surnom du compositeur Antonio Vivaldi ?|Le Prêtre roux|Le Cygne de Pesaro|Le Père de la symphonie|Le Diable du violon
+2|Quel compositeur était surnommé « le Cygne de Pesaro » ?|Rossini|Bellini|Donizetti|Verdi
+2|Pour quel pianiste manchot Ravel a-t-il écrit le Concerto pour la main gauche ?|Paul Wittgenstein|Alfred Cortot|Ricardo Viñes|Arthur Rubinstein
+2|En quelle année l'Opéra Bastille a-t-il été inauguré ?|1989|1981|1995|2000
+2|Quel opéra de Debussy est tiré d'une pièce de Maeterlinck ?|Pelléas et Mélisande|Ariane et Barbe-Bleue|Lakmé|Thaïs
+2|Qui a composé l'opéra « Lakmé » et son « duo des fleurs » ?|Léo Delibes|Jules Massenet|Édouard Lalo|Emmanuel Chabrier
+2|Qui a composé l'opéra « Werther » ?|Jules Massenet|Charles Gounod|Ambroise Thomas|Camille Saint-Saëns
+2|Quel compositeur a écrit l'opéra « Boris Godounov » ?|Moussorgski|Tchaïkovski|Borodine|Chostakovitch
+2|Quelle femme compositrice et pianiste était l'épouse de Robert Schumann ?|Clara Schumann|Fanny Mendelssohn|Cécile Chaminade|Louise Farrenc
+2|Quel compositeur finlandais a écrit « Finlandia » ?|Jean Sibelius|Einojuhani Rautavaara|Carl Nielsen|Hugo Alfvén
+0|Quel trompettiste et chanteur à la voix rauque a chanté « What a Wonderful World » ?|Louis Armstrong|Dizzy Gillespie|Ray Charles|Nat King Cole
+0|Quel pianiste et chanteur aveugle a popularisé « Georgia on My Mind » ?|Ray Charles|Fats Domino|Little Richard|Count Basie
+0|Dans quelle ville de Louisiane le jazz est-il né ?|La Nouvelle-Orléans|Baton Rouge|Lafayette|Shreveport
+0|Quel genre musical tire son nom d'une expression anglaise évoquant le cafard ?|Le blues|Le swing|La soul|Le gospel
+0|Quel chant religieux afro-américain signifie « évangile » en anglais ?|Le gospel|Le spiritual jazz|La soul|Le doo-wop
+0|Quel rappeur marseillais fait partie du groupe IAM ?|Akhenaton|Kool Shen|JoeyStarr|Oxmo Puccino
+0|Quel groupe de rap a été formé par Kool Shen et JoeyStarr ?|Suprême NTM|IAM|Assassin|Sniper
+0|De quelle ville vient le groupe de rap IAM ?|Marseille|Lyon|Toulouse|Montpellier
+0|Quel rappeur français a chanté « Caroline » ?|MC Solaar|Doc Gynéco|Passi|Ménélik
+0|Quel rappeur de Detroit est aussi connu comme « Slim Shady » ?|Eminem|50 Cent|Kanye West|Dr. Dre
+0|Comment appelle-t-on celui qui mixe les disques en soirée ou sur scène ?|Le DJ|Le MC|Le beatboxer|Le toaster
+0|Comment appelle-t-on l'art d'imiter une batterie avec la bouche ?|Le beatbox|Le scat|Le slam|Le yodel
+0|Comment appelle-t-on le chant en onomatopées improvisées du jazz ?|Le scat|Le slam|Le beatbox|Le riff
+0|Quel slameur français, qui marche avec une béquille, a sorti « Midi 20 » ?|Grand Corps Malade|Abd al Malik|Gaël Faye|Kery James
+0|Quel guitariste de blues surnommait sa guitare « Lucille » ?|B. B. King|Muddy Waters|Buddy Guy|Albert King
+0|Quel rappeur a formé le duo Casseurs Flowters avec Gringe ?|Orelsan|Nekfeu|Vald|Lomepal
+0|Quelle chanteuse est surnommée la « reine de la soul » ?|Aretha Franklin|Tina Turner|Diana Ross|Whitney Houston
+0|Quel duo de rap est formé par les frères Ademo et N.O.S ?|PNL|Bigflo et Oli|The Shin Sekaï|Djadja et Dinaz
+0|Quel duo de frères toulousains forme un groupe de rap très populaire ?|Bigflo et Oli|PNL|Casseurs Flowters|Columbine
+0|Quel instrument joue principalement le jazzman Sidney Bechet, auteur de « Petite Fleur » ?|Saxophone soprano|Trombone à coulisse|Contrebasse|Batterie
+1|Quel guitariste manouche jouait avec le Quintette du Hot Club de France ?|Django Reinhardt|Biréli Lagrène|Stochelo Rosenberg|Sacha Distel
+1|Quel violoniste accompagnait Django Reinhardt au Hot Club de France ?|Stéphane Grappelli|Jean-Luc Ponty|Didier Lockwood|Yehudi Menuhin
+1|Quel trompettiste a enregistré l'album « Kind of Blue » ?|Miles Davis|Chet Baker|Clifford Brown|Freddie Hubbard
+1|Quel saxophoniste a enregistré « A Love Supreme » ?|John Coltrane|Sonny Rollins|Stan Getz|Dexter Gordon
+1|Quel saxophoniste était surnommé « Bird » ?|Charlie Parker|Lester Young|Coleman Hawkins|Ben Webster
+1|Quel chef d'orchestre et pianiste était surnommé « Duke » ?|Ellington|Basie|Goodman|Hines
+1|Quel clarinettiste était surnommé le « roi du swing » ?|Benny Goodman|Artie Shaw|Woody Herman|Buddy DeFranco
+1|Quelle chanteuse de jazz était surnommée « Lady Day » ?|Billie Holiday|Ella Fitzgerald|Sarah Vaughan|Nina Simone
+1|Quelle chanteuse de jazz était surnommée la « First Lady of Song » ?|Ella Fitzgerald|Dinah Washington|Carmen McRae|Peggy Lee
+1|Quelle chanteuse et pianiste a popularisé « My Baby Just Cares for Me » ?|Nina Simone|Billie Holiday|Etta James|Shirley Horn
+1|Quel tromboniste dirigeait l'orchestre célèbre pour « In the Mood » ?|Glenn Miller|Tommy Dorsey|Kai Winding|Jack Teagarden
+1|Quel pianiste a enregistré le célèbre « The Köln Concert » ?|Keith Jarrett|Herbie Hancock|Chick Corea|Bill Evans
+1|Quel quartette a enregistré « Take Five » ?|Dave Brubeck Quartet|Modern Jazz Quartet|Bill Evans Trio|Gerry Mulligan Quartet
+1|Quel trompettiste se reconnaissait à ses joues gonflées et son pavillon coudé ?|Dizzy Gillespie|Miles Davis|Roy Eldridge|Lee Morgan
+1|Quelle musique d'origine brésilienne a fusionné avec le jazz grâce à Stan Getz ?|La bossa-nova|Le tango|La salsa|Le mambo
+1|Quel bluesman est associé à la légende d'un pacte avec le diable à un carrefour ?|Robert Johnson|Son House|Lead Belly|Skip James
+1|Quel bluesman de Chicago a chanté « Hoochie Coochie Man » ?|Muddy Waters|Howlin' Wolf|John Lee Hooker|Elmore James
+1|Quel État américain donne son nom au blues rural du « Delta » ?|Mississippi|Alabama|Géorgie|Texas
+1|Combien de mesures compte la grille de blues la plus classique ?|12|8|16|24
+1|Quel artiste soul était surnommé le « Godfather of Soul » ?|James Brown|Otis Redding|Wilson Pickett|Marvin Gaye
+1|Qui a chanté « (Sittin' On) The Dock of the Bay » ?|Otis Redding|Sam Cooke|Percy Sledge|Al Green
+1|Qui a enregistré l'album « What's Going On » en 1971 ?|Marvin Gaye|Stevie Wonder|Curtis Mayfield|Isaac Hayes
+1|Quel groupe a chanté « Rapper's Delight » en 1979 ?|The Sugarhill Gang|Run-DMC|Public Enemy|Beastie Boys
+1|Dans quel quartier de New York le hip-hop est-il né ?|Le Bronx|Harlem|Brooklyn|Le Queens
+1|Quel groupe de rap américain a repris « Walk This Way » avec Aerosmith ?|Run-DMC|Public Enemy|Beastie Boys|N.W.A
+1|Quel rappeur californien a enregistré « All Eyez on Me » ?|2Pac|Snoop Dogg|Ice Cube|The Notorious B.I.G.
+1|Quel membre du Secteur Ä a sorti « Première Consultation » ?|Doc Gynéco|Stomy Bugsy|Passi|Calbo
+1|De quel groupe Booba faisait-il partie avec Ali ?|Lunatic|Ärsenik|La Rumeur|Fonky Family
+1|Quel rappeur et auteur a sorti l'album « Les Étoiles vagabondes » ?|Nekfeu|Lomepal|Vald|Georgio
+1|Quelle rappeuse française a chanté « Dans ma bulle » comme titre d'album ?|Diam's|Keny Arkana|Sté Strausz|Shay
+2|Quel pianiste de jazz français était atteint de la maladie des os de verre ?|Michel Petrucciani|Martial Solal|Michel Graillier|René Urtreger
+2|Quel écrivain français, trompettiste, fréquentait les caves de Saint-Germain ?|Boris Vian|Raymond Queneau|Jacques Prévert|Jean Genet
+2|Quel pianiste de jazz a composé « 'Round Midnight » ?|Thelonious Monk|Bud Powell|Art Tatum|Oscar Peterson
+2|Quel contrebassiste a composé « Goodbye Pork Pie Hat » ?|Charles Mingus|Ron Carter|Ray Brown|Paul Chambers
+2|Quel style des années 1940 Charlie Parker et Gillespie ont-ils créé ?|Le be-bop|Le cool jazz|Le free jazz|Le dixieland
+2|Quel saxophoniste a lancé le mouvement avec l'album « Free Jazz » ?|Ornette Coleman|Albert Ayler|Eric Dolphy|Archie Shepp
+2|Qui a composé « Rhapsody in Blue » ?|George Gershwin|Cole Porter|Irving Berlin|Aaron Copland
+2|Quel pianiste est considéré comme un maître du ragtime avec « Maple Leaf Rag » ?|Scott Joplin|Jelly Roll Morton|James P. Johnson|Fats Waller
+2|Quelle chanteuse était surnommée « l'impératrice du blues » ?|Bessie Smith|Ma Rainey|Big Mama Thornton|Mamie Smith
+2|Quelle chanteuse a créé en 1939 « Strange Fruit », titre dénonçant les lynchages ?|Billie Holiday|Bessie Smith|Lena Horne|Mahalia Jackson
+2|Quelle station balnéaire accueille le festival « Jazz à Juan » ?|Juan-les-Pins|Sanary-sur-Mer|Saint-Raphaël|Cassis
+2|Quelle petite ville du Gers accueille un célèbre festival de jazz ?|Marciac|Condom|Mirande|Lectoure
+2|Dans quelle ville suisse se tient un célèbre festival de jazz fondé en 1967 ?|Montreux|Lugano|Locarno|Nyon
+2|Quel fameux club de Harlem a vu jouer Duke Ellington à la fin des années 1920 ?|Cotton Club|Birdland|Village Vanguard|Blue Note
+2|Quel label de jazz a été fondé à New York par Alfred Lion ?|Blue Note|Verve|Prestige|Impulse!
+2|Quel pionnier du hip-hop a fondé la Zulu Nation ?|Afrika Bambaataa|Grandmaster Flash|Kool Herc|KRS-One
+2|Quel DJ d'origine jamaïcaine est considéré comme le père du hip-hop ?|Kool Herc|Grandmaster Flash|Grand Wizzard Theodore|DJ Premier
+0|Combien de cordes a un violon ?|Quatre|Cinq|Six|Sept
+0|Combien de cordes a une guitare classique ?|Six|Huit|Dix|Douze
+0|Combien de notes différentes porte la gamme de do majeur, sans répéter le do ?|Sept|Cinq|Huit|Douze
+0|Quelle note vient juste après « mi » dans la gamme ?|Fa|Sol|Ré|La
+0|Sur quoi écrit-on les notes de musique ?|La portée|La tablature|La coulisse|Le chevalet
+0|Combien de lignes compte une portée ?|5|4|6|7
+0|Quel instrument à clavier possède des touches noires et blanches et des cordes frappées ?|Le piano|L'orgue|Le célesta|Le xylophone
+0|Quel instrument à vent possède une coulisse ?|Le trombone|La trompette|Le cor|Le tuba
+0|Dans quelle famille d'instruments classe-t-on la clarinette ?|Les bois|Les cuivres|Les cordes|Les percussions
+0|Quel instrument à lames de bois se frappe avec des mailloches ?|Le xylophone|Le vibraphone|Le glockenspiel|Le carillon
+0|Avec quel accessoire frotte-t-on les cordes d'un violoncelle ?|L'archet|Le médiator|Le plectre|Le diapason
+0|Quel instrument à soufflet est associé aux bals musette ?|L'accordéon|L'harmonica|La cornemuse|La vielle à roue
+0|Quel petit instrument à vent se tient entre les lèvres et se glisse dans la poche ?|L'harmonica|L'ocarina|Le flageolet|Le mirliton
+0|Quel instrument à poche d'air symbolise l'Écosse ?|La cornemuse|La bombarde|Le biniou|La harpe
+0|Quel grand instrument triangulaire se joue en pinçant ses cordes des deux mains ?|La harpe|La lyre|La cithare|La balalaïka
+0|Quelle clé est aussi appelée « clé de violon » ?|La clé de sol|La clé de fa|La clé d'ut|La clé de ré
+0|Quel appareil bat la mesure à un tempo réglable ?|Le métronome|Le diapason|L'accordeur|Le chronomètre
+0|Quel instrument comporte une caisse claire, une grosse caisse et des cymbales ?|La batterie|Les timbales|Les congas|Le djembé
+0|Quel signe indique un moment sans son dans une partition ?|Le silence|La liaison|Le point d'orgue|La reprise
+0|Quel petit instrument à quatre cordes est originaire d'Hawaï dans sa forme connue ?|Le ukulélé|La mandoline|Le banjo|Le charango
+1|Quelle altération élève une note d'un demi-ton ?|Le dièse|Le bémol|Le bécarre|Le point
+1|Quel signe annule l'effet d'un dièse ou d'un bémol ?|Le bécarre|Le soupir|Le coulé|Le trille
+1|Combien de noires vaut une ronde ?|Quatre|Deux|Huit|Trois
+1|Quelle figure de note vaut la moitié d'une noire ?|La croche|La blanche|La double croche|La ronde
+1|Comment s'appelle le silence équivalent à la durée d'une noire ?|Le soupir|La pause|La demi-pause|Le demi-soupir
+1|Que signifie l'indication « forte » ?|Jouer fort|Jouer vite|Jouer lié|Jouer lentement
+1|Que signifie « piano » comme nuance sur une partition ?|Jouer doucement|Jouer détaché|Jouer au piano|Jouer en ralentissant
+1|Que signifie l'indication « crescendo » ?|Augmenter le volume|Accélérer le tempo|Baisser le volume|Ralentir peu à peu
+1|Quel terme italien désigne un tempo très rapide ?|Presto|Adagio|Largo|Andante
+1|Quel terme italien désigne des notes jouées courtes et détachées ?|Staccato|Legato|Sostenuto|Glissando
+1|Comment appelle-t-on trois notes ou plus jouées ensemble ?|Un accord|Un arpège|Un intervalle|Une gamme
+1|Comment nomme-t-on un accord dont les notes sont jouées l'une après l'autre ?|Un arpège|Un trémolo|Un unisson|Un canon
+1|Comment appelle-t-on l'intervalle de huit degrés entre deux notes de même nom ?|L'octave|La quinte|La quarte|La tierce
+1|Quel objet métallique en forme de fourche sert à donner une note de référence ?|Le diapason|Le métronome|Le sillet|Le capodastre
+1|Quel instrument à vent donne généralement le la à l'orchestre symphonique ?|Le hautbois|La flûte|La trompette|La clarinette
+1|Combien de touches compte un piano moderne standard ?|88|76|85|96
+1|Combien de cordes compte une basse électrique classique ?|4|3|5|7
+1|Quel instrument à anche a été inventé par un Belge au XIXe siècle ?|Le saxophone|Le basson|La clarinette|Le cor anglais
+1|Quel est le plus grave des instruments à archet de l'orchestre ?|La contrebasse|Le violoncelle|L'alto|La viole d'amour
+1|Quel instrument à archet est légèrement plus grand que le violon ?|L'alto|Le violoncelle|La contrebasse|La pochette
+1|Quel instrument africain en forme de calice se joue à mains nues ?|Le djembé|La kora|Le balafon|La sanza
+1|Quelle harpe-luth d'Afrique de l'Ouest est jouée par les griots ?|La kora|Le balafon|Le djembé|Le ngoma
+1|De quel pays vient le sitar ?|Inde|Iran|Turquie|Chine
+1|De quel pays est originaire le bandonéon ?|Allemagne|Argentine|Italie|Uruguay
+1|Dans quelle région française joue-t-on traditionnellement le biniou ?|Bretagne|Auvergne|Provence|Alsace
+1|Quel tambour allongé accompagne le galoubet en Provence ?|Le tambourin|Le bodhrán|La derbouka|La timbale
+1|Quel instrument électronique se joue sans le toucher ?|Le thérémine|Le synthétiseur|Les ondes Martenot|Le mellotron
+1|Quel est le nom du mouvement rapide et répété entre deux notes voisines ?|Le trille|Le vibrato|Le portamento|Le rubato
+1|Quelle mesure à trois temps est typique de la valse ?|3/4|2/4|4/4|5/4
+1|Comment appelle-t-on la petite pièce avec laquelle on gratte les cordes d'une guitare ?|Le médiator|Le capodastre|Le sillet|La mentonnière
+2|Combien d'altérations constitutives compte la tonalité de do majeur ?|Aucune|Une|Deux|Trois
+2|Quelle est la tonalité relative mineure de do majeur ?|La mineur|Mi mineur|Ré mineur|Do mineur
+2|Quelle altération unique porte l'armure de sol majeur ?|Fa dièse|Si bémol|Do dièse|Sol dièse
+2|Quel Allemand a mis au point au XIXe siècle le système de clés de la flûte moderne ?|Theobald Boehm|Johann Denner|Wilhelm Heckel|Heinrich Stölzel
+2|Quel Italien est considéré comme l'inventeur du piano vers 1700 ?|Cristofori|Stradivari|Amati|Guarneri
+2|Dans quelle ville italienne travaillait le luthier Stradivarius ?|Crémone|Brescia|Mantoue|Vérone
+2|Quel moine du XIe siècle est à l'origine du nom des notes de la gamme ?|Guido d'Arezzo|Grégoire le Grand|Pérotin|Boèce
+2|Par quelle syllabe désignait-on autrefois la note « do » ?|Ut|Om|Ré bémol|Sa
+2|Dans le système anglo-saxon, quelle lettre désigne la note do ?|C|A|D|G
+2|Quelle fréquence est la référence internationale du la du diapason ?|440 Hz|432 Hz|415 Hz|466 Hz
+2|Comment s'appelle l'intervalle qui compte trois tons entiers ?|Le triton|La sixte|La septième|La neuvième
+2|Quel terme désigne la souplesse rythmique où l'on « vole » du temps ?|Rubato|Ostinato|Vivace|Tutti
+2|Quel signe prolonge librement la durée d'une note ?|Le point d'orgue|La liaison|L'accent|Le gruppetto
+2|Comment nomme-t-on l'ensemble formé de deux violons, un alto et un violoncelle ?|Un quatuor à cordes|Un quintette|Un trio à cordes|Un octuor
+2|Comment s'appelle la petite pièce de bois qui transmet la vibration à la caisse du violon ?|Le chevalet|La volute|La touche|Le cordier
+2|Comment appelle-t-on le petit cylindre de bois placé à l'intérieur d'un violon ?|L'âme|Le cœur|La cheville|Le tasseau
+0|Qui a composé la musique de la saga « Star Wars » ?|John Williams|Hans Zimmer|James Horner|Alan Silvestri
+0|Quel requin de cinéma est annoncé par deux notes inquiétantes ?|Les Dents de la mer|Peur bleue|Piranhas|Orca
+0|Quel dessin animé Disney contient la chanson « Libérée, délivrée » ?|La Reine des neiges|Raiponce|Vaiana|Rebelle
+0|Dans quel Disney entend-on « Hakuna Matata » ?|Le Roi lion|Le Livre de la jungle|Tarzan|Aladdin
+0|Dans quel Disney l'ours Baloo chante-t-il « Il en faut peu pour être heureux » ?|Le Livre de la jungle|Robin des Bois|Frère des ours|Les Aristochats
+0|Dans quel dessin animé entend-on « Sous l'océan » ?|La Petite Sirène|Le Monde de Nemo|Vaiana|Luca
+0|Quelle gouvernante au parapluie chante « Supercalifragilisticexpialidocious » ?|Mary Poppins|Nanny McPhee|Madame Doubtfire|Maria von Trapp
+0|Quelle chanteuse interprète « My Heart Will Go On » pour « Titanic » ?|Céline Dion|Whitney Houston|Mariah Carey|Toni Braxton
+0|Quel film de 2004 raconte un pensionnat où un surveillant crée une chorale ?|Les Choristes|La Cage aux rossignols|La Famille Bélier|Les Héritiers
+0|Quel film met en scène un jeune boxeur au son d'une fanfare triomphale de Bill Conti ?|Rocky|Raging Bull|Ali|Creed
+0|Quelle comédie musicale met en scène Quasimodo et Esméralda ?|Notre-Dame de Paris|Les Misérables|Le Roi Soleil|Les Dix Commandements
+0|Quel film musical avec John Travolta et Olivia Newton-John se passe au lycée ?|Grease|Footloose|Hairspray|Fame
+0|Quelle saga de sorcier s'ouvre sur le thème « Hedwig's Theme » ?|Harry Potter|Le Seigneur des anneaux|Narnia|Les Animaux fantastiques
+0|Quel héros archéologue a une célèbre marche composée par John Williams ?|Indiana Jones|Benjamin Gates|Allan Quatermain|Rick O'Connell
+0|Quelle comédie musicale tirée d'ABBA se déroule sur une île grecque ?|Mamma Mia!|Chicago|Cats|Hair
+0|Quel agent secret a un thème musical joué à la guitare électrique depuis 1962 ?|James Bond|Ethan Hunt|OSS 117|Jason Bourne
+0|Dans quel film de pirates entend-on les thèmes du capitaine Jack Sparrow ?|Pirates des Caraïbes|Hook|L'Île aux pirates|Master and Commander
+0|Quel film français de 2014 met en scène une jeune chanteuse dans une famille sourde ?|La Famille Bélier|Les Choristes|La Môme|Divines
+0|Quel film d'animation Pixar se déroule pendant la fête des morts au Mexique ?|Coco|Soul|Encanto|Luca
+0|Dans quel film un extraterrestre pointe son doigt lumineux, sur une musique de John Williams ?|E.T.|Alien|Abyss|Cocoon
+1|Quel compositeur italien a signé la musique de « Il était une fois dans l'Ouest » ?|Ennio Morricone|Nino Rota|Riz Ortolani|Luis Bacalov
+1|Qui a composé la musique du film « Le Parrain » ?|Nino Rota|Ennio Morricone|Pino Donaggio|Stelvio Cipriani
+1|Qui a composé la musique des « Parapluies de Cherbourg » ?|Michel Legrand|Georges Delerue|Francis Lai|Michel Magne
+1|Quel réalisateur a tourné « Les Demoiselles de Rochefort » ?|Jacques Demy|François Truffaut|Claude Lelouch|Louis Malle
+1|Qui a composé la musique d'« Un homme et une femme » ?|Francis Lai|Michel Legrand|Philippe Sarde|Pierre Barouh
+1|Quel compositeur a signé la musique des « Aventures de Rabbi Jacob » ?|Vladimir Cosma|Raymond Lefèvre|Claude Bolling|Michel Magne
+1|Qui a composé la musique d'« Amélie Poulain » ?|Yann Tiersen|Alexandre Desplat|Bruno Coulais|René Aubry
+1|Qui a composé la musique des « Choristes » ?|Bruno Coulais|Éric Serra|Armand Amar|Gabriel Yared
+1|Quel musicien a composé la musique du « Grand Bleu » ?|Éric Serra|Jean-Michel Jarre|Vangelis|Gabriel Yared
+1|Quel compositeur grec a signé la musique des « Chariots de feu » ?|Vangelis|Mikis Theodorakis|Manos Hadjidakis|Yanni
+1|Quel compositeur a signé la musique d'« Inception » et d'« Interstellar » ?|Hans Zimmer|Danny Elfman|Michael Giacchino|Howard Shore
+1|Qui a composé la musique de la trilogie « Le Seigneur des anneaux » ?|Howard Shore|James Newton Howard|Harry Gregson-Williams|Patrick Doyle
+1|Quel compositeur est le complice habituel de Tim Burton ?|Danny Elfman|Carter Burwell|Thomas Newman|Mark Mothersbaugh
+1|Quel compositeur a écrit la partition de « Psychose » d'Alfred Hitchcock ?|Bernard Herrmann|Franz Waxman|Miklós Rózsa|Dimitri Tiomkin
+1|Qui a composé la musique de « Titanic » de James Cameron ?|James Horner|Alan Menken|Brad Fiedel|Jerry Goldsmith
+1|Quel musicien japonais compose pour les films de Hayao Miyazaki ?|Joe Hisaishi|Ryuichi Sakamoto|Yoko Kanno|Kenji Kawai
+1|Quel compositeur a signé les chansons de « La Petite Sirène » et « Aladdin » ?|Alan Menken|Randy Newman|Phil Collins|Richard Sherman
+1|Qui chante la bande originale de « Tarzan » de Disney en version originale ?|Phil Collins|Elton John|Sting|Peter Gabriel
+1|Dans quel film de Stanley Kubrick entend-on « Ainsi parlait Zarathoustra » ?|2001, l'Odyssée de l'espace|Orange mécanique|Barry Lyndon|Shining
+1|Quel morceau de Wagner accompagne l'attaque d'hélicoptères d'« Apocalypse Now » ?|La Chevauchée des Walkyries|L'ouverture de Tannhäuser|La marche de Siegfried|Le Vaisseau fantôme
+1|Quelle comédie musicale transpose « Roméo et Juliette » parmi des bandes de New York ?|West Side Story|Guys and Dolls|Rent|On the Town
+1|Quelle comédie musicale d'Andrew Lloyd Webber met en scène des chats ?|Cats|Evita|Starlight Express|Sunset Boulevard
+1|Quel film musical avec Gene Kelly contient une célèbre danse sous l'averse ?|Chantons sous la pluie|Un Américain à Paris|Tous en scène|Brigadoon
+1|Dans quel film Julie Andrews incarne-t-elle Maria, gouvernante en Autriche ?|La Mélodie du bonheur|Victor Victoria|Millie|Darling Lili
+1|Quelle comédie musicale est adaptée d'un roman de Victor Hugo avec Jean Valjean ?|Les Misérables|L'Homme qui rit|Le Comte de Monte-Cristo|Le Rouge et le Noir
+1|Quel film de 2016 de Damien Chazelle réunit Ryan Gosling et Emma Stone ?|La La Land|Whiplash|Babylon|The Greatest Showman
+1|Quel film de Milos Forman raconte la rivalité entre Salieri et un génie ?|Amadeus|Farinelli|Immortal Beloved|Impromptu
+1|Quelle actrice incarne Édith Piaf dans « La Môme » ?|Marion Cotillard|Audrey Tautou|Sylvie Testud|Ludivine Sagnier
+1|Quel acteur incarne Freddie Mercury dans « Bohemian Rhapsody » ?|Rami Malek|Taron Egerton|Sacha Baron Cohen|Ben Whishaw
+1|Quelle chanson du film « Flashdance » a remporté l'Oscar ?|What a Feeling|Maniac|Footloose|Fame
+2|Qui a composé la musique de « Jules et Jim » et du « Mépris » ?|Georges Delerue|Maurice Jarre|Antoine Duhamel|Joseph Kosma
+2|Quel Français a composé la musique de « Lawrence d'Arabie » ?|Maurice Jarre|Georges Delerue|Michel Legrand|Georges Auric
+2|Qui a composé la musique de « La Belle et la Bête » de Jean Cocteau ?|Georges Auric|Arthur Honegger|Francis Poulenc|Jacques Ibert
+2|Quel compositeur a remporté un Oscar pour « The Grand Budapest Hotel » ?|Alexandre Desplat|Ludovic Bource|Gabriel Yared|Philippe Rombi
+2|Quel Français a obtenu un Oscar pour la musique de « The Artist » ?|Ludovic Bource|Alexandre Desplat|Nathaniel Méchaly|Rob
+2|Qui a composé la musique du « Patient anglais » ?|Gabriel Yared|Rachel Portman|Maurice Jarre|Zbigniew Preisner
+2|Quel compositeur a signé le thème à la cithare du « Troisième Homme » ?|Anton Karas|Max Steiner|Malcolm Arnold|Erich Korngold
+2|Qui a composé la musique d'« Autant en emporte le vent » ?|Max Steiner|Alfred Newman|Franz Waxman|Victor Young
+2|Quel film de 1927 est souvent présenté comme le premier long métrage parlant et chantant ?|Le Chanteur de jazz|Metropolis|L'Aurore|Broadway Melody
+2|Dans quel film Judy Garland chante-t-elle « Over the Rainbow » ?|Le Magicien d'Oz|Une étoile est née|Parade de printemps|Le Chant du Missouri
+2|Qui a composé la musique de la comédie musicale « My Fair Lady » ?|Frederick Loewe|Richard Rodgers|Jerry Herman|Cole Porter
+2|Quel Allemand a composé la musique de « L'Opéra de quat'sous » avec Brecht ?|Kurt Weill|Hanns Eisler|Paul Dessau|Paul Hindemith
+2|Quel duo a écrit les chansons de « La Mélodie du bonheur » ?|Rodgers et Hammerstein|Lerner et Loewe|Kander et Ebb|George et Ira Gershwin
+2|Quel cabaret du boulevard de Clichy, ouvert en 1889, est célèbre pour le French cancan ?|Le Moulin-Rouge|Le Lido|Les Folies Bergère|Le Crazy Horse
+2|Quel film de Luchino Visconti fait entendre l'Adagietto de la 5e symphonie de Mahler ?|Mort à Venise|Le Guépard|Senso|Les Damnés
+2|Quel concerto de Mozart est rendu célèbre par le film « Out of Africa » ?|Le concerto pour clarinette|Le concerto pour flûte et harpe|Le concerto pour basson|Le concerto pour cor n° 4
+=Les marques
+0|Quel animal figure sur le logo de Lacoste ?|Un crocodile|Un lézard|Un dragon|Un caméléon
+0|Quel fruit croqué sert d'emblème à la firme d'ordinateurs de Cupertino ?|Une pomme|Une poire|Une pêche|Une cerise
+0|Combien d'anneaux entrelacés compte le logo d'Audi ?|Quatre|Trois|Cinq|Six
+0|Quel animal cabré orne le logo de Ferrari ?|Un cheval|Un taureau|Un lion|Un cerf
+0|Quel animal apparaît sur le logo des automobiles Peugeot ?|Un lion|Un tigre|Un aigle|Un loup
+0|Comment s'appelle le logo en forme de virgule de Nike ?|Le swoosh|Le splash|Le dash|Le flash
+0|Combien de bandes caractérisent le logo d'Adidas ?|Trois|Deux|Quatre|Cinq
+0|Quelle lettre jaune en forme d'arches représente McDonald's ?|Un M|Un W|Un N|Un U
+0|Quel animal bondissant figure sur le logo de Puma ?|Un félin|Un kangourou|Un dauphin|Un lièvre
+0|Quel animal figurait sur le logo historique du réseau social Twitter ?|Un oiseau bleu|Un poisson rouge|Un papillon vert|Un chat noir
+0|Quelle couleur domine le logo de la marque Coca-Cola ?|Le rouge|Le bleu|Le vert|Le jaune
+0|Quelle mascotte faite de pneus empilés représente Michelin ?|Bibendum|Pneumax|Rondouillard|Gommix
+0|Quel animal mauve est l'emblème du chocolat Milka ?|Une vache|Une chèvre|Une marmotte|Une brebis
+0|Quel animal hilare et rouge figure sur les boîtes d'un célèbre fromage fondu ?|Une vache|Une souris|Un cochon|Un âne
+0|Quel animal est la mascotte des piles Duracell ?|Un lapin rose|Un ours brun|Un castor gris|Un singe jaune
+0|Quel animal est représenté sur le logo de Jaguar ?|Un félin bondissant|Un aigle en vol|Un serpent dressé|Un bélier chargeant
+0|Quel animal figure sur le logo de Lamborghini ?|Un taureau|Un rhinocéros|Un sanglier|Un bison
+0|Quelle forme géométrique est le logo de Mitsubishi ?|Trois losanges|Trois cercles|Deux triangles|Quatre carrés
+0|Quel coquillage sert de logo à la compagnie pétrolière Shell ?|Une coquille Saint-Jacques|Une coquille d'escargot|Une moule ouverte|Une huître fermée
+0|Quel animal figure sur le logo de la marque de couvre-chefs Kangol ?|Un kangourou|Un koala|Un ornithorynque|Un émeu
+1|Quelle sirène apparaît sur le logo de Starbucks ?|Une sirène à deux queues|Une sirène à trois têtes|Une sirène tenant un trident|Une sirène assise sur un rocher
+1|Que représente le logo en forme d'étoile à trois branches ?|Mercedes-Benz|Volvo|Chrysler|Opel
+1|Quelle constellation d'étoiles figure sur le logo de Subaru ?|Les Pléiades|La Grande Ourse|Orion|La Croix du Sud
+1|Quel est le symbole figurant sur le logo de la marque suédoise Volvo ?|Le signe du fer|Le signe du cuivre|Un trident nordique|Une rune viking
+1|Quel animal tient lieu de logo à la marque de vêtements Le Coq Sportif ?|Un coq|Un aigle|Un paon|Un faisan
+1|Quelle marque de vêtements a pour logo un joueur de polo à cheval ?|Ralph Lauren|Tommy Hilfiger|Gant|Fred Perry
+1|Quel végétal figure sur le logo de la marque Fred Perry ?|Une couronne de laurier|Une feuille d'érable|Un brin de muguet|Un trèfle
+1|Quelle mascotte au foulard rouge orne les paquets de Kellogg's Frosties ?|Tony le tigre|Coco le singe|Léo le lion|Pico le toucan
+1|Quel oiseau est la mascotte des céréales Froot Loops ?|Un toucan|Un perroquet|Un colibri|Un pélican
+1|Quel personnage moustachu à nœud papillon illustre les boîtes de chips Pringles ?|Mr. P|Sir Chips|Lord Crunch|Père Patate
+1|Quel animal figure sur le logo de la maroquinerie Longchamp ?|Un cheval au galop|Un lévrier qui court|Un cerf qui brame|Un héron qui pêche
+1|Quel animal figure sur le logo du rhum Bacardi ?|Une chauve-souris|Un perroquet|Une tortue|Un crocodile
+1|Que porte autour du cou le lapin doré de Lindt ?|Un ruban et un grelot|Une écharpe à pois|Un nœud papillon noir|Une médaille d'argent
+1|Quel signe distinctif la marque Steiff place-t-elle à l'oreille de ses peluches ?|Un bouton métallique|Une petite couronne|Une plume rouge|Un anneau de bois
+1|Avec une croix rouge, quelle créature figure sur le logo d'Alfa Romeo ?|Un serpent|Un lion|Un aigle|Un cygne
+1|Quel animal est représenté sur le logo de la marque Abarth ?|Un scorpion|Un frelon|Un crabe|Un cobra
+1|Quel animal figure sur le logo du constructeur Porsche, au centre du blason ?|Un cheval cabré|Un ours debout|Un lion couronné|Un griffon
+1|Quelle figure ailée figure sur le capot des Rolls-Royce ?|Spirit of Ecstasy|La Victoire de Samothrace|L'Ange de la Route|La Dame au Flambeau
+1|Quel oiseau est le logo de l'éditeur de livres de poche britannique Penguin ?|Un manchot|Une chouette|Un cormoran|Un macareux
+1|Quel animal illustre le logo de la chaîne de télévision et studio de cinéma MGM ?|Un lion rugissant|Un tigre assis|Un aigle planant|Un cheval ailé
+1|Qu'est-ce qui entoure la montagne sur le logo des studios Paramount ?|Des étoiles|Des anneaux|Des flambeaux|Des colombes
+1|Quelle est la couleur de la boîte emblématique du joaillier Tiffany ?|Un bleu turquoise|Un rouge carmin|Un vert sapin|Un violet prune
+1|De quelle couleur est la boîte emblématique de la maison Hermès ?|Orange|Ivoire|Bordeaux|Marine
+1|Quel est l'emblème de la marque de stylos Montblanc ?|Une étoile blanche arrondie|Une flèche argentée|Un sommet triangulaire|Un flocon à huit branches
+1|Quelle forme a le clip emblématique des stylos Parker ?|Une flèche|Une plume|Une lance|Un éclair
+1|Quel oiseau de Nouvelle-Zélande a donné son nom à une marque de cirage ?|Le kiwi|L'émeu|Le kakapo|Le weka
+1|Quel animal est l'emblème de la marque d'outils et vêtements John Deere ?|Un cerf|Un bison|Un élan|Un bélier
+1|Quel oiseau figure sur le logo du site de voyages Tripadvisor ?|Une chouette|Une mouette|Un toucan|Une cigogne
+1|Quel personnage sert de mascotte au système mobile Android ?|Un petit robot vert|Un extraterrestre bleu|Un fantôme blanc|Un lutin orange
+1|Quel animal figure sur le logo de la Caisse d'Épargne ?|Un écureuil|Une fourmi|Un castor|Une abeille
+2|Selon la légende de la marque, que représentent les chevrons de Citroën ?|Des dents d'engrenage|Des galons militaires|Des toits alpins|Des vagues stylisées
+2|Quel dessinateur a créé le logo de la sucette Chupa Chups en 1969 ?|Salvador Dalí|Joan Miró|Pablo Picasso|Andy Warhol
+2|Quelle étudiante a dessiné en 1971 le logo en forme de virgule de Nike ?|Carolyn Davidson|Susan Kare|Paula Scher|Ruth Ansel
+2|Qui a dessiné le célèbre logo « I love NY » ?|Milton Glaser|Paul Rand|Saul Bass|Raymond Loewy
+2|Quel graphiste a conçu le logo à rayures horizontales d'IBM ?|Paul Rand|Saul Bass|Otl Aicher|Massimo Vignelli
+2|Quel designer franco-américain a redessiné le logo de Shell en 1971 ?|Raymond Loewy|Charles Eames|Philippe Starck|Roger Tallon
+2|Quel artiste de l'art optique a dessiné le losange de Renault de 1972 ?|Victor Vasarely|Yves Klein|Jean Dubuffet|Fernand Léger
+2|Quel affichiste a créé le premier Bibendum avec les frères Michelin ?|O'Galop|Savignac|Cappiello|Cassandre
+2|Quel affichiste a dessiné la vache Monsavon ?|Raymond Savignac|Hervé Morvan|Paul Colin|Jules Chéret
+2|Quel illustrateur a donné son visage à La Vache qui rit dans les années 1920 ?|Benjamin Rabier|Poulbot|Caran d'Ache|Albert Dubout
+2|Quel personnage de la mythologie grecque figure sur le logo de Versace ?|Méduse|Circé|Athéna|Pandore
+2|Quel animal figurait sur le premier logo de la marque Nokia au XIXe siècle ?|Un poisson|Un renne|Un ours|Un corbeau
+2|Quel personnage figurait sur le tout premier logo d'Apple en 1976 ?|Isaac Newton|Guillaume Tell|Galilée|Léonard de Vinci
+2|Que représente le logo actuel d'Unilever, adopté en 2004 ?|Un U formé de petites icônes|Un globe entouré d'épis|Une goutte d'huile dorée|Un savon en forme d'étoile
+2|Quel graphiste a dessiné le logo FedEx qui cache une flèche entre deux lettres ?|Lindon Leader|Rob Janoff|Paula Scher|Saul Bass
+2|Qui a dessiné la pomme croquée aux bandes colorées d'Apple en 1977 ?|Rob Janoff|Jony Ive|Ronald Wayne|Hartmut Esslinger
+2|Que trouve-t-on caché dans la montagne du logo Toblerone ?|Un ours dressé|Un aigle royal|Un chamois bondissant|Un edelweiss
+0|Quelle marque clame « Just do it » ?|Nike|Reebok|Asics|New Balance
+0|Quel chocolat est annoncé par « Un peu de douceur dans un monde de brutes » ?|Lindt|Poulain|Côte d'Or|Suchard
+0|Complétez le slogan de L'Oréal : « Parce que vous le… »|Valez bien|Méritez|Voulez bien|Savez bien
+0|Quelle boisson « donne des ailes » selon son slogan ?|Red Bull|Monster|Burn|Orangina
+0|Quelle enseigne proclame « Venez comme vous êtes » ?|McDonald's|Quick|KFC|Burger King
+0|Complétez : « Carglass répare, Carglass… »|remplace|répare encore|rassure|protège
+0|Quelle marque disait « Des pâtes, des pâtes, oui, mais des… » ?|Panzani|Lustucru|Barilla|Rivoire et Carret
+0|Quelle friandise « fond dans la bouche, pas dans la main » ?|M&M's|Smarties|Maltesers|Michoko
+0|Quel biscuit chocolaté accompagne « Have a break » dans les publicités ?|Kit Kat|Twix|Lion|Bounty
+0|Complétez : « Haribo, c'est beau la vie, pour les grands et les… »|petits|gourmands|enfants|sportifs
+0|Complétez le slogan chanté d'un opticien : « On est fou d'… »|Afflelou|Atol|Optical Center|Alain Mikli
+0|Quelle compagnie pétrolière invitait à « mettre un tigre dans votre moteur » ?|Esso|Shell|Total|BP
+0|Quel dessert lacté a pour refrain « On se lève tous pour… » ?|Danette|Flanby|La Laitière|Mamie Nova
+0|Quelle marque de soda pétillant invite à « Secouer » sa bouteille pour mélanger la pulpe ?|Orangina|Fanta|Sprite|Oasis
+0|Quelle eau est associée à la publicité des bébés qui font du patin à roulettes ?|Evian|Vittel|Volvic|Contrex
+0|Quelle mousse à raser ou marque de rasoirs vante « La perfection au masculin » ?|Gillette|Wilkinson|Bic|Braun
+0|Complétez la réclame : « Du pain, du vin, du… »|Boursin|Camembert|Munster|Reblochon
+0|Complétez le célèbre slogan : « Un Mars, et ça… »|repart|redémarre|recommence|remarche
+0|Quels personnages animent les publicités d'Oasis depuis la fin des années 2000 ?|Des fruits|Des légumes|Des glaçons|Des bonbons
+0|Quel personnage chauve et musclé représente un célèbre nettoyant ménager ?|M. Propre|M. Net|M. Muscle|M. Brillant
+1|Quel constructeur a utilisé la signature « Motion & Emotion » ?|Peugeot|Renault|Fiat|Seat
+1|Quelle marque automobile allemande dit « Das Auto » dans ses publicités des années 2000 ?|Volkswagen|Opel|BMW|Audi
+1|Quel constructeur a popularisé la formule « Vorsprung durch Technik » ?|Audi|Porsche|Mercedes-Benz|BMW
+1|Quelle marque au losange a lancé « Des voitures à vivre » ?|Renault|Citroën|Peugeot|Fiat
+1|Complétez le slogan de Leroy Merlin des années 2000 : « Et vos envies prennent… »|vie|forme|corps|racine
+1|Quelle enseigne de distribution dit « Positiver » dans son slogan ?|Carrefour|Auchan|Intermarché|Casino
+1|Quelle enseigne de supermarchés est celle des « Mousquetaires » ?|Intermarché|Système U|Cora|Match
+1|Complétez : « Darty, le contrat de… »|confiance|service|qualité|garantie
+1|Quelle enseigne s'est présentée comme « agitateur de curiosité » ?|La Fnac|Cultura|Virgin Megastore|Gibert Joseph
+1|Quelle compagnie veut « faire du ciel le plus bel endroit de la terre » ?|Air France|Corsair|Air Inter|UTA
+1|Quelle banque se disait « La banque d'un monde qui change » ?|BNP Paribas|Société Générale|Crédit Agricole|LCL
+1|Quelle banque affirme que « le bon sens a de l'avenir » ?|Crédit Agricole|Crédit Mutuel|Banque Populaire|La Banque Postale
+1|Quelle mutuelle a pour ritournelle « Zéro tracas, zéro blabla » ?|MMA|Maif|Macif|Matmut
+1|Quel constructeur se présente en anglais comme « The Ultimate Driving Machine » ?|BMW|Lexus|Jaguar|Cadillac
+1|Quelle marque disait « Impossible is nothing » ?|Adidas|Puma|Reebok|Umbro
+1|Quelle marque d'électronique avait pour slogan « Connecting People » ?|Nokia|Motorola|Siemens|Alcatel
+1|Quelle marque informatique a lancé la campagne « Think different » ?|Apple|IBM|Dell|Microsoft
+1|Quelle marque de cartes bancaires dit « Il y a certaines choses qui ne s'achètent pas » ?|Mastercard|Visa|American Express|Diners Club
+1|Quelle marque d'électronique a eu pour devise « Sense and simplicity » ?|Philips|Panasonic|Sharp|Toshiba
+1|Quelle chaîne de restauration dit « Finger lickin' good » ?|KFC|Subway|Domino's|Pizza Hut
+1|Quelle marque de café met en scène un acteur qui demande « What else ? »|Nespresso|Senseo|Lavazza|Tassimo
+1|Quel acteur est l'égérie de ces publicités « What else ? » ?|George Clooney|Brad Pitt|Matt Damon|Hugh Grant
+1|Quel soda invitait à « obéir à sa soif » (« Obey your thirst ») ?|Sprite|7Up|Mountain Dew|Dr Pepper
+1|Quelle marque de sport a adopté la devise « Forever Faster » ?|Puma|Asics|Mizuno|Brooks
+1|Quel affichiste a dessiné la réclame « Dubo, Dubon, Dubonnet » ?|Cassandre|Savignac|Cappiello|Mucha
+1|Quelle enseigne de distribution a pour slogan « La vie, la vraie » ?|Auchan|Cora|Casino|Monoprix
+1|Quelle bière danoise se dit « probablement » la meilleure du monde ?|Carlsberg|Tuborg|Faxe|Ceres
+1|Quelle marque d'électroménager promettait « Moulinex libère la… » ?|femme|maison|cuisine|famille
+1|Quelle entreprise de pneus dit « La puissance n'est rien sans maîtrise » ?|Pirelli|Goodyear|Dunlop|Bridgestone
+1|Quel constructeur japonais a pour slogan « Zoom-Zoom » ?|Mazda|Nissan|Suzuki|Honda
+2|Quel publicitaire français a cosigné le slogan « La force tranquille » de 1981 ?|Jacques Séguéla|Marcel Bleustein-Blanchet|Philippe Michel|Maurice Lévy
+2|Qui a fondé l'agence de publicité Publicis en 1926 ?|Marcel Bleustein-Blanchet|Jacques Séguéla|Jean Mineur|Bernard Brochand
+2|Quel personnage d'animation lance son piolet dans les réclames de cinéma françaises ?|Le petit mineur|Le petit ramoneur|Le petit forgeron|Le petit bûcheron
+2|En 1981, après avoir enlevé le haut, que promettait d'ôter Myriam sur les affiches ?|Le bas|Ses lunettes|Son chapeau|Ses gants
+2|Pour quelle société d'affichage fut créée la campagne avec Myriam en 1981 ?|Avenir|Decaux|Giraudy|Dauphin
+2|Quel réalisateur a tourné le spot « 1984 » pour le Macintosh ?|Ridley Scott|James Cameron|David Lynch|Steven Spielberg
+2|Quel cinéaste a réalisé la publicité « Égoïste » de Chanel en 1990 ?|Jean-Paul Goude|Luc Besson|Jean-Jacques Annaud|Étienne Chatiliez
+2|Quelle chanteuse enfermée dans une cage siffle dans la publicité Coco de Chanel ?|Vanessa Paradis|Charlotte Gainsbourg|Mylène Farmer|Elsa
+2|Quel réalisateur de « La vie est un long fleuve tranquille » vient de la publicité ?|Étienne Chatiliez|Patrice Leconte|Claude Zidi|Francis Veber
+2|Quelle enseigne de chaussures disait « Il faudrait être fou pour dépenser plus » ?|Eram|André|Minelli|La Halle
+2|Pour quelle marque de machines à laver la « mère Denis » a-t-elle fait de la publicité ?|Vedette|Brandt|Thomson|Laden
+2|Quelle boisson était vantée comme ayant la couleur de l'alcool sans en être ?|Canada Dry|Champomy|Gini|Pschitt
+2|Quelle boisson se disait « La plus chaude des boissons froides » ?|Gini|Schweppes|Ricqlès|Pschitt
+2|Quel photographe a signé les campagnes marquantes de Benetton dans les années 1990 ?|Oliviero Toscani|Helmut Newton|Richard Avedon|David LaChapelle
+2|Qui a composé l'opéra « Lakmé », dont un duo illustre les pubs de British Airways ?|Léo Delibes|Georges Bizet|Jules Massenet|Charles Gounod
+2|Quel slogan historique a lancé le diamant De Beers en 1947 ?|Un diamant est éternel|Un diamant dit tout|L'amour se taille|Brillez pour toujours
+2|Quel artiste a popularisé les boîtes de soupe Campbell dans ses toiles de 1962 ?|Andy Warhol|Roy Lichtenstein|Jasper Johns|Keith Haring
+0|Quelle couturière française a créé la célèbre « petite robe noire » ?|Coco Chanel|Jeanne Lanvin|Nina Ricci|Sonia Rykiel
+0|Quel numéro porte le plus célèbre parfum de Chanel ?|Le 5|Le 7|Le 9|Le 3
+0|Quelles initiales forment le monogramme de Louis Vuitton ?|LV|VL|LU|LN
+0|Quelle maison est célèbre pour son carré de soie ?|Hermès|Gucci|Prada|Fendi
+0|De quel pays est originaire la maison Gucci ?|Italie|France|Espagne|Suisse
+0|Quel vêtement en toile bleue a fait la célébrité de Levi's ?|Le jean|Le blouson|La salopette courte|Le bermuda
+0|Quelle marque est célèbre pour ses montres suisses avec une couronne ?|Rolex|Omega|Longines|Tissot
+0|De quel pays vient la marque de vêtements colorés Desigual ?|Espagne|Portugal|Italie|Brésil
+0|Quelle marque de chaussures est connue pour ses bottes en caoutchouc françaises ?|Aigle|Palladium|Kickers|Mephisto
+0|Quelle maison a lancé le sac « Kelly » ?|Hermès|Chanel|Céline|Lanvin
+0|Quelle marque signe des chaussures de luxe à semelle rouge ?|Louboutin|Jimmy Choo|Manolo Blahnik|Roger Vivier
+0|Quel créateur français est connu pour la marinière et le parfum en buste ?|Jean Paul Gaultier|Thierry Mugler|Christian Lacroix|Claude Montana
+0|Quelle marque de montres suisses colorées en plastique est née en 1983 ?|Swatch|Casio|Festina|Lip
+0|De quel pays vient la marque de vêtements Benetton ?|Italie|Allemagne|Suède|Portugal
+0|De quel pays vient l'enseigne de mode H&M ?|Suède|Danemark|Norvège|Pays-Bas
+0|De quel pays vient l'enseigne Zara ?|Espagne|Argentine|Mexique|Grèce
+0|Quelle marque est célèbre pour ses chaussures en toile à semelle vulcanisée et étoile ?|Converse|Vans|Keds|Superga
+0|Quelle marque est réputée pour ses lunettes de soleil « Aviator » ?|Ray-Ban|Oakley|Vuarnet|Persol
+0|Quel maroquinier français est connu pour le sac pliable « Le Pliage » ?|Longchamp|Lancel|Le Tanneur|Lamarthe
+0|Quel sac Hermès porte le nom d'une chanteuse et actrice née à Londres ?|Le Birkin|Le Kelly|Le Constance|L'Evelyne
+1|En quelle année Christian Dior a-t-il présenté son « New Look » ?|1947|1937|1957|1967
+1|Quel couturier a créé le smoking pour femme en 1966 ?|Yves Saint Laurent|Pierre Cardin|André Courrèges|Hubert de Givenchy
+1|Quelle créatrice britannique est associée au mouvement punk ?|Vivienne Westwood|Mary Quant|Stella McCartney|Zandra Rhodes
+1|Quelle créatrice londonienne a popularisé la mini-jupe dans les années 1960 ?|Mary Quant|Laura Ashley|Jean Muir|Barbara Hulanicki
+1|Quel créateur a longtemps dirigé la mode chez Chanel à partir de 1983 ?|Karl Lagerfeld|John Galliano|Gianfranco Ferré|Claude Montana
+1|Quelle actrice est indissociable des robes d'Hubert de Givenchy ?|Audrey Hepburn|Grace Kelly|Marilyn Monroe|Brigitte Bardot
+1|Quel tissu écossais à carreaux beige est la signature de Burberry ?|Le check|Le tweed|Le madras|Le vichy
+1|Quel manteau imperméable est la pièce emblématique de Burberry ?|Le trench-coat|Le duffle-coat|Le caban|La parka
+1|Quelle maison italienne doit sa renommée au nylon de ses sacs dans les années 1980 ?|Prada|Valentino|Armani|Trussardi
+1|Quel créateur italien est célèbre pour ses vestes déstructurées et le film « American Gigolo » ?|Giorgio Armani|Gianni Versace|Nino Cerruti|Valentino
+1|Quelle marque danoise est connue pour ses bracelets à breloques ?|Pandora|Swarovski|Agatha|Thomas Sabo
+1|De quel pays vient le cristallier Swarovski ?|Autriche|Belgique|Tchéquie|Allemagne
+1|Quelle manufacture de montres est associée à la mission Apollo 11 ?|Omega|Breitling|TAG Heuer|Zenith
+1|Quel joaillier français a créé le bracelet « Love » ?|Cartier|Boucheron|Chaumet|Mauboussin
+1|Quelle marque française de chaussures pour enfants a un nom évoquant le coup de pied ?|Kickers|Shoepy|Babybotte|Start-Rite
+1|Quel couturier espagnol, maître de la coupe, a fermé sa maison en 1968 ?|Balenciaga|Paco Rabanne|Fortuny|Pertegaz
+1|Quel couturier a fait des robes en plaques de métal dans les années 1960 ?|Paco Rabanne|Louis Féraud|Guy Laroche|Jacques Heim
+1|Quel parfum mythique est lancé par Guerlain en 1925 ?|Shalimar|Arpège|Joy|Miss Dior
+1|Quelle maison a lancé le parfum « Arpège » en 1927 ?|Lanvin|Patou|Worth|Rochas
+1|Quelle marque américaine a lancé dans les années 1930 le slip à ouverture en Y ?|Jockey|Hanes|Champion|Fruit of the Loom
+1|Quelle marque de collants a pour indicatif un air composé par Lalo Schifrin ?|Dim|Well|Le Bourget|Gerbe
+1|Quelle marque de mode porte le nom d'un des Trois Petits Cochons ?|Naf Naf|Kookaï|Morgan|Etam
+1|Quelle marque est connue pour ses doudounes née près de Grenoble en 1952 ?|Moncler|Millet|Lafuma|Salomon
+1|Quel maroquinier est né d'un artisan malletier parisien au XIXe siècle, connu pour son motif à chevrons ?|Goyard|Delvaux|Loewe|Valextra
+1|De quel pays vient la maison de mode Loewe ?|Espagne|Autriche|Italie|Belgique
+1|Quelle marque britannique est célèbre pour ses vestes en coton ciré ?|Barbour|Aquascutum|Mackintosh|Daks
+1|Quelle marque de chaussures britannique est connue pour ses bottines à coutures jaunes ?|Dr. Martens|Clarks|Church's|Grenson
+1|Quel modèle de Clarks à semelle en crêpe est devenu un classique ?|La Desert Boot|La Chelsea|La Richelieu|La Ranger
+1|Quelle marque a lancé la basket « Stan Smith » ?|Adidas|Nike|Puma|Fila
+1|Quel est le prénom du basketteur Jordan, à l'origine des « Air Jordan » ?|Michael|Magic|Larry|Scottie
+2|En quelle année Louis Vuitton a-t-il ouvert sa maison à Paris ?|1854|1837|1889|1912
+2|En quelle année Thierry Hermès a-t-il fondé sa maison de harnais ?|1837|1854|1871|1901
+2|Quel couturier né en Angleterre est considéré comme le père de la haute couture à Paris ?|Charles Frederick Worth|Jacques Doucet|Paul Poiret|John Redfern
+2|Que rappelle le nombre « 2.55 », nom d'un sac matelassé de Chanel ?|Sa date de création|Sa largeur en décimètres|Son prix de lancement|Le numéro de la boutique
+2|Quel créateur a succédé à Christian Dior à la tête de la maison en 1957 ?|Yves Saint Laurent|Marc Bohan|Pierre Cardin|Gianfranco Ferré
+2|Quel créateur américain a dirigé la mode de Louis Vuitton de 1997 à 2013 ?|Marc Jacobs|Tom Ford|Michael Kors|Alexander Wang
+2|Quel Texan a relancé Gucci comme directeur artistique dans les années 1990 ?|Tom Ford|Marc Jacobs|Rick Owens|Jeremy Scott
+2|Quelle couturière italienne, rivale de Chanel, a créé le « rose shocking » ?|Elsa Schiaparelli|Nina Ricci|Maria Monaci Gallenga|Rosa Genoni
+2|Quelle ancienne modiste a ouvert en 1889 une maison de couture toujours célèbre ?|Jeanne Lanvin|Jeanne Paquin|Madeleine Vionnet|Alix Grès
+2|Quelle couturière est célèbre pour la coupe en biais ?|Madeleine Vionnet|Jeanne Paquin|Madame Grès|Louise Chéruit
+2|Quel créateur japonais a fondé sa maison à Paris et lancé le parfum « L'Eau d'Issey » ?|Issey Miyake|Kenzo Takada|Yohji Yamamoto|Kansai Yamamoto
+2|Quel nom portait la première boutique parisienne de Kenzo ?|Jungle Jap|Tokyo Chic|Sakura Mode|Soleil Levant
+2|De quel pays vient le maroquinier Mulberry ?|Royaume-Uni|États-Unis|Irlande|Australie
+2|En quelle année Cartier a-t-il été fondé à Paris ?|1847|1814|1895|1921
+2|Quel joaillier de la place Vendôme a créé le motif porte-bonheur « Alhambra » ?|Van Cleef & Arpels|Boucheron|Chaumet|Mellerio
+2|Quel horloger suisse a créé la « Royal Oak » en 1972 ?|Audemars Piguet|Patek Philippe|Vacheron Constantin|Jaeger-LeCoultre
+2|Quelle montre rectangulaire à boîtier réversible a été créée pour les joueurs de polo ?|La Reverso|La Tank|La Monaco|La Santos
+0|Quelle marque vend le célèbre biscuit « Petit Beurre » nantais ?|LU|Brossard|St Michel|Delacre
+0|Quelle pâte à tartiner aux noisettes est produite par Ferrero ?|Nutella|Nocilla|Milka Crème|Ovomaltine
+0|Quelle entreprise fabrique les bonbons en forme d'ours appelés « Ours d'or » ?|Haribo|Lutti|Carambar|La Pie qui Chante
+0|Quelle confiserie en barre au caramel porte des blagues sur son emballage ?|Carambar|Mistral Gagnant|Krema|Régalad
+0|Dans quel pays du Maghreb la boisson Orangina s'est-elle développée avant 1962 ?|Algérie|Maroc|Tunisie|Libye
+0|Quelle marque est connue pour son ketchup à étiquette en forme de clé de voûte ?|Heinz|Amora|Bénédicta|Lesieur
+0|Quelle marque de moutarde a longtemps été fabriquée à Dijon ?|Amora|Heinz|Kühne|Colman's
+0|Quelle eau pétillante est embouteillée dans une bouteille verte en forme de quille ?|Perrier|Badoit|Salvetat|Quézac
+0|Quelle entreprise est associée au yaourt Activia ?|Danone|Yoplait|Nestlé|Lactalis
+0|Quel fromage frais en petits carrés est produit par le groupe Bel ?|Kiri|Saint-Môret|Tartare|Carré Frais
+0|Quel petit fromage rond est enrobé de cire rouge ?|Babybel|Kiri|Boursin|Saint-Agur
+0|Quelle marque de céréales a pour produit phare les « Corn Flakes » ?|Kellogg's|Quaker|Weetabix|Jordans
+0|Quelle boisson chocolatée en poudre a pour mascotte un lapin ?|Nesquik|Banania|Poulain|Ovomaltine
+0|Quelle friandise se compose de deux biscuits noirs fourrés à la crème blanche ?|Oreo|Prince|BN|Pépito
+0|Quel biscuit français rond fourré au chocolat a un jeune héros royal ?|Prince|Pim's|Granola|Figolu
+0|Quelle marque de biscuits fourrés a un emballage où figure un visage souriant ?|BN|Figolu|Sablito|Palmito
+0|Quel chocolat suisse a une forme de prismes triangulaires ?|Toblerone|Lindor|Cailler|Frigor
+0|Quelle marque italienne est réputée pour ses pâtes en boîtes bleues ?|Barilla|De Cecco|Rummo|Garofalo
+0|Quelle marque de bouillons et d'assaisonnements porte le nom d'un Suisse, Julius ?|Maggi|Knorr|Liebig|Royco
+0|Quelle chaîne de restaurants propose le « Big Mac » ?|McDonald's|Burger King|Quick|Five Guys
+1|Quel est le sandwich emblématique de Burger King ?|Le Whopper|Le Big Tasty|Le Giant|Le Royal Cheese
+1|Quel pharmacien d'Atlanta a inventé le Coca-Cola ?|John Pemberton|Caleb Bradham|Asa Candler|Charles Alderton
+1|Quel nom portait à l'origine le Pepsi-Cola ?|Brad's Drink|Pep's Tonic|Carolina Cola|Doc's Soda
+1|Quelle boisson fut créée en Allemagne pendant la Seconde Guerre mondiale par Coca-Cola ?|Fanta|Sprite|Mezzo Mix|Sinalco
+1|Quel est le pays d'origine du Red Bull commercialisé à partir de 1987 ?|Autriche|Suisse|Danemark|Allemagne
+1|De quelle boisson thaïlandaise Red Bull s'est-il inspiré ?|Krating Daeng|Chang Power|Singha Boost|Lipo Siam
+1|De quel pays vient la marque de chocolat Côte d'Or ?|Belgique|Suisse|France|Pays-Bas
+1|Dans quelle ville le vinaigrier Maille tenait-il sa maison au XVIIIe siècle ?|Paris|Lyon|Orléans|Reims
+1|Dans quelle région actuelle se trouve le berceau des galettes St Michel ?|Pays de la Loire|Nouvelle-Aquitaine|Normandie|Occitanie
+1|Quelle maison de Montargis est renommée pour ses pralines ?|Mazet|Leonidas|Jeff de Bruges|Valrhona
+1|Quel département abrite la source de l'eau Volvic ?|Puy-de-Dôme|Vosges|Isère|Ardèche
+1|Dans quel département se trouvent les sources de Vittel et Contrex ?|Vosges|Jura|Cantal|Savoie
+1|Au bord de quel lac se situe la ville d'Évian-les-Bains ?|Le lac Léman|Le lac d'Annecy|Le lac du Bourget|Le lac de Constance
+1|Quel apéritif anisé porte le nom de son créateur marseillais Paul ?|Ricard|Casanis|Duval|Berger
+1|Quelle liqueur à l'orange est produite près d'Angers ?|Cointreau|Grand Marnier|Bénédictine|Chartreuse
+1|Quels moines élaborent la liqueur Chartreuse ?|Les Chartreux|Les Trappistes|Les Bénédictins|Les Cisterciens
+1|Quelle bière irlandaise noire est associée à une harpe ?|Guinness|Murphy's|Beamish|Kilkenny
+1|Quel livre des records est né à l'initiative d'un brasseur ?|Le Guinness|Le Larousse|Le Quid|Le Ripley
+1|Quelle entreprise fabrique les Tic Tac ?|Ferrero|Mars|Perfetti|Wrigley
+1|Quel est le nom de la surprise en œuf au chocolat de Ferrero ?|Kinder Surprise|Kinder Bueno|Kinder Pingui|Kinder Country
+1|Quelle barre chocolatée à la noix de coco est produite par Mars ?|Bounty|Balisto|Twix|Snickers
+1|Quelle barre associe cacahuètes, caramel et nougat enrobés de chocolat ?|Snickers|Milky Way|Nuts|Lion
+1|Sous quelle marque les glaces « Magnum » ont-elles été vendues en France par Unilever ?|Miko|Gervais|Motta|Mövenpick
+1|Quelle marque française de sirops est connue pour ses bidons métalliques ?|Teisseire|Monin|Routin|Moulin de Valdonne
+1|De quel État américain vient la marque de glaces Ben & Jerry's ?|Vermont|Texas|Oregon|Ohio
+1|Quelle marque de glaces au nom d'allure scandinave a été créée à New York ?|Häagen-Dazs|Carte d'Or|Ben & Jerry's|Baskin-Robbins
+1|De quelle localité de l'Aisne la marque de chips Vico tire-t-elle son nom ?|Vic-sur-Aisne|Villers-Cotterêts|Soissons|Château-Thierry
+1|Quel biscuit apéritif soufflé à la cacahuète est célèbre en France ?|Curly|Monaco|Tuc|Apéricube
+1|Quel fromage apéritif en petits cubes est signé Bel ?|Apéricube|Ficello|Kidiboo|Mini Babybel
+1|Avec quelle boisson l'Écossais Thomas Lipton a-t-il rendu son nom célèbre ?|Le thé|Le café|Le cacao|La limonade
+2|En quelle année le Coca-Cola a-t-il été inventé ?|1886|1868|1901|1914
+2|En quelle année la pâte aux noisettes de Ferrero a-t-elle pris le nom de Nutella ?|1964|1946|1975|1983
+2|Quel pâtissier italien est à l'origine de l'entreprise Ferrero à Alba ?|Pietro Ferrero|Michele Perugina|Luisa Spagnoli|Angelo Motta
+2|Quel chimiste suisse a inventé le chocolat au lait avec l'aide du lait condensé ?|Daniel Peter|Rodolphe Lindt|Philippe Suchard|François-Louis Cailler
+2|Quelle technique Rodolphe Lindt a-t-il inventée en 1879 ?|Le conchage|Le tempérage|La torréfaction|Le dragéage
+2|Quel inventeur a créé la margarine sous Napoléon III ?|Hippolyte Mège-Mouriès|Nicolas Appert|Louis Pasteur|Charles Tellier
+2|Quel Français a inventé la conservation par appertisation ?|Nicolas Appert|Antoine Parmentier|Benjamin Delessert|Louis Pasteur
+2|En quelle année la marque Yoplait est-elle née ?|1965|1948|1978|1990
+2|Dans quelle ville du Nord le Carambar est-il né ?|Marcq-en-Barœul|Roubaix|Tourcoing|Valenciennes
+2|Quelle ville est célèbre pour les bêtises, confiserie à la menthe ?|Cambrai|Montargis|Nevers|Vichy
+2|Quelle ville de la Drôme est célèbre pour son nougat ?|Montélimar|Valence|Nyons|Romans-sur-Isère
+2|De quel double nom de famille les biscuits LU tirent-ils leurs initiales ?|Lefèvre-Utile|Lefort-Urbain|Lucas-Ulrich|Lemaire-Urvoy
+2|Quel affichiste a dessiné le Petit Écolier de la marque LU ?|Firmin Bouisset|Alfons Mucha|Jules Chéret|Eugène Grasset
+2|Quel Suisse a fondé l'entreprise de farine lactée devenue un géant mondial ?|Henri Nestlé|Julius Maggi|Carl Knorr|Johann Tobler
+2|Quelle ville suisse accueille le siège de Nestlé ?|Vevey|Lausanne|Montreux|Nyon
+2|Quel est le nom du créateur des Corn Flakes, médecin à Battle Creek ?|John Harvey Kellogg|C. W. Post|Sylvester Graham|James Caleb Jackson
+2|En quelle année la société Haribo a-t-elle été fondée ?|1920|1902|1935|1948
+0|Quelle entreprise fabrique le célèbre stylo à bille « Cristal » ?|Bic|Reynolds|Pilot|Stabilo
+0|Quelle marque danoise fabrique des briques à assembler ?|Lego|Meccano|Playmobil|Kapla
+0|Quelle marque allemande est connue pour ses petits personnages de 7,5 cm ?|Playmobil|Ravensburger|Schleich|Haba
+0|Quel constructeur automobile produit la « 2 CV » ?|Citroën|Renault|Peugeot|Simca
+0|Quel constructeur a produit la mythique « Coccinelle » ?|Volkswagen|Opel|Fiat|NSU
+0|Quelle marque italienne a conçu la petite « 500 » ?|Fiat|Lancia|Autobianchi|Innocenti
+0|Quelle entreprise japonaise a créé la console « PlayStation » ?|Sony|Sega|Nintendo|Atari
+0|Quelle entreprise japonaise a créé la console « Game Boy » ?|Nintendo|Sony|Sega|Bandai
+0|Quel est le nom du téléphone lancé par Apple en 2007 ?|iPhone|iPod|iPad|iMac
+0|Quelle entreprise a créé le système d'exploitation Windows ?|Microsoft|IBM|Oracle|Intel
+0|Quelle marque a donné son nom courant au ruban adhésif transparent en France ?|Scotch|UHU|Tipp-Ex|Velcro
+0|Quel petit pot de colle blanche à l'odeur d'amande était populaire à l'école ?|Cléopâtre|Pritt|UHU|Sader
+0|Quelle marque désigne couramment le réfrigérateur en France ?|Frigidaire|Brandt|Arthur Martin|Whirlpool
+0|Quelle entreprise suisse fabrique un couteau rouge à plusieurs lames ?|Victorinox|Opinel|Laguiole|Leatherman
+0|Quel couteau pliant savoyard à manche en bois porte une virole tournante ?|Opinel|Laguiole|Douk-Douk|Nontron
+0|Quel robot cuiseur est fabriqué par l'entreprise allemande Vorwerk ?|Thermomix|Cookeo|Companion|Monsieur Cuisine
+0|Quelle entreprise de Côte-d'Or a lancé la « Cocotte-Minute » en 1953 ?|SEB|Tefal|Moulinex|Calor
+0|Quelle entreprise développe le moteur de recherche dont le nom évoque un très grand nombre ?|Google|Yahoo|Bing|Qwant
+0|Quelle marque produit la petite voiture « Twingo » ?|Renault|Peugeot|Citroën|Dacia
+0|Quelle entreprise roumaine produit la « Sandero » ?|Dacia|Skoda|Lada|Seat
+1|De quel pays est le constructeur Skoda ?|Tchéquie|Pologne|Slovénie|Hongrie
+1|De quel pays est la marque automobile Volvo à l'origine ?|Suède|Norvège|Finlande|Danemark
+1|De quel pays vient le constructeur Hyundai ?|Corée du Sud|Japon|Chine|Taïwan
+1|Quelle marque a lancé en 1934 la célèbre « Traction Avant » ?|Citroën|Renault|Panhard|Simca
+1|Quelle Citroën a fait sensation au Salon de Paris de 1955 ?|La DS 19|La GS|L'Ami 6|La SM
+1|Quel modèle de Renault, lancé en 1961, est surnommé « 4L » ?|La Renault 4|La Renault 5|La Renault 8|La Dauphine
+1|Quelle entreprise a lancé le baladeur « Walkman » en 1979 ?|Sony|Philips|Panasonic|Aiwa
+1|Quelle entreprise néerlandaise a mis au point la cassette audio ?|Philips|Grundig|Telefunken|Thomson
+1|Quelle société a commercialisé le premier appareil photo instantané à développement immédiat ?|Polaroid|Kodak|Agfa|Fujifilm
+1|Quelle firme promettait en 1888 : « Pressez le bouton, nous faisons le reste » ?|Kodak|Agfa|Pathé|Zeiss
+1|Quelle firme allemande a popularisé l'appareil photo 24 x 36 dans les années 1920 ?|Leica|Rollei|Voigtländer|Contax
+1|Quelle marque japonaise a créé le « Tamagotchi » ?|Bandai|Tomy|Konami|Namco
+1|Quelle entreprise a créé la poupée Barbie ?|Mattel|Hasbro|Fisher-Price|Kenner
+1|Quel jouet de construction métallique fut inventé par Frank Hornby ?|Meccano|Märklin|Stokys|Geomag
+1|De quel pays vient la marque de poupées Corolle ?|France|Espagne|Italie|Allemagne
+1|Quelle société édite le Monopoly depuis les années 1930 aux États-Unis ?|Parker Brothers|Milton Bradley|Ideal Toy|Selchow & Righter
+1|Quel tableau à dessin rouge avec deux molettes est célèbre depuis les années 1960 ?|Le Télécran|La Dictée magique|Le Spirographe|L'Ardoise magique
+1|Quelle entreprise a commercialisé « La Dictée magique » ?|Texas Instruments|Casio|Vtech|Sharp
+1|Quelle marque japonaise a lancé la montre « G-Shock » ?|Casio|Seiko|Citizen|Orient
+1|Quelle marque japonaise a lancé la première montre à quartz de série en 1969 ?|Seiko|Casio|Citizen|Pulsar
+1|Quelle marque d'électroménager britannique a popularisé l'aspirateur sans sac ?|Dyson|Hoover|Electrolux|Miele
+1|Quelle marque est associée à la poêle antiadhésive française ?|Tefal|Cristel|Mauviel|De Buyer
+1|Quelle entreprise a inventé le Post-it ?|3M|Bic|Avery|Esselte
+1|Quelle marque de fermetures auto-agrippantes mêle « velours » et « crochet » ?|Velcro|Scratchex|Aplix|Zip
+1|Quelle entreprise d'Annecy s'est fait connaître par ses fixations de ski ?|Salomon|Rossignol|Dynastar|Look
+1|Quel fabricant de skis français a pour emblème un coq ?|Rossignol|Salomon|Dynamic|Kerma
+1|Quelle marque désigne le stylo correcteur ou ruban blanc correcteur en France ?|Tipp-Ex|Stabilo|Pritt|Maped
+1|Quelle marque allemande est célèbre pour ses surligneurs « Boss » ?|Stabilo|Faber-Castell|Staedtler|Pelikan
+1|Quelle marque française de cahiers a une couverture orange pour ses blocs ?|Rhodia|Clairefontaine|Oxford|Conquérant
+1|De quel pays vient Ernő Rubik, inventeur d'un célèbre cube ?|Hongrie|Roumanie|Autriche|Bulgarie
+2|En quelle année la première Ford T est-elle sortie ?|1908|1896|1919|1927
+2|Quel nom avait la console de salon de Nintendo sortie en 1983 au Japon ?|La Famicom|La Color TV-Game|La Mega Drive|La PC Engine
+2|Comment s'appelait le premier micro-ordinateur grand public d'IBM en 1981 ?|IBM PC|IBM XT|IBM PS/2|IBM Junior
+2|Quelle entreprise française a lancé le Micral, pionnier du micro-ordinateur, en 1973 ?|R2E|Thomson|Bull|Matra
+2|Quelle entreprise française a produit l'ordinateur scolaire « TO7 » ?|Thomson|Matra|Bull|Sagem
+2|Quelle marque a lancé en 1998 un ordinateur tout-en-un coloré et translucide ?|Apple|Compaq|Packard Bell|Gateway
+2|Dans quelle ville la marque horlogère Lip avait-elle sa grande usine ?|Besançon|Morteau|Annecy|Cluses
+2|Quel cyclomoteur avait son petit moteur à galet posé sur la roue avant ?|Le Solex|La Mobylette|Le Ciao|Le Cady
+2|Quelle entreprise française produisait la mobylette ?|Motobécane|Peugeot Cycles|Terrot|Monet-Goyon
+2|Quel fut le premier modèle de scooter produit par Piaggio en 1946 ?|La Vespa|La Lambretta|Le Ciao|Le Cucciolo
+2|Quelle marque italienne a produit le scooter Lambretta ?|Innocenti|Piaggio|Benelli|Garelli
+2|Quelle entreprise suédoise a créé la ceinture à trois points, généralisée en 1959 ?|Volvo|Saab|Scania|Autoliv
+2|Quel nom porte la première voiture de série de Toyota en 1936 ?|La AA|La Corona|La Crown|La Publica
+2|Quel ingénieur est associé à la conception de la Mini de 1959 ?|Alec Issigonis|Colin Chapman|Dante Giacosa|André Lefèbvre
+2|Quel designer italien a dessiné la première Volkswagen Golf ?|Giorgetto Giugiaro|Sergio Pininfarina|Marcello Gandini|Nuccio Bertone
+2|Quelle entreprise a commercialisé la première calculatrice de poche scientifique HP-35 ?|Hewlett-Packard|Texas Instruments|Sinclair|Commodore
+0|Qui a cofondé Apple avec Steve Wozniak ?|Steve Jobs|Steve Ballmer|Larry Page|Paul Allen
+0|Qui a cofondé Microsoft avec Paul Allen ?|Bill Gates|Michael Dell|Larry Ellison|Gordon Moore
+0|Qui est le principal fondateur de Facebook ?|Mark Zuckerberg|Jack Dorsey|Jeff Bezos|Elon Musk
+0|Qui a fondé la librairie en ligne devenue Amazon ?|Jeff Bezos|Pierre Omidyar|Jack Ma|Reed Hastings
+0|De quel pays vient l'enseigne de meubles IKEA ?|Suède|Danemark|Finlande|Norvège
+0|De quel pays vient la marque Samsung ?|Corée du Sud|Japon|Chine|Vietnam
+0|De quel pays vient la marque Toyota ?|Japon|Corée du Sud|Chine|Thaïlande
+0|De quel pays vient la marque Nokia ?|Finlande|Suède|Estonie|Norvège
+0|De quel pays vient la marque de sport Adidas ?|Allemagne|Autriche|États-Unis|Pays-Bas
+0|Quel Américain a fondé une entreprise automobile et popularisé la chaîne de montage ?|Henry Ford|Walter Chrysler|Louis Chevrolet|Ransom Olds
+0|Quel créateur de dessins animés a donné son nom à un studio aux célèbres parcs ?|Walt Disney|Walter Lantz|Tex Avery|Max Fleischer
+0|Quels frères ont fondé la célèbre entreprise de pneus à Clermont-Ferrand ?|Les frères Michelin|Les frères Renault|Les frères Peugeot|Les frères Lumière
+0|De quel pays vient la marque Nike ?|États-Unis|Royaume-Uni|Canada|Australie
+0|De quel pays est originaire la marque Nutella ?|Italie|Suisse|Belgique|France
+0|Quel sportif français a donné son surnom « le Crocodile » à sa marque ?|René Lacoste|Henri Cochet|Jean Borotra|Jacques Brugnon
+0|Quel ingénieur a fondé la firme automobile au cheval cabré ?|Enzo Ferrari|Ettore Bugatti|Ferruccio Lamborghini|Vincenzo Lancia
+0|Dans quelle ville est née la marque Fiat ?|Turin|Milan|Modène|Bologne
+0|Quelle enseigne de sport française a été fondée par Michel Leclercq ?|Decathlon|Intersport|Go Sport|Sport 2000
+0|Quel épicier breton a donné son nom à une chaîne de supermarchés ?|Édouard Leclerc|Gérard Mulliez|Marcel Fournier|Antoine Guichard
+0|De quel pays vient l'entreprise Lego ?|Danemark|Suède|Allemagne|Pays-Bas
+1|Que signifie « Lego », tiré d'une expression danoise ?|Joue bien|Construis haut|Petite brique|Pour toujours
+1|D'où vient le nom « Adidas » ?|Du surnom et nom d'Adi Dassler|D'un sigle allemand du sport|D'un village de Bavière|D'un mot latin pour courir
+1|Quel frère d'Adi Dassler a fondé Puma ?|Rudolf|Horst|Armin|Fritz
+1|La marque au « swoosh » doit son nom à quelle divinité grecque ?|Niké|Héra|Athéna|Artémis
+1|Quel entraîneur a cofondé Nike avec Phil Knight ?|Bill Bowerman|Steve Prefontaine|Joe Foster|Jim Davis
+1|Que signifie « Volvo » en latin ?|Je roule|Je vole|Je veux|Je voyage
+1|Quel mot latin traduit le nom de l'ingénieur Horch, devenu une marque auto ?|Audi|Vidi|Volvo|Ago
+1|Que veut dire « BMW » : usines bavaroises de… ?|moteurs|machines|métallurgie|mécanique fine
+1|Dans le nom « IKEA », que désigne la lettre I ?|Le prénom du fondateur|Le mot industrie|Le mot intérieur|Son île natale
+1|Que signifie « Haribo » ?|Hans Riegel, Bonn|Harte Riesen Bonbons|Hamburg Rheinische Bonbons|Harald Rita Bonbons
+1|Que désignait à l'origine la lettre C du sigle FNAC ?|Cadres|Consommateurs|Commerçants|Coopérateurs
+1|De quel mot latin, évoquant la neige, vient le nom d'une crème en boîte bleue ?|Nivea|Glacia|Albina|Candida
+1|Quelle fille d'un marchand de voitures a donné son prénom à Mercedes ?|Mercédès Jellinek|Mercédès Daimler|Mercédès Benz|Mercédès Maybach
+1|Sous quel nom la société Sony a-t-elle été fondée en 1946 ?|Tokyo Tsushin Kogyo|Matsushita Denki|Nippon Kogaku|Tokyo Shibaura
+1|Que fabriquait Nintendo à ses débuts en 1889 ?|Des cartes à jouer|Des éventails|Des baguettes|Des lanternes
+1|Que fabriquait Peugeot, entre autres, avant les automobiles ?|Des moulins à café|Des machines à écrire|Des horloges comtoises|Des pianos droits
+1|Dans quel secteur Toyota a-t-il commencé avant les voitures ?|Les métiers à tisser|Les machines à coudre|Les bicyclettes|Les pompes à eau
+1|Quel genre de commerce exerçait Samsung à ses débuts en 1938 ?|Des denrées alimentaires|Des pièces d'horlogerie|Des jouets en bois|Des appareils photo
+1|Quel ancien métier Louis Vuitton exerçait-il ?|Layetier-emballeur-malletier|Sellier-bourrelier|Tailleur d'habits|Cordonnier bottier
+1|Dans quel orphelinat Coco Chanel a-t-elle passé une partie de son enfance ?|Aubazine|Fontevraud|Solesmes|Saumur
+1|Quel était le prénom de naissance de la créatrice surnommée Coco Chanel ?|Gabrielle|Colette|Claudine|Corinne
+1|Quels frères ont créé la marque de voitures portant leur nom à Billancourt ?|Renault|Panhard|Voisin|Berliet
+1|Quel constructeur avait sa célèbre usine quai de Javel, à Paris ?|Citroën|Panhard|Delage|Talbot
+1|Quel ingénieur d'origine italienne a fondé sa marque de voitures à Molsheim ?|Ettore Bugatti|Amédée Gordini|Vittorio Jano|Nicola Romeo
+1|Qui a fondé l'enseigne Tati à Barbès ?|Jules Ouaki|Marcel Fournier|Jacques Borel|Bernard Darty
+1|Qui a fondé l'enseigne Auchan ?|Gérard Mulliez|Paul Dubrule|Louis Defforey|Jean-Charles Naouri
+1|Dans quelle ville a ouvert en 1963 le premier hypermarché Carrefour ?|Sainte-Geneviève-des-Bois|Vénissieux|Englos|Mérignac
+1|Qui a fondé le Club Méditerranée ?|Gérard Blitz|Paul Ricard|Jacques Borel|Gilbert Trigano
+1|Qui a créé avec Paul Dubrule la chaîne d'hôtels Novotel ?|Gérard Pélisson|Jean Taittinger|Guy Raoul-Duval|Serge Trigano
+1|Quel est le nom de famille du Suédois qui a fondé IKEA ?|Kamprad|Persson|Wallenberg|Rausing
+2|Dans quelle ville allemande se trouve le siège d'Adidas ?|Herzogenaurach|Ingolstadt|Metzingen|Wolfsburg
+2|Quel nom portait l'entreprise de Phil Knight avant de devenir Nike ?|Blue Ribbon Sports|Tiger Athletics|Oregon Runners|Swift Track Co.
+2|Quel était le premier nom du moteur de recherche Google ?|BackRub|PageHunt|WebCrawl|LinkRank
+2|Sous quel nom Amazon fut-il d'abord immatriculé en 1994 ?|Cadabra|Relentless Co.|Bookmart|Awake.com
+2|Quel troisième cofondateur d'Apple a quitté l'aventure au bout de douze jours ?|Ronald Wayne|Mike Markkula|Bill Fernandez|Daniel Kottke
+2|Quel fondateur a créé la marque de rasoirs jetables à lame au début du XXe siècle ?|King C. Gillette|Jacob Schick|Warren Wilkinson|Max Braun
+2|Quel baron a donné à la marque Bic son nom, en le raccourcissant ?|Marcel Bich|Jacques de Bicquet|Paul Bichon|Henri Bicard
+2|Quel inventeur hongrois a breveté le stylo à bille moderne ?|László Bíró|Ernő Rubik|Dénes Gábor|Tivadar Puskás
+2|Quel Danois a fondé l'entreprise Lego à Billund ?|Ole Kirk Christiansen|Godtfred Jensen|Niels Hansen|Kay Bojesen
+2|Quel Allemand a conçu les personnages Playmobil ?|Hans Beck|Horst Brandstätter|Peter Steiff|Claus Märklin
+2|Quelle activité exerçait Nokia à sa fondation en 1865 ?|La pâte à papier|La verrerie|La conserve de poisson|La fabrique de bougies
+2|Quel Français a créé l'entreprise de cosmétiques devenue L'Oréal ?|Eugène Schueller|François Coty|Armand Petitjean|Jacques Courtin
+2|Quel Français a fondé la maison de cosmétiques Lancôme en 1935 ?|Armand Petitjean|Pierre Guerlain|Robert Piguet|Jacques Rouché
+2|Quel dirigeant de Beiersdorf a lancé la crème Nivea en 1911 ?|Oskar Troplowitz|Carl Duisberg|Fritz Henkel|August Oetker
+2|En quelle année IKEA a-t-il été fondé ?|1943|1928|1958|1965
+2|En quelle année le premier magasin Decathlon a-t-il ouvert près de Lille ?|1976|1958|1989|1995
+=Bricolage
+0|Quel outil sert principalement à enfoncer des clous ?|Le marteau|La tenaille|Le burin|La râpe
+0|Quel outil utilise-t-on pour serrer une vis à empreinte en croix ?|Un tournevis cruciforme|Un tournevis plat|Une clé à pipe|Une pince coupante
+0|Quel instrument permet de vérifier qu'une étagère est bien horizontale ?|Le niveau à bulle|Le fil à plomb|Le pied à coulisse|Le compas
+0|Quel outil sert à arracher un clou planté dans une planche ?|La tenaille|Le trusquin|La lime|Le poinçon
+0|Avec quel instrument mesure-t-on couramment la longueur d'un mur ?|Le mètre ruban|Le rapporteur|Le pied à coulisse|La jauge de profondeur
+0|Quel outil sert à percer des trous dans un mur ?|La perceuse|La ponceuse|La meuleuse|La défonceuse
+0|Quel outil électroportatif sert surtout à lisser une surface en bois ?|La ponceuse|La perforatrice|L'agrafeuse|La visseuse
+0|Que porte-t-on pour protéger ses yeux quand on meule du métal ?|Des lunettes de protection|Des lunettes de soleil|Un casque antibruit|Une casquette à visière
+0|Quel équipement protège les oreilles lors de travaux bruyants ?|Un casque antibruit|Un masque anti-poussière|Des genouillères|Une visière transparente
+0|Quel outil permet de desserrer un écrou avec une ouverture réglable ?|La clé à molette|La clé Allen|La clé à pipe|La clé plate
+0|Quelle forme a la section d'une clé Allen ?|Hexagonale|Carrée|Triangulaire|Ovale
+0|Quel outil à dents sert à couper une planche à la main ?|La scie égoïne|La lime plate|La spatule crantée|La râpe à bois
+0|Que fixe-t-on au bout d'une perceuse pour faire un trou ?|Un foret|Un burin|Un embout de vissage|Un disque abrasif
+0|Quel accessoire maintient fermement deux pièces pendant que la colle sèche ?|Le serre-joint|Le chasse-clou|Le tire-fond|Le pied-de-biche
+0|Quel outil sert de levier pour soulever ou déclouer des planches ?|Le pied-de-biche|La massette|Le vilebrequin|La langue de chat
+0|Quel outil permet de couper un fil métallique fin ?|La pince coupante|La pince à bec rond|La clé à sangle|Le ciseau à bois
+0|Comment s'appelle l'outil à tête lourde utilisé avec un burin ?|La massette|Le maillet en mousse|La hachette|La batte
+0|Quel outil donne la direction verticale grâce à un poids suspendu ?|Le fil à plomb|Le cordeau traceur|L'équerre à onglet|Le réglet
+0|Quel outil sert à vérifier ou tracer un angle droit ?|L'équerre|La pige|Le compas|Le calibre à coulisse
+0|Que doit-on faire avant de changer le disque d'une meuleuse ?|La débrancher ou retirer la batterie|La laisser tourner au ralenti|Seulement relâcher la gâchette|Mouiller le disque neuf
+1|Quel instrument mesure avec précision le diamètre extérieur d'un tube ?|Le pied à coulisse|Le niveau laser|Le mètre pliant|Le rapporteur
+1|À quoi sert un trusquin ?|Tracer une parallèle à un bord|Mesurer l'humidité du bois|Affûter les lames de scie|Serrer des cadres en angle
+1|Quel outil guide la scie pour réaliser des coupes d'angle précises ?|La boîte à onglets|La fausse équerre|La boîte à outils à tiroirs|La cale à poncer
+1|À quoi sert un chasse-clou ?|Enfoncer la tête sous la surface|Retirer un clou rouillé|Redresser un clou tordu|Couper la pointe qui dépasse
+1|Quel outil électrique sert à découper des courbes dans un panneau ?|La scie sauteuse|La scie circulaire|La scie à onglet radiale|La tronçonneuse
+1|Quel outil électroportatif sert à rainurer et profiler les chants du bois ?|La défonceuse|La dégauchisseuse|La visseuse à chocs|La ponceuse excentrique
+1|Quel mode de perceuse convient le mieux pour percer du béton dur ?|La perforation (marteau-perforateur)|La rotation simple à vitesse lente|La rotation inversée|Le vissage avec débrayage
+1|Que permet de régler le couple sur une visseuse ?|La force de serrage de la vis|La longueur du foret accepté|La tension de la batterie|Le sens de rotation
+1|Comment appelle-t-on la pièce qui enserre le foret sur une perceuse ?|Le mandrin|Le carter|La broche à olive|Le patin
+1|Quel foret reconnaît-on à sa petite pointe centrale qui évite de déraper ?|Le foret à bois|Le foret à béton|Le foret à verre|Le foret à métal
+1|Quel type de foret porte une plaquette de carbure à son extrémité ?|Le foret à béton|Le foret à bois à trois pointes|La mèche plate à bois|La mèche hélicoïdale à bois tendre
+1|Quel accessoire permet de percer un grand trou rond dans une plaque de plâtre ?|La scie cloche|Le foret étagé à métaux|La fraise à noyer|Le taraud
+1|Quel outil sert à évaser le bord d'un trou pour noyer une tête de vis ?|La fraise|L'alésoir|La filière|Le pointeau
+1|À quoi sert un pointeau ?|Marquer le métal avant de percer|Affûter la pointe d'un foret|Mesurer la profondeur d'un trou|Fileter l'intérieur d'un trou
+1|Quel outil crée un filetage à l'intérieur d'un trou ?|Le taraud|La filière|La mèche à façonner|Le coupe-tube
+1|Quel outil permet de fileter l'extérieur d'une tige métallique ?|La filière|Le taraud|La fraise|Le rivet
+1|Quel outil assemble deux tôles accessibles d'un seul côté ?|La pince à rivets aveugles|La pince à sertir les cosses|La pince-étau|La pince multiprise
+1|Quelle pince peut rester verrouillée sur une pièce sans maintenir l'effort ?|La pince-étau|La pince à bec long|La tenaille|La pince coupante diagonale
+1|Que fait-on généralement avec un ciseau à bois et un maillet ?|Creuser une mortaise|Raboter un chant|Scier un tenon|Percer un avant-trou
+1|Quel outil sert à réduire l'épaisseur d'une planche par fins copeaux ?|Le rabot|La râpe|La scie à dos|Le racloir à peinture
+1|Pourquoi évite-t-on les gants amples près d'une perceuse à colonne ?|Ils peuvent être happés par la rotation|Ils font chauffer le moteur|Ils émoussent le foret|Ils créent de l'électricité statique
+1|Sur une scie circulaire, quel élément protège contre le contact avec la lame ?|Le carter de protection|Le guide parallèle|La semelle inclinable|Le variateur de vitesse
+1|Quel accessoire met-on devant la bouche pour se protéger des poussières fines ?|Un masque filtrant FFP|Un foulard en coton humide|Une visière ouverte|Un casque antibruit
+1|Comment appelle-t-on la ficelle enduite de poudre qui trace de longues lignes ?|Le cordeau traceur|Le fil à plomb|La pige|Le gabarit
+1|Quel appareil projette un trait lumineux horizontal sur les murs ?|Le niveau laser|Le télémètre à ruban|Le détecteur de métaux|Le multimètre
+1|Quel appareil mesure une distance en visant simplement un mur ?|Le télémètre laser|L'inclinomètre|Le niveau à bulle|L'hygromètre
+1|Quelle clé permet d'appliquer un serrage contrôlé à une valeur précise ?|La clé dynamométrique|La clé à griffe|La clé à cliquet simple|La clé à œil
+1|Pour scier un tube en acier à la main, quelle scie choisit-on ?|La scie à métaux|La scie égoïne|La scie à chantourner|La scie à plâtre
+1|Quelle scie à lame très fine permet les découpes fantaisie dans le bois mince ?|La scie à chantourner|La scie à bûches|La scie à métaux|La scie à dos
+1|Quel outil utilise-t-on pour affûter la chaîne d'une tronçonneuse à la main ?|Une lime ronde|Une pierre ponce|Du papier de verre|Une râpe plate
+2|Comment appelle-t-on l'outil à deux branches servant à reporter un angle quelconque ?|La fausse équerre|L'équerre à chapeau|Le compas d'épaisseur|Le trusquin
+2|À quoi sert une wastringue ?|Façonner des surfaces courbes en bois|Dénuder des câbles électriques|Couper des carreaux de faïence|Cintrer des tubes de cuivre
+2|Que désigne l'avoyage d'une lame de scie ?|L'inclinaison alternée des dents|La trempe du dos de la lame|La tension donnée au cadre|Le graissage avant rangement
+2|Quelle forme de lime présente une face plate et une face bombée ?|La demi-ronde|La tiers-point|La queue-de-rat|La carrelette
+2|Quelle lime à section triangulaire sert notamment à affûter des dents de scie ?|Le tiers-point|La queue-de-rat|La demi-ronde|La lime plate à main
+2|Que signifie le sigle HSS marqué sur un foret ?|Acier rapide|Acier inoxydable|Carbure de tungstène|Acier au carbone ordinaire
+2|Quelle empreinte de vis a la forme d'une étoile à six branches ?|Torx|Pozidriv|Phillips|BTR
+2|Par quoi distingue-t-on visuellement une empreinte Pozidriv d'une Phillips ?|De petites stries à 45 degrés|Un point central en relief|Une fente plus profonde|Un contour carré
+2|Quel nom porte le maillet ou marteau conçu pour ne pas rebondir ?|La massette sans recul|Le marteau rivoir|Le marteau de coffreur|La boucharde
+2|Quelle partie d'un marteau rivoir est opposée à la table de frappe ?|La panne|La douille|La mortaise|La soie
+2|Quel outil à main permet d'abattre régulièrement une arête à 45 degrés ?|Le rabot à chanfreiner|Le bouvet à rainurer|La scie à araser|Le compas à pointes sèches
+2|Quel rabot étroit permet de travailler au fond d'une feuillure ?|Le guillaume|La varlope|Le riflard|Le rabot de paume
+2|Comment appelle-t-on le grand rabot long servant à dresser de grandes planches ?|La varlope|Le guillaume|Le rabot à dents|La plane
+2|Comment s'appelle la machine qui crée une face parfaitement plane sur un bois brut ?|La dégauchisseuse|La toupie|La mortaiseuse|La lamelleuse
+2|Quelle machine met une pièce déjà dressée à une épaisseur régulière ?|La raboteuse|La dégauchisseuse|La scie à ruban|La toupie
+2|Quel est le rôle du couteau diviseur d'une scie circulaire ?|Éviter que le bois pince la lame|Régler la profondeur de coupe|Aspirer la sciure|Tracer le trait avant la coupe
+2|Quel est le nom du recul brutal d'un outil dont le disque se coince ?|Le rebond (kickback)|Le voilage|Le patinage|Le faux-rond
+0|Quel matériau provient directement du tronc des arbres ?|Le bois massif|Le plexiglas|La fibre de verre|Le zinc
+0|Lequel de ces arbres est un résineux ?|Le pin|Le chêne|Le hêtre|Le frêne
+0|Lequel de ces bois provient d'un feuillu ?|Le chêne|Le sapin|L'épicéa|Le mélèze
+0|Comment s'appelle le panneau fait de fines feuilles de bois collées en croisant le fil ?|Le contreplaqué|L'aggloméré|Le lamellé-collé|Le liège
+0|Quel métal rouille lorsqu'il est exposé à l'humidité sans protection ?|Le fer|L'aluminium|Le zinc|L'or
+0|Quelle couleur caractérise le métal cuivre neuf ?|Orangé rosé|Gris bleuté|Blanc argenté|Jaune citron
+0|Quel matériau isolant et souple provient de l'écorce d'un chêne ?|Le liège|Le raphia|Le bambou|Le rotin
+0|Que colle-t-on généralement avec de la colle vinylique dite « colle blanche » ?|Le bois|Le verre sur métal|Les tuyaux en PVC|Le caoutchouc
+0|Quel papier utilise-t-on pour poncer une planche ?|Le papier abrasif|Le papier kraft|Le papier sulfurisé|Le papier journal
+0|Comment appelle-t-on la petite pièce cylindrique en bois qui renforce un assemblage ?|Le tourillon|La goupille en acier|Le rivet|La cheville chimique
+0|Quel est le principal constituant du verre ordinaire ?|La silice|L'argile|La craie pure|Le talc
+0|Quel alliage est composé principalement de cuivre et de zinc ?|Le laiton|Le bronze|L'acier|La fonte
+0|De quoi l'acier est-il principalement composé ?|De fer et de carbone|De cuivre et d'étain|D'aluminium et de zinc|De plomb et d'étain
+0|Quel métal léger et gris clair sert souvent aux menuiseries de fenêtres ?|L'aluminium|Le plomb|Le cuivre|La fonte
+0|Comment appelle-t-on la partie ronde et sombre qu'une branche laisse dans une planche ?|Un nœud|Une gerce|Un cerne|Une flache
+0|Comment nomme-t-on les cercles visibles sur la coupe d'un tronc ?|Les cernes|Les veinures radiales|Les gerces|Les flaches
+0|Quel panneau est constitué de copeaux de bois collés et pressés ?|L'aggloméré|Le contreplaqué|Le bois massif abouté|Le stratifié compact
+0|Quelle pièce métallique filetée se visse directement dans le bois ?|La vis à bois|Le boulon à écrou|Le clou tête plate|La goupille fendue
+0|Que forme une vis avec son écrou ?|Un boulon|Un rivet|Un crampon|Un tenon
+0|Quel matériau est obtenu à partir d'argile cuite ?|La terre cuite|Le béton cellulaire|Le plâtre|La pierre reconstituée
+1|Que signifie le sigle MDF pour un panneau ?|Panneau de fibres à densité moyenne|Panneau de fibres très dures|Panneau de lamelles orientées|Panneau multiplis filmé
+1|Quel panneau est fait de grandes lamelles de bois orientées ?|L'OSB|Le MDF|L'isorel|Le latté
+1|Quel assemblage associe une languette saillante à un trou de même forme ?|Le tenon-mortaise|La coupe d'onglet|Le mi-bois|La feuillure
+1|Quel assemblage en forme de trapèze est fréquent aux angles des tiroirs ?|La queue d'aronde|Le mi-bois|La rainure-languette|Le plat-joint
+1|Comment appelle-t-on la couche de bois claire et plus fragile située sous l'écorce ?|L'aubier|Le duramen|La moelle|Le liber
+1|Comment nomme-t-on le cœur dur et souvent plus foncé du tronc ?|Le duramen|L'aubier|Le cambium|Le liber
+1|Quel bois européen est réputé pour sa bonne tenue à l'extérieur ?|Le mélèze|Le peuplier|Le hêtre|Le bouleau
+1|Quel bois très léger et tendre sert souvent aux cagettes ?|Le peuplier|Le chêne|Le buis|Le charme
+1|Quelle indication donne la « classe d'emploi » d'un bois ?|Son exposition possible à l'humidité|Sa couleur après vernissage|Son prix au mètre cube|Son pays de coupe
+1|Quel nom donne-t-on à une très fine feuille de bois noble collée sur un panneau ?|Le placage|Le lambris|Le parement brut|Le stratifié
+1|Quel traitement couvre l'acier d'une couche de zinc contre la corrosion ?|La galvanisation|La trempe|L'anodisation|Le recuit
+1|Quel traitement de surface est typiquement appliqué à l'aluminium pour le protéger ?|L'anodisation|La cémentation|La galvanisation|Le bleuissage
+1|Quel acier contient du chrome qui limite fortement la corrosion ?|L'acier inoxydable|L'acier doux|L'acier rapide ordinaire|La fonte grise
+1|Quel alliage est composé principalement de cuivre et d'étain ?|Le bronze|Le laiton|L'inox|Le duralumin
+1|Près du bord d'une planche, quel défaut un avant-trou permet-il d'éviter ?|La fente du bois|Le bleuissement|Le tuilage|La décoloration
+1|Quelle colle à deux composants, résine et durcisseur, est très résistante ?|La colle époxy|La colle vinylique|La colle à papier peint|La colle en bâton
+1|Quelle colle durcit presque instantanément et colle aussi les doigts ?|La cyanoacrylate|La néoprène|La colle vinylique|La colle de farine
+1|Quelle colle s'applique sur les deux faces et se presse après un temps d'attente ?|La colle néoprène|La colle époxy|La colle vinylique|La colle au silicate
+1|Que désigne le « grain » d'un papier abrasif marqué 40 ?|Un abrasif très grossier|Un abrasif très fin|Un abrasif pour polissage|Une feuille très souple
+1|Entre ces grains, lequel donne la finition la plus fine ?|240|40|80|120
+1|Quelle cheville est spécialement adaptée à un support creux comme le placo ?|La cheville métallique à expansion|Le goujon d'ancrage|La cheville à frapper pour béton|La broche à béton
+1|Comment appelle-t-on les planches à rainure et languette posées sur un mur ?|Le lambris|La plinthe|La cimaise|Le chevron
+1|Quelle pièce de bois couvre la jonction entre le bas d'un mur et le sol ?|La plinthe|La cimaise|La corniche|Le chambranle
+1|Quel nom porte l'encadrement mouluré qui habille le tour d'une porte ?|Le chambranle|La traverse|La crémaillère|Le linteau
+1|Quelle pièce de charpente de section carrée ou rectangulaire supporte les liteaux ?|Le chevron|La plinthe|Le tasseau de finition|La volige
+1|Comment appelle-t-on une petite baguette de bois de section carrée ou rectangulaire ?|Le tasseau|Le madrier|Le bastaing|La grume
+1|Quel panneau choisir de préférence dans une pièce humide ?|Un contreplaqué extérieur (marine)|Un isorel mou|Un aggloméré standard|Un MDF standard
+1|Quel est l'effet de l'humidité sur une pièce de bois massif ?|Elle gonfle|Elle devient plus dure|Elle s'allège|Elle reste identique
+1|Dans quel sens un bois massif se déforme-t-il le moins en séchant ?|Dans le sens des fibres|Dans le sens tangentiel|Dans le sens radial|En diagonale des cernes
+1|Quel polymère transparent est souvent appelé « plexiglas » ?|Le PMMA|Le PVC|Le polyéthylène|Le polystyrène
+2|Quel bois, très dense et dur, est traditionnellement utilisé pour les établis ?|Le hêtre|Le peuplier|L'épicéa|Le tilleul
+2|Quel bois tendre à grain fin est prisé des sculpteurs ?|Le tilleul|Le charme|Le robinier|Le chêne vert
+2|Quel bois européen est naturellement très durable au contact du sol ?|Le robinier faux-acacia|Le bouleau|Le hêtre|Le sapin
+2|Comment appelle-t-on une fente du bois apparue au séchage, surtout en bout ?|Une gerce|Une flache|Une loupe|Un gélif intérieur
+2|Qu'appelle-t-on la « flache » d'une planche ?|Un reste d'arrondi du tronc sur l'arête|Une tache bleue due à un champignon|Une poche de résine|Une fente traversante
+2|Comment appelle-t-on la déformation d'une planche en arc sur sa largeur ?|Le tuilage|Le voilement en hélice|Le flambage|Le retrait axial
+2|Quel insecte est connu pour attaquer les charpentes en résineux ?|Le capricorne des maisons|Le doryphore|Le hanneton commun|La coccinelle
+2|Quel champignon destructeur du bois prolifère dans les maisons humides ?|La mérule|Le mildiou|L'oïdium|La rouille
+2|Quel débit fournit des planches aux mailles apparentes et très stables ?|Le débit sur quartier|Le débit sur dosse|Le déroulage|Le tranchage à plat
+2|Quel procédé produit les feuilles de contreplaqué à partir d'une grume tournante ?|Le déroulage|Le sciage en plot|Le défibrage|L'équarrissage
+2|Quel assemblage utilise de petites pastilles ovales en bois comprimé ?|L'assemblage à lamelles|L'assemblage à mi-bois|L'enfourchement|La queue d'aronde
+2|Comment nomme-t-on le traitement du bois par la chaleur sans produit chimique ?|La rétification|L'autoclave au cuivre|L'ignifugation saline|L'ébonitage
+2|Quel procédé fait pénétrer un produit de préservation dans le bois sous pression ?|Le traitement en autoclave|La lasure au pinceau|L'huilage à chaud|Le flammage
+2|Quelle propriété du cuivre explique son emploi dans les câbles ?|Sa forte conductivité|Son faible point de fusion|Sa dureté extrême|Son magnétisme
+2|Quel métal est moulé pour les anciens radiateurs lourds ?|La fonte|Le zamak|Le titane|Le bronze phosphoreux
+2|Quel métal est traditionnellement façonné pour les gouttières et toitures parisiennes ?|Le zinc|L'étain|Le nickel|Le chrome
+2|Quelle contre-pièce place-t-on sous un écrou pour répartir la pression ?|La rondelle|La goupille|Le circlip|La clavette
+0|Quelle est la tension nominale usuelle d'une prise domestique en France ?|230 volts|110 volts|400 volts|48 volts
+0|En quelle unité mesure-t-on l'intensité d'un courant électrique ?|L'ampère|Le volt|Le watt|L'ohm
+0|En quelle unité s'exprime la puissance d'un appareil électrique ?|Le watt|Le joule par mètre|L'ampère|Le hertz
+0|En quelle unité mesure-t-on la tension électrique ?|Le volt|Le watt|Le farad|Le coulomb
+0|Quelle couleur est réservée au conducteur de terre ?|Vert et jaune|Bleu|Marron|Noir
+0|Quelle couleur est réservée au conducteur neutre ?|Bleu|Rouge|Vert et jaune|Marron
+0|Que faut-il faire avant d'intervenir sur une prise électrique ?|Couper au disjoncteur et tester la tension|Éteindre seulement la lumière|Porter des gants de jardinage|Toucher la prise du dos de la main
+0|Quel appareil au tableau coupe tout le logement d'un seul geste ?|Le disjoncteur général|Le télérupteur|Le contacteur heures creuses|Le parafoudre
+0|Quel élément ouvre ou ferme le circuit d'une lampe ?|L'interrupteur|La douille|Le domino|La gaine
+0|Quel est le nom de la pièce où l'on visse ou clipse une ampoule ?|La douille|La prise|Le culot mural|Le variateur
+0|Que consomme beaucoup moins une ampoule LED qu'une ampoule à incandescence ?|De l'électricité|De l'eau|Du gaz|De l'oxygène
+0|Que ne faut-il jamais faire avec un appareil électrique en prenant un bain ?|Le manipuler près de la baignoire|Le ranger dans un tiroir|Le débrancher au préalable|Le laisser dans une autre pièce
+0|Avant de secourir une personne électrisée, que faut-il d'abord faire ?|Couper le courant|La tirer par la main|Lui jeter de l'eau|Lui donner à boire
+0|Quel numéro d'urgence européen peut-on appeler en cas d'accident électrique ?|112|3615|118 218|1014
+0|Dans quoi fait-on passer les fils électriques encastrés ?|Une gaine|Un fourreau de gouttière|Un tube de cuivre nu|Un joint torique
+0|Comment appelle-t-on le coffret regroupant les disjoncteurs du logement ?|Le tableau électrique|Le boîtier de dérivation|Le compteur d'eau|Le répartiteur optique
+0|Quel objet stocke de l'électricité et peut être rechargé ?|Un accumulateur|Un transformateur|Un fusible|Un interrupteur
+0|Quel composant fond pour couper un circuit en cas de surintensité ?|Le fusible|Le condensateur|La résistance chauffante|La bobine
+0|Pourquoi faut-il dérouler entièrement un enrouleur pour un appareil puissant ?|Pour éviter la surchauffe du câble|Pour augmenter la tension|Pour réduire la facture|Pour éviter les parasites radio
+0|Quel est le nom du compteur communicant installé en France par Enedis ?|Linky|Gazpar|Freebox|Ecowatt
+1|Quelle est la fréquence du courant du réseau électrique en France ?|50 hertz|60 hertz|100 hertz|25 hertz
+1|Quel dispositif protège les personnes en détectant une fuite de courant ?|L'interrupteur différentiel|Le fusible à cartouche|Le télérupteur|Le contacteur
+1|Quelle sensibilité différentielle protège les personnes dans un logement ?|30 mA|500 mA|1 A|5 A
+1|Quelle relation donne la puissance en courant continu ?|Tension multipliée par intensité|Tension divisée par intensité|Résistance divisée par tension|Intensité plus tension
+1|Selon la loi d'Ohm, à quoi est égale la tension ?|Résistance multipliée par intensité|Résistance divisée par intensité|Puissance multipliée par intensité|Intensité divisée par résistance
+1|Dans quelle unité facture-t-on l'énergie électrique consommée ?|Le kilowattheure|Le kilovolt|L'ampère-mètre|Le kilowatt par seconde
+1|Quel est le rôle principal d'un disjoncteur divisionnaire ?|Protéger un circuit des surintensités|Mesurer la consommation|Transformer la tension|Commander une lampe à distance
+1|Quel montage permet de commander une lampe depuis deux endroits ?|Le va-et-vient|Le montage en série|Le simple allumage|La dérivation de terre
+1|Quel appareil commande une lampe depuis plusieurs boutons-poussoirs ?|Le télérupteur|Le délesteur|Le disjoncteur|Le parafoudre
+1|Quel appareil éteint automatiquement l'éclairage d'une cage d'escalier ?|La minuterie|Le variateur|Le télérupteur simple|Le contacteur manuel
+1|Quel instrument permet de mesurer tension, résistance et continuité ?|Le multimètre|Le manomètre|L'anémomètre|Le luxmètre
+1|Quel outil permet de retirer l'isolant au bout d'un fil ?|La pince à dénuder|La pince multiprise|La pince à rivets|La pince à circlips
+1|Quel appareil vérifie de façon fiable qu'un conducteur est hors tension ?|Un vérificateur d'absence de tension|Un détecteur de métaux|Un niveau électronique|Un testeur de piles
+1|Dans un circuit en série, que se passe-t-il si une ampoule grille ?|Tout le circuit est interrompu|Les autres brillent davantage|Seule la suivante s'éteint|Rien ne change
+1|Comment les prises d'un logement sont-elles branchées entre elles sur un circuit ?|En parallèle|En série|En étoile inversée|En opposition
+1|À quoi sert la prise de terre ?|Évacuer un courant de défaut|Augmenter la puissance|Stocker le courant|Stabiliser la fréquence
+1|Qu'indique sur un appareil le symbole formé de deux carrés imbriqués ?|Une double isolation (classe II)|Une prise de terre obligatoire|Un usage extérieur seul|Une très basse tension
+1|Que signifie l'indice IP indiqué sur un luminaire ?|Protection contre solides et eau|Puissance lumineuse|Consommation en veille|Température de couleur
+1|En quelle unité s'exprime le flux lumineux d'une ampoule ?|Le lumen|Le lux|Le kelvin|La candela par watt
+1|En quelle unité s'exprime la température de couleur d'une lampe ?|Le kelvin|Le lumen|Le degré Celsius|Le lux
+1|Quel culot à vis est le plus courant pour les grosses ampoules domestiques ?|E27|GU10|B22|G9
+1|Quel culot à deux ergots est utilisé sur certaines ampoules à baïonnette ?|B22|E14|E27|G4
+1|Quel appareil abaisse la tension du secteur pour alimenter une sonnette ?|Le transformateur|Le condensateur|Le télérupteur|Le relais temporisé
+1|Quel phénomène se produit quand phase et neutre se touchent directement ?|Un court-circuit|Une surtension atmosphérique|Une coupure de phase|Une induction
+1|Que faire si un câble a sa gaine abîmée et le cuivre visible ?|Le remplacer|L'entourer de papier collant|Le mouiller pour le refroidir|Le brancher sur une multiprise
+1|Quel risque présente le branchement de multiprises en cascade ?|La surcharge et l'incendie|La baisse de la facture|La coupure d'internet|La démagnétisation
+1|Quel extincteur ou agent convient à un feu d'origine électrique ?|Le dioxyde de carbone (CO2)|Un seau d'eau|Un jet d'arrosage|Un linge mouillé
+1|Quelle norme française encadre les installations électriques basse tension ?|La NF C 15-100|La NF P 01-012|La RE 2020|L'ISO 9001
+1|Quel organisme délivre en France les attestations de conformité électrique ?|Le Consuel|La Cnil|L'Ademe|L'Anah
+1|Quel connecteur permet de raccorder des fils sans vis, à levier ou poussoir ?|La borne de connexion automatique|La cosse à souder|Le presse-étoupe|La fiche banane
+2|Dans une salle de bains, que désigne le « volume 0 » ?|L'intérieur de la baignoire ou du bac|La zone autour du lavabo|Tout l'espace au plafond|Le couloir d'accès
+2|Quelle couleur est interdite pour un conducteur de phase ?|Le bleu|Le rouge|Le marron|Le noir
+2|En triphasé, quelle tension trouve-t-on usuellement entre deux phases en France ?|400 volts|230 volts|690 volts|110 volts
+2|Quelle grandeur se mesure en farads ?|La capacité d'un condensateur|L'inductance d'une bobine|La résistance d'un fil|La charge d'une pile
+2|Quel effet explique l'échauffement d'un conducteur traversé par un courant ?|L'effet Joule|L'effet Doppler|L'effet Venturi|L'effet de serre
+2|Que mesure-t-on en ampères-heures sur une batterie ?|Sa capacité|Sa tension|Sa résistance|Sa fréquence
+2|Comment la résistance d'un fil évolue-t-elle quand sa section augmente ?|Elle diminue|Elle augmente|Elle reste constante|Elle devient infinie
+2|Comment branche-t-on un ampèremètre classique pour mesurer un courant ?|En série dans le circuit|En parallèle sur la source|Entre phase et terre|Sur un circuit coupé
+2|Quel appareil mesure un courant sans couper le conducteur ?|La pince ampèremétrique|L'ohmmètre à pointes|Le mégohmmètre|Le wattmètre à prise
+2|Quel appareil coupe temporairement certains circuits pour éviter de dépasser l'abonnement ?|Le délesteur|Le parafoudre|Le télérupteur|Le sectionneur à la terre
+2|Quel dispositif limite les effets des surtensions dues à la foudre ?|Le parafoudre|Le délesteur|Le contacteur|La minuterie
+2|Quel appareil déclenche le chauffe-eau pendant les heures creuses ?|Le contacteur jour/nuit|Le télérupteur|Le variateur|Le délesteur de phase
+2|Quelle section de cuivre alimente typiquement un circuit d'éclairage en France ?|1,5 mm²|0,5 mm²|6 mm²|10 mm²
+2|Quelle section est habituellement utilisée pour une plaque de cuisson en monophasé ?|6 mm²|1,5 mm²|0,75 mm²|2,5 mm²
+2|Quel type différentiel est exigé pour le circuit d'un lave-linge ?|Le type A|Le type AC|Le type S seul|Le type thermique
+2|Qu'indique la lettre N sur un bornier d'alimentation ?|Le neutre|La phase|La terre|La navette
+2|Comment nomme-t-on les deux fils reliant deux interrupteurs va-et-vient ?|Les navettes|Les shunts|Les pontets de terre|Les retours de neutre
+0|Quel outil débouche un évier grâce à un effet de succion ?|La ventouse|La pompe à vélo|La brosse à tube|Le siphon de sol
+0|Comment s'appelle la pièce en forme de coude sous l'évier qui bloque les odeurs ?|Le siphon|Le mitigeur|Le flotteur|Le nourrice
+0|Que doit-on fermer avant de démonter un robinet ?|L'arrivée d'eau|La bonde d'évacuation|La fenêtre|La ventilation
+0|Quel appareil stocke et chauffe l'eau sanitaire à l'électricité ?|Le cumulus (chauffe-eau)|Le convecteur|L'adoucisseur|La chaudière murale à gaz
+0|Quel dépôt blanc laisse une eau dure sur la robinetterie ?|Le calcaire|La rouille|Le salpêtre|Le vert-de-gris
+0|Quel produit ménager courant aide à dissoudre le calcaire ?|Le vinaigre blanc|L'huile de lin|L'eau sucrée|La térébenthine
+0|Quel robinet permet de mélanger eau chaude et froide avec une seule manette ?|Le mitigeur|Le mélangeur à deux têtes|Le robinet d'arrêt|Le robinet de puisage
+0|Comment s'appelle la pièce qui ferme le fond d'un lavabo ?|La bonde|La crépine de toit|Le clapet antiretour|La vanne
+0|Quelle pièce assure l'étanchéité entre deux raccords vissés ?|Le joint|Le collier|La rosace|Le support
+0|Quel appareil diffuse la chaleur d'un chauffage central dans une pièce ?|Le radiateur|Le ballon|Le circulateur|Le vase d'expansion
+0|Quel réglage sur un radiateur permet d'ajuster sa température ?|Le robinet thermostatique|La bonde|Le purgeur de la chasse|Le clapet de gaz
+0|Que faut-il faire quand le haut d'un radiateur à eau reste froid ?|Le purger de son air|Le repeindre|Le vider complètement|Couvrir le robinet
+0|Quel gaz mortel, incolore et inodore, peut émettre un appareil mal réglé ?|Le monoxyde de carbone|Le dioxyde d'azote pur|L'ozone|L'hélium
+0|Que faut-il faire en priorité en cas d'odeur de gaz ?|Aérer, couper le gaz et sortir|Allumer la lumière pour voir|Chercher la fuite au briquet|Attendre que l'odeur passe
+0|Avec quoi détecte-t-on sans danger une fuite sur un raccord de gaz ?|De l'eau savonneuse|Une allumette|Un briquet|Une bougie
+0|Quel réservoir alimente la chasse d'eau d'un WC ?|Le réservoir de chasse|Le vase d'expansion|Le ballon tampon|Le bac dégraisseur
+0|Quelle pièce flottante arrête le remplissage d'une chasse d'eau ?|Le flotteur|La manchette|La pipe de WC|Le siphon
+0|Quel matériau rigide gris est très utilisé pour les évacuations ?|Le PVC|Le cuivre recuit|Le PER nu|Le plomb
+0|Quel métal rougeâtre est classiquement employé pour les tuyaux d'eau ?|Le cuivre|L'aluminium|Le zinc|Le titane
+0|Quel compteur relève la consommation d'eau d'un logement ?|Le compteur d'eau|Le compteur Linky|Le débitmètre de gaz|Le calorimètre
+1|Que signifie le sigle PER désignant un tube souple ?|Polyéthylène réticulé|Polypropylène renforcé|Polyester recyclé|Polyuréthane rigide
+1|Quel tube associe une couche d'aluminium entre deux couches plastiques ?|Le multicouche|Le PVC pression|Le cuivre écroui|L'acier galvanisé
+1|Quelle bande blanche enroule-t-on sur un filetage pour l'étanchéité ?|Le ruban PTFE (Téflon)|Le ruban de masquage|La bande à joint|Le chatterton
+1|Quelle fibre végétale utilise-t-on avec une pâte pour étancher un filetage ?|La filasse de lin|La ouate de cellulose|La fibre de coco|La laine de bois
+1|Comment assemble-t-on traditionnellement deux tubes d'évacuation en PVC ?|Par collage|Par brasage|Par soudure à l'arc|Par rivetage
+1|Quel procédé assemble des tubes de cuivre avec un métal d'apport fondu ?|Le brasage|Le collage néoprène|Le rivetage|Le sertissage à froid du PVC
+1|Quel raccord se pose sur le cuivre sans flamme, par écrasement avec une pince ?|Le raccord à sertir|Le raccord à souder|Le raccord à coller|Le raccord brasé
+1|Quel raccord serre une olive sur le tube grâce à un écrou ?|Le raccord bicône|Le raccord à glissement|Le manchon à coller|La bride soudée
+1|Quel outil courbe un tube de cuivre sans l'écraser ?|La cintreuse|La matrice à collet|La filière|Le furet
+1|Quel outil coupe proprement un tube de cuivre en tournant autour ?|Le coupe-tube|La pince coupante|La cisaille à tôle|Le coupe-boulon
+1|Quel outil flexible sert à déboucher une canalisation en profondeur ?|Le furet|La cintreuse|La clé à griffe|La pince à collet
+1|Quelle vanne s'ouvre d'un quart de tour ?|La vanne à boisseau sphérique|Le robinet à soupape|La vanne à opercule à volant|Le robinet à pointeau
+1|Quel dispositif empêche l'eau de revenir en arrière dans une canalisation ?|Le clapet antiretour|Le réducteur de pression|Le purgeur d'air|La crépine
+1|Quel appareil abaisse une pression d'eau trop forte à l'entrée du logement ?|Le réducteur de pression|Le surpresseur|L'anti-bélier|Le circulateur
+1|Quel nom porte le choc bruyant dans les tuyaux à la fermeture brusque ?|Le coup de bélier|La cavitation thermique|La dilatation libre|Le désamorçage
+1|Que protège le groupe de sécurité d'un chauffe-eau ?|Le ballon contre la surpression|La prise contre la foudre|Le compteur contre le gel|Le tube contre le calcaire
+1|Pourquoi le groupe de sécurité goutte-t-il pendant la chauffe ?|L'eau se dilate en chauffant|La résistance est percée|Le calcaire fond|L'air se condense dans le câble
+1|Quelle pièce du chauffe-eau protège la cuve contre la corrosion ?|L'anode|Le thermostat|Le flotteur|La résistance stéatite
+1|Quel appareil réduit la dureté de l'eau par échange d'ions ?|L'adoucisseur|Le déshumidificateur|Le filtre à sédiments|Le désemboueur
+1|Qu'exprime le titre hydrotimétrique (TH) d'une eau ?|Sa dureté|Son acidité|Sa turbidité|Sa température
+1|Quel appareil fait circuler l'eau dans un chauffage central ?|Le circulateur|Le vase d'expansion|Le purgeur|Le détendeur
+1|Quel élément absorbe l'augmentation de volume de l'eau de chauffage ?|Le vase d'expansion|Le circulateur|Le désemboueur|Le thermostat
+1|Quel instrument à aiguille indique la pression d'un circuit de chauffage ?|Le manomètre|Le thermomètre|L'hygromètre|Le débitmètre
+1|Quelle chaudière récupère la chaleur de la vapeur d'eau des fumées ?|La chaudière à condensation|La chaudière atmosphérique|La chaudière basse température|La chaudière à ventouse simple
+1|Quel système puise des calories dans l'air extérieur pour chauffer ?|La pompe à chaleur|Le poêle à granulés|Le plancher électrique|Le convecteur
+1|Quels petits cylindres de bois compressé alimentent certains poêles ?|Les granulés (pellets)|Les bûchettes de charbon|Les plaquettes forestières|Les briquettes de tourbe
+1|Quelle périodicité légale s'applique à l'entretien d'une chaudière à gaz ?|Chaque année|Tous les trois ans|Tous les cinq ans|Tous les dix ans
+1|Qui intervient pour ramoner un conduit de cheminée selon les règles ?|Un ramoneur professionnel qualifié|Un peintre en bâtiment|Un couvreur sans matériel dédié|Un releveur de compteur
+1|Que désigne une « nourrice » en plomberie ?|Un collecteur à plusieurs départs|Un petit ballon d'appoint|Un robinet de vidange|Un support de tube
+1|Quel élément coupe le gaz d'un brûleur quand la flamme s'éteint ?|Le thermocouple|Le détendeur|L'allumeur piézo|L'injecteur
+2|Quel métal d'apport utilise-t-on pour un brasage fort du cuivre ?|Un alliage cuivre-phosphore ou argent|L'étain-plomb à basse température|Le zinc pur|L'aluminium
+2|Quel produit nettoie et empêche l'oxydation lors d'un brasage ?|Le décapant (flux)|L'antigel|Le silicone|La graisse au cuivre
+2|Quel phénomène corrode le métal quand on relie directement cuivre et acier ?|La corrosion galvanique|La cavitation|La condensation|La sublimation
+2|Quel raccord isolant évite le contact direct entre cuivre et acier ?|Le raccord diélectrique|Le raccord bicône|Le manchon coulissant|Le raccord union à portée plate
+2|Qu'est-ce que la « pente » d'une évacuation sert à assurer ?|L'écoulement par gravité|La mise sous pression|Le maintien de la chaleur|La filtration de l'eau
+2|Comment appelle-t-on le tube qui aère une chute d'eaux usées jusqu'au toit ?|La ventilation primaire|Le trop-plein|La descente pluviale|Le by-pass
+2|Quel appareil relève les eaux usées situées plus bas que l'évacuation ?|La pompe de relevage|Le surpresseur|Le circulateur|Le désemboueur
+2|Que mesure le « bar » sur une installation d'eau ?|La pression|Le débit|La dureté|La température
+2|Quelle unité exprime couramment le débit d'un robinet ?|Le litre par minute|Le bar par mètre|Le kilowattheure|Le degré français
+2|Quel embout réduit le débit du robinet en mélangeant de l'air à l'eau ?|L'aérateur (mousseur)|La crépine|Le clapet|La cartouche céramique
+2|Quelle pièce interne règle l'eau dans la plupart des mitigeurs modernes ?|La cartouche céramique|La tête à clapet en cuir|Le flotteur à bille|La membrane de gaz
+2|Quel outil réalise un évasement au bout d'un tube pour recevoir un écrou ?|La matrice à collet battu|La cintreuse à galets|Le coupe-tube|L'ébavureur
+2|Pourquoi ébavure-t-on un tube après l'avoir coupé ?|Éviter turbulences et joints abîmés|Augmenter son diamètre|Durcir le métal|Changer sa couleur
+2|Quel dépôt noirâtre encrasse souvent les anciens réseaux de chauffage ?|Les boues d'oxydes|Le salpêtre|Le tartre blanc pur|La mérule
+2|Quel appareil retient les boues sur un circuit de chauffage ?|Le désemboueur|L'adoucisseur|Le détendeur|Le siphon disconnecteur
+2|Quel rapport indique la performance d'une pompe à chaleur ?|Le COP|Le DPE|Le TH|L'IP
+2|Quel organe d'une pompe à chaleur élève la pression du fluide frigorigène ?|Le compresseur|Le détendeur|L'évaporateur|Le condenseur
+0|Quel outil permet de peindre rapidement une grande surface plane ?|Le rouleau|Le pinceau à lettres|La spatule|Le tampon encreur
+0|Quel outil sert à peindre les angles et les bords avec précision ?|Le pinceau à rechampir|Le rouleau laqueur large|La taloche|Le couteau à enduire large
+0|Quelles sont les trois couleurs primaires en peinture ?|Rouge, jaune et bleu|Vert, orange et violet|Noir, blanc et gris|Rose, marron et beige
+0|Quelle couleur obtient-on en mélangeant du bleu et du jaune ?|Vert|Violet|Orange|Marron
+0|Quelle couleur obtient-on en mélangeant du rouge et du jaune ?|Orange|Vert|Violet|Turquoise
+0|Que colle-t-on pour protéger les bords avant de peindre ?|Du ruban de masquage|Du ruban isolant électrique|De la bande à joint|Du ruban PTFE
+0|Qu'étale-t-on au sol pour le protéger des éclaboussures ?|Une bâche|Un enduit|Une sous-couche|Un primaire
+0|Avec quoi nettoie-t-on un rouleau après une peinture acrylique ?|De l'eau|Du white-spirit|De l'huile de lin|De l'essence
+0|Avec quel solvant nettoie-t-on classiquement une peinture glycéro ?|Le white-spirit|L'eau froide|Le vinaigre|Le lait
+0|Quel revêtement en rouleaux décore les murs avec des motifs ?|Le papier peint|Le carrelage|Le crépi|Le parquet
+0|Quel aspect a une peinture dite « mate » ?|Sans reflet|Très brillante|Légèrement brillante|Métallisée
+0|Dans quel bac verse-t-on la peinture pour charger un rouleau ?|Un bac à peinture avec grille|Une auge à mortier|Un seau à gravats|Une bassine de trempage à colle
+0|Comment appelle-t-on le revêtement mural de protection posé derrière un évier ?|La crédence|La plinthe|La corniche|Le seuil
+0|Quel matériau comble les espaces entre les carreaux après la pose ?|Le joint de carrelage|Le mastic à vitre|Le plâtre à mouler|La colle à bois
+0|Quelle couleur obtient-on en ajoutant du blanc à du rouge ?|Rose|Bordeaux|Orange|Violet
+0|Quel revêtement de sol en bois se pose en lames ?|Le parquet|La moquette|Le linoléum en rouleau|La tomette
+0|Quel revêtement de sol textile est doux sous les pieds ?|La moquette|Le béton ciré|Le grès cérame|Le stratifié
+0|Que faut-il faire d'un mur poussiéreux avant de le peindre ?|Le dépoussiérer|Le cirer|Le huiler|Le talquer
+0|Pourquoi aère-t-on la pièce quand on peint ?|Pour évacuer les vapeurs|Pour durcir le pinceau|Pour changer la teinte|Pour éviter la rouille
+0|Quel outil gratte l'ancienne peinture qui s'écaille ?|Le grattoir|La truelle à angle|Le fil à plomb|La taloche éponge
+1|Quel solvant principal compose une peinture acrylique ?|L'eau|Le white-spirit|L'acétone|L'alcool à brûler
+1|Quelle couche applique-t-on pour favoriser l'accroche avant la peinture ?|La sous-couche (primaire)|La cire|Le vernis de finition|La lasure teintée
+1|Quel produit rebouche les petits trous d'un mur avant peinture ?|L'enduit de rebouchage|Le mortier de scellement|Le béton|Le mastic polyuréthane de toiture
+1|Quel enduit fin sert à égaliser toute la surface d'un mur ?|L'enduit de lissage|Le crépi de façade|Le mortier colle|La chape
+1|Quelle finition se situe entre le mat et le brillant ?|Le satiné|Le nacré métallisé|Le martelé|Le grainé
+1|Quelle finition met le plus en évidence les défauts d'un mur ?|La peinture brillante|La peinture mate|La peinture veloutée|La peinture à effet sable
+1|Que sont les COV signalés sur les pots de peinture ?|Des composés organiques volatils|Des colorants d'origine végétale|Des charges minérales|Des agents antirouille
+1|Quelle note d'émissions dans l'air figure sur les peintures en France ?|De A+ à C|De 1 à 10 étoiles|De X à Z|De bronze à or
+1|Quel produit protège le bois extérieur en laissant voir son veinage ?|La lasure|La peinture glycéro opaque|L'enduit|La chaux grasse
+1|Quel produit forme un film transparent sur un meuble ?|Le vernis|La teinte à bois|Le brou de noix|Le durcisseur
+1|Quel colorant brun pour le bois est traditionnellement tiré des noix ?|Le brou de noix|La sanguine|Le bleu de méthylène|L'ocre jaune
+1|Quelle huile est traditionnellement utilisée pour nourrir le bois ?|L'huile de lin|L'huile de vidange|L'huile d'olive|L'huile de ricin
+1|Quel appareil facilite le décollage d'un vieux papier peint ?|La décolleuse à vapeur|Le décapeur au jet de sable|La ponceuse à bande|La défonceuse
+1|Comment appelle-t-on le papier peint dont le motif doit être aligné entre les lés ?|À raccord|Uni intissé|À maroufler libre|Vinyle expansé uni
+1|Comment nomme-t-on une bande de papier peint coupée à la hauteur du mur ?|Un lé|Un liteau|Un aplat|Un rampant
+1|Sur quel support applique-t-on la colle avec un papier peint intissé ?|Sur le mur|Sur l'envers du papier|Sur les deux à la fois|Sur la brosse seulement
+1|Avec quoi chasse-t-on les bulles d'air après la pose d'un lé ?|Une brosse à maroufler|Une brosse métallique|Une râpe|Une lisseuse à béton
+1|Que désigne un « nuancier » ?|Un présentoir de teintes|Un outil de mélange|Un bac de rinçage|Un test d'humidité
+1|Quelle couleur est la complémentaire du rouge sur le cercle chromatique ?|Le vert|Le bleu|Le jaune|Le rose
+1|Quelle couleur est la complémentaire du bleu en peinture traditionnelle ?|L'orange|Le vert|Le violet|Le gris
+1|Dans quelle famille de teintes classe-t-on le jaune et l'orange ?|Les couleurs chaudes|Les couleurs froides|Les couleurs neutres|Les couleurs achromatiques
+1|Quel effet donne généralement une teinte claire dans une petite pièce ?|Elle paraît plus grande|Elle paraît plus basse|Elle paraît plus sombre|Elle paraît plus étroite
+1|Quel outil cranté étale la colle avant de poser du carrelage ?|La spatule crantée|La lisseuse à joints|La taloche éponge|La langue de chat
+1|Quelles petites pièces maintiennent un écart régulier entre les carreaux ?|Les croisillons|Les cales à parquet|Les chevilles|Les agrafes
+1|Quel outil coupe un carreau de faïence après l'avoir rayé ?|La carrelette|La cisaille à bordure|La scie égoïne|La cintreuse
+1|Quel carrelage très dense et peu poreux convient aussi à l'extérieur ?|Le grès cérame|La faïence|La terre cuite brute|Le plâtre émaillé
+1|Quel carrelage à pâte poreuse est plutôt réservé aux murs intérieurs ?|La faïence|Le grès cérame|Le granit poli|Le basalte
+1|Que laisse-t-on en périphérie lors de la pose d'un parquet flottant ?|Un jeu de dilatation|Un cordon de colle|Une bande de plâtre|Un rang de clous
+1|Quel mastic assure l'étanchéité autour d'une baignoire ?|Le silicone sanitaire|Le mastic à bois|L'enduit au plâtre|La pâte à joint placo
+1|Quel procédé consiste à projeter la peinture en fines gouttelettes ?|La pulvérisation au pistolet|Le pochage à l'éponge|Le glacis au chiffon|Le badigeon à la brosse
+2|Quel est le liant d'une peinture dite « glycérophtalique » ?|Une résine alkyde|Une colle de caséine|Un silicate|Un latex vinylique
+2|Que désigne le « délai de recouvrement » d'une peinture ?|L'attente avant la couche suivante|La durée de vie du pot ouvert|Le temps de mélange avant emploi|La durée de garantie du film
+2|Comment nomme-t-on les taches mates dues à un support qui absorbe inégalement ?|Les embus|Les coulures|Les cloques|Les craquelures
+2|Que désigne « l'égrenage » avant peinture ?|Un léger ponçage des aspérités|Le mélange des pigments|La pose d'une toile de verre|Le lavage à la soude
+2|Quelle peinture à base minérale laisse le mur respirer, pour le bâti ancien ?|La peinture à la chaux|La laque polyuréthane|La peinture époxy|La peinture glycéro brillante
+2|Quelle peinture à deux composants résiste bien au sol d'un garage ?|La peinture époxy|La détrempe|Le badigeon de chaux|La peinture à l'argile
+2|Quel revêtement tissé se colle puis se peint pour masquer les microfissures ?|La toile de verre|La toile de jute teinte|La bâche polyane|Le film pare-vapeur
+2|Comment appelle-t-on le fin réseau de craquelures dans une couche de peinture ?|Le faïençage|Le cloquage|Le farinage|Le ressuage
+2|Comment nomme-t-on le défaut où la peinture devient poudreuse au toucher ?|Le farinage|Le faïençage|Le frisage|Le cordage
+2|Quel défaut survient quand l'ancienne peinture se soulève en bulles ?|Le cloquage|Le farinage|Le matage|La sédimentation
+2|Quelle méthode décorative superpose une couleur transparente sur un fond ?|Le glacis|Le crépi|Le stuc au fer seul|Le flochage
+2|Quel enduit décoratif poli imite le marbre ?|Le stuc|Le crépi taloché|Le gobetis|Le ragréage
+2|Quelle moulure décorative orne la jonction entre mur et plafond ?|La corniche|La plinthe|La cimaise|La feuillure
+2|Quelle moulure horizontale protège un mur à hauteur de dossier de chaise ?|La cimaise|La corniche|La plinthe|La rosace
+2|Comment appelle-t-on le revêtement de sol souple à base d'huile de lin et de liège ?|Le linoléum|Le vinyle PVC|Le caoutchouc|La résine coulée
+2|Quelle pose de parquet dessine des chevrons en arêtes de poisson à lames droites ?|Le bâton rompu|La pose à l'anglaise|La pose à coupe perdue|La pose en damier
+0|Quel mélange de ciment, sable, gravier et eau durcit comme la pierre ?|Le béton|Le mortier|Le plâtre|Le torchis
+0|Quel mélange de liant, sable et eau, sans gravier, sert à monter des parpaings ?|Le mortier|Le béton|Le plâtre|L'enduit à la colle
+0|Quel outil triangulaire ou trapézoïdal sert au maçon à étaler le mortier ?|La truelle|La spatule de peintre|La raclette|La pelle à tarte
+0|Quel récipient sert à préparer de petites quantités de mortier ?|L'auge|La jauge|Le bac à fleurs|La cuvette à peinture
+0|Quelle machine à tambour tournant sert à mélanger le béton ?|La bétonnière|La ponceuse|La plaque vibrante|La disqueuse
+0|Quel bloc creux en béton est très utilisé pour monter des murs ?|Le parpaing|La tuile|La tomette|L'ardoise
+0|Quel matériau rouge en terre cuite sert à construire des murs ?|La brique|Le parpaing|Le moellon de granit|Le carreau de plâtre
+0|Quel matériau blanc en poudre prend rapidement avec de l'eau ?|Le plâtre|Le sable|Le gravier|La brique pilée
+0|Quel petit véhicule à une roue transporte les gravats ?|La brouette|Le diable|Le transpalette|La remorque
+0|Quel matériau de couverture se compose de fines plaques de pierre grise ?|L'ardoise|La tuile|Le bardeau de bois|Le chaume
+0|Quel élément en terre cuite recouvre de nombreux toits ?|La tuile|La brique creuse|La tomette|Le parpaing
+0|Quelle partie enterrée d'une maison transmet son poids au sol ?|Les fondations|La charpente|Les combles|L'acrotère
+0|Quel est l'espace situé sous la toiture d'une maison ?|Les combles|Le vide sanitaire|La cave|Le cellier
+0|À quoi sert principalement un isolant thermique ?|Limiter les pertes de chaleur|Porter la charpente|Conduire l'électricité|Évacuer les eaux de pluie
+0|Quel vitrage isole mieux qu'un simple vitrage ?|Le double vitrage|Le verre dépoli|Le verre armé simple|Le miroir
+0|Quel ancien matériau isolant est interdit car ses fibres sont cancérogènes ?|L'amiante|Le liège|Le chanvre|La ouate de cellulose
+0|Que faut-il faire si l'on soupçonne de l'amiante dans un matériau ?|Ne pas y toucher et faire diagnostiquer|Le poncer pour vérifier|Le casser puis balayer|Le percer pour prélever
+0|Quelle plaque sert couramment à créer des cloisons intérieures sèches ?|La plaque de plâtre|La tôle ondulée|La dalle de béton|La plaque d'ardoise
+0|Quel nom porte la pièce horizontale placée au-dessus d'une porte pour porter le mur ?|Le linteau|Le seuil|L'appui|La plinthe
+0|Avec quelle protection des mains manipule-t-on le ciment frais ?|Des gants étanches|Des mitaines en laine|Les mains nues|Des gants de cuisine en tissu
+1|Quel est le principal liant d'un béton courant ?|Le ciment|L'argile|Le bitume|La résine
+1|Comment appelle-t-on un béton renforcé par des barres d'acier ?|Le béton armé|Le béton cellulaire|Le béton maigre|Le béton désactivé
+1|Qu'ajoute-t-on au mortier bâtard par rapport au mortier de ciment ?|De la chaux|Du plâtre|De l'argile crue|De la sciure
+1|Pourquoi évite-t-on de mettre trop d'eau dans un béton ?|Il perd de sa résistance|Il ne prend plus jamais|Il devient inflammable|Il rouille le gravier
+1|Comment appelle-t-on la couche de mortier qui dresse un sol avant revêtement ?|La chape|La dalle porteuse|Le hérisson|Le gobetis
+1|Quel produit autonivelant rattrape les petits défauts d'un sol ?|Le ragréage|Le crépi|Le rejointoiement|Le solin
+1|Quelle planche ou paroi provisoire donne sa forme au béton frais ?|Le coffrage|L'échafaudage|Le ferraillage|Le chaînage
+1|Comment appelle-t-on le lit de pierres posé sous une dalle ?|Le hérisson|La chape|La semelle|L'arase
+1|Quelle ceinture en béton armé solidarise les murs d'une maison ?|Le chaînage|Le linteau|L'acrotère|Le bandeau
+1|Quel outil plat permet de dresser et serrer un enduit ?|La taloche|La massette|Le burin|La binette
+1|Quelle longue règle sert à tirer une chape bien plane ?|La règle de maçon|Le fil à plomb|Le cordeau à tracer|La pige à briques
+1|Comment appelle-t-on les blocs légers et faciles à scier, remplis de petites bulles ?|Le béton cellulaire|La brique pleine|Le parpaing plein|La pierre de taille
+1|Quelle roche calcaire cuite donne un liant traditionnel des maisons anciennes ?|La chaux|Le plâtre de gypse|Le kaolin|Le bitume
+1|À partir de quelle roche fabrique-t-on le plâtre ?|Le gypse|Le granit|Le schiste|Le basalte
+1|Que désigne un mur porteur ?|Un mur qui soutient la structure|Une cloison démontable|Un mur avec des étagères|Un muret de jardin
+1|Quelle précaution prendre avant d'ouvrir un mur porteur ?|Faire étudier par un professionnel|Frapper pour écouter le son|Commencer par le bas du mur|Mouiller la paroi
+1|Quel isolant minéral est fabriqué à partir de sable et de verre recyclé ?|La laine de verre|La laine de roche|La ouate de cellulose|La fibre de bois
+1|Quel isolant minéral est produit à partir de basalte fondu ?|La laine de roche|La laine de verre|La perlite|La laine de mouton
+1|Quel isolant est fabriqué à partir de papier journal recyclé ?|La ouate de cellulose|La fibre de bois|La laine de chanvre|Le liège expansé
+1|Quel isolant synthétique blanc est formé de petites billes soudées ?|Le polystyrène expansé|Le polyuréthane projeté|La mousse phénolique|Le liège expansé
+1|Quel film limite la migration de la vapeur d'eau dans un isolant ?|Le pare-vapeur|Le pare-pluie|Le film géotextile|La sous-couche acoustique
+1|De quel côté de l'isolant place-t-on le pare-vapeur dans un logement chauffé ?|Côté intérieur chauffé|Côté extérieur froid|Sur les deux faces|Au milieu des tuiles
+1|Quelle grandeur, à maximiser, indique la performance d'un isolant posé ?|La résistance thermique R|La conductivité lambda|Le coefficient de perte U|La masse volumique seule
+1|Comment appelle-t-on les fuites de chaleur aux jonctions de la structure ?|Les ponts thermiques|Les remontées capillaires|Les nids de gravier|Les joints de retrait
+1|Quel système renouvelle mécaniquement l'air d'un logement ?|La VMC|La PAC|La GTL|Le DTU
+1|Par où s'échappe généralement le plus de chaleur d'une maison non isolée ?|Par la toiture|Par le plancher bas|Par les portes intérieures|Par la cheminée bouchée
+1|Quelle technique d'isolation enveloppe la maison par ses façades ?|L'isolation par l'extérieur (ITE)|L'isolation des combles perdus|Le doublage collé intérieur|Le flocage de cave
+1|Quel profilé métallique forme l'ossature verticale d'une cloison en plaques ?|Le montant|Le rail|La fourrure de plafond|La cornière d'angle
+1|Dans quelle pièce du profilé au sol emboîte-t-on les montants d'une cloison ?|Le rail|La suspente|L'éclisse|Le tasseau
+1|Quelle couleur de plaque de plâtre signale généralement une version hydrofuge ?|Vert|Rose|Gris clair|Jaune
+2|Quelle couleur de plaque de plâtre signale généralement une résistance au feu ?|Rose|Vert|Bleu|Blanc
+2|Combien de temps de référence faut-il au béton pour sa résistance nominale ?|28 jours|3 jours|7 jours|90 jours
+2|Que désigne la « prise » d'un ciment ?|Le début du durcissement|Le dosage en sable|La mise en sac|Le transport à la pompe
+2|Comment appelle-t-on la première couche d'accrochage d'un enduit traditionnel ?|Le gobetis|Le corps d'enduit|La finition|Le badigeon
+2|Comment nomme-t-on la couche épaisse intermédiaire d'un enduit en trois passes ?|Le dégrossi (corps d'enduit)|Le gobetis|La barbotine|La peau de finition
+2|Comment s'appelle un mélange fluide de ciment et d'eau servant à l'accrochage ?|La barbotine|La gâchée|Le laitier|Le béton maigre
+2|Quel nom porte la quantité de mortier préparée en une fois ?|La gâchée|La fournée|La levée|La trame
+2|Quel appareil élimine les bulles d'air du béton frais ?|L'aiguille vibrante|La talocheuse|Le marteau-piqueur|Le malaxeur à peinture
+2|Quel phénomène fait monter l'eau du sol dans les murs ?|La remontée capillaire|La condensation de surface|L'infiltration par la toiture|La convection
+2|Quels cristaux blancs apparaissent souvent sur les murs humides ?|Le salpêtre|Le mica|Le quartz|La cire
+2|Quelle grandeur, notée lambda, caractérise un matériau isolant ?|Sa conductivité thermique|Sa résistance mécanique|Son indice acoustique|Sa densité apparente
+2|En quelle unité s'exprime la résistance thermique R ?|m²·K/W|W/m·K|W/m²·K|kWh/m²
+2|Comment calcule-t-on la résistance thermique d'une couche homogène ?|Épaisseur divisée par lambda|Lambda divisé par épaisseur|Lambda multiplié par surface|Épaisseur multipliée par densité
+2|Quel principe acoustique sépare deux parements par un isolant souple ?|Masse-ressort-masse|Effet de paroi froide|Résonance libre|Inertie thermique
+2|Quel test mesure l'étanchéité à l'air d'un bâtiment par mise en dépression ?|Le test de la porte soufflante|La thermographie infrarouge|Le carottage|La mesure à la bombe à carbure
+2|Quel appareil visualise les déperditions de chaleur sur une façade ?|La caméra thermique|Le télémètre laser|Le détecteur de tension|L'hygromètre à pointes
