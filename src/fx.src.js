@@ -9,6 +9,7 @@ import {
   AdditiveBlending, DoubleSide, InstancedMesh, Object3D, Shape, ExtrudeGeometry, BoxGeometry, TorusGeometry, ACESFilmicToneMapping, SRGBColorSpace
 } from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { ambiances, vignettes, moments } from './fx.jeux.js';
 
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 const small = () => innerWidth < 761;
@@ -323,16 +324,18 @@ function init() {
 
   const cards = cardArt({ glowMap, glow, rnd });
 
-  const factories = { chain: chainScene, board: seaScene, home: menuScene };
+  const factories = { chain: chainScene, board: seaScene, home: menuScene, ...ambiances({ renderer, camera, pointer, glow, motes, rnd, small, env: () => roomEnv ||= new PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture }) };
   const scenes = {};
+  let roomEnv;
   let mode = '', started = false;
   const pick = () => {
     const c = document.body.classList;
-    const next = c.contains('archipel') ? 'board' : c.contains('chaine') ? 'chain' : 'home';
+    const jeu = [...c].find(x => x.startsWith('jeu-'))?.slice(4);
+    const next = factories[jeu] ? jeu : c.contains('archipel') ? 'board' : c.contains('chaine') ? 'chain' : 'home';
     if (next === mode) return false;
     mode = next;
     scenes[mode] ||= factories[mode]();
-    if (started && mode !== 'home') cine?.play(mode === 'chain' ? 'enterChain' : 'enterSea');
+    if (started && mode !== 'home') cine?.play(mode === 'chain' ? 'enterChain' : mode === 'board' ? 'enterSea' : 'manche');
     started = true;
     canvas.classList.remove('on');
     requestAnimationFrame(() => requestAnimationFrame(() => canvas.classList.add('on')));
@@ -837,6 +840,8 @@ function cinema({ glowMap, glow, rnd }) {
     }
   };
 
+  Object.assign(shows, moments({ halfW, halfH, sparks, confetti, glow, rnd, fade }));
+
   let live = [], running = false;
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   const view = () => typeof lastView === 'string' ? lastView : '';
@@ -1076,11 +1081,11 @@ function cardArt({ glow, rnd }) {
     } };
   }
 
-  const arts = { 'g-chain': chain, 'g-board': lighthouse }, made = {};
+  const arts = { 'g-chain': chain, 'g-board': lighthouse, ...vignettes({ env, glow, rnd }) }, made = {};
   function draw(t, once) {
     for (const [name, factory] of Object.entries(arts)) {
       // Sur le menu, les deux vignettes ; sur les réglages d'un jeu, son en-tête.
-      const card = document.querySelector('.games .' + name) || document.querySelector('.hero.' + (name === 'g-chain' ? 'chain' : 'phares'));
+      const card = document.querySelector('.games .' + name) || document.querySelector('.hero.' + ({ 'g-chain': 'chain', 'g-board': 'phares' }[name] || name));
       if (!card) continue;
       let view = card.querySelector('canvas.art');
       if (view && once) continue;

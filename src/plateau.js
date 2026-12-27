@@ -71,12 +71,14 @@ function home() {
   ${saved.length ? `<div class="quick resume"><small>Partie en cours</small><div>${saved.map(([a, t, d]) => `<button data-a="${a}">⏵ Reprendre ${t}<span>${esc(d)}</span></button>`).join('')}</div></div>` : ''}
   ${quick.length ? `<div class="quick">${auto && !prefs.duo ? '' : `<small>Nouvelle partie avec les mêmes joueurs (${esc(prefs.names.join(', '))})</small>`}<div>${quick.join('')}</div></div>` : ''}
   <div class="games">
-    <button class="g-chain" data-a="chain">${chainScene()}<b>La Chaîne brisée</b><span>Remplissez la cagnotte, votez, éliminez. Un seul l'emporte.</span><em>Jouer</em></button>
-    <button class="g-board" data-a="board">${scene()}<b>Les Six Phares</b><span>Lancez le dé, parcourez la roue, allumez les six phares.</span><em>Jouer</em></button>
+    <button class="g-chain" data-a="chain">${chainScene()}<b>La Chaîne brisée<small class="inspire">Inspiré de « Le Maillon faible »</small></b><span>Remplissez la cagnotte, votez, éliminez. Un seul l'emporte.</span><em>Jouer</em></button>
+    <button class="g-board" data-a="board">${scene()}<b>Les Six Phares<small class="inspire">Inspiré de « Trivial Pursuit »</small></b><span>Lancez le dé, parcourez la roue, allumez les six phares.</span><em>Jouer</em></button>
+    ${Object.entries(JEUX).map(([id, j]) => `<button class="g-jeu g-${id}" style="--j:${j.couleur}" data-a="j-${id}">${j.scene()}<b>${j.nom}<small class="inspire">Inspiré de « ${j.reel} »</small></b><span>${j.accroche}</span><em>Jouer</em></button>`).join('')}
   </div>
   ${read(PALMARES_KEY, null) ? '<div class="quick"><div><button data-a="palmares">🏆 Palmarès</button></div></div>' : ''}
   <p class="count-qs">${BANK.qs.length.toLocaleString('fr-FR')} questions</p>`,
-  { chain: () => setup(), board: () => plSetup(), palmares: () => showPalmares(), qchain: replay, qboard: () => { plSetup(); plStart(); }, rchain: resumeChain, rboard: resumeBoard });
+  { chain: () => setup(), board: () => plSetup(), palmares: () => showPalmares(), qchain: replay, qboard: () => { plSetup(); plStart(); }, rchain: resumeChain, rboard: resumeBoard,
+    ...Object.fromEntries(Object.keys(JEUX).flatMap(id => [['j-' + id, () => preparer(id)], ['r-' + id, () => reprendreJeu(id)]])) });
 }
 
 const EMBLEMS = {
@@ -90,8 +92,10 @@ function setGame(name) {
   document.body.classList.toggle('archipel', name === 'board');
   document.body.classList.toggle('chaine', name === 'chain');
   document.body.classList.toggle('menu', name === 'home');
-  const [brand, title] = { home: ['Jeux de <b>questions</b>', 'Jeux de questions'], chain: ['La Chaîne <b>brisée</b>', 'La Chaîne brisée — le quiz à élimination'], board: ['Les Six <b>Phares</b>', 'Les Six Phares — le jeu de plateau'] }[name];
-  const emblem = EMBLEMS[name];
+  document.body.classList.toggle('jeu', !!JEUX[name]);
+  Object.keys(JEUX).forEach(id => document.body.classList.toggle('jeu-' + id, name === id));
+  const [brand, title] = JEUX[name] ? [JEUX[name].marque, JEUX[name].nom] : { home: ['Jeux de <b>questions</b>', 'Jeux de questions'], chain: ['La Chaîne <b>brisée</b>', 'La Chaîne brisée — le quiz à élimination'], board: ['Les Six <b>Phares</b>', 'Les Six Phares — le jeu de plateau'] }[name];
+  const emblem = JEUX[name]?.embleme || EMBLEMS[name];
   document.querySelector('.brand').innerHTML = `<svg viewBox="0 0 32 32" aria-hidden="true">${emblem}</svg><span>${brand}</span>`;
   let fav = document.querySelector('link[rel=icon]');
   if (!fav) document.head.append(fav = Object.assign(document.createElement('link'), { rel: 'icon' }));
@@ -427,7 +431,7 @@ function plSetup(error = '') {
   const themesOpen = !!app.querySelector('details')?.open;
   screen('pl-setup', `
   <button class="back" data-a="home">← Choisir un jeu</button>
-  <section class="hero phares">${scene()}<h1>Les Six <span>Phares</span></h1><p class="sub">Lancez le dé, choisissez votre cap, répondez juste et allumez les phares.</p></section>
+  <section class="hero phares">${scene()}<h1>Les Six <span>Phares</span><small class="inspire">Inspiré de « Trivial Pursuit »</small></h1><p class="sub">Lancez le dé, choisissez votre cap, répondez juste et allumez les phares.</p><ul class="atouts"><li>Jusqu'à 6 équipages</li><li>6 catégories</li><li>6 phares à allumer</li></ul></section>
   <div class="setup trois">
     <section class="panel">
       <h3>1 · Les équipages <span class="sub">${names.length}/6</span></h3>

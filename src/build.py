@@ -127,6 +127,11 @@ for f in families + [{'file': '7-culture-generale', 'name': 'Culture générale 
         w.writerow(['theme', 'niveau', 'question', 'reponse', 'fausse1', 'fausse2', 'fausse3'])
         w.writerows([theme, levels[lv], *rest] for theme, lv, rest in rows)
     print(f"  {f['name']}: {len(rows)} ({', '.join(str(sum(r[1] == n for r in rows)) for n in range(3))})")
+# Les autres jeux : un socle commun puis un fichier par jeu.
+jeux = ''.join((here / 'jeux' / f'{n}.js').read_text(encoding='utf-8') for n in ('images', 'commun', 'damier', 'buzzer', 'midi', 'fauteuil', 'million'))
+for mark, text in (('//__JEUX_JS__', jeux), ('/*__JEUX_CSS__*/', (here / 'jeux' / 'jeux.css').read_text(encoding='utf-8'))):
+    assert template.count(mark) == 1, mark
+    template = template.replace(mark, text)
 page = template.replace('__BANK__', data)
 # Décors 3D : three.js déjà assemblé (voir src/fx.src.js), ajouté en fin de page pour rester hors ligne.
 fx = (here / 'fx.bundle.js').read_text(encoding='utf-8').replace('</script', '<\\/script')

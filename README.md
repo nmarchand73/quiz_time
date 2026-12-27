@@ -1,11 +1,18 @@
 # Quiz Time
 
-Deux jeux de questions en français, dans une seule page HTML, sans serveur ni connexion :
+Sept jeux de questions en français, dans une seule page HTML, sans serveur ni connexion :
 
-- **La Chaîne brisée** : quiz chronométré à élimination.
-- **Les Six Phares** : jeu de plateau à six catégories.
+| Jeu | Inspiré de | Principe |
+|---|---|---|
+| **La Chaîne brisée** | Le Maillon faible | Quiz chronométré à élimination |
+| **Les Six Phares** | Trivial Pursuit | Jeu de plateau à six catégories |
+| **Le Grand Damier** | The Floor | Un thème par case, duels au chrono, questions en images |
+| **Le Dernier Buzz** | Questions pour un champion | Neuf points, quatre à la suite, face-à-face à indices |
+| **Les Douze Carillons** | Les 12 Coups de midi | Coup d'envoi, coup par coup, coup fatal, étoile mystérieuse |
+| **Le Fauteuil** | Tout le monde veut prendre sa place | Duo, carré ou cash pour détrôner le champion |
+| **La Pyramide d'or** | Qui veut gagner des millions ? | Quinze questions, deux paliers, trois jokers |
 
-Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs autour du même écran. 18 835 questions.
+Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs autour du même écran. 20 035 questions. Chaque jeu a son décor 3D.
 
 **Jouer : https://nmarchand73.github.io/quiz_time/**
 
@@ -17,6 +24,18 @@ Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs au
 - Effets de série, et adversaires IA qui réagissent selon leur caractère.
 - Bilan de fin de partie avec trophées, et palmarès conservé d'une partie à l'autre.
 - Partie en cours sauvegardée dans le navigateur.
+
+## Les règles des cinq autres jeux
+
+Les règles suivent les émissions, à partir de sources publiques consultées fin 2026, avec des adaptations :
+
+- **Le Grand Damier** : 9, 16 ou 25 cases au lieu de 100 ; réponses en 4 choix, au clavier ou à voix haute.
+- **Le Dernier Buzz** : les énigmes du face-à-face sont composées de questions de la banque qui ont la même réponse ; seuls les thèmes assez fournis sont proposés (Géographie, Arts, Sports, Littérature).
+- **Les Douze Carillons** : règles du jeu de société (Dujardin, 2020), qui diffèrent de l'émission : 10 000 € au départ, duels et face-à-face à 3 000 € sans élimination, coup de maître joué par tous.
+- **Le Fauteuil** : une version raccourcie est proposée.
+- **La Pyramide d'or** : pas de « Vox Populi » ; les amis et le public sont simulés.
+
+Les sept jeux partagent la même banque de questions et le même choix au démarrage : catégories ou soirée à thème.
 
 ## Soirées à thème
 
@@ -74,4 +93,4 @@ Une partie des questions ajoutées (thèmes, logique, actualité) a été rédig
 - [three.js](https://threejs.org/) (licence MIT), inclus dans `src/fx.bundle.js`. Copyright © 2010-2026 three.js authors.
 - Police [Alegreya](https://github.com/google/fonts/tree/main/ofl/alegreya) (licence SIL OFL 1.1, voir `src/polices/OFL.txt`), intégrée à `index.html`.
 
-Projet personnel, sans lien avec une émission de télévision, un éditeur de jeux ou les ayants droit des univers cités en thèmes.
+Les jeux portent des noms et des visuels originaux ; les titres cités indiquent seulement leur inspiration. Projet personnel, sans lien avec une émission de télévision, un éditeur de jeux ou les ayants droit des univers cités en thèmes.

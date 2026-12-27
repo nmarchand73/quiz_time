@@ -110,7 +110,7 @@ function timeline(game, stats) {
     }).join('')}</svg>`;
   }
   const answers = log.filter(e => 'ok' in e);
-  if (answers.length < 2) return '';
+  if (game !== 'board' || answers.length < 2) return '';
   const goal = G.cfg.goal, x = i => i / answers.length * (W - 20) + 10, y = v => H - v / goal * H;
   const lines = stats.map((s, k) => {
     let v = 0;
@@ -137,13 +137,13 @@ function showBilan() {
   const card = (s, i) => `<article class="panel pcard" style="--d:${.3 + i * .12}s">
       <header>${avatar(s.player)}<b>${esc(s.name)}</b><strong>${s.n ? Math.round(s.rate * 100) + ' %' : '–'}</strong></header>
       <div class="bar"><i style="width:${Math.round(s.rate * 100)}%"></i></div>
-      <p>${s.ok} bonne${s.ok > 1 ? 's' : ''} · ${s.ko} ratée${s.ko > 1 ? 's' : ''} · série de ${s.streak}${s.time !== null ? ` · ${s.time.toFixed(1).replace('.', ',')} s` : ''}${game === 'chain' ? ` · ${money(s.banked)}` : ` · ${s.lit}/${G.cfg.goal} phares`}</p>
+      <p>${s.ok} bonne${s.ok > 1 ? 's' : ''} · ${s.ko} ratée${s.ko > 1 ? 's' : ''} · série de ${s.streak}${s.time !== null ? ` · ${s.time.toFixed(1).replace('.', ',')} s` : ''}${JEUX[game] ? '' : game === 'chain' ? ` · ${money(s.banked)}` : ` · ${s.lit}/${G.cfg.goal} phares`}</p>
       ${s.strong ? `<p class="up">▲ ${esc(s.strong[0])} <small>${s.strong[1].ok}/${s.strong[1].n}</small></p>` : ''}
       ${s.weak ? `<p class="down">▼ ${esc(s.weak[0])} <small>${s.weak[1].ok}/${s.weak[1].n}</small></p>` : ''}
       ${s.trophies.length ? `<ul class="cups">${s.trophies.map(([k, d]) => `<li title="${TROPHIES[k][2]}"><span>${TROPHIES[k][0]}</span><b>${TROPHIES[k][1]}</b><small>${esc(d)}</small></li>`).join('')}</ul>` : ''}
     </article>`;
   screen('bilan', `<div class="bilan">
-    <section class="hero"><p class="eyebrow">${game === 'chain' ? 'La Chaîne brisée' : 'Les Six Phares'}</p><h1>Le <span>bilan</span></h1></section>
+    <section class="hero"><p class="eyebrow">${JEUX[game]?.nom || (game === 'chain' ? 'La Chaîne brisée' : 'Les Six Phares')}</p><h1>Le <span>bilan</span></h1></section>
     <div class="podium">${step(list[1], 2)}${step(list[0], 1)}${step(list[2], 3)}</div>
     ${records.length ? `<p class="records">🏅 Nouveau record ! ${records.map(esc).join(' · ')}</p>` : ''}
     <div class="pcards">${list.map(card).join('')}</div>
@@ -151,7 +151,7 @@ function showBilan() {
     ${bad ? `<section class="panel trap"><h3>La question qui fait mal</h3><p>${esc(bad.text)}</p><b>${esc(bad.good)}</b><small>Ratée par ${esc(bad.p)}${bad.lost ? ` · ${money(bad.lost)} envolés` : ''}</small></section>` : ''}
     <div class="row"><button class="cta" data-a="again">Revanche</button><button data-a="palmares">🏆 Palmarès</button><button data-a="home">Choisir un jeu</button></div>
   </div>`, {
-    again: () => game === 'chain' ? replay() : (plSetup(), plStart()),
+    again: () => JEUX[game] ? lancer(game) : game === 'chain' ? replay() : (plSetup(), plStart()),
     palmares: () => showPalmares(showBilan),
     home
   });

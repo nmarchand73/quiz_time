@@ -202,6 +202,7 @@ body.playing footer{display:none}
   .top{gap:8px}.icon{width:38px;height:38px}
 }
 /*__PLATEAU_CSS__*/
+/*__JEUX_CSS__*/
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -281,7 +282,7 @@ function screen(view, html, actions = {}, keymap = {}) {
   if (fresh) transition(view);
   keys = keymap;
   app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => actions[b.dataset.a](b.dataset.v));
-  const playing = !['home','setup','pl-setup','bilan','palmares'].includes(view);
+  const playing = !['home','setup','pl-setup','bilan','palmares'].includes(view) && !view.startsWith('setup-');
   document.body.classList.toggle('playing', playing);
   $('quit').hidden = !playing;
   if (view !== 'turn') $('stage').classList.remove('tense');
@@ -348,7 +349,7 @@ function modal(html) {
   dlg.querySelector('[data-close]').onclick = () => dlg.close();
   dlg.showModal();
 }
-$('help').onclick = () => modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
+$('help').onclick = () => JEUX[game] ? regles(game) : modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
   <li>Au départ, chacun lance le dé : le plus fort commence, et on rejoue les égalités.</li>
   <li>Tous partent du port central. Lancez le dé et avancez du nombre exact de cases, dans la direction de votre choix, sans revenir sur vos pas.</li>
   <li>La question porte sur la catégorie de la case. Bonne réponse : vous rejouez. Erreur : au joueur suivant.</li>
@@ -366,7 +367,7 @@ $('help').onclick = () => modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
 $('quit').onclick = () => {
   modal(`<h2>Quitter la partie ?</h2><p class="sub">La partie est enregistrée : vous pourrez la reprendre depuis le menu « Choisir un jeu ».</p>
     <div class="row"><button data-close>Continuer à jouer</button><button class="ko" id="leave">Quitter</button></div>`);
-  $('leave').onclick = () => { saveGame(); dlg.onclose = null; dlg.close(); game === 'board' ? plSetup() : setup(); };
+  $('leave').onclick = () => { saveGame(); dlg.onclose = null; dlg.close(); JEUX[game] ? preparer(game) : game === 'board' ? plSetup() : setup(); };
 };
 $('full').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(()=>{});
 
@@ -383,14 +384,14 @@ function pods(active, players = G.players) {
 
 /* ---------- Accueil ---------- */
 /* ---------- Adversaires IA (simulés dans le navigateur) ---------- */
-const BOT_NAMES = ['Camille','Paul','Manon','Théo','Léa','Hugo','Chloé','Lucas','Emma','Antoine'];
-// Les tables déjà mémorisées passent aux prénoms français.
-const OLD_BOT_NAMES = ['Nova','Atlas','Iris','Orion','Vega','Milo','Zora','Pixel'];
+const BOT_NAMES = ['Camille','Paul','Manon','Théo','Léa','Hugo','Chloé','Lucas','Emma','Antoine','Sarah','Nathan','Inès','Louis','Jade','Arthur','Lina','Jules','Zoé','Adam','Alice','Raphaël','Rose','Gabriel','Anna','Maël','Juliette','Sacha','Eva','Noé','Louise','Tom','Clara','Axel','Ambre','Baptiste','Romane','Clément','Lucie','Maxime','Margaux','Nolan','Élise','Valentin','Pauline','Mathis','Charlotte','Enzo','Agathe','Victor','Salomé','Simon','Capucine','Martin','Héloïse','Robin','Justine','Quentin','Océane','Bastien','Mathilde','Florian','Clémence','Damien','Morgane','Julien','Solène','Adrien','Elsa','Benjamin','Maëlys','Romain','Anaïs','Thomas','Célia','Nicolas','Laura','Alexis','Marion','Gaspard','Victoire','Oscar','Apolline','Léon','Iris','Marius','Lola','Augustin','Constance','Eliott','Jeanne','Timéo','Nina','Côme','Flavie','Yanis','Amélie','Loïc','Coline','Tristan'];
 const BOT_LEVELS = [['Prudent', .55], ['Solide', .68], ['Redoutable', .82]];
 const isBot = name => Object.hasOwn(prefs.bots, name);
-const freeBotName = () => BOT_NAMES.find(n => !prefs.names.some(x => x.toLowerCase() === n.toLowerCase()));
+// Un prénom tiré au hasard parmi ceux que personne ne porte à la table.
+const freeBotName = () => { const libres = BOT_NAMES.filter(n => !prefs.names.some(x => x.toLowerCase() === n.toLowerCase())); return libres[Math.floor(Math.random() * libres.length)]; };
 prefs.names.forEach((old, i) => {
-  const name = OLD_BOT_NAMES.includes(old) && isBot(old) && freeBotName();
+  // À chaque ouverture, les adversaires IA changent de prénom (leur niveau reste).
+  const name = isBot(old) && freeBotName();
   if (!name) return;
   prefs.names[i] = name; prefs.bots[name] = prefs.bots[old]; delete prefs.bots[old];
 });
@@ -551,8 +552,9 @@ function setup(error = '') {
       <rect x="6" y="12" width="48" height="28" rx="14" stroke="#e9eefb"/>
       <path d="M82 12H68a14 14 0 0 0 0 28h10M94 12h6a14 14 0 0 1 0 28h-10" stroke="#ff2e4d"/>
       <path d="M84 3l3 8M94 49l-3-8" stroke="#ff2e4d" stroke-width="3"/></svg>
-    <h1>La Chaîne <span>brisée</span></h1>
+    <h1>La Chaîne <span>brisée</span><small class="inspire">Inspiré de « Le Maillon faible »</small></h1>
     <p class="sub">Répondez, mettez en banque, éliminez. Un seul repart avec la cagnotte.</p>
+    <ul class="atouts"><li>3 à 9 joueurs</li><li>Un vote par manche</li><li>Mort subite en finale</li></ul>
   </section>
   <div class="setup trois">
     <section class="panel">
@@ -1068,6 +1070,7 @@ const SAVE_KEY = { chain: 'chaine-partie', board: 'phares-partie' };
 const drop = key => { try { localStorage.removeItem(key); } catch {} };
 function saveGame() {
   if (!G) return;
+  if (JEUX[game]) return enregistrerJeu();
   if (game === 'board') {
     if (lastView === 'pl-win') return drop(SAVE_KEY.board);
     if (lastView !== 'pl-turn' || !G.cur) return;
@@ -1136,11 +1139,13 @@ function savedGames() {
     const c = read(SAVE_KEY.chain, null), b = read(SAVE_KEY.board, null);
     if (c) out.push(['rchain', 'La Chaîne brisée', `${c.D || c.view === 'duelintro' ? 'duel final' : 'manche ' + c.round} · ${money(c.total)}`]);
     if (b) { const p = b.players[b.turn % b.players.length]; out.push(['rboard', 'Les Six Phares', `à ${p.name} · ${p.lit.length}/${b.cfg.goal} phares`]); }
+    out.push(...partiesDeJeux());
   } catch {}
   return out;
 }
 
 //__PLATEAU_JS__
+//__JEUX_JS__
 
 home();
 </script>
