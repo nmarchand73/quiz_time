@@ -360,7 +360,7 @@ $('help').onclick = () => modal(game === 'board' ? `<h2>Les Six Phares</h2><ol>
   <li>Neuf candidats répondent à tour de rôle. Chaque manche est chronométrée, 10 secondes de moins à chaque fois.</li>
   <li>Neuf bonnes réponses d'affilée font monter la chaîne jusqu'à 1 000. Une erreur la brise.</li>
   <li><b>Banque</b> met la chaîne à l'abri. Il faut le dire avant de découvrir sa question.</li>
-  <li>Après la manche, un vote secret élimine un joueur. Le meilleur répondant tranche les égalités.</li>
+  <li>Après la manche, un vote secret élimine un joueur. Le meilleur répondant tranche les égalités ; si c'est une IA, c'est à vous de choisir, sauf si vous êtes à égalité.</li>
   <li>La manche à deux dure 1 min 30 et compte triple. Puis un duel en 5 questions chacun, avec mort subite en cas d'égalité.</li>
 </ol><p class="sub">Questions : en partie issues d'<a href="https://www.openquizzdb.org/" target="_blank" rel="noopener">OpenQuizzDB</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, adaptées.</p><div class="row"><button data-close>Fermer</button></div>`);
 $('quit').onclick = () => {
@@ -932,14 +932,16 @@ function results(votes, r) {
       <small>${s.ok} bonne${s.ok>1?'s':''} · ${s.ko} fausse${s.ko>1?'s':''} · ${money(s.banked)} en banque</small></div>
       <div class="votes">${votes.get(p)||0}<br><small>voix</small></div></li>`).join('')}</ul>`;
   let options = tied.length === 1 ? tied : tied.filter(p => p !== strongest);
-  // Un maillon fort IA tranche lui-même.
-  if (tied.length > 1 && strongest.bot) options = [r.map(([p])=>p).reverse().find(p => options.includes(p))];
+  // Maillon fort IA : un humain tranche à sa place, sauf s'il est lui-même à égalité (on n'est pas juge et partie).
+  const judge = tied.length > 1 && strongest.bot ? r.map(([p])=>p).find(p => !p.bot && !p.out && !tied.includes(p)) : null;
+  if (judge) options = tied;
+  else if (tied.length > 1 && strongest.bot) options = [r.map(([p])=>p).reverse().find(p => options.includes(p))];
   const target = tied.length === 1 ? tied[0] : null, weakest = r.at(-1)[0];
   const kind = !target ? 'tie' : max >= alive().length - 1 ? 'unanimous' : target === strongest ? 'betray' : target === weakest ? 'fair' : 'odd';
   const verdict = line(kind), [question, answer] = target ? grill(votes, target) : ['', ''];
   const btn = p => `<button class="ko" data-a="out" data-v="${alive().indexOf(p)}">Éliminer ${esc(p.name)}</button>`;
   screen('results', `<section class="panel center">
-      <p class="eyebrow">Le verdict</p><h2>${tied.length === 1 ? 'La table a parlé' : `Égalité : ${esc(strongest.name)} tranche`}</h2>
+      <p class="eyebrow">Le verdict</p><h2>${tied.length === 1 ? 'La table a parlé' : judge ? `Égalité : à ${esc(judge.name)} de trancher` : `Égalité : ${esc(strongest.name)} tranche`}</h2>
       ${host(verdict + (question ? ' ' + question : ''), answer)}
       ${board}<div class="row">${options.map(btn).join('')}</div>
     </section>`, { out: v => eliminate(alive()[Number(v)]) });
