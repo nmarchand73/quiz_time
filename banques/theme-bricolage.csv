@@ -8,7 +8,9 @@ Bricolage;Débutant;Avec quoi nettoie-t-on un rouleau après une peinture acryli
 Bricolage;Débutant;Comment appelle-t-on la partie ronde et sombre qu'une branche laisse dans une planche ?;Un nœud;Une gerce;Un cerne;Une flache
 Bricolage;Débutant;Comment appelle-t-on la petite pièce cylindrique en bois qui renforce un assemblage ?;Le tourillon;La goupille en acier;Le rivet;La cheville chimique
 Bricolage;Débutant;Comment appelle-t-on le coffret regroupant les disjoncteurs du logement ?;Le tableau électrique;Le boîtier de dérivation;Le compteur d'eau;Le répartiteur optique
+Bricolage;Débutant;Comment appelle-t-on le câble souple qui ajoute de la longueur entre prise et appareil ?;La rallonge;La goulotte;Le domino;Le fusible
 Bricolage;Débutant;Comment appelle-t-on le revêtement mural de protection posé derrière un évier ?;La crédence;La plinthe;La corniche;Le seuil
+Bricolage;Débutant;Comment appelle-t-on le tronc abattu et ébranché, avant sciage ?;La grume;Le billot;La souche;Le madrier
 Bricolage;Débutant;Comment nomme-t-on les cercles visibles sur la coupe d'un tronc ?;Les cernes;Les veinures radiales;Les gerces;Les flaches
 Bricolage;Débutant;Comment s'appelle l'outil à tête lourde utilisé avec un burin ?;La massette;Le maillet en mousse;La hachette;La batte
 Bricolage;Débutant;Comment s'appelle la pièce en forme de coude sous l'évier qui bloque les odeurs ?;Le siphon;Le mitigeur;Le flotteur;Le nourrice
@@ -21,6 +23,7 @@ Bricolage;Débutant;En quelle unité mesure-t-on l'intensité d'un courant élec
 Bricolage;Débutant;En quelle unité mesure-t-on la tension électrique ?;Le volt;Le watt;Le farad;Le coulomb
 Bricolage;Débutant;En quelle unité s'exprime la puissance d'un appareil électrique ?;Le watt;Le joule par mètre;L'ampère;Le hertz
 Bricolage;Débutant;Lequel de ces arbres est un résineux ?;Le pin;Le chêne;Le hêtre;Le frêne
+Bricolage;Débutant;Lequel de ces bois est connu pour son parfum et repousse souvent les mites ?;Le cèdre;Le bouleau;Le frêne;L'érable
 Bricolage;Débutant;Lequel de ces bois provient d'un feuillu ?;Le chêne;Le sapin;L'épicéa;Le mélèze
 Bricolage;Débutant;Pourquoi aère-t-on la pièce quand on peint ?;Pour évacuer les vapeurs;Pour durcir le pinceau;Pour changer la teinte;Pour éviter la rouille
 Bricolage;Débutant;Pourquoi faut-il dérouler entièrement un enrouleur pour un appareil puissant ?;Pour éviter la surchauffe du câble;Pour augmenter la tension;Pour réduire la facture;Pour éviter les parasites radio
@@ -30,6 +33,7 @@ Bricolage;Débutant;Que colle-t-on pour protéger les bords avant de peindre ?;D
 Bricolage;Débutant;Que consomme beaucoup moins une ampoule LED qu'une ampoule à incandescence ?;De l'électricité;De l'eau;Du gaz;De l'oxygène
 Bricolage;Débutant;Que doit-on faire avant de changer le disque d'une meuleuse ?;La débrancher ou retirer la batterie;La laisser tourner au ralenti;Seulement relâcher la gâchette;Mouiller le disque neuf
 Bricolage;Débutant;Que doit-on fermer avant de démonter un robinet ?;L'arrivée d'eau;La bonde d'évacuation;La fenêtre;La ventilation
+Bricolage;Débutant;Que désigne le sigle WC ?;Water-closet;Water-cooler;Wash-cabin;White-cuvette
 Bricolage;Débutant;Que faut-il faire avant d'intervenir sur une prise électrique ?;Couper au disjoncteur et tester la tension;Éteindre seulement la lumière;Porter des gants de jardinage;Toucher la prise du dos de la main
 Bricolage;Débutant;Que faut-il faire d'un mur poussiéreux avant de le peindre ?;Le dépoussiérer;Le cirer;Le huiler;Le talquer
 Bricolage;Débutant;Que faut-il faire en priorité en cas d'odeur de gaz ?;Aérer, couper le gaz et sortir;Allumer la lumière pour voir;Chercher la fuite au briquet;Attendre que l'odeur passe
@@ -39,14 +43,22 @@ Bricolage;Débutant;Que fixe-t-on au bout d'une perceuse pour faire un trou ?;Un
 Bricolage;Débutant;Que forme une vis avec son écrou ?;Un boulon;Un rivet;Un crampon;Un tenon
 Bricolage;Débutant;Que ne faut-il jamais faire avec un appareil électrique en prenant un bain ?;Le manipuler près de la baignoire;Le ranger dans un tiroir;Le débrancher au préalable;Le laisser dans une autre pièce
 Bricolage;Débutant;Que porte-t-on pour protéger ses yeux quand on meule du métal ?;Des lunettes de protection;Des lunettes de soleil;Un casque antibruit;Une casquette à visière
+Bricolage;Débutant;Quel accessoire collant, souvent en PVC, enroule-t-on autour d'un fil pour le protéger ?;Le ruban isolant;Le ruban de masquage;La bande à joint;Le ruban PTFE
 Bricolage;Débutant;Quel accessoire maintient fermement deux pièces pendant que la colle sèche ?;Le serre-joint;Le chasse-clou;Le tire-fond;Le pied-de-biche
 Bricolage;Débutant;Quel alliage est composé principalement de cuivre et de zinc ?;Le laiton;Le bronze;L'acier;La fonte
 Bricolage;Débutant;Quel ancien matériau isolant est interdit car ses fibres sont cancérogènes ?;L'amiante;Le liège;Le chanvre;La ouate de cellulose
 Bricolage;Débutant;Quel appareil au tableau coupe tout le logement d'un seul geste ?;Le disjoncteur général;Le télérupteur;Le contacteur heures creuses;Le parafoudre
+Bricolage;Débutant;Quel appareil de jardin ou de chantier sert à percer des trous profonds dans la terre ?;La tarière;La binette;Le râteau;La serpette
+Bricolage;Débutant;Quel appareil de régulation déclenche le chauffage selon la température ambiante ?;Le thermostat;Le manomètre;Le pressostat;L'hygromètre
 Bricolage;Débutant;Quel appareil diffuse la chaleur d'un chauffage central dans une pièce ?;Le radiateur;Le ballon;Le circulateur;Le vase d'expansion
+Bricolage;Débutant;Quel appareil sanitaire sert à se laver les mains dans une salle de bains ?;Le lavabo;L'urinoir;Le siphon;Le ballon
 Bricolage;Débutant;Quel appareil stocke et chauffe l'eau sanitaire à l'électricité ?;Le cumulus (chauffe-eau);Le convecteur;L'adoucisseur;La chaudière murale à gaz
 Bricolage;Débutant;Quel aspect a une peinture dite « mate » ?;Sans reflet;Très brillante;Légèrement brillante;Métallisée
 Bricolage;Débutant;Quel bloc creux en béton est très utilisé pour monter des murs ?;Le parpaing;La tuile;La tomette;L'ardoise
+Bricolage;Débutant;Quel bois extrêmement léger est apprécié des maquettistes ?;Le balsa;Le buis;L'ébène;Le charme
+Bricolage;Débutant;Quel bois noir et très dense sert aux touches de certains pianos et violons ?;L'ébène;Le noyer;Le merisier;L'orme
+Bricolage;Débutant;Quel bois tropical, très résistant à l'eau, est classique sur les ponts de bateaux ?;Le teck;Le balsa;L'épicéa;Le tilleul
+Bricolage;Débutant;Quel capteur allume une lampe extérieure au passage d'une personne ?;Le détecteur de mouvement;L'interrupteur crépusculaire;La minuterie;Le thermostat
 Bricolage;Débutant;Quel composant fond pour couper un circuit en cas de surintensité ?;Le fusible;Le condensateur;La résistance chauffante;La bobine
 Bricolage;Débutant;Quel compteur relève la consommation d'eau d'un logement ?;Le compteur d'eau;Le compteur Linky;Le débitmètre de gaz;Le calorimètre
 Bricolage;Débutant;Quel dépôt blanc laisse une eau dure sur la robinetterie ?;Le calcaire;La rouille;Le salpêtre;Le vert-de-gris
@@ -60,18 +72,22 @@ Bricolage;Débutant;Quel matériau blanc en poudre prend rapidement avec de l'ea
 Bricolage;Débutant;Quel matériau comble les espaces entre les carreaux après la pose ?;Le joint de carrelage;Le mastic à vitre;Le plâtre à mouler;La colle à bois
 Bricolage;Débutant;Quel matériau de couverture se compose de fines plaques de pierre grise ?;L'ardoise;La tuile;Le bardeau de bois;Le chaume
 Bricolage;Débutant;Quel matériau est obtenu à partir d'argile cuite ?;La terre cuite;Le béton cellulaire;Le plâtre;La pierre reconstituée
+Bricolage;Débutant;Quel matériau granuleux, mélangé au ciment et à l'eau, donne un mortier ?;Le sable;La sciure;Le terreau;Le talc
 Bricolage;Débutant;Quel matériau isolant et souple provient de l'écorce d'un chêne ?;Le liège;Le raphia;Le bambou;Le rotin
 Bricolage;Débutant;Quel matériau provient directement du tronc des arbres ?;Le bois massif;Le plexiglas;La fibre de verre;Le zinc
 Bricolage;Débutant;Quel matériau rigide gris est très utilisé pour les évacuations ?;Le PVC;Le cuivre recuit;Le PER nu;Le plomb
 Bricolage;Débutant;Quel matériau rouge en terre cuite sert à construire des murs ?;La brique;Le parpaing;Le moellon de granit;Le carreau de plâtre
+Bricolage;Débutant;Quel matériau transparent et cassant équipe la plupart des fenêtres ?;Le verre;Le mica;Le polycarbonate;La résine
 Bricolage;Débutant;Quel mélange de ciment, sable, gravier et eau durcit comme la pierre ?;Le béton;Le mortier;Le plâtre;Le torchis
 Bricolage;Débutant;Quel mélange de liant, sable et eau, sans gravier, sert à monter des parpaings ?;Le mortier;Le béton;Le plâtre;L'enduit à la colle
 Bricolage;Débutant;Quel métal léger et gris clair sert souvent aux menuiseries de fenêtres ?;L'aluminium;Le plomb;Le cuivre;La fonte
 Bricolage;Débutant;Quel métal rougeâtre est classiquement employé pour les tuyaux d'eau ?;Le cuivre;L'aluminium;Le zinc;Le titane
 Bricolage;Débutant;Quel métal rouille lorsqu'il est exposé à l'humidité sans protection ?;Le fer;L'aluminium;Le zinc;L'or
 Bricolage;Débutant;Quel nom porte la pièce horizontale placée au-dessus d'une porte pour porter le mur ?;Le linteau;Le seuil;L'appui;La plinthe
+Bricolage;Débutant;Quel nom porte le mur triangulaire qui ferme l'extrémité d'un toit à deux pentes ?;Le pignon;Le refend;L'acrotère;Le muret
 Bricolage;Débutant;Quel numéro d'urgence européen peut-on appeler en cas d'accident électrique ?;112;3615;118 218;1014
 Bricolage;Débutant;Quel objet stocke de l'électricité et peut être rechargé ?;Un accumulateur;Un transformateur;Un fusible;Un interrupteur
+Bricolage;Débutant;Quel outil coupe du papier peint ou de la moquette grâce à une lame rétractable ?;Le cutter;La cisaille à haie;La scie sauteuse;La plane
 Bricolage;Débutant;Quel outil donne la direction verticale grâce à un poids suspendu ?;Le fil à plomb;Le cordeau traceur;L'équerre à onglet;Le réglet
 Bricolage;Débutant;Quel outil débouche un évier grâce à un effet de succion ?;La ventouse;La pompe à vélo;La brosse à tube;Le siphon de sol
 Bricolage;Débutant;Quel outil gratte l'ancienne peinture qui s'écaille ?;Le grattoir;La truelle à angle;Le fil à plomb;La taloche éponge
@@ -87,11 +103,20 @@ Bricolage;Débutant;Quel outil sert à vérifier ou tracer un angle droit ?;L'é
 Bricolage;Débutant;Quel outil triangulaire ou trapézoïdal sert au maçon à étaler le mortier ?;La truelle;La spatule de peintre;La raclette;La pelle à tarte
 Bricolage;Débutant;Quel outil utilise-t-on pour serrer une vis à empreinte en croix ?;Un tournevis cruciforme;Un tournevis plat;Une clé à pipe;Une pince coupante
 Bricolage;Débutant;Quel outil à dents sert à couper une planche à la main ?;La scie égoïne;La lime plate;La spatule crantée;La râpe à bois
+Bricolage;Débutant;Quel outil à large lame souple sert à appliquer un produit de rebouchage sur un mur ?;Le couteau à enduire;Le cutter;Le ciseau à froid;La râpe
+Bricolage;Débutant;Quel outil à main réversible se monte avec des douilles interchangeables ?;La clé à cliquet;La clé à molette;La pince multiprise;La clé mâle
+Bricolage;Débutant;Quel outil à main sert à donner de petits coups sur un ciseau à bois sans l'abîmer ?;Le maillet;La clé plate;La tenaille;La truelle
+Bricolage;Débutant;Quel outil à mâchoires immobilise une pièce en restant fixé à l'établi ?;L'étau;Le rabot;La râpe;Le trusquin
+Bricolage;Débutant;Quel outil à pointe permet de briser un sol dur ?;La pioche;La taloche;La binette;La truelle
 Bricolage;Débutant;Quel outil électroportatif sert surtout à lisser une surface en bois ?;La ponceuse;La perforatrice;L'agrafeuse;La visseuse
+Bricolage;Débutant;Quel outil électroportatif à disque abrasif sert à couper du métal ?;La meuleuse d'angle;La défonceuse;La scie sauteuse;La visseuse
 Bricolage;Débutant;Quel panneau est constitué de copeaux de bois collés et pressés ?;L'aggloméré;Le contreplaqué;Le bois massif abouté;Le stratifié compact
 Bricolage;Débutant;Quel papier utilise-t-on pour poncer une planche ?;Le papier abrasif;Le papier kraft;Le papier sulfurisé;Le papier journal
+Bricolage;Débutant;Quel petit bloc à vis, nommé comme un jeu, sert à raccorder deux fils ?;Le domino;Le dé;Le jeton;Le palet
 Bricolage;Débutant;Quel petit véhicule à une roue transporte les gravats ?;La brouette;Le diable;Le transpalette;La remorque
 Bricolage;Débutant;Quel produit ménager courant aide à dissoudre le calcaire ?;Le vinaigre blanc;L'huile de lin;L'eau sucrée;La térébenthine
+Bricolage;Débutant;Quel profilé en plastique, fixé en surface, dissimule des câbles ?;La goulotte;La cornière;La cimaise;Le rail de cloison
+Bricolage;Débutant;Quel radiateur de salle de bains est muni de barres où suspendre son linge de toilette ?;Le sèche-serviettes;Le convecteur soufflant;Le déshumidificateur;La hotte
 Bricolage;Débutant;Quel revêtement de sol en bois se pose en lames ?;Le parquet;La moquette;Le linoléum en rouleau;La tomette
 Bricolage;Débutant;Quel revêtement de sol textile est doux sous les pieds ?;La moquette;Le béton ciré;Le grès cérame;Le stratifié
 Bricolage;Débutant;Quel revêtement en rouleaux décore les murs avec des motifs ?;Le papier peint;Le carrelage;Le crépi;Le parquet
@@ -107,23 +132,32 @@ Bricolage;Débutant;Quelle couleur caractérise le métal cuivre neuf ?;Orangé 
 Bricolage;Débutant;Quelle couleur est réservée au conducteur de terre ?;Vert et jaune;Bleu;Marron;Noir
 Bricolage;Débutant;Quelle couleur est réservée au conducteur neutre ?;Bleu;Rouge;Vert et jaune;Marron
 Bricolage;Débutant;Quelle couleur obtient-on en ajoutant du blanc à du rouge ?;Rose;Bordeaux;Orange;Violet
+Bricolage;Débutant;Quelle couleur obtient-on en mélangeant du blanc et du noir ?;Gris;Beige;Marron;Kaki
 Bricolage;Débutant;Quelle couleur obtient-on en mélangeant du bleu et du jaune ?;Vert;Violet;Orange;Marron
+Bricolage;Débutant;Quelle couleur obtient-on en mélangeant du rouge et du bleu ?;Violet;Marron clair;Vert;Ocre
 Bricolage;Débutant;Quelle couleur obtient-on en mélangeant du rouge et du jaune ?;Orange;Vert;Violet;Turquoise
 Bricolage;Débutant;Quelle est la tension nominale usuelle d'une prise domestique en France ?;230 volts;110 volts;400 volts;48 volts
 Bricolage;Débutant;Quelle forme a la section d'une clé Allen ?;Hexagonale;Carrée;Triangulaire;Ovale
 Bricolage;Débutant;Quelle machine à tambour tournant sert à mélanger le béton ?;La bétonnière;La ponceuse;La plaque vibrante;La disqueuse
+Bricolage;Débutant;Quelle ouverture vitrée, posée dans la pente de la couverture, éclaire les combles ?;La fenêtre de toit;La meurtrière;Le soupirail;L'imposte
 Bricolage;Débutant;Quelle partie enterrée d'une maison transmet son poids au sol ?;Les fondations;La charpente;Les combles;L'acrotère
+Bricolage;Débutant;Quelle pince à ouverture réglable est l'alliée classique du plombier ?;La pince multiprise;La pince à épiler;La pince à dénuder;La pince à riveter
 Bricolage;Débutant;Quelle pièce assure l'étanchéité entre deux raccords vissés ?;Le joint;Le collier;La rosace;Le support
 Bricolage;Débutant;Quelle pièce flottante arrête le remplissage d'une chasse d'eau ?;Le flotteur;La manchette;La pipe de WC;Le siphon
 Bricolage;Débutant;Quelle pièce métallique filetée se visse directement dans le bois ?;La vis à bois;Le boulon à écrou;Le clou tête plate;La goupille fendue
 Bricolage;Débutant;Quelle plaque sert couramment à créer des cloisons intérieures sèches ?;La plaque de plâtre;La tôle ondulée;La dalle de béton;La plaque d'ardoise
+Bricolage;Débutant;Quelle pâte souple maintient les vitres dans les anciennes fenêtres en bois ?;Le mastic de vitrier;L'enduit de lissage;La colle à carrelage;La barbotine
+Bricolage;Débutant;Quelle source d'énergie portable fournit 1,5 volt au format AA ?;La pile alcaline;La batterie de voiture;Le secteur;La pile bouton CR2032
 Bricolage;Débutant;Quelles sont les trois couleurs primaires en peinture ?;Rouge, jaune et bleu;Vert, orange et violet;Noir, blanc et gris;Rose, marron et beige
 Bricolage;Débutant;À quoi sert principalement un isolant thermique ?;Limiter les pertes de chaleur;Porter la charpente;Conduire l'électricité;Évacuer les eaux de pluie
 Bricolage;Confirmé;Avec quoi chasse-t-on les bulles d'air après la pose d'un lé ?;Une brosse à maroufler;Une brosse métallique;Une râpe;Une lisseuse à béton
 Bricolage;Confirmé;Comment appelle-t-on la couche de bois claire et plus fragile située sous l'écorce ?;L'aubier;Le duramen;La moelle;Le liber
 Bricolage;Confirmé;Comment appelle-t-on la couche de mortier qui dresse un sol avant revêtement ?;La chape;La dalle porteuse;Le hérisson;Le gobetis
 Bricolage;Confirmé;Comment appelle-t-on la ficelle enduite de poudre qui trace de longues lignes ?;Le cordeau traceur;Le fil à plomb;La pige;Le gabarit
+Bricolage;Confirmé;Comment appelle-t-on la ligne horizontale supérieure à la jonction de deux pans de toit ?;Le faîtage;La noue;L'égout;La rive
+Bricolage;Confirmé;Comment appelle-t-on la pièce horizontale située sous une fenêtre ?;L'appui;Le linteau;Le trumeau;La corniche
 Bricolage;Confirmé;Comment appelle-t-on la pièce qui enserre le foret sur une perceuse ?;Le mandrin;Le carter;La broche à olive;Le patin
+Bricolage;Confirmé;Comment appelle-t-on la technique qui reproduit un motif à travers une forme découpée ?;Le pochoir;La marqueterie;Le glacis;La patine
 Bricolage;Confirmé;Comment appelle-t-on le lit de pierres posé sous une dalle ?;Le hérisson;La chape;La semelle;L'arase
 Bricolage;Confirmé;Comment appelle-t-on le papier peint dont le motif doit être aligné entre les lés ?;À raccord;Uni intissé;À maroufler libre;Vinyle expansé uni
 Bricolage;Confirmé;Comment appelle-t-on les blocs légers et faciles à scier, remplis de petites bulles ?;Le béton cellulaire;La brique pleine;Le parpaing plein;La pierre de taille
@@ -133,14 +167,17 @@ Bricolage;Confirmé;Comment appelle-t-on un béton renforcé par des barres d'ac
 Bricolage;Confirmé;Comment appelle-t-on une petite baguette de bois de section carrée ou rectangulaire ?;Le tasseau;Le madrier;Le bastaing;La grume
 Bricolage;Confirmé;Comment assemble-t-on traditionnellement deux tubes d'évacuation en PVC ?;Par collage;Par brasage;Par soudure à l'arc;Par rivetage
 Bricolage;Confirmé;Comment les prises d'un logement sont-elles branchées entre elles sur un circuit ?;En parallèle;En série;En étoile inversée;En opposition
+Bricolage;Confirmé;Comment nomme-t-on la partie d'un mur située entre deux fenêtres ?;Le trumeau;Le pignon;L'allège;Le tableau
 Bricolage;Confirmé;Comment nomme-t-on le cœur dur et souvent plus foncé du tronc ?;Le duramen;L'aubier;Le cambium;Le liber
 Bricolage;Confirmé;Comment nomme-t-on une bande de papier peint coupée à la hauteur du mur ?;Un lé;Un liteau;Un aplat;Un rampant
 Bricolage;Confirmé;Dans quel sens un bois massif se déforme-t-il le moins en séchant ?;Dans le sens des fibres;Dans le sens tangentiel;Dans le sens radial;En diagonale des cernes
+Bricolage;Confirmé;Dans quelle boîte encastrée raccorde-t-on les fils d'un circuit entre eux ?;La boîte de dérivation;La boîte à onglets;La boîte à gants;La boîte de vitesses
 Bricolage;Confirmé;Dans quelle famille de teintes classe-t-on le jaune et l'orange ?;Les couleurs chaudes;Les couleurs froides;Les couleurs neutres;Les couleurs achromatiques
 Bricolage;Confirmé;Dans quelle pièce du profilé au sol emboîte-t-on les montants d'une cloison ?;Le rail;La suspente;L'éclisse;Le tasseau
 Bricolage;Confirmé;Dans quelle unité facture-t-on l'énergie électrique consommée ?;Le kilowattheure;Le kilovolt;L'ampère-mètre;Le kilowatt par seconde
 Bricolage;Confirmé;Dans un circuit en série, que se passe-t-il si une ampoule grille ?;Tout le circuit est interrompu;Les autres brillent davantage;Seule la suivante s'éteint;Rien ne change
 Bricolage;Confirmé;De quel côté de l'isolant place-t-on le pare-vapeur dans un logement chauffé ?;Côté intérieur chauffé;Côté extérieur froid;Sur les deux faces;Au milieu des tuiles
+Bricolage;Confirmé;En quelle unité désigne-t-on traditionnellement les filetages de plomberie ?;En pouces;En coudées;En lignes;En pieds
 Bricolage;Confirmé;En quelle unité s'exprime la température de couleur d'une lampe ?;Le kelvin;Le lumen;Le degré Celsius;Le lux
 Bricolage;Confirmé;En quelle unité s'exprime le flux lumineux d'une ampoule ?;Le lumen;Le lux;Le kelvin;La candela par watt
 Bricolage;Confirmé;Entre ces grains, lequel donne la finition la plus fine ?;240;40;80;120
@@ -166,9 +203,11 @@ Bricolage;Confirmé;Que signifie l'indice IP indiqué sur un luminaire ?;Protect
 Bricolage;Confirmé;Que signifie le sigle MDF pour un panneau ?;Panneau de fibres à densité moyenne;Panneau de fibres très dures;Panneau de lamelles orientées;Panneau multiplis filmé
 Bricolage;Confirmé;Que signifie le sigle PER désignant un tube souple ?;Polyéthylène réticulé;Polypropylène renforcé;Polyester recyclé;Polyuréthane rigide
 Bricolage;Confirmé;Que sont les COV signalés sur les pots de peinture ?;Des composés organiques volatils;Des colorants d'origine végétale;Des charges minérales;Des agents antirouille
+Bricolage;Confirmé;Quel accessoire emmanche le rouleau pour peindre un plafond sans escabeau ?;La perche télescopique;La monture à spalter;Le manche de taloche;La canne à vernir
 Bricolage;Confirmé;Quel accessoire met-on devant la bouche pour se protéger des poussières fines ?;Un masque filtrant FFP;Un foulard en coton humide;Une visière ouverte;Un casque antibruit
 Bricolage;Confirmé;Quel accessoire permet de percer un grand trou rond dans une plaque de plâtre ?;La scie cloche;Le foret étagé à métaux;La fraise à noyer;Le taraud
 Bricolage;Confirmé;Quel acier contient du chrome qui limite fortement la corrosion ?;L'acier inoxydable;L'acier doux;L'acier rapide ordinaire;La fonte grise
+Bricolage;Confirmé;Quel additif permet à un béton de durcir malgré un temps froid ?;Un accélérateur de prise;Un retardateur de prise;Un colorant;Une cire de décoffrage
 Bricolage;Confirmé;Quel alliage est composé principalement de cuivre et d'étain ?;Le bronze;Le laiton;L'inox;Le duralumin
 Bricolage;Confirmé;Quel appareil abaisse la tension du secteur pour alimenter une sonnette ?;Le transformateur;Le condensateur;Le télérupteur;Le relais temporisé
 Bricolage;Confirmé;Quel appareil abaisse une pression d'eau trop forte à l'entrée du logement ?;Le réducteur de pression;Le surpresseur;L'anti-bélier;Le circulateur
@@ -176,6 +215,8 @@ Bricolage;Confirmé;Quel appareil commande une lampe depuis plusieurs boutons-po
 Bricolage;Confirmé;Quel appareil facilite le décollage d'un vieux papier peint ?;La décolleuse à vapeur;Le décapeur au jet de sable;La ponceuse à bande;La défonceuse
 Bricolage;Confirmé;Quel appareil fait circuler l'eau dans un chauffage central ?;Le circulateur;Le vase d'expansion;Le purgeur;Le détendeur
 Bricolage;Confirmé;Quel appareil mesure une distance en visant simplement un mur ?;Le télémètre laser;L'inclinomètre;Le niveau à bulle;L'hygromètre
+Bricolage;Confirmé;Quel appareil permet d'installer des WC évacués par une canalisation de petit diamètre ?;Le sanibroyeur;L'adoucisseur;Le circulateur;Le mitigeur
+Bricolage;Confirmé;Quel appareil permet de régler l'intensité lumineuse d'une lampe ?;Le variateur;La minuterie;Le télérupteur;Le contacteur
 Bricolage;Confirmé;Quel appareil projette un trait lumineux horizontal sur les murs ?;Le niveau laser;Le télémètre à ruban;Le détecteur de métaux;Le multimètre
 Bricolage;Confirmé;Quel appareil réduit la dureté de l'eau par échange d'ions ?;L'adoucisseur;Le déshumidificateur;Le filtre à sédiments;Le désemboueur
 Bricolage;Confirmé;Quel appareil vérifie de façon fiable qu'un conducteur est hors tension ?;Un vérificateur d'absence de tension;Un détecteur de métaux;Un niveau électronique;Un testeur de piles
@@ -203,10 +244,12 @@ Bricolage;Confirmé;Quel foret reconnaît-on à sa petite pointe centrale qui é
 Bricolage;Confirmé;Quel instrument mesure avec précision le diamètre extérieur d'un tube ?;Le pied à coulisse;Le niveau laser;Le mètre pliant;Le rapporteur
 Bricolage;Confirmé;Quel instrument permet de mesurer tension, résistance et continuité ?;Le multimètre;Le manomètre;L'anémomètre;Le luxmètre
 Bricolage;Confirmé;Quel instrument à aiguille indique la pression d'un circuit de chauffage ?;Le manomètre;Le thermomètre;L'hygromètre;Le débitmètre
+Bricolage;Confirmé;Quel interrupteur allume l'éclairage dès que la nuit tombe ?;L'interrupteur crépusculaire;Le télérupteur;Le délesteur;Le permutateur
 Bricolage;Confirmé;Quel isolant est fabriqué à partir de papier journal recyclé ?;La ouate de cellulose;La fibre de bois;La laine de chanvre;Le liège expansé
 Bricolage;Confirmé;Quel isolant minéral est fabriqué à partir de sable et de verre recyclé ?;La laine de verre;La laine de roche;La ouate de cellulose;La fibre de bois
 Bricolage;Confirmé;Quel isolant minéral est produit à partir de basalte fondu ?;La laine de roche;La laine de verre;La perlite;La laine de mouton
 Bricolage;Confirmé;Quel isolant synthétique blanc est formé de petites billes soudées ?;Le polystyrène expansé;Le polyuréthane projeté;La mousse phénolique;Le liège expansé
+Bricolage;Confirmé;Quel lourd outil à long manche sert à abattre une cloison en briques ?;La masse;Le marteau de tapissier;Le maillet en bois;Le marteau rivoir
 Bricolage;Confirmé;Quel mastic assure l'étanchéité autour d'une baignoire ?;Le silicone sanitaire;Le mastic à bois;L'enduit au plâtre;La pâte à joint placo
 Bricolage;Confirmé;Quel mode de perceuse convient le mieux pour percer du béton dur ?;La perforation (marteau-perforateur);La rotation simple à vitesse lente;La rotation inversée;Le vissage avec débrayage
 Bricolage;Confirmé;Quel montage permet de commander une lampe depuis deux endroits ?;Le va-et-vient;Le montage en série;Le simple allumage;La dérivation de terre
@@ -222,6 +265,7 @@ Bricolage;Confirmé;Quel outil cranté étale la colle avant de poser du carrela
 Bricolage;Confirmé;Quel outil crée un filetage à l'intérieur d'un trou ?;Le taraud;La filière;La mèche à façonner;Le coupe-tube
 Bricolage;Confirmé;Quel outil flexible sert à déboucher une canalisation en profondeur ?;Le furet;La cintreuse;La clé à griffe;La pince à collet
 Bricolage;Confirmé;Quel outil guide la scie pour réaliser des coupes d'angle précises ?;La boîte à onglets;La fausse équerre;La boîte à outils à tiroirs;La cale à poncer
+Bricolage;Confirmé;Quel outil oscillant permet de découper au ras d'une cloison ou d'un chambranle ?;L'outil multifonction;La ponceuse à bande;Le perforateur;La cisaille
 Bricolage;Confirmé;Quel outil permet de fileter l'extérieur d'une tige métallique ?;La filière;Le taraud;La fraise;Le rivet
 Bricolage;Confirmé;Quel outil permet de retirer l'isolant au bout d'un fil ?;La pince à dénuder;La pince multiprise;La pince à rivets;La pince à circlips
 Bricolage;Confirmé;Quel outil plat permet de dresser et serrer un enduit ?;La taloche;La massette;Le burin;La binette
@@ -237,7 +281,10 @@ Bricolage;Confirmé;Quel polymère transparent est souvent appelé « plexiglas 
 Bricolage;Confirmé;Quel procédé assemble des tubes de cuivre avec un métal d'apport fondu ?;Le brasage;Le collage néoprène;Le rivetage;Le sertissage à froid du PVC
 Bricolage;Confirmé;Quel procédé consiste à projeter la peinture en fines gouttelettes ?;La pulvérisation au pistolet;Le pochage à l'éponge;Le glacis au chiffon;Le badigeon à la brosse
 Bricolage;Confirmé;Quel produit autonivelant rattrape les petits défauts d'un sol ?;Le ragréage;Le crépi;Le rejointoiement;Le solin
+Bricolage;Confirmé;Quel produit d'origine animale, dissous dans l'alcool, sert au vernis au tampon ?;La gomme-laque;La gomme arabique;La colophane;La caséine
+Bricolage;Confirmé;Quel produit de la ruche sert à nourrir et lustrer les meubles anciens ?;La cire d'abeille;La gomme-laque;La paraffine;La colophane
 Bricolage;Confirmé;Quel produit forme un film transparent sur un meuble ?;Le vernis;La teinte à bois;Le brou de noix;Le durcisseur
+Bricolage;Confirmé;Quel produit gélifié aide à enlever d'anciennes couches de peinture ?;Le décapant;Le durcisseur;Le siccatif;La sous-couche
 Bricolage;Confirmé;Quel produit protège le bois extérieur en laissant voir son veinage ?;La lasure;La peinture glycéro opaque;L'enduit;La chaux grasse
 Bricolage;Confirmé;Quel produit rebouche les petits trous d'un mur avant peinture ?;L'enduit de rebouchage;Le mortier de scellement;Le béton;Le mastic polyuréthane de toiture
 Bricolage;Confirmé;Quel profilé métallique forme l'ossature verticale d'une cloison en plaques ?;Le montant;Le rail;La fourrure de plafond;La cornière d'angle
@@ -250,10 +297,13 @@ Bricolage;Confirmé;Quel système renouvelle mécaniquement l'air d'un logement 
 Bricolage;Confirmé;Quel traitement couvre l'acier d'une couche de zinc contre la corrosion ?;La galvanisation;La trempe;L'anodisation;Le recuit
 Bricolage;Confirmé;Quel traitement de surface est typiquement appliqué à l'aluminium pour le protéger ?;L'anodisation;La cémentation;La galvanisation;Le bleuissage
 Bricolage;Confirmé;Quel tube associe une couche d'aluminium entre deux couches plastiques ?;Le multicouche;Le PVC pression;Le cuivre écroui;L'acier galvanisé
+Bricolage;Confirmé;Quel type de chauffage répartit la chaleur par des tubes noyés dans la chape ?;Le plancher chauffant;L'aérotherme;Le poêle;Le convecteur
 Bricolage;Confirmé;Quel type de foret porte une plaquette de carbure à son extrémité ?;Le foret à béton;Le foret à bois à trois pointes;La mèche plate à bois;La mèche hélicoïdale à bois tendre
 Bricolage;Confirmé;Quel élément absorbe l'augmentation de volume de l'eau de chauffage ?;Le vase d'expansion;Le circulateur;Le désemboueur;Le thermostat
 Bricolage;Confirmé;Quel élément coupe le gaz d'un brûleur quand la flamme s'éteint ?;Le thermocouple;Le détendeur;L'allumeur piézo;L'injecteur
+Bricolage;Confirmé;Quelle bactérie peut proliférer dans une eau chaude sanitaire trop tiède ?;La légionelle;La salmonelle;La listeria;Le bacille de Koch
 Bricolage;Confirmé;Quelle bande blanche enroule-t-on sur un filetage pour l'étanchéité ?;Le ruban PTFE (Téflon);Le ruban de masquage;La bande à joint;Le chatterton
+Bricolage;Confirmé;Quelle brosse large et plate sert notamment à vernir ou lisser ?;Le spalter;Le pouce;Le pochon;Le blaireau à raser
 Bricolage;Confirmé;Quelle ceinture en béton armé solidarise les murs d'une maison ?;Le chaînage;Le linteau;L'acrotère;Le bandeau
 Bricolage;Confirmé;Quelle chaudière récupère la chaleur de la vapeur d'eau des fumées ?;La chaudière à condensation;La chaudière atmosphérique;La chaudière basse température;La chaudière à ventouse simple
 Bricolage;Confirmé;Quelle cheville est spécialement adaptée à un support creux comme le placo ?;La cheville métallique à expansion;Le goujon d'ancrage;La cheville à frapper pour béton;La broche à béton
@@ -265,16 +315,21 @@ Bricolage;Confirmé;Quelle couche applique-t-on pour favoriser l'accroche avant 
 Bricolage;Confirmé;Quelle couleur de plaque de plâtre signale généralement une version hydrofuge ?;Vert;Rose;Gris clair;Jaune
 Bricolage;Confirmé;Quelle couleur est la complémentaire du bleu en peinture traditionnelle ?;L'orange;Le vert;Le violet;Le gris
 Bricolage;Confirmé;Quelle couleur est la complémentaire du rouge sur le cercle chromatique ?;Le vert;Le bleu;Le jaune;Le rose
+Bricolage;Confirmé;Quelle couleur est très courante pour un conducteur de phase en France ?;Rouge;Bleu;Vert et jaune;Vert
 Bricolage;Confirmé;Quelle est la fréquence du courant du réseau électrique en France ?;50 hertz;60 hertz;100 hertz;25 hertz
 Bricolage;Confirmé;Quelle fibre végétale utilise-t-on avec une pâte pour étancher un filetage ?;La filasse de lin;La ouate de cellulose;La fibre de coco;La laine de bois
 Bricolage;Confirmé;Quelle finition met le plus en évidence les défauts d'un mur ?;La peinture brillante;La peinture mate;La peinture veloutée;La peinture à effet sable
 Bricolage;Confirmé;Quelle finition se situe entre le mat et le brillant ?;Le satiné;Le nacré métallisé;Le martelé;Le grainé
+Bricolage;Confirmé;Quelle fosse traite les eaux usées d'une maison non reliée au tout-à-l'égout ?;La fosse septique;Le puits perdu d'eau de pluie;La citerne;Le vide sanitaire
 Bricolage;Confirmé;Quelle grandeur, à maximiser, indique la performance d'un isolant posé ?;La résistance thermique R;La conductivité lambda;Le coefficient de perte U;La masse volumique seule
+Bricolage;Confirmé;Quelle grosse pièce de bois débitée est plus épaisse qu'une planche ?;Le madrier;La volige;Le liteau;La latte
 Bricolage;Confirmé;Quelle huile est traditionnellement utilisée pour nourrir le bois ?;L'huile de lin;L'huile de vidange;L'huile d'olive;L'huile de ricin
 Bricolage;Confirmé;Quelle indication donne la « classe d'emploi » d'un bois ?;Son exposition possible à l'humidité;Sa couleur après vernissage;Son prix au mètre cube;Son pays de coupe
 Bricolage;Confirmé;Quelle longue règle sert à tirer une chape bien plane ?;La règle de maçon;Le fil à plomb;Le cordeau à tracer;La pige à briques
+Bricolage;Confirmé;Quelle membrane sous la couverture protège les combles des infiltrations ?;L'écran sous toiture;Le pare-vapeur;La toile de verre;Le polyane de chape
 Bricolage;Confirmé;Quelle norme française encadre les installations électriques basse tension ?;La NF C 15-100;La NF P 01-012;La RE 2020;L'ISO 9001
 Bricolage;Confirmé;Quelle note d'émissions dans l'air figure sur les peintures en France ?;De A+ à C;De 1 à 10 étoiles;De X à Z;De bronze à or
+Bricolage;Confirmé;Quelle petite clé ouvre la vis d'évacuation d'air sur un radiateur ?;La clé de purge;La clé à bougie;La clé à pipe;La clé dynamométrique
 Bricolage;Confirmé;Quelle pince peut rester verrouillée sur une pièce sans maintenir l'effort ?;La pince-étau;La pince à bec long;La tenaille;La pince coupante diagonale
 Bricolage;Confirmé;Quelle pièce de bois couvre la jonction entre le bas d'un mur et le sol ?;La plinthe;La cimaise;La corniche;Le chambranle
 Bricolage;Confirmé;Quelle pièce de charpente de section carrée ou rectangulaire supporte les liteaux ?;Le chevron;La plinthe;Le tasseau de finition;La volige
@@ -284,15 +339,19 @@ Bricolage;Confirmé;Quelle précaution prendre avant d'ouvrir un mur porteur ?;F
 Bricolage;Confirmé;Quelle périodicité légale s'applique à l'entretien d'une chaudière à gaz ?;Chaque année;Tous les trois ans;Tous les cinq ans;Tous les dix ans
 Bricolage;Confirmé;Quelle relation donne la puissance en courant continu ?;Tension multipliée par intensité;Tension divisée par intensité;Résistance divisée par tension;Intensité plus tension
 Bricolage;Confirmé;Quelle roche calcaire cuite donne un liant traditionnel des maisons anciennes ?;La chaux;Le plâtre de gypse;Le kaolin;Le bitume
+Bricolage;Confirmé;Quelle scie à lame fine, rigidifiée par une barre métallique sur le dessus, donne des coupes nettes ?;La scie à dos;La scie à bûches;La tronçonneuse;L'égoïne
 Bricolage;Confirmé;Quelle scie à lame très fine permet les découpes fantaisie dans le bois mince ?;La scie à chantourner;La scie à bûches;La scie à métaux;La scie à dos
 Bricolage;Confirmé;Quelle sensibilité différentielle protège les personnes dans un logement ?;30 mA;500 mA;1 A;5 A
 Bricolage;Confirmé;Quelle technique d'isolation enveloppe la maison par ses façades ?;L'isolation par l'extérieur (ITE);L'isolation des combles perdus;Le doublage collé intérieur;Le flocage de cave
 Bricolage;Confirmé;Quelle vanne s'ouvre d'un quart de tour ?;La vanne à boisseau sphérique;Le robinet à soupape;La vanne à opercule à volant;Le robinet à pointeau
 Bricolage;Confirmé;Quelles petites pièces maintiennent un écart régulier entre les carreaux ?;Les croisillons;Les cales à parquet;Les chevilles;Les agrafes
+Bricolage;Confirmé;Quelles pièces de bois portent un plancher d'étage ?;Les solives;Les liteaux;Les voliges;Les tasseaux
+Bricolage;Confirmé;Quelles planches minces servent de support continu sous une couverture ?;Les voliges;Les bastaings;Les solives;Les lambourdes
 Bricolage;Confirmé;Quels petits cylindres de bois compressé alimentent certains poêles ?;Les granulés (pellets);Les bûchettes de charbon;Les plaquettes forestières;Les briquettes de tourbe
 Bricolage;Confirmé;Qui intervient pour ramoner un conduit de cheminée selon les règles ?;Un ramoneur professionnel qualifié;Un peintre en bâtiment;Un couvreur sans matériel dédié;Un releveur de compteur
 Bricolage;Confirmé;Selon la loi d'Ohm, à quoi est égale la tension ?;Résistance multipliée par intensité;Résistance divisée par intensité;Puissance multipliée par intensité;Intensité divisée par résistance
 Bricolage;Confirmé;Sur quel support applique-t-on la colle avec un papier peint intissé ?;Sur le mur;Sur l'envers du papier;Sur les deux à la fois;Sur la brosse seulement
+Bricolage;Confirmé;Sur quelles pièces de bois cloue-t-on traditionnellement un parquet ?;Les lambourdes;Les linteaux;Les plinthes;Les arêtiers
 Bricolage;Confirmé;Sur une scie circulaire, quel élément protège contre le contact avec la lame ?;Le carter de protection;Le guide parallèle;La semelle inclinable;Le variateur de vitesse
 Bricolage;Confirmé;À partir de quelle roche fabrique-t-on le plâtre ?;Le gypse;Le granit;Le schiste;Le basalte
 Bricolage;Confirmé;À quoi sert la prise de terre ?;Évacuer un courant de défaut;Augmenter la puissance;Stocker le courant;Stabiliser la fréquence
@@ -308,11 +367,13 @@ Bricolage;Expert;Comment appelle-t-on le grand rabot long servant à dresser de 
 Bricolage;Expert;Comment appelle-t-on le revêtement de sol souple à base d'huile de lin et de liège ?;Le linoléum;Le vinyle PVC;Le caoutchouc;La résine coulée
 Bricolage;Expert;Comment appelle-t-on le tube qui aère une chute d'eaux usées jusqu'au toit ?;La ventilation primaire;Le trop-plein;La descente pluviale;Le by-pass
 Bricolage;Expert;Comment appelle-t-on une fente du bois apparue au séchage, surtout en bout ?;Une gerce;Une flache;Une loupe;Un gélif intérieur
+Bricolage;Expert;Comment appelle-t-on une peinture diluée à la chaux, appliquée en voile sur une façade ?;Un badigeon;Un gobetis;Un stuc;Un glacis
 Bricolage;Expert;Comment branche-t-on un ampèremètre classique pour mesurer un courant ?;En série dans le circuit;En parallèle sur la source;Entre phase et terre;Sur un circuit coupé
 Bricolage;Expert;Comment calcule-t-on la résistance thermique d'une couche homogène ?;Épaisseur divisée par lambda;Lambda divisé par épaisseur;Lambda multiplié par surface;Épaisseur multipliée par densité
 Bricolage;Expert;Comment la résistance d'un fil évolue-t-elle quand sa section augmente ?;Elle diminue;Elle augmente;Elle reste constante;Elle devient infinie
 Bricolage;Expert;Comment nomme-t-on la couche épaisse intermédiaire d'un enduit en trois passes ?;Le dégrossi (corps d'enduit);Le gobetis;La barbotine;La peau de finition
 Bricolage;Expert;Comment nomme-t-on le défaut où la peinture devient poudreuse au toucher ?;Le farinage;Le faïençage;Le frisage;Le cordage
+Bricolage;Expert;Comment nomme-t-on le seuil d'humidité sous lequel le bois commence à se rétracter ?;Le point de saturation des fibres;Le point de rosée;Le point de fusion;Le point d'éclair
 Bricolage;Expert;Comment nomme-t-on le traitement du bois par la chaleur sans produit chimique ?;La rétification;L'autoclave au cuivre;L'ignifugation saline;L'ébonitage
 Bricolage;Expert;Comment nomme-t-on les deux fils reliant deux interrupteurs va-et-vient ?;Les navettes;Les shunts;Les pontets de terre;Les retours de neutre
 Bricolage;Expert;Comment nomme-t-on les taches mates dues à un support qui absorbe inégalement ?;Les embus;Les coulures;Les cloques;Les craquelures
@@ -333,6 +394,9 @@ Bricolage;Expert;Que désigne « l'égrenage » avant peinture ?;Un léger ponç
 Bricolage;Expert;Que mesure le « bar » sur une installation d'eau ?;La pression;Le débit;La dureté;La température
 Bricolage;Expert;Que mesure-t-on en ampères-heures sur une batterie ?;Sa capacité;Sa tension;Sa résistance;Sa fréquence
 Bricolage;Expert;Que signifie le sigle HSS marqué sur un foret ?;Acier rapide;Acier inoxydable;Carbure de tungstène;Acier au carbone ordinaire
+Bricolage;Expert;Quel additif accélère le séchage d'une peinture à l'huile ?;Un siccatif;Un plastifiant;Un émulsifiant;Un tensioactif
+Bricolage;Expert;Quel angle rentrant à la jonction de deux pans de toit recueille l'eau ?;La noue;L'arêtier;Le faîtage;La croupe
+Bricolage;Expert;Quel appareil ajoute un troisième point de commande à un va-et-vient ?;Le permutateur;Le transformateur;Le parafoudre;Le redresseur
 Bricolage;Expert;Quel appareil coupe temporairement certains circuits pour éviter de dépasser l'abonnement ?;Le délesteur;Le parafoudre;Le télérupteur;Le sectionneur à la terre
 Bricolage;Expert;Quel appareil déclenche le chauffe-eau pendant les heures creuses ?;Le contacteur jour/nuit;Le télérupteur;Le variateur;Le délesteur de phase
 Bricolage;Expert;Quel appareil mesure un courant sans couper le conducteur ?;La pince ampèremétrique;L'ohmmètre à pointes;Le mégohmmètre;Le wattmètre à prise
@@ -345,6 +409,7 @@ Bricolage;Expert;Quel bois européen est naturellement très durable au contact 
 Bricolage;Expert;Quel bois tendre à grain fin est prisé des sculpteurs ?;Le tilleul;Le charme;Le robinier;Le chêne vert
 Bricolage;Expert;Quel bois, très dense et dur, est traditionnellement utilisé pour les établis ?;Le hêtre;Le peuplier;L'épicéa;Le tilleul
 Bricolage;Expert;Quel champignon destructeur du bois prolifère dans les maisons humides ?;La mérule;Le mildiou;L'oïdium;La rouille
+Bricolage;Expert;Quel ciseau étroit et épais est spécialement conçu pour creuser les mortaises ?;Le bédane;La gouge;La plane;Le racloir
 Bricolage;Expert;Quel dispositif limite les effets des surtensions dues à la foudre ?;Le parafoudre;Le délesteur;Le contacteur;La minuterie
 Bricolage;Expert;Quel débit fournit des planches aux mailles apparentes et très stables ?;Le débit sur quartier;Le débit sur dosse;Le déroulage;Le tranchage à plat
 Bricolage;Expert;Quel défaut survient quand l'ancienne peinture se soulève en bulles ?;Le cloquage;Le farinage;Le matage;La sédimentation
@@ -352,17 +417,23 @@ Bricolage;Expert;Quel dépôt noirâtre encrasse souvent les anciens réseaux de
 Bricolage;Expert;Quel effet explique l'échauffement d'un conducteur traversé par un courant ?;L'effet Joule;L'effet Doppler;L'effet Venturi;L'effet de serre
 Bricolage;Expert;Quel embout réduit le débit du robinet en mélangeant de l'air à l'eau ?;L'aérateur (mousseur);La crépine;Le clapet;La cartouche céramique
 Bricolage;Expert;Quel enduit décoratif poli imite le marbre ?;Le stuc;Le crépi taloché;Le gobetis;Le ragréage
+Bricolage;Expert;Quel essai au cône mesure la consistance d'un béton frais ?;L'essai d'affaissement;L'essai Proctor;L'essai de Brinell;L'essai Charpy
 Bricolage;Expert;Quel est le liant d'une peinture dite « glycérophtalique » ?;Une résine alkyde;Une colle de caséine;Un silicate;Un latex vinylique
 Bricolage;Expert;Quel est le nom du recul brutal d'un outil dont le disque se coince ?;Le rebond (kickback);Le voilage;Le patinage;Le faux-rond
 Bricolage;Expert;Quel est le rôle du couteau diviseur d'une scie circulaire ?;Éviter que le bois pince la lame;Régler la profondeur de coupe;Aspirer la sciure;Tracer le trait avant la coupe
+Bricolage;Expert;Quel fluide antigel ajoute-t-on à un circuit exposé au froid ?;Le glycol;L'acétone;Le white-spirit;La glycérine pure
 Bricolage;Expert;Quel insecte est connu pour attaquer les charpentes en résineux ?;Le capricorne des maisons;Le doryphore;Le hanneton commun;La coccinelle
+Bricolage;Expert;Quel insecte minuscule creuse de petits trous ronds dans les meubles anciens ?;La vrillette;La mite;Le doryphore;La cochenille
+Bricolage;Expert;Quel isolant naturel est tiré d'une plante textile cultivée en Europe ?;Le chanvre;La perlite;La vermiculite;Le polyuréthane
 Bricolage;Expert;Quel métal d'apport utilise-t-on pour un brasage fort du cuivre ?;Un alliage cuivre-phosphore ou argent;L'étain-plomb à basse température;Le zinc pur;L'aluminium
 Bricolage;Expert;Quel métal est moulé pour les anciens radiateurs lourds ?;La fonte;Le zamak;Le titane;Le bronze phosphoreux
 Bricolage;Expert;Quel métal est traditionnellement façonné pour les gouttières et toitures parisiennes ?;Le zinc;L'étain;Le nickel;Le chrome
+Bricolage;Expert;Quel métal, allié au plomb, forme l'essentiel des soudures électroniques classiques ?;L'étain;Le nickel;Le cobalt;Le titane
 Bricolage;Expert;Quel nom porte la quantité de mortier préparée en une fois ?;La gâchée;La fournée;La levée;La trame
 Bricolage;Expert;Quel nom porte le maillet ou marteau conçu pour ne pas rebondir ?;La massette sans recul;Le marteau rivoir;Le marteau de coffreur;La boucharde
 Bricolage;Expert;Quel organe d'une pompe à chaleur élève la pression du fluide frigorigène ?;Le compresseur;Le détendeur;L'évaporateur;Le condenseur
 Bricolage;Expert;Quel outil réalise un évasement au bout d'un tube pour recevoir un écrou ?;La matrice à collet battu;La cintreuse à galets;Le coupe-tube;L'ébavureur
+Bricolage;Expert;Quel outil à lame et deux poignées sert à écorcer ou dégrossir le bois ?;La plane;La râpe;La gouge;Le bédane
 Bricolage;Expert;Quel outil à main permet d'abattre régulièrement une arête à 45 degrés ?;Le rabot à chanfreiner;Le bouvet à rainurer;La scie à araser;Le compas à pointes sèches
 Bricolage;Expert;Quel phénomène corrode le métal quand on relie directement cuivre et acier ?;La corrosion galvanique;La cavitation;La condensation;La sublimation
 Bricolage;Expert;Quel phénomène fait monter l'eau du sol dans les murs ?;La remontée capillaire;La condensation de surface;L'infiltration par la toiture;La convection
@@ -371,7 +442,9 @@ Bricolage;Expert;Quel procédé fait pénétrer un produit de préservation dans
 Bricolage;Expert;Quel procédé produit les feuilles de contreplaqué à partir d'une grume tournante ?;Le déroulage;Le sciage en plot;Le défibrage;L'équarrissage
 Bricolage;Expert;Quel produit nettoie et empêche l'oxydation lors d'un brasage ?;Le décapant (flux);L'antigel;Le silicone;La graisse au cuivre
 Bricolage;Expert;Quel rabot étroit permet de travailler au fond d'une feuillure ?;Le guillaume;La varlope;Le riflard;Le rabot de paume
+Bricolage;Expert;Quel raccord droit relie bout à bout deux tubes de même diamètre ?;Le manchon;Le té;Le coude;La bride de fixation
 Bricolage;Expert;Quel raccord isolant évite le contact direct entre cuivre et acier ?;Le raccord diélectrique;Le raccord bicône;Le manchon coulissant;Le raccord union à portée plate
+Bricolage;Expert;Quel raccord à trois branches permet de créer un piquage sur un tube ?;Le té;Le coude;Le manchon;Le bouchon
 Bricolage;Expert;Quel rapport indique la performance d'une pompe à chaleur ?;Le COP;Le DPE;Le TH;L'IP
 Bricolage;Expert;Quel revêtement tissé se colle puis se peint pour masquer les microfissures ?;La toile de verre;La toile de jute teinte;La bâche polyane;Le film pare-vapeur
 Bricolage;Expert;Quel test mesure l'étanchéité à l'air d'un bâtiment par mise en dépression ?;Le test de la porte soufflante;La thermographie infrarouge;Le carottage;La mesure à la bombe à carbure
@@ -380,6 +453,7 @@ Bricolage;Expert;Quelle contre-pièce place-t-on sous un écrou pour répartir l
 Bricolage;Expert;Quelle couleur de plaque de plâtre signale généralement une résistance au feu ?;Rose;Vert;Bleu;Blanc
 Bricolage;Expert;Quelle couleur est interdite pour un conducteur de phase ?;Le bleu;Le rouge;Le marron;Le noir
 Bricolage;Expert;Quelle empreinte de vis a la forme d'une étoile à six branches ?;Torx;Pozidriv;Phillips;BTR
+Bricolage;Expert;Quelle fine lame d'acier à morfil sert à obtenir une surface lisse sans abrasif ?;Le racloir d'ébéniste;La wastringue;La râpe à bois;Le trusquin
 Bricolage;Expert;Quelle forme de lime présente une face plate et une face bombée ?;La demi-ronde;La tiers-point;La queue-de-rat;La carrelette
 Bricolage;Expert;Quelle grandeur se mesure en farads ?;La capacité d'un condensateur;L'inductance d'une bobine;La résistance d'un fil;La charge d'une pile
 Bricolage;Expert;Quelle grandeur, notée lambda, caractérise un matériau isolant ?;Sa conductivité thermique;Sa résistance mécanique;Son indice acoustique;Sa densité apparente
@@ -395,6 +469,7 @@ Bricolage;Expert;Quelle pièce interne règle l'eau dans la plupart des mitigeur
 Bricolage;Expert;Quelle pose de parquet dessine des chevrons en arêtes de poisson à lames droites ?;Le bâton rompu;La pose à l'anglaise;La pose à coupe perdue;La pose en damier
 Bricolage;Expert;Quelle propriété du cuivre explique son emploi dans les câbles ?;Sa forte conductivité;Son faible point de fusion;Sa dureté extrême;Son magnétisme
 Bricolage;Expert;Quelle section de cuivre alimente typiquement un circuit d'éclairage en France ?;1,5 mm²;0,5 mm²;6 mm²;10 mm²
+Bricolage;Expert;Quelle section de cuivre alimente typiquement un circuit de prises en 20 ampères ?;2,5 mm²;0,75 mm²;1 mm²;16 mm²
 Bricolage;Expert;Quelle section est habituellement utilisée pour une plaque de cuisson en monophasé ?;6 mm²;1,5 mm²;0,75 mm²;2,5 mm²
 Bricolage;Expert;Quelle unité exprime couramment le débit d'un robinet ?;Le litre par minute;Le bar par mètre;Le kilowattheure;Le degré français
 Bricolage;Expert;Quels cristaux blancs apparaissent souvent sur les murs humides ?;Le salpêtre;Le mica;Le quartz;La cire

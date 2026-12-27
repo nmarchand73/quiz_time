@@ -40,6 +40,14 @@ for line in (root / 'data/speciales.txt').read_text(encoding='utf-8').splitlines
         assert level in ('0', '1', '2') and len(rest) == 5 and len(set(rest[1:])) == 4, f'speciales.txt : {line}'
         bank['qs'].append([bank['cats'].index(pack), int(level), *rest])
 bank['packs'] = packs
+# Enrichissement : « thème|sous-catégorie|niveau|question|réponse|fausse|fausse|fausse ».
+added_sub = {}
+for line in (root / 'data/ajouts.txt').read_text(encoding='utf-8').splitlines():
+    theme, sub, level, *rest = line.split('|')
+    assert level in ('0', '1', '2') and len(rest) == 5 and len(set(rest[1:])) == 4, f'ajouts.txt : {line}'
+    bank['qs'].append([bank['cats'].index(theme), int(level), *rest])
+    if sub != '-':
+        added_sub.setdefault(theme, {})[rest[0]] = int(sub)
 # Les thèmes reçoivent aussi, en copie, les questions de la banque qui les concernent.
 # Décennies : une année de la période citée dans l'énoncé (pas une fourchette, qui déborde souvent).
 span = re.compile(r'\b(1[89]|20)\d\d\s*(à|-|et)\s*(1[89]|20)\d\d\b|\bdepuis (1[89]|20)\d\d\b')
@@ -51,7 +59,7 @@ rules = {
     'Nos années 80': about(r'\b198\d\b|années (80|quatre-vingts?)\b', False, decade=True),
     'Nos années 90': about(r'\b199\d\b|années (90|quatre-vingt-dix)\b', False, decade=True),
     'Années 2000': about(r'\b200\d\b|années 2000\b', False, decade=True),
-    'Décennie 2010-2020': about(r'\b(201\d|2020)\b|années 2010\b', False, decade=True),
+    'Années 2010-2026': about(r'\b(201\d|202[0-6])\b|années (2010|2020)\b', False, decade=True),
     'Star Wars': about(r'star wars|jedi|dark vador|skywalker|guerre des étoiles'),
     'James Bond': about(r'james bond|\b007\b'),
     'Cinéma en France': about(r'français|\bfrance\b|louis de funès|bourvil|gabin|depardieu|delon|belmondo|deneuve|bardot|truffaut|godard|besson|les césar|fernandel|coluche|pagnol|\btati\b', cat='Cinéma'),
@@ -60,6 +68,11 @@ rules = {
 assert set(rules) <= set(packs), 'règle pour un thème inconnu'
 news_rows = json.loads((root / 'data/actualite.json').read_text(encoding='utf-8'))
 pool = [q for q in bank['qs'] if bank['cats'][q[0]] not in packs] + [[bank['cats'].index(t), *r] for t, rows in news_rows.items() for r in rows]
+# Décennie 2010 : une question recopiée se range d'après sa catégorie d'origine (sinon tout finit dans la sixième).
+DECADE = 'Années 2010-2026'
+slot = {'Musique': 0, 'Cinéma': 1, 'Télévision': 1, 'Arts': 3, 'Littérature': 3, 'Bande dessinée': 3, 'Gastronomie': 3, 'Informatique': 4, 'Web': 4,
+        'Sciences': 4, 'Sports': 5, 'Loisirs': 5}
+copied_sub = {}
 for name, match in rules.items():
     cat = bank['cats'].index(name)
     have = {q[2].lower() for q in bank['qs'] if q[0] == cat}
@@ -67,6 +80,8 @@ for name, match in rules.items():
         if len(q) == 7 and q[2].lower() not in have and match(q) and not (name == 'Années 2000' and 'bitcoin en janvier 2018' in q[2]):
             have.add(q[2].lower())
             bank['qs'].append([cat, *q[1:]])
+            if name == DECADE:
+                copied_sub[q[2]] = slot.get(bank['cats'][q[0]], 2)
 # Questions tirées de Wikidata (CC0), ajoutées après le tri pour ne pas être recopiées dans les soirées à thème.
 wiki = json.loads((root / 'data/wikidata.json').read_text(encoding='utf-8'))
 assert all(len(r) == 7 and r[1] in (0, 1, 2) and len(set(r[3:])) == 4 for r in wiki), 'wikidata.json'
@@ -83,6 +98,9 @@ bank['sub'] = json.loads((root / 'data/editions.json').read_text(encoding='utf-8
 assert list(bank['sub']) == packs and all(len(v) == 6 for v in bank['sub'].values()), 'editions.json'
 labels = json.loads((root / 'data/categories-themes.json').read_text(encoding='utf-8'))
 labels = {name: {text.translate(CP1252): k for text, k in rows.items()} for name, rows in labels.items()}
+labels[DECADE] = {**copied_sub, **labels.get(DECADE, {})}
+for name, rows in added_sub.items():
+    labels.setdefault(name, {}).update(rows)
 bank['subOf'], unfiled = {}, 0
 for i, q in enumerate(bank['qs']):
     name = bank['cats'][q[0]]

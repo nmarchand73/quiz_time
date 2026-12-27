@@ -826,7 +826,7 @@
 0|Dans quelle ville française est réalisée en 2005 la première greffe partielle du visage ?|Amiens|Lyon|Créteil|Toulouse
 2|Quel système d'exploitation de Google équipe un premier téléphone commercialisé en 2008 ?|Android|Symbian|BlackBerry OS|Windows Mobile
 1|Quelle planète naine, un peu plus massive que Pluton, est découverte en 2005 ?|Éris|Cérès|Sedna|Hauméa
-=Décennie 2010-2020
+=Années 2010-2026
 0|Dans quel pays la France gagne-t-elle la Coupe du monde de football en 2018 ?|En Russie|Au Brésil|Au Qatar|En Afrique du Sud
 0|Quel jeune attaquant français marque en finale du Mondial 2018 ?|Kylian Mbappé|Ousmane Dembélé|Kingsley Coman|Olivier Giroud
 0|Qui est élu président de la République française en 2012 ?|François Hollande|Nicolas Sarkozy|Emmanuel Macron|Martine Aubry

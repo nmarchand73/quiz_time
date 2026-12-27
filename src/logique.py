@@ -362,22 +362,22 @@ def syllogism():
         f"Tous les {c} sont des {b}", f"Aucun {c[:-1]} n'est un {b[:-1]}", f"Tous les {b} sont des {a}"]
 
 
-fill(45, arithmetic)
-fill(70, growing)
-fill(60, times_plus)
-fill(40, twin)
-fill(45, missing)
-fill(55, domino)
-fill(55, letter_number)
-fill(80, cipher)
-fill(90, ranking)
-fill(50, compass)
-fill(45, clock)
-fill(24, ages)
-fill(30, price)
+fill(62, arithmetic)
+fill(97, growing)
+fill(83, times_plus)
+fill(55, twin)
+fill(62, missing)
+fill(76, domino)
+fill(76, letter_number)
+fill(110, cipher)
+fill(124, ranking)
+fill(69, compass)
+fill(62, clock)
+fill(33, ages)
+fill(41, price)
 fill(14, workers)
-fill(18, percent)
-fill(27, syllogism)
+fill(25, percent)
+fill(37, syllogism)
 
 # Intrus et analogies : bonnes réponses choisies à la main
 ODD = """

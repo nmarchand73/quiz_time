@@ -12,7 +12,7 @@ Sept jeux de questions en français, dans une seule page HTML, sans serveur ni c
 | **Le Fauteuil** | Tout le monde veut prendre sa place | Duo, carré ou cash pour détrôner le champion |
 | **La Pyramide d'or** | Qui veut gagner des millions ? | Quinze questions, deux paliers, trois jokers |
 
-Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs autour du même écran. 20 035 questions. Chaque jeu a son décor 3D.
+Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs autour du même écran. 24 552 questions. Chaque jeu a son décor 3D.
 
 **Jouer : https://nmarchand73.github.io/quiz_time/**
 
@@ -47,7 +47,7 @@ Les sept jeux partagent la même banque de questions et le même choix au démar
 | Nos années 80 | Actualités, Divertissement, La vie des années 80, Célébrités, En musique, C'est du sport |
 | Nos années 90 | Actualités, Divertissements, La vie des années 90, Célébrités, En musique, C'est du sport |
 | Années 2000 | Géographie, Divertissements, Histoire, Art et littérature, Science et technologie, Sports et loisirs |
-| Décennie 2010-2020 | Playlist, Accro des écrans, Bulletin d'infos, #Culture, Le tour du web, Jeux et sports |
+| Années 2010-2026 | Playlist, Accro des écrans, Bulletin d'infos, #Culture, Le tour du web, Jeux et sports |
 | Star Wars | Technologie, Scènes et personnages, Histoire, Divers, Lieux et décors, Droïdes et créatures |
 | Cinéma en France | Avant 1960, Années 60 et 70, Années 80, Années 90, Années 2000, Surprises |
 | James Bond | Acteurs et personnages, Films, Véhicules, Armes et gadgets, Lieux, Les coulisses |
@@ -59,7 +59,7 @@ Les sept jeux partagent la même banque de questions et le même choix au démar
 | Thrillers | Romans et auteurs, Films à suspense, Séries policières, Détectives et enquêteurs, Criminels de fiction, Indices et police scientifique |
 | Culture geek | Informatique, Internet, Langages et logiciels, Intelligence artificielle, Jeux vidéo, Univers cultes |
 | BD | École franco-belge, Héros et personnages, Auteurs et dessinateurs, Mangas, Comics, BD à l'écran |
-| Séries TV | Avant les années 80, Années 80, Années 90, Années 2000, Années 2010-2020, 4e Dimension |
+| Séries TV | Avant les années 80, Années 80, Années 90, Années 2000, Années 2010-2026, 4e Dimension |
 | Dessins animés | Grands classiques, Années 70-80, Des années 90 à nos jours, Animation japonaise, Cinéma d'animation, Voix et génériques |
 
 ## Jouer hors connexion

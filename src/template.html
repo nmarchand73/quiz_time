@@ -242,6 +242,10 @@ const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 
 /* ---------- Réglages mémorisés ---------- */
 const prefs = Object.assign({ names:[], mode:'oral', level:'prog', ai:'adapt', hist:[[0,0],[0,0],[0,0]], dur:150, chain:CHAINS['Classique'], off:['Mots croisés'], source:'all', bots:{}, goal:6, jokers:false }, read(PREF_KEY, {}));
+// L'ancienne soirée « Décennie 2010-2020 » s'appelle « Années 2010-2026 ».
+const renamed = n => /^Décennie 2010-20(20|26)$/.test(n) ? 'Années 2010-2026' : n;
+if (prefs.packs) prefs.packs = prefs.packs.map(renamed);
+if (prefs.boardPack) prefs.boardPack = renamed(prefs.boardPack);
 // L'ancienne chaîne classique oubliait le palier 800.
 if (prefs.chain === '20 50 100 200 300 450 600 1000') prefs.chain = CHAINS['Classique'];
 const keep = () => write(PREF_KEY, prefs);

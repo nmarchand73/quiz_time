@@ -252,12 +252,15 @@
     if (juste) effet('winChain');
   }
   function terminer() {
-    const p = extreme(G.players, 'max');
+    const top = extreme(G.players, 'max').cagnotte, tete = G.players.filter(x => x.cagnotte === top);
+    // À égalité, le Maître sortant garde son titre.
+    const p = tete.find(x => x.name === G.maitre) || tete[0];
+    G.classement = [...G.players].sort((a, b) => b.cagnotte - a.cagnotte).map(x => x.name);
     G.victoires = p.name === G.maitre ? (prefs.midiMaitre?.victoires || 0) + 1 : 1;
     G.maitre = p.name;
     prefs.midiMaitre = { name: p.name, bot: p.bot || null, cagnotte: p.cagnotte, victoires: G.victoires };
     keep();
-    victoire(p, `Maître de midi (${G.victoires} victoire${G.victoires > 1 ? 's' : ''}) avec ${money(p.cagnotte)}.`);
+    victoire(p, `Maître de midi (${G.victoires} victoire${G.victoires > 1 ? 's' : ''}) avec ${money(p.cagnotte)}.`, null, tete.length > 1 ? tete.map(x => x.name) : undefined);
   }
 
   /* ---------- Affichage ---------- */
@@ -286,7 +289,7 @@
       const chronos = ph === 'fatal' ? `<div class="faceoff">${G.duo.map(joueur).map(x => `<div class="camp ${x.name === p.name ? 'on' : ''}">${avatar(x)}<b>${esc(x.name)}</b>${horloge(x.temps, G.cfg.fatal * 1000, 'mini')}</div>`).join('<span class="vs">VS</span>')}</div>` : candidats(p.name);
       vue('j-' + ph, `${chronos}${ph === 'maitre' ? grilleEtoile() : ''}
         <section class="panel carte-q"><header class="qhead"><span>${MANCHES[ph]}${ph === 'maitre' ? ` · ${G.coup.n + 1}/5` : ''}</span><small>${esc(q.cat)}</small></header>
-        <p class="main-a">${esc(p.name)}</p>${enonce(q)}${p.bot && attend ? (mode === 'choix' ? `<div class="choices n${q.choices.length}">${q.choices.map((c, i) => `<button disabled><b>${i + 1}</b>${esc(c)}</button>`).join('')}</div>` : `<p class="think">${esc(p.name)} cherche<i></i><i></i><i></i></p>`) : !attend && mode !== 'choix' ? `<p class="answer ${reponseJuste(G.dit, q) ? '' : 'rate'}"><small>${reponseJuste(G.dit, q) ? 'Exact' : 'La réponse'}</small>${esc(q.good)}</p>` : zoneReponse(q, mode)}</section>
+        ${auTour(p)}${enonce(q)}${p.bot && attend ? (mode === 'choix' ? `<div class="choices n${q.choices.length}">${q.choices.map((c, i) => `<button disabled><b>${i + 1}</b>${esc(c)}</button>`).join('')}</div>` : `<p class="think">${esc(p.name)} cherche<i></i><i></i><i></i></p>`) : !attend && mode !== 'choix' ? `<p class="answer ${reponseJuste(G.dit, q) ? '' : 'rate'}"><small>${reponseJuste(G.dit, q) ? 'Exact' : 'La réponse'}</small>${esc(q.good)}</p>` : zoneReponse(q, mode)}</section>
         ${ph === 'fatal' ? `<div class="row dock-jeu">${mode === 'clavier' && attend && !p.bot && !G.paused ? '<button data-a="passer">Passer</button>' : ''}${G.paused ? '<button class="cta" data-a="pause">▶ Reprendre</button>' : '<button class="small" data-a="pause" aria-label="Pause">❚❚</button>'}</div>` : ''}`,
         { pause: () => { G.paused = !G.paused; afficher(); }, passer: () => reponseFatale(false, ''), trouver: n => { G.coup.saisie = n; afficher(); } }, !p.bot && attend ? touchesReponse(q, mode) : {});
       if (ph === 'maitre' && attend && peutProposer().length) app.querySelector('.jeu-scene').insertAdjacentHTML('beforeend', `<div class="row dock-jeu">${boutonsEtoile()}</div>`);
@@ -317,7 +320,7 @@
     } else if (ph === 'coup') {
       const L = G.liste, p = joueur(G.tour), peut = !p.bot && !L.attente;
       vue('j-coup', `${candidats(p.name)}<section class="panel carte-q"><header class="qhead"><span>${MANCHES.coup}</span><small>Une seule est fausse</small></header>
-        <p class="main-a">${esc(p.name)}, choisissez une bonne proposition</p><p class="q">${esc(L.titre)}</p>
+        ${auTour(p, 'Choisissez une bonne proposition')}<p class="q">${esc(L.titre)}</p>
         <div class="props">${L.choix.map((c, i) => { const pris = L.pris.includes(c); return `<button id="s${i}" data-a="prop" data-v="${i}" class="${pris ? c === L.intruse ? 'bad' : 'good' : L.fini && c === L.intruse ? 'bad' : ''}" ${pris || !peut ? 'disabled' : ''}><b>${i + 1}</b>${esc(c)}</button>`; }).join('')}</div></section>`,
         { prop: i => choisirProposition(L.choix[Number(i)]) }, peut ? Object.fromEntries(L.choix.map((c, i) => [String(i + 1), 's' + i])) : {});
       if (L.attente && G.reprise) { G.reprise = false; L.attente = false; if (p.etat >= 2) return ouvrirDuel(p.name); G.tour = suivantEnLice(p.name); if (L.fini) nouvelleListe(); return afficher(); }
@@ -342,7 +345,7 @@
     } else {
       const q = G.q, attend = G.dit === null;
       vue('j-duel', `${candidats(a.name)}<section class="panel carte-q"><header class="qhead"><span>${MANCHES.duel}</span><small>${esc(D.theme)}</small></header>
-        <p class="main-a">${attend ? esc(a.name) : `${esc(D.gagnant)} remporte ${money(MISE)}`}</p>${enonce(q)}${a.bot && attend ? `<div class="choices n4">${q.choices.map((c, i) => `<button disabled><b>${i + 1}</b>${esc(c)}</button>`).join('')}</div>` : zoneReponse(q, 'choix')}</section>`,
+        ${attend ? auTour(a) : `<p class="main-a">${esc(D.gagnant)} remporte ${money(MISE)}</p>`}${enonce(q)}${a.bot && attend ? `<div class="choices n4">${q.choices.map((c, i) => `<button disabled><b>${i + 1}</b>${esc(c)}</button>`).join('')}</div>` : zoneReponse(q, 'choix')}</section>`,
         {}, !a.bot && attend ? touchesReponse(q, 'choix') : {});
       if (!attend) { corriger(q, G.dit); if (G.reprise) { G.reprise = false; reglerDuel(); } return; }
       if (!a.bot) brancher(q, 'choix', reponseDuel);

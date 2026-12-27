@@ -1,7 +1,9 @@
 ﻿theme;niveau;question;reponse;fausse1;fausse2;fausse3
+Thrillers;Débutant;Comment appelle-t-on l'examen d'un corps pour déterminer les causes de la mort ?;L'autopsie;La biopsie;La radiographie;La dialyse
 Thrillers;Débutant;Comment appelle-t-on la fouille d'un domicile par les enquêteurs à la recherche de preuves ?;Une perquisition;Une réquisition;Une filature;Une assignation
 Thrillers;Débutant;Comment appelle-t-on la preuve qu'un suspect se trouvait ailleurs au moment des faits ?;Un alibi;Un mobile;Un indice;Un aveu
 Thrillers;Débutant;Comment appelle-t-on la raison qui a poussé quelqu'un à commettre un crime ?;Le mobile;L'alibi;Le préjudice;Le flagrant délit
+Thrillers;Débutant;Comment appelle-t-on la retenue temporaire d'un suspect dans les locaux de police ?;La garde à vue;La détention provisoire;La réclusion;L'assignation
 Thrillers;Débutant;Comment appelle-t-on la surveillance discrète d'une personne que l'on suit dans ses déplacements ?;Une filature;Une perquisition;Une garde à vue;Une confrontation
 Thrillers;Débutant;Comment appelle-t-on le dessin du visage d'un suspect réalisé d'après des témoins ?;Un portrait-robot;Une caricature;Un photomaton;Un autoportrait
 Thrillers;Débutant;Comment appelle-t-on le fait d'être surpris pendant que l'on commet une infraction ?;Le flagrant délit;Le non-lieu;La récidive;La prescription
@@ -9,6 +11,7 @@ Thrillers;Débutant;Comment appelle-t-on les déclarations d'une personne qui a 
 Thrillers;Débutant;Comment appelle-t-on un voleur qui grimpe par les toits pour entrer dans les demeures ?;Un monte-en-l'air;Un pickpocket;Un receleur;Un faussaire
 Thrillers;Débutant;Comment nomme-t-on la personne qui étudie les écritures pour démasquer un faux ?;Un expert graphologue;Un numismate;Un philatéliste;Un cryptographe
 Thrillers;Débutant;Comment nomme-t-on le spécialiste qui pratique les autopsies pour la justice ?;Le médecin légiste;Le médecin du travail;Le radiologue;Le greffier
+Thrillers;Débutant;Comment s'appelle l'inquiétante gouvernante de Manderley dans « Rebecca » ?;Mrs. Danvers;Mrs. Hudson;Mrs. Fairfax;Miss Lemon
 Thrillers;Débutant;Comment s'appelle le fidèle compagnon et biographe de Sherlock Holmes ?;Le docteur Watson;Le capitaine Hastings;L'inspecteur Lestrade;Le docteur Mortimer
 Thrillers;Débutant;Comment s'appelle le tueur masqué de la saga « Scream » ?;Ghostface;Jigsaw;Michael Myers;Jason
 Thrillers;Débutant;Dans la saga « Halloween », quel tueur porte un masque blanc ?;Michael Myers;Freddy Krueger;Jason Voorhees;Leatherface
@@ -21,6 +24,8 @@ Thrillers;Débutant;Dans les romans de Fred Vargas, quel est le grade d'Adamsber
 Thrillers;Débutant;Dans quel pays nordique se déroulent les romans de Jo Nesbø mettant en scène Harry Hole ?;En Norvège;En Suède;Au Danemark;En Finlande
 Thrillers;Débutant;Dans quel roman d'Agatha Christie un meurtre est-il commis à bord d'un train bloqué par la neige ?;Le Crime de l'Orient-Express;Le Train bleu;Mort sur le Nil;La Mort dans les nuages
 Thrillers;Débutant;Dans quel village vit Miss Marple ?;St. Mary Mead;Cabot Cove;Kembleford;Little Whinging
+Thrillers;Débutant;Dans quelle série française Audrey Fleurot incarne-t-elle Morgane Alvaro ?;HPI;Candice Renoir;Cherif;Profilage
+Thrillers;Débutant;Dans quelle série le docteur Temperance Brennan fait-elle équipe avec l'agent Seeley Booth ?;Bones;Castle;Mentalist;Body of Proof
 Thrillers;Débutant;Dans quelle série le professeur de chimie Walter White devient-il fabricant de drogue ?;Breaking Bad;Ozark;Dexter;Weeds
 Thrillers;Débutant;Dans quelle série un expert médico-légal de Miami est-il lui-même un tueur en secret ?;Dexter;Hannibal;Bones;Monk
 Thrillers;Débutant;Dans « Arabesque », quel métier exerce Jessica Fletcher ?;Romancière;Avocate;Journaliste;Médecin légiste
@@ -32,9 +37,12 @@ Thrillers;Débutant;Dans « La Casa de papel », comment surnomme-t-on le cervea
 Thrillers;Débutant;Dans « Le Fugitif » (1993), quel acteur joue le docteur Kimble, accusé à tort ?;Harrison Ford;Michael Douglas;Mel Gibson;Richard Gere
 Thrillers;Débutant;Dans « Le Parrain », comment s'appelle la famille mafieuse ?;Les Corleone;Les Soprano;Les Barzini;Les Tattaglia
 Thrillers;Débutant;Dans « Le Silence des agneaux », qui joue la jeune recrue du FBI Clarice Starling ?;Jodie Foster;Julianne Moore;Sigourney Weaver;Holly Hunter
+Thrillers;Débutant;Dans « Le Sixième Sens », quel acteur joue le psychologue Malcolm Crowe ?;Bruce Willis;Mel Gibson;Kevin Costner;Nicolas Cage
+Thrillers;Débutant;Dans « Les Experts : Miami », comment se prénomme le lieutenant Caine aux lunettes de soleil ?;Horatio;Mac;Gil;Raymond
 Thrillers;Débutant;Dans « Les Experts » d'origine, dans quelle ville travaille l'équipe scientifique ?;Las Vegas;Miami;New York;Los Angeles
 Thrillers;Débutant;Dans « Lupin », la série de Netflix, quel acteur incarne Assane Diop ?;Omar Sy;Ahmed Sylla;Jamel Debbouze;Gilles Lellouche
 Thrillers;Débutant;Dans « Mentalist », comment s'appelle le consultant joué par Simon Baker ?;Patrick Jane;Richard Castle;Cal Lightman;Shawn Spencer
+Thrillers;Débutant;Dans « Ocean's Eleven », dans quelle ville se déroule le casse des casinos ?;Las Vegas;Atlantic City;Monte-Carlo;Reno
 Thrillers;Débutant;Dans « Ocean's Eleven », quel acteur dirige l'équipe de braqueurs ?;George Clooney;Brad Pitt;Matt Damon;Andy Garcia
 Thrillers;Débutant;Dans « Orange mécanique », comment se prénomme le chef de bande ?;Alex;Dim;Georgie;Pete
 Thrillers;Débutant;Dans « Piège de cristal », quel acteur joue le braqueur Hans Gruber ?;Alan Rickman;Jeremy Irons;John Malkovich;Gary Oldman
@@ -66,6 +74,7 @@ Thrillers;Débutant;Quel auteur écossais a imaginé le personnage de Sherlock H
 Thrillers;Débutant;Quel cannibale raffiné et psychiatre a été créé par Thomas Harris ?;Hannibal Lecter;Francis Dolarhyde;Norman Bates;Patrick Bateman
 Thrillers;Débutant;Quel clown criminel est l'ennemi juré de Batman ?;Le Joker;Le Pingouin;L'Homme-mystère;Double-Face
 Thrillers;Débutant;Quel club d'enfants détectives d'Enid Blyton comprend le chien Dagobert ?;Le Club des Cinq;Le Clan des Sept;Les Six Compagnons;Les Trois Jeunes Détectives
+Thrillers;Débutant;Quel commissaire de Fred Vargas est secondé par l'érudit Danglard ?;Adamsberg;Kehlweiler;Servaz;Sharko
 Thrillers;Débutant;Quel commissaire poursuit sans relâche Fantômas ?;Juve;Ganimard;Maigret;Lecoq
 Thrillers;Débutant;Quel couple de braqueurs des années 1930 le cinéma a-t-il immortalisé avec Faye Dunaway et Warren Beatty ?;Bonnie et Clyde;Mickey et Mallory;Thelma et Louise;Sailor et Lula
 Thrillers;Débutant;Quel document écrit d'un juge autorise à amener ou arrêter une personne ?;Un mandat;Un constat;Un procès-verbal;Un casier
@@ -84,16 +93,22 @@ Thrillers;Débutant;Quel magistrat français peut diriger une information judici
 Thrillers;Débutant;Quel moine herboriste du Moyen Âge mène l'enquête dans les romans d'Ellis Peters ?;Frère Cadfael;Guillaume de Baskerville;Frère Athelstan;Père Brown
 Thrillers;Débutant;Quel méchant de James Bond caresse un chat blanc ?;Blofeld;Goldfinger;Dr No;Largo
 Thrillers;Débutant;Quel objet le commissaire Maigret fume-t-il régulièrement ?;La pipe;Le cigare;La cigarette roulée;Le cigarillo
+Thrillers;Débutant;Quel objet porte-t-on aux poignets d'un suspect interpellé ?;Des menottes;Des manchettes;Des bracelets de montre;Des gants
+Thrillers;Débutant;Quel personnage de dessin animé, chef de la MAD, caresse un chat en voulant éliminer Gadget ?;Docteur Gang;Docteur Denfer;Gargamel;Satanas
 Thrillers;Débutant;Quel policier de dessin animé, plein de gadgets, est aidé par sa nièce Sophie ?;L'inspecteur Gadget;L'inspecteur Clouseau;Le commissaire Juve;Dick Tracy
 Thrillers;Débutant;Quel prêtre détective a été créé par G. K. Chesterton ?;Le père Brown;Le frère Cadfael;Le père Dowling;Le chanoine Chambers
+Thrillers;Débutant;Quel roman d'Agatha Christie se déroule lors d'une croisière sur un fleuve d'Égypte ?;Mort sur le Nil;Rendez-vous à Bagdad;Meurtre au soleil;Les Vacances d'Hercule Poirot
+Thrillers;Débutant;Quel roman de Ken Follett suit un espion allemand surnommé « l'Aiguille » ?;L'Arme à l'œil;Le Code Rebecca;Triangle;Les Lions du Panshir
 Thrillers;Débutant;Quel roman de Paula Hawkins suit Rachel, qui observe un couple depuis son wagon ?;La Fille du train;La Femme à la fenêtre;La Fille d'avant;La Femme de chambre
 Thrillers;Débutant;Quel romancier américain a écrit « Ne le dis à personne », adapté au cinéma par Guillaume Canet ?;Harlan Coben;Douglas Kennedy;Michael Connelly;Dennis Lehane
 Thrillers;Débutant;Quel romancier américain est l'auteur de « Shining » et de « Misery » ?;Stephen King;Dean Koontz;Peter Straub;James Patterson
 Thrillers;Débutant;Quel romancier britannique a créé l'agent secret James Bond ?;Ian Fleming;John le Carré;Len Deighton;Graham Greene
 Thrillers;Débutant;Quel romancier français a signé « Glacé », enquête du commandant Servaz dans les Pyrénées ?;Bernard Minier;Franck Thilliez;Olivier Norek;Michel Bussi
+Thrillers;Débutant;Quel romancier français a écrit « La Fille de papier » et « Et après… » ?;Guillaume Musso;Marc Levy;Michel Bussi;Franck Thilliez
 Thrillers;Débutant;Quel romancier français est l'auteur des « Rivières pourpres » ?;Jean-Christophe Grangé;Maxime Chattam;Franck Thilliez;Bernard Minier
 Thrillers;Débutant;Quel réalisateur a signé « Seven » et « Zodiac » ?;David Fincher;David Lynch;Christopher Nolan;Michael Mann
 Thrillers;Débutant;Quel réalisateur a tourné « Les Dents de la mer » ?;Steven Spielberg;James Cameron;John Carpenter;George Lucas
+Thrillers;Débutant;Quel sachet ou emballage fermé par la police protège une pièce à conviction ?;Un scellé;Un colis;Un pli postal;Un bordereau
 Thrillers;Débutant;Quel usurpateur d'identité imaginé par Patricia Highsmith a été joué par Alain Delon ?;Tom Ripley;Guy Haines;Charles Bruno;Julien Tavernier
 Thrillers;Débutant;Quel voleur élégant porte le haut-de-forme et le monocle dans l'imagerie populaire française ?;Arsène Lupin;Rocambole;Fantômas;Raffles
 Thrillers;Débutant;Quel écrivain belge est le père du commissaire Maigret ?;Georges Simenon;Stanislas-André Steeman;Thomas Owen;Jean Ray
@@ -104,6 +119,7 @@ Thrillers;Débutant;Quelle actrice joue Jessica Fletcher dans « Arabesque » ?;
 Thrillers;Débutant;Quelle autrice américaine a écrit « Les Apparences », histoire d'une épouse disparue ?;Gillian Flynn;Paula Hawkins;Lisa Gardner;Karin Slaughter
 Thrillers;Débutant;Quelle héroïne adolescente, créée aux États-Unis, est connue en France sous le nom d'Alice ?;Nancy Drew;Trixie Belden;Veronica Mars;Harriet la petite espionne
 Thrillers;Débutant;Quelle héroïne hackeuse aide le journaliste Mikael Blomkvist dans « Millénium » ?;Lisbeth Salander;Saga Norén;Annika Giannini;Erika Berger
+Thrillers;Débutant;Quelle lieutenante de Fred Vargas, d'une force peu commune, seconde Adamsberg ?;Violette Retancourt;Camille Forestier;Lucie Henebelle;Irène Ziegler
 Thrillers;Débutant;Quelle molécule, présente dans les cellules, sert à établir un profil génétique ?;L'ADN;L'insuline;L'hémoglobine;Le cholestérol
 Thrillers;Débutant;Quelle romancière anglaise a créé le détective Hercule Poirot ?;Agatha Christie;Dorothy L. Sayers;P. D. James;Ruth Rendell
 Thrillers;Débutant;Quelle romancière française a créé le commissaire Adamsberg ?;Fred Vargas;Maud Tabachnik;Brigitte Aubert;Dominique Manotti
@@ -111,6 +127,7 @@ Thrillers;Débutant;Quelle série espagnole suit le braquage de la Fabrique de l
 Thrillers;Débutant;Quelle trace laissée par les doigts permet d'identifier une personne ?;Les empreintes digitales;Les empreintes dentaires;Les traces de pas;Les lignes de vie
 Thrillers;Débutant;Qui a créé le gentleman cambrioleur Arsène Lupin ?;Maurice Leblanc;Gaston Leroux;Pierre Souvestre;Émile Gaboriau
 Thrillers;Débutant;Qui a réalisé « Le Cercle rouge » et « Le Samouraï » ?;Jean-Pierre Melville;Henri Verneuil;Claude Sautet;Jacques Deray
+Thrillers;Débutant;Qui a réalisé « Le Sixième Sens » ?;M. Night Shyamalan;James Wan;Wes Craven;Sam Raimi
 Thrillers;Débutant;Qui a réalisé « Psychose » et « Les Oiseaux » ?;Alfred Hitchcock;Orson Welles;Billy Wilder;Fritz Lang
 Thrillers;Débutant;Qui a réalisé « Pulp Fiction » et « Reservoir Dogs » ?;Quentin Tarantino;Martin Scorsese;Guy Ritchie;Brian De Palma
 Thrillers;Débutant;Qui a écrit le roman « Da Vinci Code » ?;Dan Brown;John Grisham;Ken Follett;Robert Ludlum
@@ -127,6 +144,8 @@ Thrillers;Confirmé;Comment appelle-t-on l'énigme d'un crime commis dans un lie
 Thrillers;Confirmé;Comment appelle-t-on la méthode d'identification fondée sur les mensurations du corps ?;L'anthropométrie;La phrénologie;La physiognomonie;La dactylographie
 Thrillers;Confirmé;Comment appelle-t-on le profil établi par un expert pour cerner la personnalité d'un criminel inconnu ?;Le profilage;Le pistage;Le recoupement;Le fichage
 Thrillers;Confirmé;Comment appelle-t-on le raisonnement qui part d'indices pour remonter à l'explication la plus probable ?;L'abduction;La tautologie;Le syllogisme;L'analogie
+Thrillers;Confirmé;Comment appelle-t-on le rapport écrit par lequel un policier consigne des faits ?;Un procès-verbal;Un réquisitoire;Un verdict;Un arrêt
+Thrillers;Confirmé;Comment appelle-t-on les taches violacées dues au sang qui stagne après la mort ?;Les lividités;Les ecchymoses;Les pétéchies;Les hématomes
 Thrillers;Confirmé;Comment appelle-t-on une fausse piste glissée par un auteur pour égarer le lecteur, en anglais ?;Un « red herring »;Un « cliffhanger »;Un « MacGuffin »;Un « flashback »
 Thrillers;Confirmé;Comment s'appelle l'organisation criminelle qu'affronte James Bond dans « Opération Tonnerre » ?;Le SPECTRE;Le SMERSH;Le KAOS;La Main noire
 Thrillers;Confirmé;Comment s'appelle le frère de Sherlock Holmes ?;Mycroft;Moriarty;Sherrinford;Gregson
@@ -134,10 +153,15 @@ Thrillers;Confirmé;Comment s'appelle le héros nomade de Lee Child, ancien de l
 Thrillers;Confirmé;Comment s'appelle le tueur de « Seven », qui suit les péchés capitaux ?;John Doe;John Ryder;Buffalo Bill;Zodiac
 Thrillers;Confirmé;Comment s'appelle le valet de chambre d'Hercule Poirot ?;George;James;Albert;Bunter
 Thrillers;Confirmé;Comment se prénomme Miss Marple ?;Jane;Ariadne;Agatha;Emily
+Thrillers;Confirmé;Dans Tintin, quel milliardaire trafiquant réapparaît souvent comme méchant ?;Rastapopoulos;Olrik;Zorglub;Lampion
 Thrillers;Confirmé;Dans la série britannique « Prime Suspect » (Suspect numéro 1), qui joue Jane Tennison ?;Helen Mirren;Judi Dench;Emma Thompson;Brenda Blethyn
 Thrillers;Confirmé;Dans la série « Bones », quelle est la spécialité de Temperance Brennan ?;L'anthropologie judiciaire;La psychiatrie;La toxicologie;La balistique
 Thrillers;Confirmé;Dans la série « Lie to Me », que décrypte le docteur Lightman pour déceler les mensonges ?;Les micro-expressions du visage;Les lignes de la main;L'écriture;Le rythme cardiaque
+Thrillers;Confirmé;Dans la série « Peaky Blinders », quelle ville anglaise domine la famille Shelby ?;Birmingham;Manchester;Liverpool;Leeds
+Thrillers;Confirmé;Dans les aventures de Blake et Mortimer, quel est l'ennemi juré des héros ?;Olrik;Rastapopoulos;Zorglub;Axel Borg
 Thrillers;Confirmé;Dans les pays anglo-saxons, quel officier enquête sur les morts suspectes ?;Le coroner;Le constable;Le bailli;L'attorney général
+Thrillers;Confirmé;Dans les romans de Camilleri, dans quelle ville fictive Montalbano est-il commissaire ?;Vigàta;Corleone;Taormine;Marinella
+Thrillers;Confirmé;Dans les romans de Jo Nesbø, dans quelle ville travaille Harry Hole ?;Oslo;Bergen;Trondheim;Stavanger
 Thrillers;Confirmé;Dans quel film de Coppola Gene Hackman joue-t-il un spécialiste des écoutes ?;Conversation secrète;Les Trois Jours du Condor;À cause d'un assassinat;Blow Out
 Thrillers;Confirmé;Dans quel roman de Robert Ludlum un homme amnésique cherche-t-il qui il est ?;La Mémoire dans la peau;Le Cercle bleu des Matarèse;La Mosaïque Parsifal;L'Héritage Scarlatti
 Thrillers;Confirmé;Dans quelle série Matthew McConaughey et Woody Harrelson enquêtent-ils en Louisiane ?;True Detective;Mindhunter;Justified;Southland
@@ -149,9 +173,12 @@ Thrillers;Confirmé;Dans « Blow Out » de Brian De Palma, quel métier exerce l
 Thrillers;Confirmé;Dans « Blow-Up » d'Antonioni, que croit découvrir le photographe en agrandissant ses clichés ?;La trace d'un meurtre;Le visage d'un espion;Un trésor caché;Un document secret
 Thrillers;Confirmé;Dans « Broadchurch », quel acteur incarne l'inspecteur Alec Hardy ?;David Tennant;Idris Elba;James Nesbitt;Kenneth Branagh
 Thrillers;Confirmé;Dans « Bron », quel ouvrage relie la Suède et le Danemark et sert de point de départ ?;Le pont de l'Øresund;Le tunnel du Fehmarn;Le pont du Grand Belt;Le pont de Höga Kusten
+Thrillers;Confirmé;Dans « Capitaine Marleau », quelle actrice tient le rôle-titre ?;Corinne Masiero;Josiane Balasko;Yolande Moreau;Muriel Robin
 Thrillers;Confirmé;Dans « Deux flics à Miami », comment s'appelle le partenaire de Sonny Crockett ?;Ricardo Tubbs;Martin Castillo;Michael Knight;Frank Poncherello
 Thrillers;Confirmé;Dans « Dexter », comment s'appelle le principe de conduite transmis au héros par son père adoptif ?;Le code de Harry;La loi de Morgan;Le serment de Miami;La règle de Deb
+Thrillers;Confirmé;Dans « Die Hard 3 », quel acteur joue Simon, le méchant qui défie McClane ?;Jeremy Irons;Alan Rickman;Gary Oldman;John Malkovich
 Thrillers;Confirmé;Dans « Du rififi chez les hommes », que dérobe la bande de Tony le Stéphanois ?;Des bijoux;Des tableaux;Des lingots d'or;La paie d'une usine
+Thrillers;Confirmé;Dans « Esprits criminels », comment appelle-t-on l'unité d'analyse comportementale du FBI en sigle anglais ?;BAU;CSI;SWAT;DEA
 Thrillers;Confirmé;Dans « Goldfinger », quel homme de main lance un chapeau tranchant ?;Oddjob;Requin;Nick Nack;Tee Hee
 Thrillers;Confirmé;Dans « Homeland », comment s'appelle l'agente de la CIA jouée par Claire Danes ?;Carrie Mathison;Sydney Bristow;Olivia Dunham;Dana Scully
 Thrillers;Confirmé;Dans « Inspecteur Barnaby », comment s'appelle le comté anglais très meurtrier ?;Midsomer;Wessex;Barsetshire;Loamshire
@@ -163,23 +190,33 @@ Thrillers;Confirmé;Dans « La Casa de papel », quels noms de code les braqueur
 Thrillers;Confirmé;Dans « La Piscine » de Jacques Deray, quel duo d'acteurs forme le couple vedette ?;Alain Delon et Romy Schneider;Jean-Paul Belmondo et Jean Seberg;Yves Montand et Simone Signoret;Michel Piccoli et Catherine Deneuve
 Thrillers;Confirmé;Dans « Le Faucon de Malte », comment s'appelle le détective privé ?;Sam Spade;Philip Marlowe;Mike Hammer;Lew Archer
 Thrillers;Confirmé;Dans « Le Salaire de la peur », que transportent les camionneurs ?;De la nitroglycérine;De l'or;Des diamants bruts;De l'uranium
+Thrillers;Confirmé;Dans « Le Silence des agneaux », de quel insecte trouve-t-on une chrysalide dans la gorge d'une victime ?;Un papillon sphinx;Un scarabée;Une libellule;Une mante religieuse
 Thrillers;Confirmé;Dans « Le Troisième Homme », dans quelle ville se déroule l'intrigue ?;Vienne;Berlin;Prague;Budapest
+Thrillers;Confirmé;Dans « Les Apparences », quel est le prénom de l'épouse disparue ?;Amy;Rachel;Megan;Anna
 Thrillers;Confirmé;Dans « Les Brigades du Tigre », quel ministre a donné son surnom à ces policiers ?;Georges Clemenceau;Aristide Briand;Joseph Caillaux;Raymond Poincaré
 Thrillers;Confirmé;Dans « Les Cinq Dernières Minutes », quel acteur joue l'inspecteur Bourrel ?;Raymond Souplex;Jean Richard;Pierre Santini;Henri Virlojeux
 Thrillers;Confirmé;Dans « Les Experts », quelle est la spécialité de Gil Grissom ?;L'entomologie;La balistique;La toxicologie;La graphologie
 Thrillers;Confirmé;Dans « Les Nerfs à vif », quel ancien détenu harcèle la famille d'un avocat qu'il tient pour responsable de sa peine ?;Max Cady;Harry Powell;Travis Bickle;John Doe
 Thrillers;Confirmé;Dans « Les Soprano », quelle professionnelle Tony consulte-t-il pour ses angoisses ?;Une psychiatre;Une voyante;Une avocate;Une hypnotiseuse
 Thrillers;Confirmé;Dans « Les Tontons flingueurs », quel acteur joue Fernand Naudin, héritier malgré lui des affaires du Mexicain ?;Lino Ventura;Bernard Blier;Francis Blanche;Jean Gabin
+Thrillers;Confirmé;Dans « Liaison fatale », quel est le prénom du personnage joué par Glenn Close ?;Alex;Beth;Ellen;Diane
 Thrillers;Confirmé;Dans « Liaison fatale », quelle actrice incarne l'amante obsessionnelle ?;Glenn Close;Demi Moore;Kathleen Turner;Anne Archer
 Thrillers;Confirmé;Dans « Magnum », dans quel archipel le détective privé est-il installé ?;Hawaï;Les Bahamas;Les Bermudes;Les Fidji
+Thrillers;Confirmé;Dans « Mare of Easttown », quelle actrice incarne l'inspectrice ?;Kate Winslet;Nicole Kidman;Laura Linney;Amy Adams
 Thrillers;Confirmé;Dans « Mindhunter », à quoi les deux agents du FBI consacrent-ils leurs recherches ?;À la psychologie des tueurs en série;Au trafic d'armes;À la contrefaçon monétaire;À la mafia new-yorkaise
 Thrillers;Confirmé;Dans « Misery » (1990), quelle actrice joue l'admiratrice qui séquestre un écrivain ?;Kathy Bates;Shirley MacLaine;Louise Fletcher;Piper Laurie
+Thrillers;Confirmé;Dans « Misery », comment s'appelle l'admiratrice séquestreuse ?;Annie Wilkes;Alex Forrest;Amy Dunne;Catherine Tramell
 Thrillers;Confirmé;Dans « Mélodie en sous-sol », quel casino Gabin et Delon veulent-ils dévaliser ?;Le Palm Beach de Cannes;Le casino de Monte-Carlo;Le casino de Deauville;Le casino d'Enghien
+Thrillers;Confirmé;Dans « NCIS », quel agent spécial Mark Harmon incarne-t-il ?;Leroy Jethro Gibbs;Anthony DiNozzo;Timothy McGee;Tobias Fornell
 Thrillers;Confirmé;Dans « New York, police judiciaire », quelles sont les deux moitiés de chaque épisode ?;Enquête puis procès;Crime puis évasion;Autopsie puis filature;Infiltration puis arrestation
 Thrillers;Confirmé;Dans « No Country for Old Men », quel acteur joue le tueur Anton Chigurh ?;Javier Bardem;Benicio del Toro;Antonio Banderas;Josh Brolin
 Thrillers;Confirmé;Dans « Oliver Twist », quel vieil homme dirige une bande d'enfants voleurs ?;Fagin;Sikes;Monks;Bumble
 Thrillers;Confirmé;Dans « Ozark », quel est le métier de Marty Byrde ?;Conseiller financier;Dentiste;Avocat pénaliste;Agent immobilier
+Thrillers;Confirmé;Dans « Panic Room », quelle actrice incarne la mère réfugiée dans la pièce blindée ?;Jodie Foster;Julianne Moore;Sigourney Weaver;Ashley Judd
+Thrillers;Confirmé;Dans « Peur sur la ville », quel acteur joue le commissaire Letellier ?;Jean-Paul Belmondo;Alain Delon;Lino Ventura;Yves Montand
+Thrillers;Confirmé;Dans « Profilage », quelle actrice a d'abord incarné la psychologue Chloé Saint-Laurent ?;Odile Vuillemin;Juliette Roudet;Audrey Fleurot;Ingrid Chauvin
 Thrillers;Confirmé;Dans « Reservoir Dogs », comment les braqueurs se désignent-ils ?;Par des noms de couleurs;Par des numéros;Par des noms de villes;Par des noms d'animaux
+Thrillers;Confirmé;Dans « Speed » (1994), quel véhicule piégé ne doit pas ralentir ?;Un autobus;Un train;Un camion-citerne;Un taxi
 Thrillers;Confirmé;Dans « Sueurs froides » d'Hitchcock, de quoi souffre le personnage de Scottie ?;De vertige;D'amnésie;De claustrophobie;D'insomnie
 Thrillers;Confirmé;Dans « The Dark Knight », quel acteur incarne le Joker ?;Heath Ledger;Jack Nicholson;Jared Leto;Joaquin Phoenix
 Thrillers;Confirmé;Dans « The Wire » (Sur écoute), dans quelle ville se déroule l'action ?;Baltimore;Philadelphie;Détroit;Chicago
@@ -197,6 +234,7 @@ Thrillers;Confirmé;Quel acteur joue le policier londonien John Luther ?;Idris E
 Thrillers;Confirmé;Quel agent sportif devenu détective est le héros récurrent d'Harlan Coben ?;Myron Bolitar;Win Lockwood;Elvis Cole;Spenser
 Thrillers;Confirmé;Quel ami et narrateur accompagne Hercule Poirot dans ses premières enquêtes ?;Le capitaine Hastings;Le colonel Race;Le superintendant Battle;M. Satterthwaite
 Thrillers;Confirmé;Quel ancien bagnard devenu chef de la Sûreté a inspiré de nombreux romanciers au XIXe siècle ?;Vidocq;Lacenaire;Cartouche;Mandrin
+Thrillers;Confirmé;Quel ancien policier français est l'auteur de « Code 93 » et « Surface » ?;Olivier Norek;Hervé Jourdain;Nicolas Beuglet;Bernard Minier
 Thrillers;Confirmé;Quel auteur a créé la commandante Lucie Henebelle et le commissaire Franck Sharko ?;Franck Thilliez;Maxime Chattam;Olivier Norek;Bernard Minier
 Thrillers;Confirmé;Quel auteur a écrit « Le Dahlia noir » et « L.A. Confidential » ?;James Ellroy;James Lee Burke;Elmore Leonard;James M. Cain
 Thrillers;Confirmé;Quel auteur espagnol a créé le détective gastronome Pepe Carvalho ?;Manuel Vázquez Montalbán;Arturo Pérez-Reverte;Eduardo Mendoza;Francisco González Ledesma
@@ -208,6 +246,7 @@ Thrillers;Confirmé;Quel auteur suédois a créé le commissaire Kurt Wallander 
 Thrillers;Confirmé;Quel avocat véreux de « Breaking Bad » a eu droit à sa propre série ?;Saul Goodman;Mike Ehrmantraut;Gus Fring;Howard Hamlin
 Thrillers;Confirmé;Quel avocat, héros d'Erle Stanley Gardner, démasque les coupables au tribunal ?;Perry Mason;Ben Matlock;Atticus Finch;Jack Brigance
 Thrillers;Confirmé;Quel banquier new-yorkais est le narrateur d'« American Psycho » ?;Patrick Bateman;Gordon Gekko;Jordan Belfort;Sherman McCoy
+Thrillers;Confirmé;Quel chromosome les experts analysent-ils pour suivre une lignée paternelle ?;Le chromosome Y;Le chromosome X;Le chromosome 21;Le chromosome 1
 Thrillers;Confirmé;Quel couple de jeunes détectives Agatha Christie fait-elle enquêter dans « Mr Brown » ?;Tommy et Tuppence;Nick et Nora;Harley et Davidson;Paul et Steve
 Thrillers;Confirmé;Quel criminaliste a fondé à Lyon, en 1910, un laboratoire de police technique ?;Edmond Locard;Alphonse Bertillon;Marie-François Goron;Francis Galton
 Thrillers;Confirmé;Quel criminaliste français a mis au point au XIXe siècle un système de mesures du corps pour identifier les récidivistes ?;Alphonse Bertillon;Edmond Locard;Alexandre Lacassagne;Eugène-François Vidocq
@@ -228,6 +267,7 @@ Thrillers;Confirmé;Quel film de Charles Laughton montre Robert Mitchum en faux 
 Thrillers;Confirmé;Quel film de Christopher Nolan suit un homme privé de mémoire récente qui se tatoue des indices ?;Memento;Insomnia;Following;Le Prestige
 Thrillers;Confirmé;Quel film de Clouzot de 1955 réunit l'épouse et la maîtresse d'un directeur de pensionnat ?;Les Diaboliques;Le Corbeau;Quai des Orfèvres;La Vérité
 Thrillers;Confirmé;Quel film de Clouzot raconte une ville empoisonnée par des lettres anonymes ?;Le Corbeau;Les Espions;L'assassin habite au 21;Manon
+Thrillers;Confirmé;Quel film de Fincher de 1999 oppose Edward Norton et Brad Pitt ?;Fight Club;Zodiac;Seven;The Game
 Thrillers;Confirmé;Quel film de Louis Malle, sur une musique de Miles Davis, enferme son héros dans une cage mécanique ?;Ascenseur pour l'échafaud;Le Feu follet;Les Amants;La Piscine
 Thrillers;Confirmé;Quel film de Sydney Pollack montre Robert Redford, analyste de la CIA, traqué par les siens ?;Les Trois Jours du Condor;Les Hommes du président;Spy Game;À cause d'un assassinat
 Thrillers;Confirmé;Quel film espagnol d'Alejandro Amenábar suit une étudiante enquêtant sur des vidéos clandestines ?;Tesis;Ouvre les yeux;Les Autres;La isla mínima
@@ -235,8 +275,10 @@ Thrillers;Confirmé;Quel film hongkongais « Les Infiltrés » adapte-t-il ?;Inf
 Thrillers;Confirmé;Quel génie du mal hypnotiseur Fritz Lang a-t-il porté à l'écran ?;Le docteur Mabuse;Le docteur Caligari;Le docteur Frankenstein;Le docteur Moreau
 Thrillers;Confirmé;Quel généticien britannique a mis au point les empreintes génétiques au milieu des années 1980 ?;Alec Jeffreys;Francis Crick;James Watson;Frederick Sanger
 Thrillers;Confirmé;Quel héros de Jean-François Parot enquête à Paris sous Louis XV et Louis XVI ?;Nicolas Le Floch;Victor Legris;Aristide Ravel;Gabriel Joly
+Thrillers;Confirmé;Quel héros de Michael Connelly défend ses clients depuis sa voiture ?;Mickey Haller;Jerry Edgar;Terry McCaleb;Jack McEvoy
 Thrillers;Confirmé;Quel inspecteur aristocrate d'Elizabeth George fait équipe avec Barbara Havers ?;Thomas Lynley;Adam Dalgliesh;Reginald Wexford;Alan Banks
 Thrillers;Confirmé;Quel inspecteur de la petite ville de Kingsmarkham est le héros de Ruth Rendell ?;Wexford;Frost;Dalziel;Banks
+Thrillers;Confirmé;Quel inspecteur de police, héros de Colin Dexter, aime l'opéra et les mots croisés ?;Morse;Frost;Barnaby;Rebus
 Thrillers;Confirmé;Quel inspecteur poète est le héros des romans de P. D. James ?;Adam Dalgliesh;Reginald Wexford;Thomas Lynley;Endeavour Morse
 Thrillers;Confirmé;Quel juge chinois de l'époque Tang est le héros des romans de Robert van Gulik ?;Le juge Ti;Le juge Bao;L'inspecteur Chen;Le juge Li
 Thrillers;Confirmé;Quel laboratoire de la gendarmerie, l'IRCGN, se consacre à la criminalistique : que signifie le R ?;Recherche;Répression;Renseignement;Reconnaissance
@@ -244,14 +286,19 @@ Thrillers;Confirmé;Quel lieutenant chauve à sucette est le héros d'une série
 Thrillers;Confirmé;Quel méchant veut contaminer l'or de Fort Knox dans un James Bond ?;Auric Goldfinger;Hugo Drax;Francisco Scaramanga;Le docteur No
 Thrillers;Confirmé;Quel nom Hitchcock a-t-il popularisé pour l'objet qui fait courir les personnages sans importer vraiment ?;Le MacGuffin;Le cliffhanger;Le twist;Le leurre rouge
 Thrillers;Confirmé;Quel organisme international facilite la coopération policière et a son siège à Lyon ?;Interpol;Europol;Eurojust;Frontex
+Thrillers;Confirmé;Quel personnage d'Umberto Eco, moine franciscain, mène l'enquête dans l'abbaye ?;Guillaume de Baskerville;Adso de Melk;Jorge de Burgos;Bernardo Gui
 Thrillers;Confirmé;Quel personnage d'aventurier criminel a donné l'adjectif « rocambolesque » ?;Rocambole;Fantômas;Vautrin;Chéri-Bibi
 Thrillers;Confirmé;Quel produit révèle des traces de sang invisibles en émettant une lueur bleutée ?;Le luminol;La teinture d'iode;L'éosine;Le phénol
 Thrillers;Confirmé;Quel pseudonyme J. K. Rowling utilise-t-elle pour ses romans policiers ?;Robert Galbraith;Richard Bachman;Benjamin Black;Jack Harvey
 Thrillers;Confirmé;Quel pseudonyme désigne à la fois un duo d'auteurs américains et leur détective ?;Ellery Queen;S. S. Van Dine;Ed McBain;Patrick Quentin
+Thrillers;Confirmé;Quel roman d'Agatha Christie réunit dix invités sur une île, éliminés un à un ?;Ils étaient dix;La Maison biscornue;Cinq petits cochons;Le Cheval pâle
 Thrillers;Confirmé;Quel roman d'Umberto Eco raconte une enquête dans une abbaye du XIVe siècle ?;Le Nom de la rose;Le Pendule de Foucault;Baudolino;Le Cimetière de Prague
 Thrillers;Confirmé;Quel roman de Daphne du Maurier se déroule au manoir de Manderley ?;Rebecca;L'Auberge de la Jamaïque;Ma cousine Rachel;Le Bouc émissaire
 Thrillers;Confirmé;Quel roman de Frederick Forsyth met en scène un tueur chargé d'abattre le général de Gaulle ?;Chacal;Le Dossier Odessa;Les Chiens de guerre;Le Quatrième Protocole
 Thrillers;Confirmé;Quel roman de Tom Clancy met en scène un sous-marin soviétique qui veut passer à l'Ouest ?;Octobre rouge;Tempête rouge;Jeux de guerre;Danger immédiat
+Thrillers;Confirmé;Quel romancier a signé « La Vérité sur l'affaire Harry Quebert » ?;Joël Dicker;Marc Levy;Guillaume Musso;Jean-Christophe Grangé
+Thrillers;Confirmé;Quel romancier a écrit « Le Poète », enquête d'un journaliste sur la mort de son frère ?;Michael Connelly;Dennis Lehane;Harlan Coben;James Patterson
+Thrillers;Confirmé;Quel romancier français a écrit « Au revoir là-haut » après des polars comme « Alex » ?;Pierre Lemaitre;Maxime Chattam;Olivier Norek;Franck Bouysse
 Thrillers;Confirmé;Quel romancier normand a écrit « Nymphéas noirs », situé à Giverny ?;Michel Bussi;Franck Thilliez;Guillaume Musso;Pierre Lemaitre
 Thrillers;Confirmé;Quel romancier écossais a créé l'inspecteur John Rebus ?;Ian Rankin;Val McDermid;Peter May;William McIlvanney
 Thrillers;Confirmé;Quel réalisateur français a tourné « Le Boucher » et « La Cérémonie » ?;Claude Chabrol;François Truffaut;Louis Malle;Bertrand Tavernier
@@ -266,6 +313,7 @@ Thrillers;Confirmé;Quel voleur anglais, joueur de cricket, a été créé par E
 Thrillers;Confirmé;Quel écrivain a créé le commissaire San-Antonio ?;Frédéric Dard;Albert Simonin;Auguste Le Breton;Léo Malet
 Thrillers;Confirmé;Quel écrivain américain a créé le détective privé Philip Marlowe ?;Raymond Chandler;Dashiell Hammett;Mickey Spillane;Ross Macdonald
 Thrillers;Confirmé;Quel écrivain italien a créé le commissaire Montalbano ?;Andrea Camilleri;Leonardo Sciascia;Carlo Lucarelli;Gianrico Carofiglio
+Thrillers;Confirmé;Quelle agence policière de l'Union européenne a son siège à La Haye ?;Europol;Interpol;Frontex;L'OLAF
 Thrillers;Confirmé;Quelle associée travaille avec Cormoran Strike ?;Robin Ellacott;Siobhan Clarke;Barbara Havers;Kim Stone
 Thrillers;Confirmé;Quelle autrice a écrit « La Nuit du renard » ?;Mary Higgins Clark;Patricia Cornwell;Sue Grafton;Elizabeth George
 Thrillers;Confirmé;Quelle autrice suédoise situe ses enquêtes dans le village de pêcheurs de Fjällbacka ?;Camilla Läckberg;Åsa Larsson;Liza Marklund;Mari Jungstedt
@@ -273,8 +321,11 @@ Thrillers;Confirmé;Quelle discipline étudie la trajectoire des projectiles et 
 Thrillers;Confirmé;Quelle discipline étudie les insectes pour aider à dater un décès ?;L'entomologie médico-légale;L'ornithologie;La spéléologie;La malacologie
 Thrillers;Confirmé;Quelle détective privée Sue Grafton a-t-elle suivie dans sa série « alphabétique » ?;Kinsey Millhone;V. I. Warshawski;Stephanie Plum;Sharon McCone
 Thrillers;Confirmé;Quelle enquêtrice botswanaise dirige la première agence de détectives pour dames ?;Mma Ramotswe;Mma Makutsi;Kinsey Millhone;V. I. Warshawski
+Thrillers;Confirmé;Quelle expression latine désigne la rigidité cadavérique ?;Rigor mortis;Livor mortis;Algor mortis;Habeas corpus
 Thrillers;Confirmé;Quelle héroïne en imperméable et chapeau mou est jouée par Brenda Blethyn ?;Vera Stanhope;Jane Marple;Hetty Wainthropp;Agatha Raisin
 Thrillers;Confirmé;Quelle lampe à lumière spéciale fait ressortir certaines traces invisibles à l'œil nu ?;La lampe à ultraviolets;La lampe à sodium;La lampe à pétrole;La lampe halogène
+Thrillers;Confirmé;Quelle protéine donne sa couleur rouge au sang ?;L'hémoglobine;La mélanine;La kératine;La bilirubine
+Thrillers;Confirmé;Quelle romancière a créé la détective V. I. Warshawski, de Chicago ?;Sara Paretsky;Sue Grafton;Marcia Muller;Laura Lippman
 Thrillers;Confirmé;Quelle romancière a créé la médecin légiste Kay Scarpetta ?;Patricia Cornwell;Kathy Reichs;Tess Gerritsen;Sara Paretsky
 Thrillers;Confirmé;Quelle romancière américaine a écrit « L'Inconnu du Nord-Express » ?;Patricia Highsmith;Mary Higgins Clark;Daphne du Maurier;Margaret Millar
 Thrillers;Confirmé;Quelle romancière, amie d'Hercule Poirot, passe pour un autoportrait amusé d'Agatha Christie ?;Ariadne Oliver;Jessica Fletcher;Harriet Vane;Honoria Bulstrode
@@ -282,6 +333,7 @@ Thrillers;Confirmé;Quelle science des poisons est mobilisée pour les analyses 
 Thrillers;Confirmé;Quelle secrétaire très organisée travaille pour Hercule Poirot ?;Miss Lemon;Miss Moneypenny;Mrs. Hudson;Miss Gilchrist
 Thrillers;Confirmé;Quelle série d'Olivier Marchal suit des policiers des Hauts-de-Seine aux méthodes limites ?;Braquo;Flics;Engrenages;Mafiosa
 Thrillers;Confirmé;Quelle série danoise suit l'enquêtrice Sarah Lund, adepte des gros pulls ?;The Killing (Forbrydelsen);Borgen;Bron (The Bridge);Ceux qui tuent
+Thrillers;Confirmé;Quelle série de Netflix suit la famille Byrde près d'un lac du Missouri ?;Ozark;Bloodline;Narcos;Mare of Easttown
 Thrillers;Confirmé;Quelle série française suit la capitaine Laure Berthaud et son équipe de la police judiciaire ?;Engrenages;Braquo;Le Bureau des légendes;Les Bleus
 Thrillers;Confirmé;Quelle série suit une lycéenne de Neptune, en Californie, qui joue les détectives ?;Veronica Mars;Pretty Little Liars;Nancy Drew;Riverdale
 Thrillers;Confirmé;Quelle technique permet de multiplier une infime quantité d'ADN avant de l'analyser ?;La PCR;L'IRM;La chromatographie;La radiographie
@@ -289,11 +341,15 @@ Thrillers;Confirmé;Qui a créé la série « Le Bureau des légendes » ?;Éric
 Thrillers;Confirmé;Qui a créé « Twin Peaks » avec Mark Frost ?;David Lynch;David Fincher;Chris Carter;David Chase
 Thrillers;Confirmé;Qui a réalisé « Chinatown » ?;Roman Polanski;Robert Altman;Francis Ford Coppola;Sidney Lumet
 Thrillers;Confirmé;Qui a réalisé « Du rififi chez les hommes » ?;Jules Dassin;Jacques Becker;Jean-Pierre Melville;Henri Decoin
+Thrillers;Confirmé;Qui a réalisé « Frantic », où Harrison Ford cherche sa femme à Paris ?;Roman Polanski;Alan J. Pakula;Ridley Scott;Luc Besson
 Thrillers;Confirmé;Qui a réalisé « Garde à vue », face-à-face entre Lino Ventura et Michel Serrault ?;Claude Miller;Alain Corneau;Yves Boisset;Georges Lautner
 Thrillers;Confirmé;Qui a réalisé « Gone Girl », d'après le roman de Gillian Flynn ?;David Fincher;Denis Villeneuve;Tate Taylor;Ben Affleck
 Thrillers;Confirmé;Qui a réalisé « Incendies » avant de tourner « Prisoners » et « Sicario » ?;Denis Villeneuve;Jean-Marc Vallée;Xavier Dolan;Denys Arcand
+Thrillers;Confirmé;Qui a réalisé « Le Prestige », duel entre deux magiciens ?;Christopher Nolan;Neil Burger;Sam Mendes;Terry Gilliam
 Thrillers;Confirmé;Qui a réalisé « Les Infiltrés », avec DiCaprio et Matt Damon ?;Martin Scorsese;Michael Mann;Clint Eastwood;Ridley Scott
 Thrillers;Confirmé;Qui a réalisé « Les Rivières pourpres » au cinéma ?;Mathieu Kassovitz;Luc Besson;Olivier Marchal;Jan Kounen
+Thrillers;Confirmé;Qui a réalisé « The Game », avec Michael Douglas ?;David Fincher;Brian De Palma;Joel Schumacher;Tony Scott
+Thrillers;Confirmé;Qui a écrit « Le Parfum », histoire d'un meurtrier à l'odorat prodigieux ?;Patrick Süskind;Günter Grass;Bernhard Schlink;Stefan Zweig
 Thrillers;Confirmé;Qui est l'auteur du « Faucon de Malte » ?;Dashiell Hammett;Raymond Chandler;James M. Cain;Chester Himes
 Thrillers;Confirmé;Qui interprète le commissaire Maigret dans la série française de 1991 à 2005 ?;Bruno Cremer;Jean Richard;Jean Gabin;Michel Blanc
 Thrillers;Confirmé;Selon quel principe tout contact entre deux corps laisse-t-il une trace réciproque ?;Le principe d'échange de Locard;Le rasoir d'Ockham;La loi de Murphy;Le principe de Peter
@@ -305,13 +361,16 @@ Thrillers;Expert;Comment appelle-t-on l'acte par lequel un juge charge un polici
 Thrillers;Expert;Comment appelle-t-on l'étude des empreintes laissées par les lèvres ?;La chéiloscopie;La dactyloscopie;La poroscopie;L'otoscopie
 Thrillers;Expert;Comment s'appelle la collection de Gallimard fondée par Marcel Duhamel en 1945 ?;La Série noire;Le Masque;Rivages/Noir;Fleuve noir
 Thrillers;Expert;Comment s'appelle la logeuse de Sherlock Holmes ?;Mrs. Hudson;Mrs. Turnbull;Mrs. Bantry;Mrs. McGillicuddy
+Thrillers;Expert;Comment s'appelle le tueur au pistolet à air comprimé de « No Country for Old Men » ?;Anton Chigurh;Llewelyn Moss;Carson Wells;Ed Tom Bell
 Thrillers;Expert;Comment se nomme l'examen des pores des crêtes cutanées, étudié par Locard ?;La poroscopie;La podologie;La trichologie;La chéiloscopie
 Thrillers;Expert;Dans la série islandaise « Trapped », comment s'appelle le policier principal ?;Andri;Erlendur;Ari Thór;Sveinn
+Thrillers;Expert;Dans les romans de Bernard Minier, comment se prénomme le commandant Servaz ?;Martin;Julien;Antoine;Mathieu
 Thrillers;Expert;Dans les romans navajos de Tony Hillerman, qui fait équipe avec Jim Chee ?;Joe Leaphorn;Walt Longmire;Dave Robicheaux;Henry Standing Bear
 Thrillers;Expert;Dans quel film Billy Wilder fait-il de Fred MacMurray un assureur pris au piège ?;Assurance sur la mort;Boulevard du crépuscule;Témoin à charge;Le Poison
 Thrillers;Expert;Dans quelle aventure Holmes déchiffre-t-il un code fait de petits personnages gesticulants ?;Les Hommes dansants;Les Cinq Pépins d'orange;Le Rituel des Musgrave;Le Gloria Scott
 Thrillers;Expert;Dans quelle nouvelle d'Edgar Poe un document volé est-il caché bien en évidence ?;La Lettre volée;Le Scarabée d'or;Le Mystère de Marie Roget;L'Homme des foules
 Thrillers;Expert;Dans quelle nouvelle de Conan Doyle Holmes relève-t-il « le curieux incident du chien pendant la nuit » ?;Silver Blaze (Flamme d'argent);La Bande mouchetée;La Ligue des rouquins;Les Hommes dansants
+Thrillers;Expert;Dans quelle série française Jean-Luc Reichmann dirige-t-il une brigade des mineurs ?;Léo Mattéï;Cherif;Alice Nevers;Section de recherches
 Thrillers;Expert;Dans quelle ville du Val-d'Oise est installé le pôle judiciaire de la gendarmerie ?;Pontoise;Argenteuil;Sarcelles;Enghien-les-Bains
 Thrillers;Expert;Dans quelles montagnes Holmes affronte-t-il Moriarty aux chutes de Reichenbach ?;Les Alpes suisses;Les Highlands;Les Pyrénées;Les Dolomites
 Thrillers;Expert;Dans « Chapeau melon et bottes de cuir », quel est le nom du personnage joué par Patrick Macnee ?;John Steed;Simon Templar;Brett Sinclair;David Keel
@@ -319,9 +378,12 @@ Thrillers;Expert;Dans « Columbo », comment le lieutenant appelle-t-il son bass
 Thrillers;Expert;Dans « Happy Valley », comment se prénomme la sergente jouée par Sarah Lancashire ?;Catherine;Ellie;Stella;Vera
 Thrillers;Expert;Dans « Inspecteur Morse », dans quelle ville universitaire se déroulent les enquêtes ?;Oxford;Cambridge;Durham;Édimbourg
 Thrillers;Expert;Dans « L'Ombre d'un doute » d'Hitchcock, comment surnomme-t-on l'oncle inquiétant ?;L'oncle Charlie;L'oncle Joe;L'oncle Frank;L'oncle Harry
+Thrillers;Expert;Dans « La Nuit du chasseur », que cherche le faux pasteur auprès des enfants ?;Un magot caché;Une bague de famille;Une lettre secrète;Un testament
 Thrillers;Expert;Dans « La Piovra » (La Mafia), comment s'appelle le commissaire joué par Michele Placido ?;Corrado Cattani;Salvo Montalbano;Guido Brunetti;Davide Licata
 Thrillers;Expert;Dans « Le Clan des Siciliens », quel acteur joue le patriarche à la tête du clan ?;Jean Gabin;Lino Ventura;Alain Delon;Paul Meurisse
+Thrillers;Expert;Dans « Le Sang de la vigne », quel acteur incarne l'œnologue enquêteur ?;Pierre Arditi;Bernard Le Coq;André Dussollier;Jacques Weber
 Thrillers;Expert;Dans « Les 39 Marches » d'Hitchcock, dans quelle région britannique le héros s'enfuit-il ?;Les Highlands d'Écosse;Les Cornouailles;Le pays de Galles;La région des Lacs
+Thrillers;Expert;Dans « Les Diaboliques », quel acteur joue le directeur de pensionnat ?;Paul Meurisse;Charles Vanel;Pierre Fresnay;Louis Jouvet
 Thrillers;Expert;Dans « Les Enchaînés » d'Hitchcock, quels acteurs forment le couple principal ?;Cary Grant et Ingrid Bergman;James Stewart et Grace Kelly;Gregory Peck et Joan Fontaine;Laurence Olivier et Kim Novak
 Thrillers;Expert;Dans « Les Infiltrés », quel parrain de Boston Jack Nicholson incarne-t-il ?;Frank Costello;Jimmy Conway;Whitey Sullivan;Carlo Gambini
 Thrillers;Expert;Dans « Les Mystères de Paris » d'Eugène Sue, quel surnom porte un redoutable bandit défiguré ?;Le Maître d'école;Le Chourineur;Le Grand Coësre;Le Squelette noir
@@ -331,16 +393,21 @@ Thrillers;Expert;Dans « M le maudit », quel air sifflé trahit le personnage p
 Thrillers;Expert;Dans « The Fall », quelle actrice incarne l'enquêtrice Stella Gibson ?;Gillian Anderson;Keeley Hawes;Olivia Colman;Anna Friel
 Thrillers;Expert;Dans « Témoin à charge » de Billy Wilder, quelle star incarne l'épouse de l'accusé ?;Marlene Dietrich;Bette Davis;Greta Garbo;Joan Crawford
 Thrillers;Expert;De quel nom sont baptisés les prix remis par l'association des Mystery Writers of America ?;Les prix Edgar;Les prix Agatha;Les prix Anthony;Les prix Dashiell
+Thrillers;Expert;En règle générale, à partir de quelle heure du matin une perquisition peut-elle débuter en France ?;6 heures;4 heures;8 heures;9 heures
 Thrillers;Expert;Quel acteur a incarné Simon Templar dans la série « Le Saint » des années 1960 ?;Roger Moore;Ian Ogilvy;Tony Curtis;Patrick McGoohan
 Thrillers;Expert;Quel ancien policier de La Nouvelle-Orléans, installé en pays cajun, est le héros de James Lee Burke ?;Dave Robicheaux;Matthew Scudder;Easy Rawlins;Nick Stefanos
 Thrillers;Expert;Quel assassin de Robert Mitchum porte « LOVE » et « HATE » tatoués sur les doigts ?;Harry Powell;Max Cady;Jeff Bailey;Eddie Coyle
+Thrillers;Expert;Quel auteur a écrit « Mygale », adapté par Almodóvar ?;Thierry Jonquet;Jean Vautrin;Daniel Pennac;Jean-Bernard Pouy
 Thrillers;Expert;Quel auteur américain, connu aussi sous le nom de William Irish, a écrit « La mariée était en noir » ?;Cornell Woolrich;Jim Thompson;Fredric Brown;David Goodis
 Thrillers;Expert;Quel auteur de Harlem a créé les policiers Ed Cercueil et Fossoyeur Jones ?;Chester Himes;Walter Mosley;Richard Wright;Iceberg Slim
 Thrillers;Expert;Quel auteur français a écrit « Piège pour Cendrillon » et « L'Été meurtrier » ?;Sébastien Japrisot;Frédéric Dard;Boileau-Narcejac;Charles Exbrayat
 Thrillers;Expert;Quel bras droit de Moriarty est un ancien colonel tireur d'élite ?;Sebastian Moran;Grimesby Roylott;Jonathan Small;John Clay
 Thrillers;Expert;Quel cambrioleur malchanceux Donald Westlake a-t-il mis en scène dans « Pierre qui roule » ?;John Dortmunder;Parker;Bernie Rhodenbarr;Jack Foley
+Thrillers;Expert;Quel commissaire vénitien a une épouse, Paola, professeure de littérature ?;Brunetti;Montalbano;Ricciardi;De Luca
 Thrillers;Expert;Quel comte italien corpulent est l'inquiétant intrigant de « La Dame en blanc » ?;Le comte Fosco;Le comte Morano;Le comte Zaroff;Le comte Dracula
 Thrillers;Expert;Quel criminel de Gaston Leroux, ancien bagnard, répète « Fatalitas ! » ?;Chéri-Bibi;Rouletabille;Larsan;Rocambole
+Thrillers;Expert;Quel curé italien, héros de Giovannino Guareschi, s'oppose au maire Peppone ?;Don Camillo;Don Matteo;Don Bosco;Don Giulio
+Thrillers;Expert;Quel duo suédois a créé le commissaire Martin Beck ?;Sjöwall et Wahlöö;Roslund et Hellström;Lars Kepler;Hjorth et Rosenfeldt
 Thrillers;Expert;Quel détective aristocrate Dorothy L. Sayers a-t-elle créé ?;Lord Peter Wimsey;Albert Campion;Roderick Alleyn;Adam Dalgliesh
 Thrillers;Expert;Quel détective noir de Los Angeles Walter Mosley a-t-il créé ?;Easy Rawlins;John Shaft;Virgil Tibbs;Alex Cross
 Thrillers;Expert;Quel détective privé, héros d'« L'Introuvable » de Hammett, enquête avec son épouse Nora ?;Nick Charles;Sam Spade;Ned Beaumont;Lew Archer
@@ -350,23 +417,30 @@ Thrillers;Expert;Quel est le premier roman mettant en scène Sherlock Holmes ?;U
 Thrillers;Expert;Quel est le prénom de l'inspecteur Morse, longtemps tenu secret ?;Endeavour;Everard;Ernest;Edmund
 Thrillers;Expert;Quel est le prénom du professeur Moriarty, selon l'usage établi ?;James;John;Arthur;Sebastian
 Thrillers;Expert;Quel film d'Elio Petri montre un chef de police qui sème les indices contre lui-même ?;Enquête sur un citoyen au-dessus de tout soupçon;Main basse sur la ville;Cadavres exquis;L'Affaire Mattei
+Thrillers;Expert;Quel film d'Henri Verneuil de 1979 montre Yves Montand enquêtant sur l'assassinat d'un président ?;I comme Icare;Le Serpent;Mille milliards de dollars;Peur sur la ville
 Thrillers;Expert;Quel film d'Hitchcock de 1948 semble tourné en un seul plan continu ?;La Corde;Lifeboat;Le Procès Paradine;Les Amants du Capricorne
 Thrillers;Expert;Quel film d'Otto Preminger voit un inspecteur fasciné par le portrait d'une femme disparue ?;Laura;Mark Dixon détective;Crime passionnel;La Femme au portrait
+Thrillers;Expert;Quel film de Clouzot de 1947 suit une enquête à Paris avec Louis Jouvet ?;Quai des Orfèvres;Le Corbeau;La Vérité;Manon
 Thrillers;Expert;Quel film de Costa-Gavras de 1965 suit une enquête après un meurtre dans un train couchettes ?;Compartiment tueurs;Z;Un homme de trop;L'Aveu
 Thrillers;Expert;Quel film de Dario Argento de 1970 lance sa carrière dans le « giallo » ?;L'Oiseau au plumage de cristal;Les Frissons de l'angoisse;Le Chat à neuf queues;Suspiria
 Thrillers;Expert;Quel film de John Huston de 1941 est souvent cité comme point de départ du film noir ?;Le Faucon maltais;Le Grand Sommeil;La Clé de verre;Le Trésor de la Sierra Madre
 Thrillers;Expert;Quel fut le premier roman policier publié par Agatha Christie ?;La Mystérieuse Affaire de Styles;Le Meurtre de Roger Ackroyd;Le Crime du golf;L'Homme au complet marron
 Thrillers;Expert;Quel gros et érudit détective John Dickson Carr a-t-il créé pour résoudre des « chambres closes » ?;Le docteur Gideon Fell;Nero Wolfe;Le docteur Thorndyke;Philo Vance
+Thrillers;Expert;Quel héros de Mankell vit et enquête dans la petite ville d'Ystad ?;Kurt Wallander;Erlendur;Harry Hole;Martin Beck
 Thrillers;Expert;Quel inspecteur de Scotland Yard croise régulièrement la route d'Hercule Poirot ?;Japp;Lestrade;Gregson;Craddock
 Thrillers;Expert;Quel instrument permet à l'expert de comparer côte à côte les rayures de deux projectiles ?;Le macroscope de comparaison;Le microscope électronique à balayage;Le spectromètre de masse;Le goniomètre
 Thrillers;Expert;Quel justicier à la cape noire Louis Feuillade a-t-il opposé à un banquier en 1916 ?;Judex;Belphégor;Fantômas;Le Masque rouge
 Thrillers;Expert;Quel maître chanteur Holmes qualifie-t-il de pire homme de Londres ?;Charles Augustus Milverton;John Clay;Culverton Smith;Jack Stapleton
+Thrillers;Expert;Quel médecin italien du XIXe siècle prétendait reconnaître le « criminel-né » à ses traits ?;Cesare Lombroso;Franz Mesmer;Paul Broca;Enrico Ferri
 Thrillers;Expert;Quel médecin lyonnais, fondateur d'une école de criminologie, fut le maître de Locard ?;Alexandre Lacassagne;Claude Bernard;Ambroise Tardieu;Paul Brouardel
 Thrillers;Expert;Quel nom porte la bande de gamins des rues qui renseigne Sherlock Holmes ?;Les Irréguliers de Baker Street;Les Francs-Tireurs de Soho;Les Moineaux de Whitechapel;Les Éclaireurs de Lambeth
+Thrillers;Expert;Quel personnage criminel de Jim Thompson est shérif adjoint dans « Le Démon dans ma peau » ?;Lou Ford;Nick Corey;Doc McCoy;Roy Dillon
 Thrillers;Expert;Quel policier métis australien est le héros des romans d'Arthur Upfield ?;Napoléon Bonaparte, dit « Bony »;Joe Leaphorn;Jim Chee;Charlie Moon
 Thrillers;Expert;Quel prix, créé en 1948, récompense chaque année des romans policiers à Paris ?;Le Grand Prix de littérature policière;Le prix Femina;Le prix de Flore;Le prix Médicis
 Thrillers;Expert;Quel précurseur de Sherlock Holmes, créé par Edgar Poe, vit à Paris ?;Le chevalier Dupin;M. Lecoq;Le père Tabaret;Le sergent Cuff
 Thrillers;Expert;Quel roman de Wilkie Collins, publié en 1868, tourne autour du vol d'un diamant indien ?;La Pierre de lune;La Dame en blanc;Armadale;Sans nom
+Thrillers;Expert;Quel romancier américain a écrit « De sang-froid », récit d'un quadruple meurtre au Kansas ?;Truman Capote;Norman Mailer;Tom Wolfe;John Steinbeck
+Thrillers;Expert;Quel romancier français a écrit « Nada » et « Le Petit Bleu de la côte Ouest » ?;Jean-Patrick Manchette;A.D.G.;Didier Daeninckx;Thierry Jonquet
 Thrillers;Expert;Quel système de fichage automatisé des empreintes digitales est utilisé en France ?;Le FAED;Le FNAEG;Le FPR;Le TAJ
 Thrillers;Expert;Quel terme désigne la succession documentée des personnes ayant eu un scellé entre les mains ?;La chaîne de possession;La commission rogatoire;La levée d'écrou;La purge des nullités
 Thrillers;Expert;Quel test historique du chimiste James Marsh permettait de détecter un poison ?;La présence d'arsenic;La présence de cyanure;La présence de strychnine;La présence de curare
@@ -378,6 +452,7 @@ Thrillers;Expert;Quel écrivain belge a écrit « L'assassin habite au 21 » ?;S
 Thrillers;Expert;Quel écrivain français a créé le policier Monsieur Lecoq au XIXe siècle ?;Émile Gaboriau;Eugène Sue;Ponson du Terrail;Paul Féval
 Thrillers;Expert;Quelle actrice incarne Emma Peel dans « Chapeau melon et bottes de cuir » ?;Diana Rigg;Honor Blackman;Linda Thorson;Joanna Lumley
 Thrillers;Expert;Quelle criminelle en collant noir, incarnée par Musidora, hante « Les Vampires » de Feuillade ?;Irma Vep;Lady Beltham;Fantômette;Diana Monti
+Thrillers;Expert;Quelle discipline étudie la forme des projections de sang pour reconstituer une scène ?;La morpho-analyse des traces de sang;La graphométrie;La stéréométrie balistique;La phrénologie
 Thrillers;Expert;Quelle discipline étudie les dents et morsures à des fins d'identification ?;L'odontologie médico-légale;L'orthodontie;L'ostéologie;La stomatologie esthétique
 Thrillers;Expert;Quelle femme Holmes appelle-t-il « la femme » ?;Irene Adler;Mary Morstan;Violet Hunter;Kitty Winter
 Thrillers;Expert;Quelle nouvelle d'Edgar Allan Poe, parue en 1841, est tenue pour fondatrice du récit de détection ?;Double assassinat dans la rue Morgue;Le Chat noir;Le Cœur révélateur;La Chute de la maison Usher
@@ -393,9 +468,11 @@ Thrillers;Expert;Quelle série raconte la jeunesse de l'inspecteur Morse ?;Endea
 Thrillers;Expert;Quelle vapeur de colle permet de révéler des empreintes sur des surfaces lisses ?;Le cyanoacrylate;Le formaldéhyde;L'acétone;Le chloroforme
 Thrillers;Expert;Qui a composé la célèbre musique aux violons stridents de « Psychose » ?;Bernard Herrmann;Max Steiner;Miklós Rózsa;Dimitri Tiomkin
 Thrillers;Expert;Qui a réalisé en 1971 l'épisode « Le Livre témoin » de « Columbo », à ses débuts ?;Steven Spielberg;Sydney Pollack;Brian De Palma;John Carpenter
+Thrillers;Expert;Qui a réalisé « Harry, un ami qui vous veut du bien » ?;Dominik Moll;Gilles Marchand;Cédric Kahn;Alain Corneau
 Thrillers;Expert;Qui a réalisé « La Soif du mal », célèbre pour son long plan d'ouverture ?;Orson Welles;John Huston;Nicholas Ray;Robert Aldrich
 Thrillers;Expert;Qui a réalisé « Le Grand Sommeil » (1946), avec Bogart et Bacall ?;Howard Hawks;Michael Curtiz;Raoul Walsh;John Huston
 Thrillers;Expert;Qui a réalisé « Le Voyeur » (Peeping Tom), sorti en 1960 ?;Michael Powell;Carol Reed;David Lean;Terence Fisher
 Thrillers;Expert;Qui a trouvé le nom de la collection « Série noire » ?;Jacques Prévert;Boris Vian;Raymond Queneau;Jean Cocteau
+Thrillers;Expert;Qui a écrit « Compartiment tueurs », adapté par Costa-Gavras ?;Sébastien Japrisot;Frédéric Dard;Léo Malet;Jean Amila
 Thrillers;Expert;Qui a écrit « Le facteur sonne toujours deux fois » ?;James M. Cain;Horace McCoy;David Goodis;Jim Thompson
 Thrillers;Expert;Qui est le héros interrogé sans répit dans « Le Prisonnier » ?;Le Numéro 6;Le Numéro 2;Le Numéro 1;Le Numéro 7

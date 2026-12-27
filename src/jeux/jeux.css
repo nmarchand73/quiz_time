@@ -514,3 +514,18 @@ body.menu .games>button>em{flex:none;margin:0;padding:5px 22px;font-size:.85rem}
   body.menu #app>.hero{display:none}
   body.menu .games>button>b small{display:none}
 }
+
+/* Qui joue : un bandeau net, aux couleurs du jeu */
+.au-tour{display:flex;align-items:center;justify-content:center;gap:12px;align-self:center;padding:7px 22px 7px 8px;border-radius:60px;border:2px solid var(--amber);background:rgba(6,8,24,.88);box-shadow:0 0 22px color-mix(in srgb,var(--amber) 40%,transparent);max-width:100%;text-align:left}
+.au-tour .av{width:46px;height:46px;font-size:1.3rem;flex:none}
+.au-tour span{display:flex;flex-direction:column;min-width:0}
+.au-tour small{font:700 .66rem var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--amber);opacity:1}
+.au-tour b{font:800 1.45rem/1.1 var(--display);color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.au-tour em{font-style:normal;font-size:.82rem;color:#d5def2;border-left:1px solid var(--line);padding-left:12px}
+.au-tour.ia{border-color:var(--line);box-shadow:none}.au-tour.ia small{color:#aebbe8}
+@media(max-width:620px),(max-height:620px){.au-tour{padding:3px 14px 3px 4px;gap:8px}.au-tour .av{width:30px;height:30px;font-size:.95rem}.au-tour b{font-size:1.05rem}.au-tour em{display:none}}
+
+/* Effectif de chaque thème */
+em.nb{font-style:normal;font-weight:400;font-size:.72rem;line-height:1.3;opacity:.82;white-space:nowrap}
+.banks em.nb,.themes-grid em.nb{display:block}
+.chip em.nb{margin-left:4px;font-size:.68rem}

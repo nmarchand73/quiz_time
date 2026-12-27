@@ -11,6 +11,7 @@ Vins;Débutant;Avec un dessert au chocolat noir, quel vin doux naturel est un gr
 Vins;Débutant;Avec un gigot d'agneau, quel vin du Médoc est un grand classique ?;Un pauillac;Un muscadet;Un barsac;Un muscat de Rivesaltes
 Vins;Débutant;Avec une bouillabaisse, quel vin de Provence sert-on traditionnellement ?;Un blanc ou rosé de Cassis;Un porto;Un madiran;Un banyuls rouge
 Vins;Débutant;Avec une côte de bœuf grillée, quel vin choisir ?;Un rouge charpenté de Bordeaux;Un blanc liquoreux;Un muscat doux;Un champagne demi-sec
+Vins;Débutant;Avec une galette des rois, quelle boisson pétillante normande ou bretonne est classique ?;Le cidre doux;La bière brune;Le pastis;La vodka
 Vins;Débutant;Avec une paella, quel vin espagnol sert-on volontiers ?;Un rosé sec d'Espagne;Un porto vintage;Un pedro ximénez;Un tokaji aszú
 Vins;Débutant;Avec une raclette, quel type de vin privilégie-t-on ?;Un blanc sec de montagne;Un rouge très tannique;Un liquoreux;Un porto
 Vins;Débutant;Avec une sole meunière, quel vin est le plus classique ?;Un blanc sec de Bourgogne;Un rouge de Cahors;Un porto;Un banyuls
@@ -23,6 +24,8 @@ Vins;Débutant;Comment appelle-t-on le fait de transvaser un vin dans un récipi
 Vins;Débutant;Comment appelle-t-on le jus de raisin non encore fermenté ?;Le moût;Le marc;La lie;La piquette
 Vins;Débutant;Comment appelle-t-on le spécialiste scientifique chargé de la vinification et du suivi des vins ?;L'œnologue;Le géologue;Le brasseur;Le tonnelier
 Vins;Débutant;Comment appelle-t-on les effervescents français de méthode traditionnelle comme ceux de Limoux, d'Alsace ou de Bourgogne ?;Les crémants;Les pétillants naturels;Les clairets;Les mistelles
+Vins;Débutant;Comment appelle-t-on les rameaux de vigne de l'année devenus ligneux ?;Les sarments;Les stolons;Les drageons;Les vrilles
+Vins;Débutant;Comment appelle-t-on un pied de vigne ?;Un cep;Un plant de houx;Un baliveau;Un rhizome
 Vins;Débutant;Comment nomme-t-on la science qui étudie et identifie les cépages ?;L'ampélographie;L'apiculture;La dendrologie;La pédologie
 Vins;Débutant;Comment s'appelle la transformation du sucre du raisin en alcool par les levures ?;La fermentation alcoolique;La distillation;La pasteurisation;La photosynthèse
 Vins;Débutant;Comment s'appelle le vin nouveau du Beaujolais mis en vente le troisième jeudi de novembre ?;Le beaujolais nouveau;Le beaujolais villages;Le bourru de Morgon;Le vin de paille
@@ -30,11 +33,14 @@ Vins;Débutant;Complétez l'adage latin : « In vino… »;veritas;felicitas;lib
 Vins;Débutant;Complétez l'expression : « À bon vin, point d'… »;enseigne;ivresse;amertume;étiquette
 Vins;Débutant;Complétez le proverbe : « Quand le vin est tiré, il faut le… »;boire;jeter;vendre;goûter
 Vins;Débutant;Dans l'Antiquité, quel dieu grec était associé à la vigne et au vin ?;Dionysos;Apollon;Hermès;Héphaïstos
+Vins;Débutant;Dans la chanson « Boire un petit coup », que dit-on que c'est ?;Agréable;Dangereux;Interdit;Ennuyeux
 Vins;Débutant;Dans la liturgie chrétienne, quelle célébration associe le vin au pain ?;L'Eucharistie;Le baptême;La confirmation;L'ordination
+Vins;Débutant;Dans la mythologie grecque, comment s'appelaient les femmes en délire suivant Dionysos ?;Les ménades;Les naïades;Les nymphes des bois;Les muses
 Vins;Débutant;Dans les albums de Tintin, quelle boisson du capitaine Haddock porte la marque Loch Lomond ?;Le whisky;Le vin rouge;La bière;Le rhum
 Vins;Débutant;Dans les Évangiles, à quelles noces Jésus change-t-il l'eau en vin ?;Les noces de Cana;Les noces de Figaro;Les noces de Sang;Les noces de Pélée
 Vins;Débutant;Dans quel film Louis de Funès incarne-t-il un critique gastronomique qui doit reconnaître un vin à l'aveugle ?;L'Aile ou la Cuisse;Le Grand Restaurant;La Folie des grandeurs;L'Avare
 Vins;Débutant;Dans quel film de Cédric Klapisch trois frères et sœurs reprennent-ils un domaine en Bourgogne ?;Ce qui nous lie;L'Auberge espagnole;Paris;Deux moi
+Vins;Débutant;Dans quel pays produit-on les vins de la région du Douro ?;Le Portugal;L'Espagne;L'Italie;La Grèce
 Vins;Débutant;Dans quel pays se trouve la région de Stellenbosch ?;Afrique du Sud;Australie;Argentine;Nouvelle-Zélande
 Vins;Débutant;Dans quel pays se trouve la région viticole de Mendoza ?;Argentine;Chili;Mexique;Uruguay
 Vins;Débutant;Dans quel pays se trouve la région viticole de la Rioja ?;Espagne;Argentine;Portugal;Chili
@@ -44,10 +50,14 @@ Vins;Débutant;Dans quel État américain se trouve la Napa Valley ?;La Californ
 Vins;Débutant;Dans quelle région française produit-on les vins de Corbières et de Minervois ?;Le Languedoc;La Provence;La Savoie;Le Jura
 Vins;Débutant;Dans quelle région française se trouve l'appellation Gigondas ?;La vallée du Rhône;La Bourgogne;L'Alsace;La vallée de la Loire
 Vins;Débutant;Dans quelle région française se trouve le vignoble de Chablis ?;La Bourgogne;La Champagne;L'Alsace;Le Jura
+Vins;Débutant;Dans quelle région française se trouve le vignoble de Pomerol ?;Le Bordelais;La Bourgogne;La Provence;La Savoie
+Vins;Débutant;Dans quelle région française se trouvent les appellations Apremont et Chignin ?;La Savoie;Le Jura;L'Alsace;Le Sud-Ouest
 Vins;Débutant;Dans quelle région italienne produit-on le Chianti ?;La Toscane;Le Piémont;La Sicile;La Vénétie
 Vins;Débutant;Dans quelle région viticole française se situe le village de Saint-Émilion ?;Le Bordelais;La Provence;Le Beaujolais;La Savoie
+Vins;Débutant;Dans quelle région viticole se trouve le cru Morgon ?;Le Beaujolais;Le Médoc;La Champagne;Le Jura
 Vins;Débutant;De quel pays le porto est-il originaire ?;Portugal;Espagne;Italie;Grèce
 Vins;Débutant;De quelle région française le vin jaune est-il la spécialité ?;Le Jura;La Savoie;L'Alsace;Le Roussillon
+Vins;Débutant;De quoi est souvent couronné Bacchus dans les tableaux ?;De feuilles de vigne;De lauriers d'or;D'épis de maïs;De plumes de paon
 Vins;Débutant;En dégustation, comment appelle-t-on les coulures sur les parois du verre après agitation ?;Les larmes;Les bulles;Les lies;Les perles
 Vins;Débutant;Le vin de Tokaj, célèbre liquoreux, vient principalement de quel pays ?;Hongrie;Autriche;Roumanie;Bulgarie
 Vins;Débutant;Lequel de ces cépages donne des vins blancs ?;Le riesling;La mondeuse;Le mourvèdre;Le tannat
@@ -62,6 +72,7 @@ Vins;Débutant;Que signifie l'expression « mettre de l'eau dans son vin » ?;Mo
 Vins;Débutant;Que signifie l'expression « être entre deux vins » ?;Être légèrement ivre;Hésiter à un achat;Faire une pause au travail;Être de mauvaise humeur
 Vins;Débutant;Que signifient les initiales AOC sur une bouteille de vin français ?;Appellation d'origine contrôlée;Association des œnologues certifiés;Assemblage d'origine contrôlée;Agrément officiel des crus
 Vins;Débutant;Quel auteur du XVIe siècle fait consulter à ses géants l'oracle de la « Dive Bouteille » ?;François Rabelais;Michel de Montaigne;Pierre de Ronsard;Joachim du Bellay
+Vins;Débutant;Quel cru du Beaujolais porte le nom d'un bâtiment à ailes ?;Moulin-à-Vent;Morgon;Chiroubles;Juliénas
 Vins;Débutant;Quel cépage blanc domine à Sancerre ?;Le sauvignon blanc;Le chardonnay;Le viognier;Le melon de Bourgogne
 Vins;Débutant;Quel cépage blanc est associé au grand vin de Meursault ?;Le chardonnay;Le sauvignon;Le viognier;Le riesling
 Vins;Débutant;Quel cépage fait la réputation des vins rouges du Beaujolais ?;Le gamay;Le cinsault;Le carignan;Le tannat
@@ -88,6 +99,8 @@ Vins;Débutant;Quel peintre a réalisé « La Cène », où figurent pain et ver
 Vins;Débutant;Quel poète est l'auteur de la section « Le Vin » dans « Les Fleurs du mal » ?;Charles Baudelaire;Victor Hugo;Paul Verlaine;Alphonse de Lamartine
 Vins;Débutant;Quel puceron venu d'Amérique ravagea le vignoble européen au XIXe siècle ?;Le phylloxéra;La cochenille;Le charançon;La cicadelle
 Vins;Débutant;Quel roi de France aurait été baptisé avec une goutte de vin de Jurançon sur les lèvres ?;Henri IV;Louis XIV;François Ier;Louis XI
+Vins;Débutant;Quel récipient en chêne de 225 litres est typique de Bordeaux ?;La barrique;La feuillette;Le foudre;Le muid
+Vins;Débutant;Quel saint est fêté le 22 janvier comme patron des vignerons ?;Saint Vincent;Saint Nicolas;Saint Hubert;Saint Fiacre
 Vins;Débutant;Quel scientifique français étudia la fermentation du vin à la demande de Napoléon III ?;Louis Pasteur;Marie Curie;Claude Bernard;Antoine Becquerel
 Vins;Débutant;Quel sens est le plus sollicité pour percevoir les arômes d'un vin ?;L'odorat;L'ouïe;Le toucher;La vue
 Vins;Débutant;Quel terme champenois désigne un vin élaboré uniquement avec des raisins blancs ?;Blanc de blancs;Blanc de noirs;Brut nature;Cuvée de prestige
@@ -97,11 +110,15 @@ Vins;Débutant;Quel vin effervescent italien est principalement élaboré avec l
 Vins;Débutant;Quel vin effervescent sert-on volontiers à l'apéritif lors des grandes fêtes ?;Le champagne brut;Le madiran;Le pauillac;Le cahors
 Vins;Débutant;Quel vin est traditionnellement associé à la choucroute garnie ?;Un riesling d'Alsace;Un sauternes;Un porto ruby;Un madiran
 Vins;Débutant;Quel vin liquoreux bordelais accompagne traditionnellement le foie gras ?;Un sauternes;Un pauillac;Un entre-deux-mers;Un saint-estèphe
+Vins;Débutant;Quel vin mousseux sert-on traditionnellement avec un gâteau d'anniversaire ?;Un champagne demi-sec;Un porto blanc sec;Un xérès fino;Un muscadet
+Vins;Débutant;Quel vin sert-on traditionnellement avec un plat de fruits de mer en pays nantais ?;Un muscadet;Un banyuls;Un madiran;Un cahors
 Vins;Débutant;Quel élément du climat permet à la vigne de fabriquer les sucres du raisin par photosynthèse ?;La lumière du soleil;Le vent;La brume;La neige
 Vins;Débutant;Quel était le nom du dieu romain du vin ?;Bacchus;Neptune;Vulcain;Mercure
 Vins;Débutant;Quelle appellation liquoreuse bordelaise est associée au Château d'Yquem ?;Sauternes;Monbazillac;Loupiac;Cadillac
 Vins;Débutant;Quelle boisson accompagne traditionnellement les crêpes et galettes en Bretagne ?;Le cidre;Le porto;La clairette;Le ratafia
+Vins;Débutant;Quelle boisson fermentée à base de miel et d'eau était appréciée des Anciens ?;L'hydromel;Le cidre;La cervoise;Le saké
 Vins;Débutant;Quelle chaîne de montagnes sépare les vignobles du Chili de ceux d'Argentine ?;La cordillère des Andes;Les Rocheuses;L'Atlas;Les Appalaches
+Vins;Débutant;Quelle civilisation antique a répandu la vigne dans une grande partie de la Gaule après la conquête ?;Les Romains;Les Vikings;Les Huns;Les Wisigoths
 Vins;Débutant;Quelle civilisation antique représentait les vendanges sur les murs de ses tombeaux, au bord du Nil ?;L'Égypte;Les Incas;Les Celtes d'Irlande;La Chine des Han
 Vins;Débutant;Quelle est la formule chimique de l'alcool principal contenu dans le vin ?;C2H5OH;H2SO4;C6H12O6;NaCl
 Vins;Débutant;Quelle mention désigne le plus haut niveau de la hiérarchie des vignobles en Bourgogne ?;Grand cru;Premier cru;Village;Régionale
@@ -123,23 +140,27 @@ Vins;Confirmé;Au XVIIIe siècle, comment appelait-on à Bordeaux l'intermédiai
 Vins;Confirmé;Au XVIIe siècle, quels marchands développèrent en Charente la distillation des vins ?;Les Hollandais;Les Suédois;Les Russes;Les Autrichiens
 Vins;Confirmé;Avec des asperges, quel vin blanc sec d'Alsace est souvent recommandé ?;Un muscat;Un pinot noir;Un gewurztraminer vendanges tardives;Un crémant demi-sec
 Vins;Confirmé;Avec des charcuteries dans un bouchon lyonnais, quel vin rouge léger est le compagnon habituel ?;Un beaujolais;Un sauternes;Un muscat de Frontignan;Un vin de paille
+Vins;Confirmé;Avec des cuisses de grenouilles persillées, quel blanc sec de Bourgogne choisir ?;Un saint-véran;Un porto rouge;Un banyuls;Un madiran
 Vins;Confirmé;Avec des escargots à la bourguignonne, quel blanc vif de Bourgogne est un classique ?;Un aligoté;Un banyuls;Un côte-rôtie;Un monbazillac
 Vins;Confirmé;Avec des langoustines, quel vin de l'Yonne est un choix classique ?;Un petit chablis;Un irancy;Un marsannay rouge;Un épineuil
 Vins;Confirmé;Avec des tomates farcies, quel vin rouge léger du Vaucluse convient bien ?;Un luberon;Un coteaux-du-layon;Un porto vintage;Un vin de paille
 Vins;Confirmé;Avec du caviar, quel alcool blanc est l'accompagnement traditionnel russe ?;La vodka;Le calvados;La mirabelle;Le rhum ambré
 Vins;Confirmé;Avec quelle eau-de-vie régionale lave-t-on la croûte de l'époisses au cours de l'affinage ?;Le marc de Bourgogne;Le calvados;L'armagnac;Le kirsch
+Vins;Confirmé;Avec un aligot-saucisse, quel rouge de l'Aveyron est un accord régional ?;Un marcillac;Un bandol;Un chinon;Un cornas
 Vins;Confirmé;Avec un coq au vin jaune, quel champignon accompagne traditionnellement la sauce ?;La morille;La truffe blanche;Le shiitaké;La pleurote
 Vins;Confirmé;Avec un fromage de chèvre frais, quel vin blanc de Touraine ou du Centre à base de sauvignon choisir ?;Un reuilly blanc;Un maury;Un madiran;Un monbazillac
 Vins;Confirmé;Avec un magret de canard, quel rouge du Sud-Ouest est un accord traditionnel ?;Un cahors;Un muscadet;Un entre-deux-mers;Un picpoul
 Vins;Confirmé;Avec un poulet basquaise, quel vin du Pays basque français sert-on ?;Un irouléguy;Un quincy;Un saumur;Un arbois
 Vins;Confirmé;Avec un saucisson sec et du pain, quel vin rouge fruité sert-on en priorité ?;Un gamay;Un sauternes;Un monbazillac;Un muscat doux
 Vins;Confirmé;Avec une andouillette de Troyes, quel blanc sec de l'Yonne est un classique ?;Un chablis;Un monbazillac;Un maury;Un muscat de Rivesaltes
+Vins;Confirmé;Avec une piperade et du jambon de Bayonne, quel rosé basque choisir ?;Un irouléguy rosé;Un tavel rosé;Un bandol rouge;Un champagne rosé
 Vins;Confirmé;Avec une poule au pot à la béarnaise, quel vin du Sud-Ouest local sert-on ?;Un jurançon sec;Un porto;Un champagne doux;Un muscat de Frontignan
 Vins;Confirmé;Avec une tapenade et des anchois, quel vin sert-on volontiers ?;Un rosé sec méditerranéen;Un liquoreux bordelais;Un porto vintage;Un rouge tannique de Madiran
 Vins;Confirmé;Avec une tarte tatin, quel vin moelleux de la Loire est recommandé ?;Un coteaux-du-layon;Un muscadet;Un chinon;Un sancerre rouge
 Vins;Confirmé;Combien de crus compte le Beaujolais ?;Dix;Sept;Douze;Quinze
 Vins;Confirmé;Comment appelle-t-on la clarification du moût blanc avant fermentation, par décantation des bourbes ?;Le débourbage;Le décuvage;Le dégorgement;Le remontage
 Vins;Confirmé;Comment appelle-t-on la clarification du vin à l'aide de blanc d'œuf ou de bentonite ?;Le collage;Le soutirage;L'ouillage;Le mutage
+Vins;Confirmé;Comment appelle-t-on la tige centrale d'une grappe sur laquelle sont fixés les grains ?;La rafle;La hampe;Le pédoncule floral;Le rachis foliaire
 Vins;Confirmé;Comment appelle-t-on le moment où les grains de raisin changent de couleur et ramollissent ?;La véraison;La nouaison;Le débourrement;La floraison
 Vins;Confirmé;Comment appelle-t-on une dégustation de plusieurs millésimes d'un même vin ?;Une dégustation verticale;Une dégustation horizontale;Une dégustation parallèle;Une dégustation transversale
 Vins;Confirmé;Comment appelle-t-on une dégustation où l'on ignore l'identité des vins servis ?;La dégustation à l'aveugle;La dégustation verticale;La dégustation en primeur;La dégustation horizontale
@@ -156,7 +177,10 @@ Vins;Confirmé;Dans la méthode champenoise, comment s'appelle l'expulsion du d�
 Vins;Confirmé;Dans la vallée du Rhône septentrionale, près de quelle ville se trouve la Côte-Rôtie ?;Vienne;Avignon;Orange;Montélimar
 Vins;Confirmé;Dans le film « Premiers Crus » (2015), quel acteur joue le père, vigneron bourguignon en difficulté ?;Gérard Lanvin;Gérard Depardieu;Daniel Auteuil;Jean Reno
 Vins;Confirmé;Dans le porto, quelle catégorie désigne un vin d'une seule année exceptionnelle, vieilli surtout en bouteille ?;Vintage;Tawny;Ruby;White
+Vins;Confirmé;Dans quel comté californien, voisin de Napa, se trouve la ville de Healdsburg ?;Le comté de Sonoma;Le comté de Monterey;Le comté de Fresno;Le comté de Riverside
+Vins;Confirmé;Dans quel département se situe le vignoble de Sancerre ?;Le Cher;La Nièvre;Le Loiret;L'Indre
 Vins;Confirmé;Dans quel département se trouve Châteauneuf-du-Pape ?;Le Vaucluse;Le Gard;La Drôme;L'Ardèche
+Vins;Confirmé;Dans quel département se trouve l'appellation Bergerac ?;La Dordogne;Le Lot;Le Gers;La Corrèze
 Vins;Confirmé;Dans quel département se trouve la commune de Meursault ?;La Côte-d'Or;La Saône-et-Loire;L'Yonne;La Nièvre
 Vins;Confirmé;Dans quel film d'Éric Rohmer de 1998 une viticultrice de la vallée du Rhône est-elle au centre de l'intrigue ?;Conte d'automne;Conte d'été;Pauline à la plage;Le Rayon vert
 Vins;Confirmé;Dans quel film de 2004 d'Alexander Payne deux amis sillonnent-ils les vignobles de Santa Barbara ?;Sideways;Nebraska;The Descendants;Monsieur Schmidt
@@ -165,14 +189,21 @@ Vins;Confirmé;Dans quel film de Ridley Scott Russell Crowe hérite-t-il d'un vi
 Vins;Confirmé;Dans quel opéra de Mozart le héros chante-t-il un air exubérant souvent appelé « air du champagne » ?;Don Giovanni;La Flûte enchantée;Così fan tutte;Les Noces de Figaro
 Vins;Confirmé;Dans quel pays se trouve la région de Marlborough, célèbre pour son sauvignon blanc ?;Nouvelle-Zélande;Australie;Angleterre;Afrique du Sud
 Vins;Confirmé;Dans quel pays se trouve la région viticole de Styrie, réputée pour ses blancs ?;Autriche;Allemagne;Hongrie;Slovaquie
+Vins;Confirmé;Dans quel pays se trouve la région viticole du Dão ?;Le Portugal;Le Brésil;L'Espagne;La Roumanie
+Vins;Confirmé;Dans quel pays se trouve la région viticole du Valais ?;La Suisse;L'Autriche;L'Italie;L'Allemagne
 Vins;Confirmé;Dans quel pays se trouve le vignoble en terrasses de Lavaux, inscrit à l'UNESCO ?;Suisse;Italie;Autriche;Slovénie
+Vins;Confirmé;Dans quelle appellation du Médoc se trouve Château Chasse-Spleen ?;Moulis;Margaux;Pauillac;Saint-Estèphe
+Vins;Confirmé;Dans quelle appellation se trouve le Château Cheval Blanc ?;Saint-Émilion;Pomerol;Margaux;Fronsac
+Vins;Confirmé;Dans quelle commune du Médoc se trouve le Château Cos d'Estournel ?;Saint-Estèphe;Margaux;Pauillac;Saint-Julien
 Vins;Confirmé;Dans quelle localité alsacienne est née la confrérie Saint-Étienne, société vineuse remontant au XIVe siècle ?;Ammerschwihr;Mulhouse;Saverne;Haguenau
 Vins;Confirmé;Dans quelle nouvelle d'Edgar Poe un homme est-il attiré dans des caves sous prétexte d'un tonneau de vin ?;La Barrique d'amontillado;Le Scarabée d'or;La Lettre volée;Le Chat noir
 Vins;Confirmé;Dans quelle région d'Espagne se trouve l'appellation Ribera del Duero ?;La Castille-et-León;La Galice;La Catalogne;L'Andalousie
 Vins;Confirmé;Dans quelle région d'Italie se trouve la zone du Prosecco de Conegliano Valdobbiadene ?;La Vénétie;La Lombardie;La Campanie;La Calabre
 Vins;Confirmé;Dans quelle région d'Italie élabore-t-on l'Amarone della Valpolicella ?;La Vénétie;La Toscane;Les Pouilles;La Ligurie
+Vins;Confirmé;Dans quelle région d'Italie, capitale Pérouse, produit-on le sagrantino de Montefalco ?;L'Ombrie;La Toscane;Les Marches;La Calabre
 Vins;Confirmé;Dans quelle région du monde a-t-on trouvé des traces de vin parmi les plus anciennes, vers 6000 av. J.-C. ?;Le Caucase du Sud;La Scandinavie;La vallée du Nil;La péninsule Ibérique
 Vins;Confirmé;Dans quelle région espagnole se trouve l'appellation Priorat ?;La Catalogne;La Galice;La Castille-et-León;La Navarre
+Vins;Confirmé;Dans quelle région française produit-on le vin de Fitou ?;Le Languedoc;La Provence;Le Sud-Ouest;La Vallée du Rhône
 Vins;Confirmé;Dans quelle région française se trouve le vignoble de Cahors ?;Le Sud-Ouest;La vallée du Rhône;La vallée de la Loire;Le Languedoc
 Vins;Confirmé;Dans quelle région française trouve-t-on les appellations Bandol et Cassis ?;La Provence;Le Languedoc;Le Roussillon;La Corse
 Vins;Confirmé;Dans quelle région italienne sont produits le Barolo et le Barbaresco ?;Le Piémont;La Toscane;La Lombardie;L'Ombrie
@@ -181,9 +212,12 @@ Vins;Confirmé;De quel croisement sud-africain le pinotage est-il issu ?;Pinot n
 Vins;Confirmé;En 1395, quel duc de Bourgogne ordonna d'arracher le « très déloyaux » gamay ?;Philippe le Hardi;Charles le Téméraire;Jean sans Peur;Philippe le Bon
 Vins;Confirmé;En macération carbonique, comment place-t-on les raisins dans la cuve ?;En grappes entières sous gaz carbonique;Égrappés et broyés à l'air libre;Congelés puis pressés;Séchés sur des claies
 Vins;Confirmé;En quelle année fut établi le classement des vins du Médoc et de Sauternes, à la demande de Napoléon III ?;1855;1815;1889;1936
+Vins;Confirmé;En quelle année les crus de Saint-Émilion ont-ils été classés pour la première fois ?;1955;1855;1936;1973
+Vins;Confirmé;En quelle année les États-Unis ont-ils mis fin à la Prohibition ?;1933;1920;1945;1929
 Vins;Confirmé;Le long de quel affluent du Rhin s'étirent les vignes en forte pente de Bernkastel et de Piesport ?;La Moselle;Le Main;La Nahe;Le Neckar
 Vins;Confirmé;Lequel de ces châteaux fut promu premier grand cru classé du Médoc en 1973 ?;Mouton Rothschild;Palmer;Cos d'Estournel;Léoville Las Cases
 Vins;Confirmé;Lequel de ces noms est un cru du Beaujolais ?;Fleurie;Givry;Mercurey;Rully
+Vins;Confirmé;Lequel de ces noms est un grand cru de Gevrey-Chambertin ?;Mazis-Chambertin;Les Grands Échezeaux;Musigny;Corton
 Vins;Confirmé;Par quel type d'organisme le mildiou de la vigne est-il provoqué ?;Un oomycète;Un virus;Un nématode;Un acarien
 Vins;Confirmé;Près de Limoux, les moines de quelle abbaye auraient élaboré des vins effervescents dès 1531 ?;Saint-Hilaire;Cîteaux;Cluny;Fontfroide
 Vins;Confirmé;Près de quelle ville alsacienne s'achève au sud la route des vins d'Alsace ?;Thann;Haguenau;Saverne;Wissembourg
@@ -191,14 +225,19 @@ Vins;Confirmé;Près de quelle ville sud-africaine se trouve le vignoble histori
 Vins;Confirmé;Que devient le vin lorsqu'il subit une oxydation excessive : quel composé, à odeur de pomme blette, apparaît ?;L'éthanal;Le méthanol;L'ammoniac;L'acide borique
 Vins;Confirmé;Que désigne le « bâtonnage » dans l'élevage d'un vin blanc ?;La remise en suspension des lies;La taille des sarments;Le marquage des fûts;Le pressurage des rafles
 Vins;Confirmé;Que signifie l'expression « sabler le champagne » ?;Le boire pour célébrer;Ouvrir la bouteille au sabre;Le refroidir dans le sable;Le couper avec de l'eau
+Vins;Confirmé;Quel Hongrois importa en Californie de nombreux cépages et est surnommé le père de sa viticulture ?;Agoston Haraszthy;Robert Mondavi;Ernest Gallo;André Tchelistcheff
 Vins;Confirmé;Quel Premier ministre portugais délimita la région du porto en 1756 ?;Le marquis de Pombal;Vasco de Gama;Salazar;Henri le Navigateur
 Vins;Confirmé;Quel accident de la vigne fait tomber de nombreuses fleurs ou jeunes grains lors de la floraison ?;La coulure;La véraison;Le débourrement;L'aoûtement
 Vins;Confirmé;Quel acide, caractéristique du raisin, peut précipiter en petits cristaux dans la bouteille ?;L'acide tartrique;L'acide citrique;L'acide sulfurique;L'acide oxalique
+Vins;Confirmé;Quel auteur britannique a signé « L'Atlas mondial du vin » ?;Hugh Johnson;Peter Mayle;Robert Parker;Michel Bettane
 Vins;Confirmé;Quel cafetier devenu meneur fut la figure de la révolte viticole de 1907 ?;Marcelin Albert;Jean Jaurès;Pierre Poujade;Georges Clemenceau
 Vins;Confirmé;Quel chancelier du duc de Bourgogne fonda en 1443 les Hospices de Beaune avec son épouse ?;Nicolas Rolin;Jacques Cœur;Enguerrand de Marigny;Guillaume de Nogaret
+Vins;Confirmé;Quel chimiste publia en 1866 ses « Études sur le vin » ?;Louis Pasteur;Marcellin Berthelot;Antoine Lavoisier;Jean-Baptiste Dumas
 Vins;Confirmé;Quel cinéaste a tourné « Les Enchaînés » (1946), où la cave à vins cache un secret ?;Alfred Hitchcock;Orson Welles;Billy Wilder;Fritz Lang
 Vins;Confirmé;Quel composé cédé par le chêne des fûts évoque une gousse exotique ?;La vanilline;Le menthol;La théobromine;La pipérine
 Vins;Confirmé;Quel composé soufré est ajouté au vin comme antioxydant et antiseptique ?;Le dioxyde de soufre;Le sulfure d'hydrogène;Le sulfate de calcium;Le sulfure de carbone
+Vins;Confirmé;Quel critique américain a popularisé la notation des vins sur 100 points ?;Robert Parker;Hugh Johnson;Michael Broadbent;Kermit Lynch
+Vins;Confirmé;Quel cru bordelais, célèbre liquoreux, est voisin de Sauternes au nord ?;Barsac;Loupiac;Cadillac;Cérons
 Vins;Confirmé;Quel cépage blanc du Jura est le seul employé pour le vin jaune ?;Le savagnin;Le chardonnay;Le poulsard;Le trousseau
 Vins;Confirmé;Quel cépage blanc est la base du vin de Muscadet ?;Le melon de Bourgogne;La folle blanche;Le chenin;La muscadelle
 Vins;Confirmé;Quel cépage blanc est la signature des Rías Baixas, en Galice ?;L'albariño;Le verdejo;La macabeu;Le palomino
@@ -223,15 +262,21 @@ Vins;Confirmé;Quel estuaire sépare le Médoc des vignobles de Blaye et de Bour
 Vins;Confirmé;Quel film de 2011 de Gilles Legrand, avec Niels Arestrup, se déroule dans un domaine de Saint-Émilion ?;Tu seras mon fils;Premiers crus;Saint Amour;Les Vendanges de feu
 Vins;Confirmé;Quel fleuve traverse le vignoble du porto, au Portugal ?;Le Douro;Le Tage;Le Guadiana;Le Mondego
 Vins;Confirmé;Quel futur président des États-Unis, amateur de vins français, visita le Bordelais en 1787 ?;Thomas Jefferson;George Washington;Abraham Lincoln;John Adams
+Vins;Confirmé;Quel grand cru blanc de Bourgogne partage son nom avec les villages de Puligny et Chassagne ?;Le Montrachet;Le Corton;Le Musigny;Le Clos de Tart
 Vins;Confirmé;Quel manga de Tadashi Agi et Shu Okimoto fait du vin une quête familiale ?;Les Gouttes de Dieu;Le Gourmet solitaire;Le Sommet des dieux;Quartier lointain
 Vins;Confirmé;Quel mariage de 1152 rapprocha l'Aquitaine de la couronne d'Angleterre et favorisa le commerce des vins ?;Aliénor d'Aquitaine et Henri Plantagenêt;Anne de Bretagne et Louis XII;Blanche de Castille et Louis VIII;Isabelle de France et Édouard II
 Vins;Confirmé;Quel matériau, mieux maîtrisé par les verriers anglais au XVIIe siècle, permit de garder le champagne ?;Le verre épais;L'étain;La porcelaine;Le cuir bouilli
 Vins;Confirmé;Quel mot désigne l'action de décapiter une bouteille de champagne avec une lame ?;Sabrer;Sabler;Carafer;Dégorger
 Vins;Confirmé;Quel opéra de Verdi contient le célèbre brindisi « Libiamo ne' lieti calici » ?;La Traviata;Rigoletto;Aïda;Nabucco
+Vins;Confirmé;Quel organe permet à la vigne de s'agripper à son support ?;La vrille;La rafle;Le bourgeon;La stipule
 Vins;Confirmé;Quel organisme international, créé en 1924 et siégeant longtemps à Paris, s'occupe de la vigne et du vin ?;L'OIV;L'OMS;La FAO;L'UNESCO
+Vins;Confirmé;Quel papillon, dont la chenille attaque les grappes, est un ravageur majeur de la vigne ?;L'eudémis;La piéride;Le bombyx du mûrier;La teigne des vêtements
+Vins;Confirmé;Quel parasite venu d'Amérique, repéré en France en 1878, provoque des « taches d'huile » sur les feuilles ?;Le mildiou;L'oïdium;L'érinose;Le court-noué
 Vins;Confirmé;Quel peintre a réalisé « La Vigne rouge », vue de vendanges près d'Arles ?;Vincent van Gogh;Paul Cézanne;Paul Signac;Camille Pissarro
+Vins;Confirmé;Quel peintre a réalisé « Le Buveur d'absinthe », refusé au Salon de 1859 ?;Édouard Manet;Edgar Degas;Toulouse-Lautrec;Gustave Courbet
 Vins;Confirmé;Quel peintre espagnol a réalisé « Les Buveurs », aussi appelé « Le Triomphe de Bacchus » ?;Diego Vélasquez;Francisco de Goya;Le Greco;Bartolomé Murillo
 Vins;Confirmé;Quel peintre italien a représenté un « Bacchus » adolescent tendant un verre, conservé aux Offices ?;Le Caravage;Botticelli;Tintoret;Giorgione
+Vins;Confirmé;Quel peintre vénitien a réalisé « Bacchus et Ariane », à la National Gallery de Londres ?;Titien;Véronèse;Giorgione;Bellini
 Vins;Confirmé;Quel personnage de Shakespeare, grand amateur de « sack » (xérès), loue ses vertus ?;Falstaff;Hamlet;Othello;Roméo
 Vins;Confirmé;Quel peuple antique d'Italie cultivait la vigne avant l'essor de Rome ?;Les Étrusques;Les Vandales;Les Goths;Les Lombards
 Vins;Confirmé;Quel peuple grec d'Asie Mineure fonda Marseille et y implanta la culture de la vigne ?;Les Phocéens;Les Spartiates;Les Athéniens;Les Crétois
@@ -247,17 +292,23 @@ Vins;Confirmé;Quel remède à base de cuivre fut mis au point dans le Bordelais
 Vins;Confirmé;Quel roman de Zola décrit les ravages de l'alcool chez la blanchisseuse Gervaise ?;L'Assommoir;La Bête humaine;Pot-Bouille;Au Bonheur des Dames
 Vins;Confirmé;Quel roman de Zola, situé en Beauce, met en scène la famille Fouan ?;La Terre;Germinal;Nana;La Débâcle
 Vins;Confirmé;Quel roman graphique d'Étienne Davodeau met en scène l'échange entre un auteur et un vigneron ?;Les Ignorants;Les Mauvaises Gens;Lulu femme nue;Rural
+Vins;Confirmé;Quel sculpteur a réalisé vers 1497 un « Bacchus » ivre conservé au Bargello ?;Michel-Ange;Donatello;Le Bernin;Cellini
 Vins;Confirmé;Quel sous-sol crayeux, typique de la Champagne, régule l'eau et abrite les caves ?;La craie;Le granite;Le basalte;Le schiste
 Vins;Confirmé;Quel traité de 1703 entre l'Angleterre et le Portugal favorisa l'essor du porto ?;Le traité de Methuen;Le traité d'Utrecht;Le traité de Tordesillas;Le traité de Windsor de 1386
 Vins;Confirmé;Quel type d'insecte est le vecteur de la flavescence dorée ?;Une cicadelle;Un puceron des racines;Une abeille;Un doryphore
+Vins;Confirmé;Quel vigneron californien fonda en 1966 un domaine emblématique à Oakville ?;Robert Mondavi;Ernest Gallo;Francis Coppola;Warren Winiarski
 Vins;Confirmé;Quel vin andalou très sec sert-on avec des olives et du jambon ibérique ?;Un fino;Un pedro ximénez;Un cream;Un porto vintage
 Vins;Confirmé;Quel vin blanc basque, vif, accompagne traditionnellement les pintxos à Saint-Sébastien ?;Le txakoli;Le tokaji aszú;Le maury;Le pedro ximénez
 Vins;Confirmé;Quel vin blanc de la Loire accompagne bien un sandre au beurre blanc ?;Un savennières;Un banyuls;Un maury;Un fitou
+Vins;Confirmé;Quel vin d'Alsace accompagne volontiers une tarte à l'oignon ?;Un sylvaner;Un banyuls;Un sauternes;Un maury
 Vins;Confirmé;Quel vin d'Alsace aromatique est l'allié classique du munster ?;Un gewurztraminer;Un sylvaner;Un pinot noir;Un crémant extra-brut
+Vins;Confirmé;Quel vin de Savoie, issu du cépage jacquère, accompagne les diots au vin blanc ?;L'apremont;Le morgon;Le minervois;Le fitou
 Vins;Confirmé;Quel vin de liqueur charentais sert-on traditionnellement avec le melon ?;Le pineau des Charentes;Le muscadet;Le madiran;Le chablis
+Vins;Confirmé;Quel vin doux portugais accompagne un gâteau aux noix ?;Un porto tawny;Un vinho verde;Un dão blanc;Un alvarinho
 Vins;Confirmé;Quel vin du Piémont, pétillant et doux, accompagne une salade de fraises ?;Le moscato d'Asti;Le barolo;Le barbaresco;L'amarone
 Vins;Confirmé;Quel vin italien doux, avec des cantucci, est un dessert toscan traditionnel ?;Le vin santo;Le barolo;Le soave;Le lambrusco sec
 Vins;Confirmé;Quel vin jurassien forme avec le comté un accord emblématique ?;Le vin jaune;Le macvin;Le crémant rosé;Le vin de paille rosé
+Vins;Confirmé;Quel vin liquoreux de Dordogne accompagne volontiers le foie gras ?;Un monbazillac;Un chablis;Un muscadet;Un aligoté
 Vins;Confirmé;Quel vin muté portugais est le compagnon classique du stilton ?;Le porto;Le vinho verde;Le dão blanc;Le bucelas
 Vins;Confirmé;Quel vin rouge de Bourgogne accompagne classiquement une volaille rôtie de Bresse ?;Un volnay;Un monbazillac;Un banyuls;Un muscat de Rivesaltes
 Vins;Confirmé;Quel vin rouge de Touraine accompagne traditionnellement rillons et rillettes ?;Un chinon;Un sauternes;Un muscat de Beaumes-de-Venise;Un maury
@@ -265,16 +316,23 @@ Vins;Confirmé;Quel vin toscan accompagne traditionnellement la bistecca alla fi
 Vins;Confirmé;Quel xérès très sucré nappe volontiers une glace à la vanille ?;Le pedro ximénez;Le fino;La manzanilla;L'amontillado sec
 Vins;Confirmé;Quel État américain abrite la vallée de la Willamette, terre de pinot noir ?;L'Oregon;La Californie;L'Idaho;La Virginie
 Vins;Confirmé;Quel écrivain britannique a publié la nouvelle « Taste », où un dîner tourne autour d'un pari sur un vin ?;Roald Dahl;Agatha Christie;Graham Greene;Somerset Maugham
+Vins;Confirmé;Quel écrivain britannique a raconté sa vie en Provence dans « Une année en Provence » ?;Peter Mayle;Julian Barnes;Nick Hornby;David Lodge
 Vins;Confirmé;Quel écrivain, propriétaire et vigneron au XVIe siècle près de Bergerac et du Bordelais, rédigea les « Essais » ?;Michel de Montaigne;Rabelais;Ronsard;Clément Marot
+Vins;Confirmé;Quel élément, contenu dans la bouillie bordelaise, est un fongicide ?;Le cuivre;Le fer;Le zinc;Le plomb
 Vins;Confirmé;Quel événement de 1976 vit des vins californiens battre de grands crus français à l'aveugle ?;Le Jugement de Paris;La Dégustation de Londres;Le Concours de Bruxelles;Le Défi de Napa
+Vins;Confirmé;Quel évêque de Tours, au IVe siècle, est lié par la légende à la taille de la vigne par son âne ?;Saint Martin;Saint Vincent;Saint Remi;Saint Éloi
 Vins;Confirmé;Quelle appellation de Provence est dominée par le mourvèdre ?;Bandol;Cassis;Bellet;Palette
 Vins;Confirmé;Quelle appellation de la vallée du Rhône méridionale est exclusivement consacrée au rosé ?;Tavel;Vacqueyras;Cornas;Beaumes-de-Venise
+Vins;Confirmé;Quelle appellation de la vallée du Rhône porte le nom d'un village voisin de Gigondas ?;Vacqueyras;Lirac;Cornas;Saint-Péray
 Vins;Confirmé;Quelle chanson de Jacques Brel met en scène un homme qui boit pour oublier son chagrin d'amour ?;L'Ivrogne;Amsterdam;Les Vieux;Le Plat Pays
+Vins;Confirmé;Quelle chanson populaire évoque les tonnelles du côté de Nogent ?;Ah ! le petit vin blanc;Le Temps des cerises;La Java bleue;Sous le ciel de Paris
 Vins;Confirmé;Quelle commune de la Côte de Nuits, voisine de Gevrey, abrite le grand cru Clos de Tart ?;Morey-Saint-Denis;Fixin;Marsannay;Brochon
+Vins;Confirmé;Quelle contenance a la « pièce » bourguignonne ?;228 litres;225 litres;500 litres;100 litres
 Vins;Confirmé;Quelle côte bourguignonne s'étend au sud de Dijon jusqu'aux environs de Corgoloin ?;La Côte de Nuits;La Côte de Beaune;La Côte chalonnaise;La Côte des Bar
 Vins;Confirmé;Quelle est la contenance du traditionnel « pot lyonnais » ?;46 cl;25 cl;62 cl;1 litre
 Vins;Confirmé;Quelle fête vigneronne de Suisse romande n'a lieu qu'environ une fois par génération ?;La Fête des Vignerons de Vevey;La Saint-Vincent tournante;La fête de la Véraison;La Paulée de Meursault
 Vins;Confirmé;Quelle maladie cryptogamique, causée par un champignon poudreux, frappa les vignes françaises vers 1850 ?;L'oïdium;Le court-noué;La flavescence dorée;La chlorose
+Vins;Confirmé;Quelle maladie du bois, due à des champignons, menace beaucoup de vieux ceps ?;L'esca;La tavelure;La rouille;La fusariose
 Vins;Confirmé;Quelle mention italienne correspond au niveau le plus élevé des appellations ?;DOCG;DOC;IGT;VdT
 Vins;Confirmé;Quelle molécule, souvent liée au liège, est la principale responsable du « goût de bouchon » ?;Le trichloroanisole (TCA);L'acétaldéhyde;Le diacétyle;La vanilline
 Vins;Confirmé;Quelle région allemande, sur le Rhin face à Mayence et Bingen, est célèbre pour son riesling ?;Le Rheingau;La Franconie;Le pays de Bade;La Saxe
@@ -299,14 +357,19 @@ Vins;Confirmé;Qui a peint « Le Déjeuner des canotiers », où bouteilles et v
 Vins;Confirmé;Sous quel autre nom connaît-on la syrah en Australie ?;Shiraz;Zinfandel;Pinotage;Primitivo
 Vins;Confirmé;Sous quel nom les Italiens connaissent-ils l'ugni blanc, cépage du cognac ?;Le trebbiano;Le verdicchio;Le vermentino;La garganega
 Vins;Confirmé;Sur quelle rive de la Gironde et de la Garonne s'étend le Médoc ?;La rive gauche;La rive droite;Les deux rives à parts égales;Une île au milieu
+Vins;Confirmé;Sur quelle île des Canaries la vigne pousse-t-elle dans des creux de cendres noires ?;Lanzarote;Fuerteventura;La Gomera;El Hierro
 Vins;Expert;Au XVIIe siècle, des ingénieurs hollandais drainèrent les marais de quelle future grande région viticole ?;Le Médoc;Le Sancerrois;Le Beaujolais;Le Chablisien
+Vins;Expert;Au cours de quel siècle Claude Moët fonda-t-il sa maison de champagne ?;Au XVIIIe siècle;Au XVIe siècle;Au XIXe siècle;Au XXe siècle
 Vins;Expert;Avec des ris de veau à la crème, quel grand blanc de Bourgogne fait merveille ?;Un meursault;Un passetoutgrain;Un irancy;Un maranges rouge
 Vins;Expert;Avec du saumon fumé, quel champagne est un choix classique ?;Un blanc de blancs brut;Un demi-sec;Un doux;Un rouge de Bouzy
 Vins;Expert;Avec un dessert aux fruits secs, quel liquoreux jurassien de raisins passerillés est raffiné ?;Le vin de paille;Le poulsard;Le trousseau;Le crémant brut
 Vins;Expert;Avec un gibier à plumes comme le faisan, quel rouge de Bourgogne est un grand classique ?;Un chambertin;Un chablis;Un mâcon blanc;Un saint-véran
 Vins;Expert;Avec un kouglof, quel vin d'Alsace moelleux fait un bel accord ?;Un pinot gris vendanges tardives;Un sylvaner sec;Un pinot noir;Un crémant brut nature
+Vins;Expert;Avec un poisson en sauce au vin jaune, quel cépage du Jura est au cœur de l'accord ?;Le savagnin;Le trousseau;Le poulsard;Le gamay
+Vins;Expert;Avec un saucisson chaud à la lyonnaise, quel cru du Beaujolais est un bon choix ?;Un brouilly;Un sauternes;Un muscat;Un monbazillac
 Vins;Expert;Avec une daube de sanglier à la provençale, quel rouge du Vaucluse choisir ?;Un gigondas;Un muscadet;Un chablis;Un tavel
 Vins;Expert;Avec une moussaka, quel rouge grec est un accord régional classique ?;Un agiorgitiko de Némée;Un samos doux;Un retsina;Un assyrtiko
+Vins;Expert;Avec une pintade aux raisins, quel blanc légèrement doux de la Loire est un joli choix ?;Un vouvray demi-sec;Un muscadet;Un picpoul-de-pinet;Un fino
 Vins;Expert;Avec une tarte aux pommes, quelle bulle à base de mauzac et légèrement douce vient de Gaillac ?;Un gaillac méthode ancestrale;Un gaillac rouge de duras;Un fronton;Un madiran
 Vins;Expert;Avec une truite au bleu, quel blanc sec d'Alsace est un accord classique ?;Un riesling;Un banyuls;Un maury;Un rasteau
 Vins;Expert;Combien d'appellations de grands crus compte l'Alsace ?;Cinquante et une;Trente-trois;Soixante-huit;Vingt-cinq
@@ -319,11 +382,15 @@ Vins;Expert;Dans le poème médiéval « La Bataille des vins » d'Henri d'Andel
 Vins;Expert;Dans le roman de Romain Rolland, comment s'appelle le menuisier truculent et bon buveur de Clamecy ?;Colas Breugnon;Jean-Christophe;Pierre Luce;Aërt
 Vins;Expert;Dans quel département se situe le vignoble d'Irouléguy ?;Les Pyrénées-Atlantiques;Les Hautes-Pyrénées;L'Ariège;Les Landes
 Vins;Expert;Dans quel pays se trouve la grotte d'Areni-1, qui abritait un chai vieux d'environ 6 000 ans ?;Arménie;Iran;Grèce;Turquie
+Vins;Expert;Dans quel pays se trouve la région viticole de la Hunter Valley ?;L'Australie;La Nouvelle-Zélande;L'Afrique du Sud;Le Canada
+Vins;Expert;Dans quel pays se trouve la région viticole du Penedès ?;L'Espagne;Le Portugal;L'Italie;Le Chili
 Vins;Expert;Dans quel pays se trouve la vallée de la Bekaa, cœur d'un vignoble très ancien ?;Liban;Jordanie;Chypre;Maroc
 Vins;Expert;Dans quelle abbaye champenoise un célèbre moine cellérier, mort en 1715, officia-t-il ?;Hautvillers;Clairvaux;Saint-Remi de Reims;Orbais
 Vins;Expert;Dans quelle commune de Côte-d'Or se trouve le grand cru de la Romanée-Conti ?;Vosne-Romanée;Gevrey-Chambertin;Chambolle-Musigny;Nuits-Saint-Georges
+Vins;Expert;Dans quelle commune de la Côte de Beaune se trouve le premier cru « Les Rugiens » ?;Pommard;Volnay;Meursault;Santenay
 Vins;Expert;Dans quelle province canadienne se trouve la péninsule du Niagara, réputée pour son vin de glace ?;L'Ontario;Le Québec;La Colombie-Britannique;La Nouvelle-Écosse
 Vins;Expert;Dans quelle région autrichienne en terrasses, au bord du Danube, brillent riesling et grüner veltliner ?;La Wachau;Le Burgenland;La Styrie;Le Tyrol
+Vins;Expert;Dans quelle région d'Argentine se trouve Cafayate, célèbre pour son torrontés ?;Salta;Mendoza;La Patagonie;San Juan
 Vins;Expert;Dans quelle région d'Espagne, au climat continental, se trouve l'appellation Toro ?;La Castille-et-León;La Galice;La Catalogne;L'Andalousie
 Vins;Expert;Dans quelle région de Grèce se trouve l'appellation Naoussa, dédiée au xinomavro ?;La Macédoine;Le Péloponnèse;La Crète;L'Épire
 Vins;Expert;Dans quelle région viticole française se situe l'appellation Seyssel, au bord du Rhône ?;La Savoie;Le Beaujolais;La Provence;Le Berry
@@ -332,6 +399,7 @@ Vins;Expert;En combien de climats l'appellation Chablis Grand Cru est-elle tradi
 Vins;Expert;En quelle année furent reconnues les premières AOC viticoles françaises ?;1936;1919;1947;1958
 Vins;Expert;Lequel de ces châteaux de Margaux fut classé troisième cru en 1855 ?;Château Palmer;Château Brane-Cantenac;Château Lascombes;Château Rauzan-Ségla
 Vins;Expert;Lequel de ces cépages est typique des vins du Jura ?;Le poulsard;La négrette;Le nielluccio;Le picpoul
+Vins;Expert;Quel acide, présent dans les pommes vertes, diminue pendant la maturation du raisin ?;L'acide malique;L'acide citrique;L'acide acétique;L'acide butyrique
 Vins;Expert;Quel acteur tient le rôle principal du film « Les Vendanges de feu » (1995) ?;Keanu Reeves;Brad Pitt;Tom Cruise;Kevin Costner
 Vins;Expert;Quel agronome latin du Ier siècle rédigea un traité « De re rustica » détaillant la culture de la vigne ?;Columelle;Sénèque;Tite-Live;Juvénal
 Vins;Expert;Quel artiste a dessiné l'étiquette du Château Mouton Rothschild 1973, année de la promotion du domaine ?;Pablo Picasso;Salvador Dalí;Joan Miró;Marc Chagall
@@ -340,6 +408,7 @@ Vins;Expert;Quel avant-port de Bruges servait au Moyen Âge d'étape pour les vi
 Vins;Expert;Quel blanc du Rhône septentrional s'accorde classiquement avec des quenelles de brochet en sauce riche ?;Un condrieu;Un cornas;Un rasteau;Un tavel
 Vins;Expert;Quel botaniste de Montpellier contribua à identifier le phylloxéra en 1868 ?;Jules-Émile Planchon;Gaston Foëx;Ulysse Gayon;Jules Guyot
 Vins;Expert;Quel chimiste français a formulé l'équation globale de la fermentation alcoolique au début du XIXe siècle ?;Gay-Lussac;Mendeleïev;Faraday;Darwin
+Vins;Expert;Quel château de Saint-Julien, classé deuxième cru en 1855, se distingue par son portail au lion ?;Léoville Las Cases;Château Talbot;Château Beychevelle;Château Lagrange
 Vins;Expert;Quel cristal blanc ou rouge, parfois trouvé sous un bouchon, est un sel de l'acide tartrique ?;Le bitartrate de potassium;Le chlorure de sodium;Le sulfate de cuivre;Le carbonate de calcium pur
 Vins;Expert;Quel cru du Beaujolais est le plus septentrional ?;Saint-Amour;Brouilly;Régnié;Chiroubles
 Vins;Expert;Quel cépage blanc de Santorin donne des vins parfaits avec les poissons grillés ?;L'assyrtiko;Le xinomavro;L'agiorgitiko;La mavrodaphne
@@ -349,9 +418,14 @@ Vins;Expert;Quel cépage du Roussillon et du Languedoc est aussi appelé mazuelo
 Vins;Expert;Quel cépage, presque disparu de Bordeaux après le phylloxéra, est devenu l'emblème du Chili ?;La carménère;Le petit verdot;Le malbec;Le cinsault
 Vins;Expert;Quel est le seul château classé premier cru supérieur à Sauternes en 1855 ?;Château d'Yquem;Château Climens;Château Coutet;Château Guiraud
 Vins;Expert;Quel grand cru de Bourgogne est lié à Charlemagne, qui aurait possédé des vignes sur ce coteau ?;Corton-Charlemagne;Montrachet;Clos de Tart;Bonnes-Mares
+Vins;Expert;Quel grand cru monopole de Vosne-Romanée s'étend entre la Romanée-Conti et La Tâche ?;La Grande Rue;Richebourg;Échezeaux;La Romanée-Saint-Vivant
+Vins;Expert;Quel grand cru partage la commune de Chambolle avec une partie des Bonnes-Mares ?;Le Musigny;Les Amoureuses;La Tâche;Le Richebourg
 Vins;Expert;Quel instrument optique sert à estimer la richesse en sucre d'un grain de raisin ?;Le réfractomètre;L'alambic;Le pH-mètre;L'hygromètre
 Vins;Expert;Quel monopole de Savennières, exploité en biodynamie, possède sa propre appellation ?;La Coulée de Serrant;La Roche aux Moines;Le Clos de la Bergerie;Le Clos du Papillon
+Vins;Expert;Quel pape d'Avignon fit construire la résidence d'été de Châteauneuf au XIVe siècle ?;Jean XXII;Clément V;Grégoire XI;Urbain V
+Vins;Expert;Quel peintre a représenté « Les Vendanges à Arles. Misères humaines » en 1888 ?;Paul Gauguin;Émile Bernard;Paul Signac;Georges Seurat
 Vins;Expert;Quel peintre a réalisé « Famille de paysans dans un intérieur », au Louvre, où l'on voit du vin rouge ?;Louis Le Nain;Nicolas Poussin;Claude Lorrain;Charles Le Brun
+Vins;Expert;Quel peintre a réalisé « L'Absinthe », montrant une femme assise au café, vers 1876 ?;Edgar Degas;Toulouse-Lautrec;Auguste Renoir;Gustave Caillebotte
 Vins;Expert;Quel peintre espagnol a réalisé « La Vendange » (1786-1787), carton de tapisserie aussi appelé « L'Automne » ?;Francisco de Goya;Luis Meléndez;José de Ribera;Francisco de Zurbarán
 Vins;Expert;Quel peintre flamand a représenté Silène ivre, soutenu par satyres et bacchantes ?;Pierre Paul Rubens;Jan van Eyck;Hans Memling;Rogier van der Weyden
 Vins;Expert;Quel peintre français a réalisé « Le Déjeuner d'huîtres » (1735), où saute un bouchon de champagne ?;Jean-François de Troy;Antoine Watteau;Jean-Siméon Chardin;François Boucher
@@ -361,7 +435,9 @@ Vins;Expert;Quel poète chinois de la dynastie Tang est célèbre pour ses poèm
 Vins;Expert;Quel professeur bordelais est associé à la mise au point de la bouillie contre le mildiou ?;Alexis Millardet;Émile Peynaud;Louis Pasteur;Louis Vialla
 Vins;Expert;Quel rocher calcaire du Mâconnais domine les vignes de Pouilly-Fuissé ?;La roche de Solutré;La montagne de Reims;Le mont Brouilly;La montagne Sainte-Victoire
 Vins;Expert;Quel savant anglais décrivit en 1662 l'ajout de sucre pour rendre les vins mousseux ?;Christopher Merret;Isaac Newton;Robert Hooke;Edmond Halley
+Vins;Expert;Quel sucre, avec le glucose, est le principal sucre du raisin mûr ?;Le fructose;Le lactose;Le maltose;Le galactose
 Vins;Expert;Quel trouble de la vigne donne, dans une même grappe, de petites baies restant mal développées ?;Le millerandage;La véraison;Le débourrement;Le passerillage
+Vins;Expert;Quel type de petit ver du sol transmet le virus du court-noué de la vigne ?;Un nématode;Un lombric;Un ténia;Une sangsue
 Vins;Expert;Quel vin autrichien est un accord typique avec la Wiener Schnitzel ?;Un grüner veltliner;Un eiswein;Un porto;Un trockenbeerenauslese
 Vins;Expert;Quel vin de Campanie était l'un des plus réputés de la Rome antique ?;Le falerne;Le retsina;Le tokaj;Le marsala
 Vins;Expert;Quel vin doux de Catalogne du Nord, élevé longuement, accompagne un dessert au café ou aux noix ?;Un rivesaltes ambré;Un picpoul;Un muscadet;Un saumur blanc
@@ -376,6 +452,8 @@ Vins;Expert;Quelle appellation bordelaise abrite Petrus ?;Pomerol;Fronsac;Saint-
 Vins;Expert;Quelle carence, favorisée par un sol calcaire, fait jaunir les feuilles de vigne ?;La chlorose ferrique;L'oïdium;L'esca;L'eutypiose
 Vins;Expert;Quelle commune du Médoc abrite à la fois Château Latour et Château Lafite Rothschild ?;Pauillac;Margaux;Saint-Julien;Listrac-Médoc
 Vins;Expert;Quelle est la bouteille typique, d'une contenance de 62 cl, réservée au vin jaune ?;Le clavelin;La fillette;Le pot lyonnais;La flûte
+Vins;Expert;Quelle famille a acquis Château Lafite en 1868 ?;Les Rothschild;Les Pontac;Les Ségur;Les Mentzelopoulos
+Vins;Expert;Quelle famille bordelaise possédait Haut-Brion au XVIe siècle et au XVIIe siècle ?;Les Pontac;Les Rothschild;Les Lur-Saluces;Les Cruse
 Vins;Expert;Quelle famille de composés donne au sauvignon ses notes de buis et de fruit de la passion ?;Les thiols;Les tanins;Les anthocyanes;Les lactones
 Vins;Expert;Quelle famille de crus bordelais, hors du classement de 1855, réunit de nombreux châteaux du Médoc ?;Les crus bourgeois;Les clos monopoles;Les climats;Les lieux-dits grands crus
 Vins;Expert;Quelle famille de molécules donne au cabernet des notes de poivron vert ?;Les méthoxypyrazines;Les terpènes;Les thiols;Les lactones
@@ -385,9 +463,11 @@ Vins;Expert;Quelle molécule est responsable des notes poivrées de la syrah ?;L
 Vins;Expert;Quelle molécule, évoquant curry et noix, marque fortement le vin jaune ?;Le sotolon;Le linalol;La rotundone;Le gaïacol
 Vins;Expert;Quelle rivière, aux brumes propices à la pourriture noble, rejoint la Garonne près de Sauternes ?;Le Ciron;L'Isle;La Leyre;Le Dropt
 Vins;Expert;Quelle région de Géorgie est le principal foyer viticole du pays ?;La Kakhétie;La Svanétie;L'Adjarie;La Mingrélie
+Vins;Expert;Quelle région de Hongrie est surtout connue pour son vin rouge surnommé « sang de taureau » ?;Eger;Tokaj;Villány;Sopron
 Vins;Expert;Quelle société bachique, fondée en 1934, tient ses chapitres au château du Clos de Vougeot ?;La Confrérie des Chevaliers du Tastevin;La Jurade de Saint-Émilion;La Commanderie du Bontemps;La Confrérie Saint-Étienne
 Vins;Expert;Quelle substance issue de la fermentation malolactique évoque le beurre frais ?;Le diacétyle;L'acétaldéhyde;L'acide tartrique;Le glycérol
 Vins;Expert;Quelle vallée d'Argentine, au sud-ouest de Mendoza, est réputée pour ses vignobles d'altitude ?;La vallée d'Uco;La vallée du Maipo;La vallée de Colchagua;La vallée de Casablanca
+Vins;Expert;Quelle ville du Vaucluse fut le siège papal qui favorisa le vignoble de Châteauneuf ?;Avignon;Carpentras;Orange;Apt
 Vins;Expert;Quelle zone australienne est célèbre pour sa « terra rossa », une terre rouge sur calcaire ?;Coonawarra;Hunter Valley;Yarra Valley;Margaret River
 Vins;Expert;Quelle échelle germanique exprime la densité du moût et sa richesse en sucre ?;Le degré Oechsle;Le degré Kelvin;Le degré Baumé allemand;Le degré Richter
 Vins;Expert;Quels composés terpéniques contribuent beaucoup au caractère floral du muscat ?;Le linalol et le géraniol;La pyrazine et le diacétyle;La rotundone et le TCA;La vanilline et l'eugénol

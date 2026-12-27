@@ -91,6 +91,7 @@
   function finPassage(gain, texte) {
     const p = candidat();
     p.gain = gain;
+    p.bonnes = G.n;
     G.bilanPassage = texte;
     G.phase = 'passage';
     afficher();
@@ -101,9 +102,15 @@
       G.n = 0;
       return questionSuivante();
     }
-    const tri = [...G.players].sort((a, b) => b.gain - a.gain), g = tri[0];
-    victoire(g, `${G.players.length > 1 ? tri.map(p => `${p.name} : ${money(p.gain)}`).join(' · ') : `Vous repartez avec ${money(g.gain)}.`}`,
-      G.players.length > 1 ? `${g.name} l'emporte !` : g.gain ? `${money(g.gain)} !` : 'Repartir les mains vides');
+    // À gains égaux, le plus de bonnes réponses l'emporte ; au-delà, c'est une égalité.
+    const tri = [...G.players].sort((a, b) => b.gain - a.gain || b.bonnes - a.bonnes), g = tri[0];
+    const seul = G.players.length === 1;
+    const tete = tri.filter(p => p.gain === g.gain && p.bonnes === g.bonnes).map(p => p.name);
+    const departage = !seul && tete.length === 1 && tri[1].gain === g.gain;
+    G.classement = tri.map(p => p.name);
+    const detail = p => `${p.name} : ${money(p.gain)} (${p.bonnes} bonne${p.bonnes > 1 ? 's' : ''} réponse${p.bonnes > 1 ? 's' : ''})`;
+    victoire(g, seul ? `Vous repartez avec ${money(g.gain)}.` : `${tri.map(detail).join(' · ')}${departage ? '. À gains égaux, les bonnes réponses départagent.' : ''}`,
+      seul ? (g.gain ? `${money(g.gain)} !` : 'Repartir les mains vides') : null, tete.length > 1 ? tete : undefined);
   }
 
   /* ---------- Affichage ---------- */
@@ -125,9 +132,10 @@
       : `<div class="ami choix-ami"><p>Qui appelez-vous ?</p>${AMIS.map(([n, s], i) => `<button data-a="appel" data-v="${i}"><b>${n}</b><small>${s}</small></button>`).join('')}</div>`;
     vue('j-question', `<div class="million">
       <div class="m-jeu">
+        ${auTour(p, `${money(acquis(G.n))} en poche`)}
         <div class="jokers">${Object.keys(NOMS).map(k => `<button data-a="joker" data-v="${k}" class="${p.utilises.includes(k) ? 'use' : ''}" ${p.utilises.includes(k) || !joue ? 'disabled' : ''} aria-label="Joker ${NOMS[k]}" title="${NOMS[k]}">${PICTOS[k]}<small>${k === 'moitie' ? 'Moitié' : NOMS[k]}</small></button>`).join('')}</div>
         ${aide}
-        <section class="panel carte-q"><header class="qhead"><span>${G.players.length > 1 ? `${esc(p.name)} · ` : ''}Question ${Math.min(e === 'revele' && G.juste ? G.n : G.n + 1, 15)} · ${money(GAINS[Math.min(e === 'revele' && G.juste ? G.n - 1 : G.n, 14)])}</span><small>${esc(q.cat)}</small></header>
+        <section class="panel carte-q"><header class="qhead"><span>Question ${Math.min(e === 'revele' && G.juste ? G.n : G.n + 1, 15)} · ${money(GAINS[Math.min(e === 'revele' && G.juste ? G.n - 1 : G.n, 14)])}</span><small>${esc(q.cat)}</small></header>
           <p class="q">${esc(q.text)}</p>
           <div class="losanges">${q.choices.map((c, i) => `<button id="r${i}" data-a="choix" data-v="${i}" class="${classe(i)}" ${G.caches.includes(i) || !joue ? 'disabled' : ''}><b>${LETTRES[i]}</b><span>${G.caches.includes(i) ? '' : esc(c)}</span></button>`).join('')}</div>
         </section>

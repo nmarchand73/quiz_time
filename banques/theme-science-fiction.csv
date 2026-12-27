@@ -1,15 +1,21 @@
 ﻿theme;niveau;question;reponse;fausse1;fausse2;fausse3
 Science-Fiction;Débutant;Aux côtés du dessinateur Jack Kirby, qui « Temps X » a-t-elle interviewé en 1984 ?;Stan Lee;Bob Kane;Joe Shuster;Will Eisner
+Science-Fiction;Débutant;Comment appelle-t-on l'adaptation d'une planète pour la rendre habitable ?;La terraformation;La colonisation;La cryogénisation;La téléportation
+Science-Fiction;Débutant;Comment appelle-t-on la mise en sommeil par le froid des longs voyages spatiaux ?;L'hibernation cryogénique;La téléportation;La terraformation;La télépathie
 Science-Fiction;Débutant;Comment appelle-t-on un robot à l'apparence humaine ?;Un androïde;Un drone;Un golem;Un automate à vapeur
+Science-Fiction;Débutant;Comment appelle-t-on une société imaginaire cauchemardesque ?;Une dystopie;Une utopie;Une uchronie;Une épopée
 Science-Fiction;Débutant;Comment s'appelle l'héroïne aux pouvoirs télékinésiques de « Stranger Things » ?;Onze;Max;Nancy;Robin
 Science-Fiction;Débutant;Comment s'appelle l'électricienne japonaise héroïne de bande dessinée créée par Roger Leloup ?;Yoko Tsuno;Natacha;Comanche;Sibylline
 Science-Fiction;Débutant;Comment s'appelle la voiture parlante qui accompagne Michael Knight ?;KITT;HERBIE;R2;ARIA
+Science-Fiction;Débutant;Comment s'appelle le chien de Tintin qui marche sur la Lune ?;Milou;Idéfix;Rantanplan;Pluto
+Science-Fiction;Débutant;Comment s'appelle le médecin du vaisseau Enterprise dans la série d'origine ?;McCoy;Scott;Sulu;Chekov
 Science-Fiction;Débutant;Comment s'appelle le parc d'attractions peuplé d'androïdes dans la série de HBO lancée en 2016 ?;Westworld;Delos Land;Jurassic World;Tomorrowland
 Science-Fiction;Débutant;Comment s'appelle le savant excentrique ami de Marty McFly ?;Doc Brown;Professeur Farnsworth;Docteur Jones;Professeur Tournesol
 Science-Fiction;Débutant;Comment s'appelle le vaisseau du capitaine Kirk ?;L'Enterprise;Le Voyager;Le Galactica;Le Serenity
 Science-Fiction;Débutant;Comment s'appellent les petits êtres qui se multiplient s'ils sont mouillés dans un film de Joe Dante ?;Les Gremlins;Les Critters;Les Ewoks;Les Tribbles
 Science-Fiction;Débutant;Dans l'épisode « Question de temps » de « La Quatrième Dimension », quelle passion dévore Henry Bemis ?;La lecture;La pêche;La philatélie;Les échecs
 Science-Fiction;Débutant;Dans la franchise « Transformers », quel est le chef des Autobots ?;Optimus Prime;Mégatron;Bumblebee;Starscream
+Science-Fiction;Débutant;Dans la série coréenne « Squid Game », à quoi participent des joueurs endettés ?;Des jeux d'enfants mortels;Une course spatiale;Un concours de cuisine;Une chasse aux robots
 Science-Fiction;Débutant;Dans le jeu « Among Us », comment appelle-t-on le traître caché parmi l'équipage ?;L'Imposteur;Le Saboteur en chef;Le Mutant;Le Parasite
 Science-Fiction;Débutant;Dans le jeu « Portal », quel outil permet de relier deux surfaces entre elles ?;Le générateur de portails;Le pied-de-biche;Le pistolet à gravité;Le grappin laser
 Science-Fiction;Débutant;Dans le roman de Mary Shelley, comment se nomme le savant qui donne vie à une créature ?;Victor Frankenstein;Henry Jekyll;Docteur Moreau;Abraham Van Helsing
@@ -19,6 +25,7 @@ Science-Fiction;Débutant;Dans quel film une créature gluante et rouge englouti
 Science-Fiction;Débutant;Dans quel genre de décor évoluaient les présentateurs de « Temps X » ?;Un vaisseau spatial;Un château médiéval;Un sous-marin;Un laboratoire de chimie
 Science-Fiction;Débutant;Dans quel roman de George Orwell le Parti surveille-t-il les citoyens au moyen de télécrans ?;1984;La Ferme des animaux;Le Meilleur des mondes;Fahrenheit 451
 Science-Fiction;Débutant;Dans quel roman de Wells un savant nommé Griffin devient-il impossible à voir ?;L'Homme invisible;L'Île du docteur Moreau;Les Premiers Hommes dans la Lune;La Guerre dans les airs
+Science-Fiction;Débutant;Dans « 1984 », comment s'appelle le chef dont le visage est partout ?;Big Brother;Big Boss;Le Grand Timonier;Le Bienfaiteur
 Science-Fiction;Débutant;Dans « 2001 : l'Odyssée de l'espace », de quelle couleur est le mystérieux monolithe ?;Noir;Blanc;Doré;Argenté
 Science-Fiction;Débutant;Dans « Avatar », sur quelle lune vivent les Na'vi ?;Pandora;Europe;Endor;Titan
 Science-Fiction;Débutant;Dans « Cauchemar à 20000 pieds » (La Quatrième Dimension), où le passager aperçoit-il une créature ?;Sur l'aile de l'avion;Dans la soute à bagages;Dans le cockpit;Sous son siège
@@ -29,6 +36,7 @@ Science-Fiction;Débutant;Dans « E.T. l'extra-terrestre », que réclame avec i
 Science-Fiction;Débutant;Dans « Futurama », combien de temps environ le livreur Fry reste-t-il cryogénisé ?;1 000 ans;100 ans;500 ans;10 000 ans
 Science-Fiction;Débutant;Dans « Half-Life », quel est le nom du scientifique que l'on incarne ?;Gordon Freeman;Isaac Clarke;Adam Jensen;John Shepard
 Science-Fiction;Débutant;Dans « Independence Day », quel jour de fête nationale donne son titre au film ?;Le 4 juillet;Le 14 juillet;Le 11 novembre;Le 1er mai
+Science-Fiction;Débutant;Dans « K 2000 », de quelle couleur est la voiture KITT ?;Noire;Rouge;Blanche;Grise
 Science-Fiction;Débutant;Dans « La Guerre des mondes », sur quoi se déplacent les machines martiennes ?;Sur trois pieds;Sur des chenilles;Sur des roues;Sur des coussins d'air
 Science-Fiction;Débutant;Dans « La Planète des singes », quels primates forment la caste militaire ?;Les gorilles;Les chimpanzés;Les orangs-outans;Les babouins
 Science-Fiction;Débutant;Dans « Les Gardiens de la Galaxie », quel est le nom de l'arbre humanoïde ?;Groot;Rocket;Drax;Yondu
@@ -38,7 +46,9 @@ Science-Fiction;Débutant;Dans « Matrix », quelle couleur a la pilule qui rév
 Science-Fiction;Débutant;Dans « Men in Black », quel objet sert à effacer la mémoire des témoins ?;Le neuralyseur;Le tricordeur;Le sabre laser;Le pistolet à eau
 Science-Fiction;Débutant;Dans « Objectif Lune » et sa suite, qui conçoit la fusée à damier rouge et blanc ?;Le professeur Tournesol;Le professeur Mortimer;Le comte de Champignac;Le professeur Calys
 Science-Fiction;Débutant;Dans « Objectif Lune », dans quel pays imaginaire des Balkans la fusée est-elle construite ?;La Syldavie;La Bordurie;Le San Theodoros;Le Khemed
+Science-Fiction;Débutant;Dans « Portal », quelle friandise est promise au joueur, à tort ?;Un gâteau;Une glace;Un bonbon;Une tarte
 Science-Fiction;Débutant;Dans « Ratchet & Clank », qu'est Clank ?;Un petit robot;Un vaisseau parlant;Une arme vivante;Un extraterrestre félin
+Science-Fiction;Débutant;Dans « Retour vers le futur », en quelle année Marty est-il d'abord envoyé ?;1955;1945;1965;1975
 Science-Fiction;Débutant;Dans « Retour vers le futur », quelle voiture est transformée en machine à voyager dans le temps ?;Une DeLorean;Une Ford Mustang;Une Porsche 911;Une Aston Martin
 Science-Fiction;Débutant;Dans « Space Invaders », que doit faire le joueur ?;Abattre des envahisseurs qui descendent;Conduire une fusée dans un labyrinthe;Manger des pastilles;Empiler des blocs
 Science-Fiction;Débutant;Dans « Star Trek », quel officier aux oreilles pointues est originaire de Vulcain ?;Spock;Worf;Data;Sulu
@@ -60,6 +70,7 @@ Science-Fiction;Débutant;Quel chanteur a confié dans « Temps X » son admirat
 Science-Fiction;Débutant;Quel chasseur extraterrestre aux dreadlocks et au camouflage optique affronte Schwarzenegger ?;Le Predator;Le Xénomorphe;Le Cylon;Le Klingon
 Science-Fiction;Débutant;Quel chat robot venu du futur aide le jeune Nobita ?;Doraemon;Garfield;Pikachu;Happy
 Science-Fiction;Débutant;Quel cinéaste a présenté la reprise de « La Quatrième Dimension » lancée en 2019 ?;Jordan Peele;Spike Lee;M. Night Shyamalan;Guillermo del Toro
+Science-Fiction;Débutant;Quel est le nom du héros de « 1984 » de George Orwell ?;Winston Smith;Bernard Marx;Guy Montag;John Savage
 Science-Fiction;Débutant;Quel est le nom du héros en armure de la série de jeux « Halo » ?;Master Chief;Marcus Fenix;Commandant Shepard;Isaac Clarke
 Science-Fiction;Débutant;Quel extraterrestre poilu, amateur de chats à croquer, vit chez la famille Tanner ?;Alf;Mork;Stitch;Gizmo
 Science-Fiction;Débutant;Quel film de 1982 suit un programmeur aspiré à l'intérieur d'un ordinateur ?;Tron;WarGames;Videodrome;Starfighter
@@ -68,17 +79,21 @@ Science-Fiction;Débutant;Quel film français de Jacques Villeret et Louis de Fu
 Science-Fiction;Débutant;Quel genre était au cœur de « Temps X », à côté de la vulgarisation scientifique ?;La science-fiction;Le roman policier;Le western;La comédie musicale
 Science-Fiction;Débutant;Quel grand couturier avait conçu les combinaisons des présentateurs de « Temps X » ?;Thierry Mugler;Paco Rabanne;Pierre Cardin;André Courrèges
 Science-Fiction;Débutant;Quel héros de Disney est un « alien » bleu issu d'expériences génétiques, adopté par Lilo ?;Stitch;Groot;Sulley;Mike
+Science-Fiction;Débutant;Quel héros de Pierre Christin et Mézières voyage pour la cité de Galaxity ?;Valérian;Lone Sloane;Luc Orient;Dan Cooper
 Science-Fiction;Débutant;Quel héros de comics vient de la planète Krypton ?;Superman;Flash;Green Lantern;Aquaman
 Science-Fiction;Débutant;Quel héros pilote le robot géant Goldorak ?;Actarus;Albator;Alcor;Capitaine Flam
 Science-Fiction;Débutant;Quel jeu de stratégie spatiale de Blizzard oppose Terrans, Zergs et Protoss ?;StarCraft;Warcraft;Homeworld;Command & Conquer
 Science-Fiction;Débutant;Quel jeu vidéo de 1972, l'un des premiers succès d'Atari, simule un tennis de table ?;Pong;Asteroids;Breakout;Computer Space
 Science-Fiction;Débutant;Quel jeune garçon de 13 ans, futur romancier, est apparu dans « Temps X » en 1979 ?;Frédéric Beigbeder;Bernard Werber;Michel Houellebecq;Maxime Chattam
+Science-Fiction;Débutant;Quel lien de parenté unissait les deux animateurs vedettes de « Temps X » ?;Ils étaient frères jumeaux;Ils étaient cousins;Ils étaient père et fils;Ils étaient beaux-frères
 Science-Fiction;Débutant;Quel manga de Hiroya Oku oblige des morts à chasser des extraterrestres sur ordre d'une sphère noire ?;Gantz;Parasite;Blame!;Terra Formars
 Science-Fiction;Débutant;Quel musicien est venu parler de musique électronique dans « Temps X » en 1979 ?;Jean-Michel Jarre;Vangelis;Klaus Schulze;Giorgio Moroder
+Science-Fiction;Débutant;Quel personnage de « Matrix » est joué par Carrie-Anne Moss ?;Trinity;Niobe;Switch;L'Oracle
 Science-Fiction;Débutant;Quel petit robot au grand cœur est le héros d'un manga d'Osamu Tezuka ?;Astro Boy;Doraemon;Mazinger Z;Gunnm
 Science-Fiction;Débutant;Quel recueil de nouvelles raconte la colonisation de Mars par les Terriens ?;Les Chroniques martiennes;L'Homme illustré;Les Pommes d'or du soleil;Le Pays d'octobre
 Science-Fiction;Débutant;Quel roman d'Aldous Huxley imagine une société où les humains sont conçus en flacons ?;Le Meilleur des mondes;Nous autres;La Servante écarlate;L'Île du docteur Moreau
 Science-Fiction;Débutant;Quel roman de Douglas Adams affirme que la réponse à la grande question sur la vie est 42 ?;Le Guide du voyageur galactique;Les Annales du Disque-monde;Abattoir 5;Les Chroniques martiennes
+Science-Fiction;Débutant;Quel romancier a écrit « L'Île mystérieuse », où reparaît le capitaine Nemo ?;Jules Verne;H. G. Wells;Alexandre Dumas;Gaston Leroux
 Science-Fiction;Débutant;Quel romancier britannique est l'auteur de « La Guerre des mondes » ?;H. G. Wells;Arthur C. Clarke;Aldous Huxley;Arthur Conan Doyle
 Science-Fiction;Débutant;Quel réalisateur a signé « Avatar » ?;James Cameron;Peter Jackson;Ridley Scott;Roland Emmerich
 Science-Fiction;Débutant;Quel sigle français désigne un engin volant que l'on n'a pas pu identifier ?;OVNI;SETI;ESA;CNES
@@ -96,6 +111,7 @@ Science-Fiction;Débutant;Quelle planète est le décor habituel des invasions d
 Science-Fiction;Débutant;Quelle série met en scène le savant alcoolique Rick et son petit-fils ?;Rick et Morty;Futurama;Solar Opposites;Final Space
 Science-Fiction;Débutant;Quelle série « Temps X » a-t-elle rediffusée à partir de 1983, avec un épisode jusque-là inédit ?;Le Prisonnier;Destination danger;Amicalement vôtre;Chapeau melon et bottes de cuir
 Science-Fiction;Débutant;Quelle tenue portaient les animateurs de « Temps X » à l'antenne ?;Des combinaisons futuristes;Des blouses de laboratoire;Des smokings blancs;Des armures de chevalier
+Science-Fiction;Débutant;Quelle vitesse, en miles à l'heure, la DeLorean doit-elle atteindre ?;88;66;100;121
 Science-Fiction;Débutant;Quelles créatures blindées de « Doctor Who » hurlent « Exterminer ! » ?;Les Daleks;Les Cybermen;Les Sontariens;Les Oods
 Science-Fiction;Débutant;Quels agents enquêtent sur le paranormal dans « X-Files » ?;Mulder et Scully;Booth et Brennan;Starsky et Hutch;Bishop et Dunham
 Science-Fiction;Débutant;Quels animaux gigantesques vivent sous le sable de la planète de « Dune » ?;Des vers des sables;Des scorpions géants;Des taupes blindées;Des serpents volants
@@ -111,16 +127,26 @@ Science-Fiction;Débutant;Qui a écrit « La Servante écarlate » ?;Margaret At
 Science-Fiction;Débutant;Qui a écrit « Vingt mille lieues sous les mers » ?;Jules Verne;H. G. Wells;Victor Hugo;Alexandre Dumas
 Science-Fiction;Débutant;Qui est l'auteur de « La Nuit des temps », roman se déroulant en Antarctique ?;René Barjavel;Pierre Boulle;Michel Jeury;Jacques Spitz
 Science-Fiction;Débutant;Qui est l'auteur du cycle romanesque « Dune » ?;Frank Herbert;Isaac Asimov;Robert A. Heinlein;Philip José Farmer
+Science-Fiction;Débutant;Qui est le capitaine qui accompagne Tintin vers la Lune ?;Haddock;Nemo;Flam;Francis Blake
+Science-Fiction;Débutant;Qui incarne Korben Dallas dans « Le Cinquième Élément » ?;Bruce Willis;Jean Reno;Gary Oldman;Nicolas Cage
+Science-Fiction;Débutant;Qui incarne Morpheus dans le premier « Matrix » ?;Laurence Fishburne;Samuel L. Jackson;Morgan Freeman;Forest Whitaker
+Science-Fiction;Débutant;Qui incarne le capitaine Kirk dans la série d'origine ?;William Shatner;Leonard Nimoy;DeForest Kelley;Patrick Stewart
 Science-Fiction;Débutant;Qui interprète l'astronaute Cooper dans « Interstellar » ?;Matthew McConaughey;Matt Damon;Brad Pitt;Ryan Gosling
 Science-Fiction;Débutant;Qui joue le robot tueur venu du futur dans « Terminator » ?;Arnold Schwarzenegger;Sylvester Stallone;Dolph Lundgren;Jean-Claude Van Damme
 Science-Fiction;Débutant;Sur quelle chaîne de télévision l'émission « Temps X » était-elle diffusée ?;TF1;Antenne 2;FR3;Canal+
 Science-Fiction;Débutant;Sur quelle planète désertique se déroule l'essentiel de « Dune » ?;Arrakis;Caladan;Tatooine;Giedi Prime
 Science-Fiction;Débutant;À quel rythme « Temps X » était-elle principalement diffusée ?;Chaque semaine;Chaque jour;Une fois par trimestre;Une fois par an
+Science-Fiction;Débutant;À quelques jours d'intervalle, de quelle maladie les Bogdanoff sont-ils morts ?;Le Covid-19;La grippe aviaire;Le paludisme;La tuberculose
 Science-Fiction;Confirmé;Après la reprise de 1983, combien de temps durait un numéro de « Temps X » ?;60 minutes;15 minutes;26 minutes;120 minutes
+Science-Fiction;Confirmé;Avec quel philosophe les Bogdanoff ont-ils publié « Dieu et la science » en 1991 ?;Jean Guitton;Michel Serres;André Comte-Sponville;Edgar Morin
 Science-Fiction;Confirmé;Chez Stanislas Lem, quelle est la nature de l'entité qui couvre la planète Solaris ?;Un océan vivant;Une forêt pensante;Un réseau de cristaux;Un nuage d'insectes
 Science-Fiction;Confirmé;Chez quel éditeur de comics new-yorkais les caméras de « Temps X » se sont-elles rendues en 1984 ?;Marvel;Dark Horse;Image Comics;Archie Comics
+Science-Fiction;Confirmé;Comment appelle-t-on la sphère géante captant toute l'énergie d'une étoile ?;Une sphère de Dyson;Un anneau de Bishop;Un cylindre de Tipler;Un nuage de Oort
+Science-Fiction;Confirmé;Comment appelle-t-on un récit où l'Histoire a suivi un autre cours ?;Une uchronie;Une dystopie;Une utopie;Une anticipation
 Science-Fiction;Confirmé;Comment s'appelle l'héroïne cyborg de « Ghost in the Shell » ?;Motoko Kusanagi;Gally;Rei Ayanami;Faye Valentine
 Science-Fiction;Confirmé;Comment s'appelle l'inquiétante poupée parlante de « La Poupée vivante », dans « La Quatrième Dimension » ?;Talky Tina;Chatty Cathy;Dolly Dee;Betsy Wetsy
+Science-Fiction;Confirmé;Comment s'appelle l'ordre de femmes aux pouvoirs mentaux dans « Dune » ?;Le Bene Gesserit;Le Bene Tleilax;Les Mentats;Les Sardaukars
+Science-Fiction;Confirmé;Comment s'appelle la drogue de bonheur du « Meilleur des mondes » ?;Le soma;Le mélange;La substance M;Le nuke
 Science-Fiction;Confirmé;Comment s'appelle la langue officielle destinée à réduire la pensée dans « 1984 » ?;La novlangue;Le nadsat;Le babélien;L'espéranto
 Science-Fiction;Confirmé;Comment s'appelle la lune forestière des Ewoks ?;Endor;Dagobah;Kashyyyk;Yavin
 Science-Fiction;Confirmé;Comment s'appelle la lune où l'équipage du Nostromo découvre les œufs ?;LV-426;LV-223;Fiorina 161;Zeta Reticuli IV
@@ -129,16 +155,21 @@ Science-Fiction;Confirmé;Comment s'appelle le réseau d'intelligence artificiel
 Science-Fiction;Confirmé;Comment s'appelle le vaisseau du Capitaine Flam dans la version française du dessin animé ?;Le Cyberlabe;L'Atlantis;L'Odysseus;Le Galaxy Express
 Science-Fiction;Confirmé;Comment s'appellent les géants souterrains cannibales de « La Machine à explorer le temps » ?;Les Morlocks;Les Éloïs;Les Trolls;Les Sélénites
 Science-Fiction;Confirmé;Comment se nommait le robot de bord qui apparaissait dans « Temps X » ?;Themix;Nono;Twiki;Métal Mickey
+Science-Fiction;Confirmé;Comment se nomme la planète d'origine des Atréides ?;Caladan;Giedi Prime;Salusa Secundus;Ix
 Science-Fiction;Confirmé;Dans Star Trek, quelle salle simule des environnements réalistes ?;L'holodeck;Le téléporteur;La salle Jefferies;Le pont Ten Forward
 Science-Fiction;Confirmé;Dans l'épisode « Les Envahisseurs » de « La Quatrième Dimension », qu'est-ce qui est presque totalement absent ?;Les dialogues;La musique;Les accessoires;La narration
 Science-Fiction;Confirmé;Dans la série « Fallout », comment nomme-t-on les refuges antiatomiques construits par Vault-Tec ?;Les Abris;Les Bastions;Les Dômes;Les Arches
 Science-Fiction;Confirmé;Dans le manga « Planetes », quel est le métier des héros ?;Éboueurs de l'espace;Mineurs lunaires;Pilotes de chasse;Terraformeurs de Mars
+Science-Fiction;Confirmé;Dans quel département les jumeaux Bogdanoff sont-ils nés ?;Le Gers;Le Lot;Le Tarn;L'Ariège
 Science-Fiction;Confirmé;Dans quel film de Paul Verhoeven un policier mort est-il transformé en cyborg ?;RoboCop;Total Recall;Starship Troopers;Universal Soldier
 Science-Fiction;Confirmé;Dans quel roman de Neal Stephenson le terme « métavers » apparaît-il ?;Le Samouraï virtuel;L'Âge de diamant;Cryptonomicon;Seveneves
+Science-Fiction;Confirmé;Dans quelle discipline Grichka Bogdanoff a-t-il obtenu un doctorat en 1999 ?;Les mathématiques;La biologie;La philosophie;L'astronomie
+Science-Fiction;Confirmé;Dans quelle discipline Igor Bogdanoff a-t-il obtenu un doctorat en 2002 ?;La physique;La chimie;La médecine;L'histoire
 Science-Fiction;Confirmé;Dans quelle pièce de Karel Čapek, publiée en 1920, apparaît le mot « robot » ?;R.U.R.;La Guerre des salamandres;L'Affaire Makropoulos;La Fabrique d'absolu
 Science-Fiction;Confirmé;Dans quelle ville allemande fictive se déroule la série « Dark » ?;Winden;Neustadt;Grünwald;Falkenberg
 Science-Fiction;Confirmé;Dans « Abattoir 5 » de Kurt Vonnegut, le héros assiste au bombardement de quelle ville ?;Dresde;Hambourg;Coventry;Cologne
 Science-Fiction;Confirmé;Dans « Akira », dans quelle mégapole reconstruite se déroule l'histoire ?;Neo-Tokyo;Neo-Osaka;New Kyoto;Zalem
+Science-Fiction;Confirmé;Dans « Alien », sous quelle forme la créature s'agrippe-t-elle d'abord au visage ?;Le facehugger;Le chestburster;La reine;Le néomorphe
 Science-Fiction;Confirmé;Dans « Alien, le huitième passager », quel est le nom du vaisseau ?;Le Nostromo;Le Sulaco;Le Prometheus;L'Event Horizon
 Science-Fiction;Confirmé;Dans « Au-delà du réel », que prétend contrôler la voix du générique ?;Votre téléviseur;Vos pensées;Le temps qui passe;L'électricité de la ville
 Science-Fiction;Confirmé;Dans « Avatar », quel arbre sacré géant abrite le clan des Omatikaya ?;L'Arbre-Maison;L'Arbre de Vie;L'Yggdrasil;Le Grand Saule
@@ -148,14 +179,19 @@ Science-Fiction;Confirmé;Dans « Code Quantum », que fait le docteur Sam Becke
 Science-Fiction;Confirmé;Dans « De la Terre à la Lune », comment est propulsé l'engin vers notre satellite ?;Par un canon géant;Par une fusée à étages;Par un ballon à gaz;Par une fronde magnétique
 Science-Fiction;Confirmé;Dans « Dead Space », quel ingénieur affronte les Nécromorphes ?;Isaac Clarke;Gordon Freeman;Marcus Fenix;Arthur Bradley
 Science-Fiction;Confirmé;Dans « Deus Ex: Human Revolution », quel est le nom du héros augmenté ?;Adam Jensen;JC Denton;Gordon Freeman;David Sarif
+Science-Fiction;Confirmé;Dans « Doctor Who », comment s'appelle le processus qui change l'apparence du Docteur ?;La régénération;La réincarnation;La métamorphose;Le clonage
 Science-Fiction;Confirmé;Dans « Dune », comment s'appelle le peuple du désert qui chevauche les vers géants ?;Les Fremen;Les Sardaukar;Les Bene Gesserit;Les Tleilaxu
 Science-Fiction;Confirmé;Dans « Dune », quelle famille rivale des Atréides est dirigée par un baron cruel ?;Les Harkonnen;Les Corrino;Les Ordos;Les Vernius
+Science-Fiction;Confirmé;Dans « Dune », quelle organisation a besoin de l'Épice pour guider les vaisseaux ?;La Guilde spatiale;Le Bene Gesserit;Le Landsraad;La CHOM
+Science-Fiction;Confirmé;Dans « Edge of Tomorrow », que vit sans cesse le héros joué par Tom Cruise ?;La même journée de combat;Le même vol spatial;Sa propre naissance;Le même procès
 Science-Fiction;Confirmé;Dans « Evangelion », comment nomme-t-on les mystérieux ennemis qui attaquent l'humanité ?;Les Anges;Les Démons;Les Titans;Les Spectres
 Science-Fiction;Confirmé;Dans « Ex Machina », comment s'appelle l'androïde évaluée par le jeune programmeur ?;Ava;Samantha;Eve;Joi
 Science-Fiction;Confirmé;Dans « Fahrenheit 451 », quel est le nom du pompier héros ?;Guy Montag;Winston Smith;Bernard Marx;Rick Deckard
 Science-Fiction;Confirmé;Dans « Fondation », quelle planète-ville est la capitale de l'Empire galactique ?;Trantor;Terminus;Coruscant;Gaia
 Science-Fiction;Confirmé;Dans « For All Mankind », quel pays pose en premier un homme sur la Lune ?;L'Union soviétique;La Chine;La France;Le Japon
 Science-Fiction;Confirmé;Dans « Futurama », pour quelle tâche le robot Bender a-t-il été conçu ?;Plier des poutres métalliques;Souder des fusées;Servir au bar;Garder des banques
+Science-Fiction;Confirmé;Dans « Her » de Spike Jonze, quelle actrice prête sa voix au système Samantha ?;Scarlett Johansson;Amy Adams;Rooney Mara;Olivia Wilde
+Science-Fiction;Confirmé;Dans « Heroes », que sait faire le Japonais Hiro Nakamura ?;Maîtriser le temps et l'espace;Lire les pensées;Voler;Se régénérer
 Science-Fiction;Confirmé;Dans « Interstellar », quel nom porte le robot articulé à l'humour réglable qui suit Cooper ?;TARS;HAL-9;GERTY;KIPP-2
 Science-Fiction;Confirmé;Dans « L'Armée des douze singes », quel acteur est envoyé dans le passé pour enquêter sur un virus ?;Bruce Willis;Kurt Russell;Mel Gibson;Johnny Depp
 Science-Fiction;Confirmé;Dans « La Jetée » de Chris Marker, avec quel matériau le récit est-il presque entièrement composé ?;Des photographies fixes;Des dessins animés;Des ombres chinoises;Des marionnettes
@@ -165,6 +201,7 @@ Science-Fiction;Confirmé;Dans « Le Guide du voyageur galactique », quel robot
 Science-Fiction;Confirmé;Dans « Le Jour où la Terre s'arrêta » (1951), comment s'appelle le robot géant ?;Gort;Robby;Maria;Tobor
 Science-Fiction;Confirmé;Dans « Le Maître du Haut Château », quelle guerre a été gagnée par l'Axe ?;La Seconde Guerre mondiale;La Première Guerre mondiale;La guerre de Sécession;La guerre froide
 Science-Fiction;Confirmé;Dans « Le Prisonnier », quel numéro désigne le héros retenu au Village ?;Le Numéro 6;Le Numéro 1;Le Numéro 2;Le Numéro 13
+Science-Fiction;Confirmé;Dans « Les 100 », d'où viennent les jeunes renvoyés sur Terre ?;D'une station spatiale;D'une base lunaire;D'un abri sous-marin;D'une colonie martienne
 Science-Fiction;Confirmé;Dans « Les Envahisseurs », quelle particularité physique trahit souvent les extraterrestres ?;Un auriculaire raide;Une pupille verticale;Des oreilles pointues;Une absence de nombril
 Science-Fiction;Confirmé;Dans « Les Fils de l'homme », quel fléau frappe l'humanité ?;La stérilité;La cécité;L'amnésie;L'insomnie
 Science-Fiction;Confirmé;Dans « Mass Effect », comment s'appellent les machines anciennes qui exterminent les civilisations ?;Les Moissonneurs;Les Geths;Les Récolteurs;Les Faucheurs solaires
@@ -176,18 +213,28 @@ Science-Fiction;Confirmé;Dans « Rencontres du troisième type », quel cinéas
 Science-Fiction;Confirmé;Dans « Sense8 », combien de personnes sont mentalement connectées ?;Huit;Six;Douze;Cinq
 Science-Fiction;Confirmé;Dans « Silo », où vit la population survivante ?;Dans une structure souterraine géante;Sur une station orbitale;Sous un dôme marin;Dans un vaisseau générationnel
 Science-Fiction;Confirmé;Dans « Soleil vert », de quoi sont secrètement faites les tablettes nourricières ?;De cadavres humains;D'algues génétiquement modifiées;D'insectes broyés;De plancton
+Science-Fiction;Confirmé;Dans « Star Trek », quel peuple aux grandes oreilles aime le profit ?;Les Ferengis;Les Romuliens;Les Cardassiens;Les Bajorans
 Science-Fiction;Confirmé;Dans « Stargate SG-1 », quel anneau permet de voyager entre les planètes ?;La Porte des étoiles;Le Stargazer;Le Vortex noir;La Boucle
+Science-Fiction;Confirmé;Dans « Stargate SG-1 », quels parasites se prétendent des dieux ?;Les Goa'uld;Les Wraiths;Les Cylons;Les Vorlons
 Science-Fiction;Confirmé;Dans « Starship Troopers », d'où viennent les insectes géants ennemis ?;De la planète Klendathu;De la planète Zerus;De la planète LV-426;De la planète Arrakis
+Science-Fiction;Confirmé;Dans « The Expanse », comment appelle-t-on les habitants de la ceinture d'astéroïdes ?;Les Ceinturiens;Les Martiens;Les Exilés;Les Nomades
+Science-Fiction;Confirmé;Dans « X-Files », quel surnom porte le mystérieux fumeur ?;L'Homme à la cigarette;Gorge profonde;Le Marchand de sable;L'Homme au cigare
 Science-Fiction;Confirmé;En 1983, dans quel studio d'effets spéciaux de San Francisco « Temps X » a-t-elle tourné un reportage ?;Industrial Light & Magic;Digital Domain;Weta Workshop;Pixar
 Science-Fiction;Confirmé;En 1985, chez quel éditeur de comics « Temps X » a-t-elle fait un reportage à Los Angeles, avec Frank Miller ?;DC Comics;Marvel;Dark Horse;Charlton
+Science-Fiction;Confirmé;En quelle année débute la série « Battlestar Galactica » relancée par Ronald D. Moore ?;2004;1999;2008;2012
+Science-Fiction;Confirmé;En quelle année les frères Bogdanoff sont-ils nés ?;1949;1939;1955;1960
 Science-Fiction;Confirmé;Parmi ces séries, laquelle figurait dans les diffusions de « Temps X » ?;Galactica;Babylon 5;Buck Rogers;Farscape
 Science-Fiction;Confirmé;Quel acteur de « Star Trek » « Temps X » a-t-elle interviewé à Paris en 1984 ?;Leonard Nimoy;William Shatner;DeForest Kelley;George Takei
 Science-Fiction;Confirmé;Quel acteur est le héros piégé dans une émission de télé-réalité dans « The Truman Show » ?;Jim Carrey;Robin Williams;Adam Sandler;Ben Stiller
+Science-Fiction;Confirmé;Quel acteur incarne Fox Mulder ?;David Duchovny;Robert Patrick;Mitch Pileggi;Kyle MacLachlan
 Science-Fiction;Confirmé;Quel acteur incarne le héros de « L'Homme qui valait trois milliards » ?;Lee Majors;David Hasselhoff;Bill Bixby;Robert Conrad
+Science-Fiction;Confirmé;Quel acteur incarne le onzième Docteur de « Doctor Who » ?;Matt Smith;David Tennant;Peter Capaldi;Christopher Eccleston
 Science-Fiction;Confirmé;Quel acteur joue le passager angoissé de « Cauchemar à 20000 pieds » dans la série de 1959 ?;William Shatner;Charles Bronson;Robert Redford;Dennis Hopper
+Science-Fiction;Confirmé;Quel agent, joué par Hugo Weaving, traque Neo ?;Smith;Brown;Jones;Johnson
 Science-Fiction;Confirmé;Quel auteur a créé le manga « Ghost in the Shell » ?;Masamune Shirow;Mamoru Oshii;Tsutomu Nihei;Yukito Kishiro
 Science-Fiction;Confirmé;Quel auteur a publié « Ubik », où la réalité se dégrade autour de Joe Chip ?;Philip K. Dick;J. G. Ballard;Christopher Priest;Norman Spinrad
 Science-Fiction;Confirmé;Quel auteur a signé « La Trilogie Nikopol » ?;Enki Bilal;François Schuiten;Juan Giménez;Régis Loisel
+Science-Fiction;Confirmé;Quel auteur a écrit « Spin », où la Terre est entourée d'une barrière mystérieuse ?;Robert Charles Wilson;Greg Egan;Peter Watts;Vernor Vinge
 Science-Fiction;Confirmé;Quel auteur américain a écrit « La Stratégie Ender » ?;Orson Scott Card;Joe Haldeman;David Brin;John Scalzi
 Science-Fiction;Confirmé;Quel auteur belge a créé « Blake et Mortimer » ?;Edgar P. Jacobs;Bob de Moor;Jacques Martin;Willy Vandersteen
 Science-Fiction;Confirmé;Quel auteur britannique a imaginé des plantes marcheuses dans « Le Jour des triffides » ?;John Wyndham;J. G. Ballard;John Christopher;Brian Aldiss
@@ -211,10 +258,12 @@ Science-Fiction;Confirmé;Quel est le nom du vaisseau du capitaine Han Solo, qui
 Science-Fiction;Confirmé;Quel est le titre du roman de Dan Simmons où des pèlerins affrontent le Gritche ?;Hypérion;Ilium;Olympos;Terreur
 Science-Fiction;Confirmé;Quel film d'Alfonso Cuarón montre Sandra Bullock dérivant après la destruction de sa navette ?;Gravity;Ad Astra;Passengers;Sunshine
 Science-Fiction;Confirmé;Quel film de 1997 imagine une société où l'ADN détermine le destin de chacun ?;Bienvenue à Gattaca;The Island;Equilibrium;Dark City
+Science-Fiction;Confirmé;Quel film de Christopher Nolan, sorti en 2020, joue avec l'inversion du temps ?;Tenet;Memento;Interstellar;Insomnia
 Science-Fiction;Confirmé;Quel film de George Miller lance un ancien policier sur des routes désertiques en pénurie ?;Mad Max;Le Livre d'Eli;Waterworld;Postman
 Science-Fiction;Confirmé;Quel film de Neill Blomkamp parque des extraterrestres dans un camp près de Johannesburg ?;District 9;Elysium;Chappie;Monsters
 Science-Fiction;Confirmé;Quel film de Spielberg voit Tom Cruise arrêter les criminels avant qu'ils n'agissent ?;Minority Report;La Guerre des mondes;A.I. Intelligence artificielle;Oblivion
 Science-Fiction;Confirmé;Quel film de Verhoeven envoie sur Mars un ouvrier à la mémoire truquée ?;Total Recall;Running Man;Predator;À l'aube du sixième jour
+Science-Fiction;Confirmé;Quel film français de 1995 montre un savant volant les rêves d'enfants ?;La Cité des enfants perdus;Delicatessen;Immortel;Peut-être
 Science-Fiction;Confirmé;Quel film muet de Fritz Lang montre une cité divisée et une femme-robot ?;Metropolis;M le maudit;Nosferatu;La Femme sur la Lune
 Science-Fiction;Confirmé;Quel futur animateur de télévision a signé pour « Temps X » un reportage sur les bruits ?;Christophe Dechavanne;Michel Drucker;Patrick Sabatier;Philippe Gildas
 Science-Fiction;Confirmé;Quel héros spatial a été créé par Philippe Druillet ?;Lone Sloane;Blueberry;Luc Orient;Vuzz
@@ -229,6 +278,7 @@ Science-Fiction;Confirmé;Quel mot précède « alerte dans l'espace » dans le 
 Science-Fiction;Confirmé;Quel nom portait le magazine mensuel qui a remplacé « Temps X » en 1982 ?;2002 l'Odyssée du futur;Futur's;Rayons X;Science X
 Science-Fiction;Confirmé;Quel nom porte l'ordinateur central qui dialogue avec l'équipage dans « Alien » ?;Maman;Papa;Hal;Jarvis
 Science-Fiction;Confirmé;Quel nom porte l'ordinateur de bord du Discovery dans « 2001 » ?;HAL 9000;MU/TH/UR;GERTY;Skynet
+Science-Fiction;Confirmé;Quel paradoxe temporel imagine un voyageur qui empêche sa propre naissance ?;Le paradoxe du grand-père;Le paradoxe de Fermi;Le paradoxe des jumeaux;Le paradoxe d'Olbers
 Science-Fiction;Confirmé;Quel peuple bureaucrate du « Guide du voyageur galactique » détruit la Terre pour une voie express ?;Les Vogons;Les Magrathéens;Les Krikkiters;Les Golgafrinchiens
 Science-Fiction;Confirmé;Quel peuple paisible et fragile vit à la surface en l'an 802 701, dans un célèbre roman de voyage temporel ?;Les Éloïs;Les Morlocks;Les Sélénites;Les Houyhnhnms
 Science-Fiction;Confirmé;Quel pionnier du cinéma a tourné « Le Voyage dans la Lune » en 1902 ?;Georges Méliès;Louis Lumière;Alice Guy;Max Linder
@@ -237,25 +287,33 @@ Science-Fiction;Confirmé;Quel robot policier de « Robocop » est le concurrent
 Science-Fiction;Confirmé;Quel roman d'Andy Weir raconte la survie d'un astronaute abandonné sur Mars ?;Seul sur Mars;Projet Dernière Chance;Artemis;Aurora
 Science-Fiction;Confirmé;Quel roman d'Ernest Cline plonge ses joueurs dans un univers virtuel appelé l'OASIS ?;Player One;Armada;Otherland;Daemon
 Science-Fiction;Confirmé;Quel roman de Daniel Keyes suit un homme simple d'esprit et une souris de laboratoire ?;Des fleurs pour Algernon;Des souris et des hommes;Les Plus qu'humains;L'Homme programmé
+Science-Fiction;Confirmé;Quel roman de H. G. Wells met en scène un savant fabriquant des hommes-bêtes ?;L'Île du docteur Moreau;La Guerre dans les airs;Quand le dormeur s'éveillera;La Nourriture des dieux
 Science-Fiction;Confirmé;Quel roman de Philip K. Dick a inspiré le film « Blade Runner » ?;Les androïdes rêvent-ils de moutons électriques ?;Ubik;Le Maître du Haut Château;Substance mort
 Science-Fiction;Confirmé;Quel roman de Robert A. Heinlein met en scène une infanterie combattant des arachnides ?;Étoiles, garde-à-vous !;La Guerre éternelle;Révolte sur la Lune;En terre étrangère
 Science-Fiction;Confirmé;Quel romancier américain fut invité dans « Temps X » en 1979 pour aider à définir la science-fiction ?;Norman Spinrad;Harlan Ellison;Robert Silverberg;Robert Sheckley
 Science-Fiction;Confirmé;Quel réalisateur a tourné un des segments du film « La Quatrième Dimension » sorti en 1983 ?;Steven Spielberg;Ridley Scott;James Cameron;David Cronenberg
 Science-Fiction;Confirmé;Quel réalisateur a été interviewé dans « Temps X » à propos de ses films « Dark Star » et « Fog » ?;John Carpenter;George Romero;Wes Craven;Tobe Hooper
 Science-Fiction;Confirmé;Quel réalisateur du film « Star Trek » de 1979 a été interrogé dans « Temps X » ?;Robert Wise;Nicholas Meyer;Irvin Kershner;Richard Fleischer
+Science-Fiction;Confirmé;Quel savant mégalomane, ancien camarade du comte de Champignac, affronte Spirou et Fantasio ?;Zorglub;Olrik;Zantafio;Axel Borg
 Science-Fiction;Confirmé;Quel site, célèbre pour ses pierres qui se déplacent seules, a été exploré par « Temps X » ?;La Vallée de la Mort;Le Grand Canyon;Monument Valley;La vallée de Yosemite
+Science-Fiction;Confirmé;Quel studio a créé la série de jeux « Mass Effect » ?;BioWare;Bethesda;Obsidian;Bungie
+Science-Fiction;Confirmé;Quel studio a développé le premier « Halo » ?;Bungie;343 Industries;Epic Games;id Software
 Science-Fiction;Confirmé;Quel studio polonais a développé « Cyberpunk 2077 » ?;CD Projekt Red;Techland;11 bit studios;People Can Fly
 Science-Fiction;Confirmé;Quel économiste et essayiste a parlé de l'évolution de la médecine dans « Temps X » ?;Jacques Attali;Alain Minc;Michel Albert;Alfred Sauvy
+Science-Fiction;Confirmé;Quel écrivain a créé le détective robot R. Daneel Olivaw ?;Isaac Asimov;Philip K. Dick;Clifford D. Simak;Harry Harrison
 Science-Fiction;Confirmé;Quel écrivain a signé « La Zone du Dehors » et « Les Furtifs » ?;Alain Damasio;Michel Houellebecq;Antoine Volodine;Jean-Philippe Jaworski
 Science-Fiction;Confirmé;Quel écrivain polonais est l'auteur de « Solaris » ?;Stanislas Lem;Andrzej Sapkowski;Karel Čapek;Witold Gombrowicz
 Science-Fiction;Confirmé;Quel écrivain russe a écrit « Nous autres », dystopie des années 1920 ?;Ievgueni Zamiatine;Mikhaïl Boulgakov;Alexandre Beliaev;Ivan Efremov
 Science-Fiction;Confirmé;Quel être mi-homme mi-machine porte un nom issu de la contraction de « cybernetic organism » ?;Un cyborg;Un clone;Un mutant;Un hologramme
 Science-Fiction;Confirmé;Quelle BD post-apocalyptique en train a inspiré le film « Snowpiercer » ?;Le Transperceneige;Les Eaux de Mortelune;Jeremiah;Simon du fleuve
+Science-Fiction;Confirmé;Quelle actrice joue Leeloo dans « Le Cinquième Élément » ?;Milla Jovovich;Natalie Portman;Sophie Marceau;Anne Parillaud
 Science-Fiction;Confirmé;Quelle franchise japonaise de robots géants est née en 1979 sous la direction de Yoshiyuki Tomino ?;Gundam;Macross;Patlabor;Evangelion
 Science-Fiction;Confirmé;Quelle héroïne bionique est la version féminine dérivée de « L'Homme qui valait trois milliards » ?;Super Jaimie;Wonder Woman;Drôle de dame;Isis
 Science-Fiction;Confirmé;Quelle intelligence artificielle accompagne le héros de la série « Halo » ?;Cortana;GLaDOS;Alexa;EDI
 Science-Fiction;Confirmé;Quelle planète du « Guide du voyageur galactique » fabrique des planètes sur mesure ?;Magrathea;Bételgeuse;Vogsphère;Krikkit
 Science-Fiction;Confirmé;Quelle race collective assimile les individus dans « Star Trek » ?;Les Borgs;Les Cardassiens;Les Ferengis;Les Romuliens
+Science-Fiction;Confirmé;Quelle romancière a écrit « La Parabole du semeur » ?;Octavia Butler;Joanna Russ;Connie Willis;James Tiptree Jr.
+Science-Fiction;Confirmé;Quelle société a créé le jeu « Half-Life » ?;Valve;id Software;Blizzard;Ubisoft
 Science-Fiction;Confirmé;Quelle série adapte le roman de Philip K. Dick où l'Axe a vaincu les Alliés ?;The Man in the High Castle;SS-GB;The Plot Against America;11.22.63
 Science-Fiction;Confirmé;Quelle série d'Apple TV+ adapte le cycle d'Isaac Asimov sur la chute de l'Empire galactique ?;Fondation;Invasion;For All Mankind;Dark Matter
 Science-Fiction;Confirmé;Quelle série de Joss Whedon suit l'équipage du vaisseau Serenity ?;Firefly;Farscape;Andromeda;Killjoys
@@ -271,16 +329,19 @@ Science-Fiction;Confirmé;Qui a créé la série « Fringe » et cocréé « Los
 Science-Fiction;Confirmé;Qui a dessiné « Valérian », en duo avec le scénariste Pierre Christin ?;Jean-Claude Mézières;Philippe Druillet;Moebius;Enki Bilal
 Science-Fiction;Confirmé;Qui a imaginé « L'Anneau-Monde », gigantesque structure entourant une étoile ?;Larry Niven;Greg Egan;Frank Herbert;Bob Shaw
 Science-Fiction;Confirmé;Qui a réalisé « Alphaville », avec l'agent Lemmy Caution ?;Jean-Luc Godard;Alain Resnais;Jacques Tati;Jean-Pierre Melville
+Science-Fiction;Confirmé;Qui a réalisé « Arrival » et « Blade Runner 2049 » ?;Denis Villeneuve;Alex Garland;Neill Blomkamp;Rian Johnson
 Science-Fiction;Confirmé;Qui a réalisé « Blade Runner », sorti en 1982 ?;Ridley Scott;John Carpenter;Paul Verhoeven;David Lynch
 Science-Fiction;Confirmé;Qui a réalisé « Brazil », satire d'une bureaucratie totalitaire ?;Terry Gilliam;Michael Radford;Mel Brooks;Alan Parker
 Science-Fiction;Confirmé;Qui a réalisé « Dune » sorti en 1984 ?;David Lynch;Alejandro Jodorowsky;Ridley Scott;John Boorman
 Science-Fiction;Confirmé;Qui a réalisé « Premier Contact », où une linguiste décrypte une langue extraterrestre ?;Denis Villeneuve;Alex Garland;Christopher Nolan;Jeff Nichols
+Science-Fiction;Confirmé;Qui a réalisé « Snowpiercer, le Transperceneige » (2013) ?;Bong Joon-ho;Park Chan-wook;Kim Jee-woon;Takashi Miike
 Science-Fiction;Confirmé;Qui a réalisé « The Thing », avec une créature imitant les membres d'une base antarctique ?;John Carpenter;David Cronenberg;Wes Craven;Joe Dante
 Science-Fiction;Confirmé;Qui a scénarisé la bande dessinée « L'Incal » ?;Alejandro Jodorowsky;Jean-Pierre Dionnet;Pierre Christin;Jacques Lob
 Science-Fiction;Confirmé;Qui a écrit « Je suis une légende » ?;Richard Matheson;Stephen King;John Wyndham;Robert Bloch
 Science-Fiction;Confirmé;Qui a écrit « La Guerre éternelle », inspirée de son expérience au Vietnam ?;Joe Haldeman;Harry Harrison;Gordon R. Dickson;Jerry Pournelle
 Science-Fiction;Confirmé;Qui a écrit « La Main gauche de la nuit » ?;Ursula K. Le Guin;Marion Zimmer Bradley;James Tiptree Jr.;C. J. Cherryh
 Science-Fiction;Confirmé;Qui a écrit « Le Problème à trois corps » ?;Liu Cixin;Ken Liu;Haruki Murakami;Kim Bo-young
+Science-Fiction;Confirmé;Qui a écrit « Les Monades urbaines », immenses tours surpeuplées ?;Robert Silverberg;John Brunner;Harry Harrison;Thomas Disch
 Science-Fiction;Confirmé;Qui a écrit « Neuromancien », roman phare du mouvement cyberpunk ?;William Gibson;Bruce Sterling;Neal Stephenson;Rudy Rucker
 Science-Fiction;Confirmé;Qui est l'auteur de la série « Aldébaran » ?;Leo;Bajram;Janjetov;Gimenez
 Science-Fiction;Confirmé;Qui est l'auteur de la « Trilogie martienne » (Mars la rouge, la verte, la bleue) ?;Kim Stanley Robinson;Greg Bear;Ben Bova;Gregory Benford
@@ -293,6 +354,8 @@ Science-Fiction;Confirmé;Sur quelle planète d'« Interstellar » une heure éq
 Science-Fiction;Confirmé;Sur quelle planète la Fondation d'Asimov est-elle installée, aux confins de la Galaxie ?;Terminus;Trantor;Kalgan;Siwenna
 Science-Fiction;Expert;Chez Arthur C. Clarke, quel nom est donné à l'immense vaisseau cylindrique traversant le Système solaire ?;Rama;Vishnou;Shiva;Atlas
 Science-Fiction;Expert;Chez Heinlein, quel ordinateur conscient aide la révolte lunaire ?;Mike;Jane;Proteus;Multivac
+Science-Fiction;Expert;Comment appelle-t-on les hommes-ordinateurs formés pour calculer dans « Dune » ?;Les Mentats;Les Sardaukars;Les Navigateurs;Les Danseurs-Visages
+Science-Fiction;Expert;Comment s'appelle le vaisseau du capitaine Janeway dans « Star Trek » ?;Voyager;Defiant;Discovery;Excelsior
 Science-Fiction;Expert;Comment se nomme la civilisation galactique imaginée par Iain M. Banks ?;La Culture;L'Hégémonie;L'Ekumen;Le Commonwealth
 Science-Fiction;Expert;Comment se nomme la planète sur laquelle règne le tyran Ming ?;Mongo;Krypton;Thanagar;Apokolips
 Science-Fiction;Expert;Comment se nomme la planète vivante imaginée par Asimov à la fin du cycle de Fondation ?;Gaia;Solaria;Aurora;Comporellon
@@ -315,26 +378,34 @@ Science-Fiction;Expert;Dans « La Planète sauvage », comment s'appellent les g
 Science-Fiction;Expert;Dans « La Stratégie Ender », comment surnomme-t-on les extraterrestres insectoïdes ?;Les Doryphores;Les Arachnides;Les Rampants;Les Frelons
 Science-Fiction;Expert;Dans « Les Voyages de Gulliver », comment s'appelle l'île volante ?;Laputa;Lilliput;Brobdingnag;Balnibarbi
 Science-Fiction;Expert;Dans « Moon » de Duncan Jones, quel minerai le héros extrait-il sur la Lune ?;L'hélium 3;L'unobtanium;Le titane;Le lithium
+Science-Fiction;Expert;Dans « Nausicaä », comment s'appellent les insectes géants de la forêt toxique ?;Les Ômus;Les Kodamas;Les Tatarigami;Les Noppera
 Science-Fiction;Expert;Dans « Neuromancien », comment se nomme le pirate informatique héros du roman ?;Case;Hiro;Takeshi;Wade
 Science-Fiction;Expert;Dans « Seul sur Mars », quel légume le héros cultive-t-il pour survivre ?;La pomme de terre;La carotte;La tomate;Le soja
 Science-Fiction;Expert;Dans « Sliders », entre quoi les héros voyagent-ils ?;Des mondes parallèles;Des siècles passés;Des rêves;Des planètes voisines
 Science-Fiction;Expert;Dans « System Shock », comment s'appelle l'IA devenue hostile ?;SHODAN;GLaDOS;XERXES;Durandal
+Science-Fiction;Expert;En 2004, quel livre des Bogdanoff évoque l'origine de l'Univers ?;Avant le Big Bang;L'Instant zéro moins un;Poussières d'étoiles;La Mélodie secrète
 Science-Fiction;Expert;En quelle année la série « Doctor Who » a-t-elle débuté sur la BBC ?;1963;1957;1970;1975
 Science-Fiction;Expert;En quelle année les Bogdanoff ont-ils publié leur recueil « Chroniques du Temps X » ?;1981;1976;1985;1990
 Science-Fiction;Expert;En quelle année paraît « Buck Rogers » en bande dessinée ?;1929;1919;1939;1949
+Science-Fiction;Expert;Quel Australien a écrit « La Cité des permutants » ?;Greg Egan;Damien Broderick;Sean Williams;Max Barry
 Science-Fiction;Expert;Quel acteur a été le premier interprète du Docteur dans « Doctor Who » ?;William Hartnell;Tom Baker;Patrick Troughton;Jon Pertwee
 Science-Fiction;Expert;Quel acteur présentait la reprise de « La Quatrième Dimension » diffusée sur UPN en 2002 ?;Forest Whitaker;Samuel L. Jackson;Morgan Freeman;Laurence Fishburne
 Science-Fiction;Expert;Quel auteur a créé la BD « Universal War One » ?;Denis Bajram;Olivier Vatine;Christophe Bec;Fred Duval
 Science-Fiction;Expert;Quel auteur a imaginé « Le Monde du Fleuve », où ressuscite toute l'humanité ?;Philip José Farmer;Jack Vance;Larry Niven;Clifford D. Simak
 Science-Fiction;Expert;Quel auteur a écrit le cycle de « Tschaï » ?;Jack Vance;Leigh Brackett;Andre Norton;Harry Harrison
 Science-Fiction;Expert;Quel auteur a écrit « Les Seigneurs de l'Instrumentalité » ?;Cordwainer Smith;Jack Vance;Roger Zelazny;Philip José Farmer
+Science-Fiction;Expert;Quel auteur belge a créé la BD post-apocalyptique « Jeremiah » ?;Hermann;Franquin;Greg;Vance
 Science-Fiction;Expert;Quel auteur belge, sous ce pseudonyme, a écrit « La Guerre du feu » et « Les Xipéhuz » ?;J.-H. Rosny aîné;Jean Ray;Thomas Owen;Jacques Sternberg
+Science-Fiction;Expert;Quel auteur britannique a signé « Tous à Zanzibar » ?;John Brunner;Brian Aldiss;Michael Moorcock;Ian Watson
 Science-Fiction;Expert;Quel auteur d'une célèbre histoire des chiffres a inspiré un sujet de « Temps X » sur les nombres ?;Georges Ifrah;Stella Baruk;Denis Guedj;Albert Jacquard
 Science-Fiction;Expert;Quel auteur du XVIIe siècle a raconté un voyage aux « États et Empires de la Lune » ?;Cyrano de Bergerac;Voltaire;Fontenelle;Restif de La Bretonne
 Science-Fiction;Expert;Quel auteur figurait avec le physicien Jean-Pierre Petit au dernier numéro de « Temps X » en janvier 1982 ?;Jacques Lob;Jacques Tardi;Pierre Christin;Jean-Pierre Dionnet
+Science-Fiction;Expert;Quel auteur français a écrit « La Mort vivante » et « Niourk » ?;Stefan Wul;Michel Jeury;Gérard Klein;Jimmy Guieu
 Science-Fiction;Expert;Quel cinéaste néo-zélandais a réalisé « Time Out », où le temps de vie sert de monnaie ?;Andrew Niccol;Alex Proyas;Kurt Wimmer;Michael Bay
+Science-Fiction;Expert;Quel communicateur instantané Ursula K. Le Guin a-t-elle baptisé ?;L'ansible;Le subéthérique;Le transmetteur psi;Le visiophone
 Science-Fiction;Expert;Quel compositeur d'origine roumaine installé en France a signé le célèbre thème de « La Quatrième Dimension » ?;Marius Constant;Vladimir Cosma;Iannis Xenakis;Maurice Jarre
 Science-Fiction;Expert;Quel directeur artistique suisse a conçu la créature d'« Alien » ?;H. R. Giger;Syd Mead;Moebius;Chris Foss
+Science-Fiction;Expert;Quel essai sur un genre littéraire les Bogdanoff ont-ils publié en 1976 ?;Clefs pour la science-fiction;Histoire de la science-fiction;Les Portes du futur;Voyage vers l'ailleurs
 Science-Fiction;Expert;Quel est le nom de l'ordinateur du vaisseau Liberator dans la série « Blake's 7 » ?;Zen;Orac;Holly;Mycroft
 Science-Fiction;Expert;Quel est le prénom de la mère de Paul Atréides dans « Dune » ?;Jessica;Chani;Irulan;Alia
 Science-Fiction;Expert;Quel film de 1956, transposant « La Tempête » de Shakespeare, présente Robby le robot ?;Planète interdite;Les Survivants de l'infini;La Chose d'un autre monde;Le Choc des mondes
@@ -343,9 +414,11 @@ Science-Fiction;Expert;Quel film de Joseph Sargent de 1970 voit un superordinate
 Science-Fiction;Expert;Quel film de Michael Crichton met en scène un parc d'attractions où les androïdes se rebellent ?;Mondwest;Les Rescapés du futur;Morts suspectes;Runaway : L'Évadé du futur
 Science-Fiction;Expert;Quel film de Shane Carruth, au budget minuscule, suit deux ingénieurs découvrant un voyage temporel ?;Primer;Pi;Coherence;Timecrimes
 Science-Fiction;Expert;Quel héros de comics créé par Alex Raymond affronte l'empereur Ming ?;Flash Gordon;Buck Rogers;Brick Bradford;Dan Dare
+Science-Fiction;Expert;Quel héros de science-fiction de Greg et Eddy Paape a paru dans le journal « Tintin » ?;Luc Orient;Bruno Brazil;Ric Hochet;Bernard Prince
 Science-Fiction;Expert;Quel jeu de Delphine Software, sorti en 1992, met en scène l'agent amnésique Conrad B. Hart ?;Flashback;Another World;Fade to Black;Turrican
 Science-Fiction;Expert;Quel jeu spatial de 1984, signé Braben et Bell, fut pionnier du monde ouvert en 3D ?;Elite;Wing Commander;Starflight;Freelancer
 Science-Fiction;Expert;Quel journaliste cosigne avec Jean-Marc Lainé le livre « Nos années Temps X », paru en 2015 ?;Jérôme Wybon;Alain Carrazé;Pascal Pinteau;Frédéric Lepage
+Science-Fiction;Expert;Quel livre des Bogdanoff, paru en 2010, porte un titre évoquant le Créateur ?;Le Visage de Dieu;La Main de Dieu;Le Nom de Dieu;L'Ombre de Dieu
 Science-Fiction;Expert;Quel manga de Hitoshi Iwaaki voit un extraterrestre prendre possession de la main d'un lycéen ?;Parasite;Gantz;Ajin;Zetman
 Science-Fiction;Expert;Quel mangaka a créé « Blame! », errance dans une structure gigantesque ?;Tsutomu Nihei;Hiroki Endo;Q Hayashida;Makoto Yukimura
 Science-Fiction;Expert;Quel membre de l'équipe de « Temps X » s'occupait de la bande dessinée ?;Francis Rousseau;Michel Asso;Claude Moliterni;Numa Sadoul
@@ -375,14 +448,18 @@ Science-Fiction;Expert;Quelle station spatiale donne son nom à la série créé
 Science-Fiction;Expert;Quelle série de 1966 à 1968 suit deux savants perdus dans les époques depuis un tunnel expérimental ?;Au cœur du temps;Voyage au fond des mers;Sliders;Les Voyageurs du temps
 Science-Fiction;Expert;Quelle série de la BBC voit un policier renversé en voiture se réveiller en 1973 ?;Life on Mars;Ashes to Ashes;Torchwood;Primeval
 Science-Fiction;Expert;Quelle série de science-fiction au titre comportant le nombre 22 figure parmi celles diffusées par « Temps X » ?;Astrolab 22;Skylab 22;Orion 22;Station 22
+Science-Fiction;Expert;Quelle émission scientifique courte les Bogdanoff ont-ils animée sur France 2 dans les années 2000 ?;Rayons X;E = M6;C'est pas sorcier;Archimède
 Science-Fiction;Expert;Qui a composé la célèbre musique électronique de « Blade Runner » ?;Vangelis;Jean-Michel Jarre;Giorgio Moroder;Hans Zimmer
 Science-Fiction;Expert;Qui a créé la première série « Battlestar Galactica » de 1978 ?;Glen A. Larson;Gene Roddenberry;Irwin Allen;Kenneth Johnson
 Science-Fiction;Expert;Qui a dessiné « La Caste des Méta-Barons » ?;Juan Giménez;Zoran Janjetov;José Ladrönn;Georges Bess
 Science-Fiction;Expert;Qui a réalisé le film d'animation « Ghost in the Shell » de 1995 ?;Mamoru Oshii;Satoshi Kon;Rintaro;Hideaki Anno
 Science-Fiction;Expert;Qui a réalisé « Dark City » ?;Alex Proyas;Tim Burton;Guillermo del Toro;Marc Caro
 Science-Fiction;Expert;Qui a réalisé « La Planète sauvage », film d'animation franco-tchécoslovaque de 1973 ?;René Laloux;Paul Grimault;Jean-François Laguionie;Enki Bilal
+Science-Fiction;Expert;Qui a réalisé « Le Dernier Combat », film post-apocalyptique presque muet de 1983 ?;Luc Besson;Jean-Jacques Annaud;Leos Carax;Jean-Jacques Beineix
 Science-Fiction;Expert;Qui a réalisé « Silent Running », avec ses serres dans l'espace ?;Douglas Trumbull;John Boorman;Michael Crichton;Robert Wise
 Science-Fiction;Expert;Qui a écrit « Demain les chiens » ?;Clifford D. Simak;Theodore Sturgeon;Frederik Pohl;Fritz Leiber
+Science-Fiction;Expert;Qui a écrit « L'Espace de la révélation », vaste space opera ?;Alastair Reynolds;Peter F. Hamilton;Ken MacLeod;Greg Bear
+Science-Fiction;Expert;Qui a écrit « Le Temps incertain », grand roman français de 1973 ?;Michel Jeury;Pierre Pelot;Daniel Walther;Philippe Curval
 Science-Fiction;Expert;Qui a écrit « Les Enfants d'Icare » ?;Arthur C. Clarke;Isaac Asimov;A. E. van Vogt;Poul Anderson
 Science-Fiction;Expert;Qui a écrit « Malevil », récit de survie après une catastrophe nucléaire ?;Robert Merle;René Barjavel;Jean-Christophe Rufin;Bernard Werber
 Science-Fiction;Expert;Qui interprète et cocrée « Le Prisonnier » ?;Patrick McGoohan;Roger Moore;Patrick Macnee;Peter Falk

@@ -34,7 +34,7 @@ const PICTO_IMAGE = { 'Drapeaux du monde': 'M5 3v18M5 4h13l-3 4.500L18 13H5', 'A
 const couleurTheme = t => estImage(t) ? '#8be9c1' : isPack(t) ? packColor(t) : FAMILIES[familyOf(t)]?.color || '#cbd5e8';
 const traceTheme = t => estImage(t) ? PICTO_IMAGE[t] : isPack(t) ? packIcon(t) : ICONS[familyOf(t)] || ICONS[6];
 const pictoTheme = t => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${traceTheme(t)}"/></svg>`;
-const tuileTheme = (t, attrs = '') => `<button class="th" style="--c:${couleurTheme(t)}" ${attrs}>${pictoTheme(t)}<span>${esc(t)}</span></button>`;
+const tuileTheme = (t, attrs = '') => `<button class="th" style="--c:${couleurTheme(t)}" ${attrs}>${pictoTheme(t)}<span>${esc(t)}<em class="nb">${estImage(t) ? IMAGE_THEMES[t].length + ' images' : countLabel(t)}</em></span></button>`;
 function choisirTheme(titre, done, images = true, exclus = []) {
   const bloc = (nom, list) => list.length ? `<h4>${nom}</h4><div class="themes-grid">${list.filter(t => !exclus.includes(t)).map(t => tuileTheme(t, `data-th="${esc(t)}"`)).join('')}</div>` : '';
   modal(`<h2>${titre}</h2>${images && themesImages().length ? bloc('En images', themesImages()) : ''}${bloc('Grandes catégories', themesBanque().filter(c => !isPack(c)))}${bloc('Soirées à thème', themesBanque().filter(isPack))}
@@ -258,12 +258,15 @@ function regles(id, auLancement) {
 const vue = (nom, html, actions, touches) => screen(nom, `<div class="jeu-scene">${html}</div>`, actions, touches);
 // Une transition 3D marque les grands moments.
 const effet = nom => setTimeout(() => window.cine?.(nom));
-function victoire(gagnant, texte, titre) {
+// Qui joue : le même bandeau dans les cinq jeux, lisible d'un coup d'œil.
+const auTour = (p, detail = '') => `<div class="au-tour ${p.bot ? 'ia' : ''}">${avatar(p)}<span><small>${p.bot ? 'Au tour de' : 'À vous de jouer'}</small><b>${esc(p.name)}</b></span>${detail ? `<em>${detail}</em>` : ''}</div>`;
+
+function victoire(gagnant, texte, titre, exaequo) {
   annuler();
   G.phase = 'fin';
   drop(JEU_KEY(G.jeu));
-  closeGame(G.jeu, gagnant.name);
-  vue('win', `<section class="panel center sacre"><p class="eyebrow">${JEUX[G.jeu].nom}</p>${avatar(gagnant, 'xl')}<h2>${esc(titre || `${gagnant.name} l'emporte !`)}</h2>
+  closeGame(G.jeu, gagnant.name, exaequo);
+  vue('win', `<section class="panel center sacre"><p class="eyebrow">${JEUX[G.jeu].nom}</p>${exaequo ? exaequo.map(n => avatar(joueur(n), 'xl')).join('') : avatar(gagnant, 'xl')}<h2>${esc(titre || (exaequo ? `Égalité : ${exaequo.join(' et ')}` : `${gagnant.name} l'emporte !`))}</h2>
     <p class="sub">${texte}</p><div class="row"><button class="cta" data-a="bilan">Voir le bilan</button><button data-a="encore">Rejouer</button><button data-a="home">Choisir un jeu</button></div></section>`,
     { bilan: showBilan, encore: () => lancer(G.jeu), home });
   effet('couronne');

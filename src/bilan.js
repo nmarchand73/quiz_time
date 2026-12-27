@@ -64,15 +64,17 @@ function awardTrophies(stats) {
   give('gamelle', s => s.ko, 3, s => s.ko + ' ratées');
 }
 
-function ranked(game, stats, winner) {
+function ranked(game, stats, winners) {
   const outAt = name => (G.log || []).findIndex(e => e.out === name);
-  return [...stats].sort((a, b) => (b.name === winner) - (a.name === winner)
+  return [...stats].sort((a, b) => winners.includes(b.name) - winners.includes(a.name)
+    || (G.classement ? G.classement.indexOf(a.name) - G.classement.indexOf(b.name) : 0)
     || (game === 'chain' ? (outAt(b.name) < 0 ? 1e9 : outAt(b.name)) - (outAt(a.name) < 0 ? 1e9 : outAt(a.name)) : b.lit - a.lit)
     || b.rate - a.rate || b.ok - a.ok);
 }
 
 // Appelé une seule fois, à la victoire.
-function closeGame(game, winner) {
+function closeGame(game, winner, exaequo) {
+  const winners = exaequo || [winner];
   const stats = playerStats(game, G.players);
   awardTrophies(stats);
   const table = read(PALMARES_KEY, { players: {}, records: {} });
@@ -86,7 +88,7 @@ function closeGame(game, winner) {
   for (const s of stats) {
     if (s.player.bot) continue;
     const row = table.players[s.name] ||= { games: 0, wins: 0, ok: 0, n: 0, streak: 0, trophies: {} };
-    row.games++; row.wins += s.name === winner; row.ok += s.ok; row.n += s.n; row.streak = Math.max(row.streak, s.streak);
+    row.games++; row.wins += winners.includes(s.name); row.ok += s.ok; row.n += s.n; row.streak = Math.max(row.streak, s.streak);
     s.trophies.forEach(([k]) => row.trophies[k] = (row.trophies[k] || 0) + 1);
     record('streak', 'Plus longue série', s.streak, s.name, s.streak + ' bonnes réponses');
     if (game === 'chain') record('bank', 'Plus gros montant mis à l\'abri', s.banked, s.name, money(s.banked));
@@ -94,7 +96,7 @@ function closeGame(game, winner) {
   }
   if (game === 'chain') record('pot', 'Plus grosse cagnotte', G.total, winner, money(G.total));
   write(PALMARES_KEY, table);
-  G.bilan = { game, winner, records };
+  G.bilan = { game, winner, winners, records };
 }
 
 // Le film de la partie : la cagnotte manche après manche, ou les phares allumés au fil des réponses.
@@ -130,10 +132,10 @@ function painful() {
 }
 
 function showBilan() {
-  const { game, winner, records } = G.bilan, stats = playerStats(game, G.players);
+  const { game, winner, winners = [winner], records } = G.bilan, stats = playerStats(game, G.players);
   awardTrophies(stats);
-  const list = ranked(game, stats, winner), bad = painful();
-  const step = (s, place) => s ? `<div class="step p${place}">${avatar(s.player, 'xl')}<b>${esc(s.name)}</b><span>${place === 1 ? '👑' : place}</span></div>` : '';
+  const list = ranked(game, stats, winners), bad = painful();
+  const step = (s, rang, place = s && winners.includes(s.name) ? 1 : rang) => s ? `<div class="step p${place}">${avatar(s.player, 'xl')}<b>${esc(s.name)}</b><span>${place === 1 ? '👑' : place}</span></div>` : '';
   const card = (s, i) => `<article class="panel pcard" style="--d:${.3 + i * .12}s">
       <header>${avatar(s.player)}<b>${esc(s.name)}</b><strong>${s.n ? Math.round(s.rate * 100) + ' %' : '–'}</strong></header>
       <div class="bar"><i style="width:${Math.round(s.rate * 100)}%"></i></div>

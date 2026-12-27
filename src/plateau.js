@@ -219,7 +219,7 @@ const PICTO_OF = {
   'Romans et auteurs': 'livre', 'Films cultes': 'clap', 'Séries télé': 'tele', 'BD, mangas et jeux vidéo': 'manette', 'Mondes et créatures': 'soucoupe', 'Temps X': 'sablier',
   'Informatique': 'puce', 'Internet': 'ondes', 'Langages et logiciels': 'engrenage', 'Intelligence artificielle': 'droide', 'Jeux vidéo': 'manette', 'Univers cultes': 'eclats',
   'Grands classiques': 'etoile', 'Années 70-80': 'tele', 'Des années 90 à nos jours': 'tablette', 'Animation japonaise': 'torii', "Cinéma d'animation": 'bobine', 'Voix et génériques': 'note',
-  'Avant les années 80': 'antenne', 'Années 2010-2020': 'tablette', '4e Dimension': 'spirale',
+  'Avant les années 80': 'antenne', 'Années 2010-2026': 'tablette', '4e Dimension': 'spirale',
   'École franco-belge': 'bulle', 'Héros et personnages': 'masque', 'Auteurs et dessinateurs': 'plume', 'Mangas': 'torii', 'Comics': 'cape', "BD à l'écran": 'clap',
   'Films à suspense': 'bobine', 'Séries policières': 'tele', 'Détectives et enquêteurs': 'loupe', 'Criminels de fiction': 'loup', 'Indices et police scientifique': 'empreinte'
 };
@@ -237,7 +237,7 @@ const PACK_STYLE = {
   'Nos années 80': ['#ff5fa2', 'M3 8h18v10H3zM7 13a1.500 1.500 0 1 0 .1 0M17 13a1.500 1.500 0 1 0 .1 0M8 8l9-4'],
   'Nos années 90': ['#7ddc5a', 'M5 3h12l3 3v15H5zM8 3v6h8V3M8 21v-6h9v6'],
   'Années 2000': ['#5bc8ff', 'M8 3h8v18H8zM10 6h4M12 17.500h.1'],
-  'Décennie 2010-2020': ['#b58bff', 'M4 4h16v13H9l-5 4zM8 9h8M8 13h5'],
+  'Années 2010-2026': ['#b58bff', 'M4 4h16v13H9l-5 4zM8 9h8M8 13h5'],
   'Star Wars': ['#ffd54a', 'M12 2l2.500 7.500L22 12l-7.500 2.500L12 22l-2.500-7.500L2 12l7.500-2.500z'],
   'Cinéma en France': ['#ff7a59', 'M4 10h16v10H4zM4 10l1.500-5 15 1.500-.5 3.500M9 5.500l2 4.500M15 6l2 4'],
   'Gastronomie en France': ['#ffb347', 'M7 3v8M4.500 3v5a2.500 2.500 0 0 0 5 0V3M7 11v10M17 3c-2 1-3 4-3 8h3zM17 11v10'],
@@ -345,14 +345,20 @@ const groupOf = c => game !== 'board' && c === 'Logique' ? 7 : familyOf(c);
 const themesOf = k => BANK.cats.filter(c => groupOf(c) === k);
 // Choix des soirées à thème : une grande fenêtre, les thèmes regroupés par famille.
 const PACK_GROUPS = [
-  ['Les époques', ['Nos années 80', 'Nos années 90', 'Années 2000', 'Décennie 2010-2020']],
+  ['Les époques', ['Nos années 80', 'Nos années 90', 'Années 2000', 'Années 2010-2026']],
   ['Les écrans', ['Cinéma en France', 'Séries TV', 'Disney', 'Dessins animés', 'Star Wars', 'James Bond']],
   ['L\'imaginaire', ['Science-Fiction', 'Thrillers', 'BD', 'Culture geek']],
   ['Savoirs et plaisirs', ['Histoire de France', 'Gastronomie en France', 'Vins']],
   ['La vie de tous les jours', ['Chanson et musiques', 'Les marques', 'Bricolage']]
 ];
-const packCount = name => BANK.qs.reduce((n, q) => n + (BANK.cats[q[0]] === name), 0);
-const packTile = (name, detail) => `<svg viewBox="0 0 24 24"><path d="${packIcon(name)}"/></svg><span><b>${name}</b><small>${detail ? BANK.sub[name].join(' · ') : packCount(name) + ' questions'}</small></span>`;
+// Effectifs par thème, recomptés seulement quand la banque change (questions importées).
+let tally = null, tallyOf = 0;
+function packCount(name) {
+  if (!tally || tallyOf !== BANK.qs.length) { tally = {}; tallyOf = BANK.qs.length; for (const q of BANK.qs) tally[BANK.cats[q[0]]] = (tally[BANK.cats[q[0]]] || 0) + 1; }
+  return tally[name] || 0;
+}
+const countLabel = name => packCount(name).toLocaleString('fr-FR') + ' questions';
+const packTile = (name, detail) => `<svg viewBox="0 0 24 24"><path d="${packIcon(name)}"/></svg><span><b>${name}</b><em class="nb">${countLabel(name)}</em>${detail ? `<small>${BANK.sub[name].join(' · ')}</small>` : ''}</span>`;
 function pickThemes(redraw) {
   const board = game === 'board', on = new Set(chosenPacks());
   const listed = PACK_GROUPS.flatMap(g => g[1]), others = BANK.packs.filter(n => !listed.includes(n));
@@ -402,7 +408,7 @@ function catPanel(open) {
     }).join('')}</div>
     <div class="seg" style="margin-top:10px"><button data-a="cats" data-v="all">Tout</button><button data-a="cats" data-v="none">Rien</button></div>
     <details style="margin-top:12px" ${open?'open':''}><summary>Thème par thème (${active}/${themes.length})</summary>
-      <div class="seg" style="margin-top:12px">${themes.map(([c,i])=>`<button class="chip" aria-pressed="${!prefs.off.includes(c)}" data-a="cat" data-v="${i}">${esc(c)}</button>`).join('')}</div></details>
+      <div class="seg" style="margin-top:12px">${themes.map(([c,i])=>`<button class="chip" aria-pressed="${!prefs.off.includes(c)}" data-a="cat" data-v="${i}">${esc(c)} <em class="nb">${packCount(c).toLocaleString('fr-FR')}</em></button>`).join('')}</div></details>
   </section>`;
 }
 const catActions = redraw => ({

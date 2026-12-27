@@ -128,7 +128,7 @@
       : `<div class="buzzers">${buzzeurs.map(p => `<button class="buzz" data-a="buzz" data-v="${esc(p.name)}" id="bz${G.players.indexOf(p)}">🔔 ${buzzeurs.length > 1 || humans().length > 1 ? esc(p.name) : 'Buzz !'}<kbd>${humans().length > 1 ? TOUCHES[humans().indexOf(p)].toUpperCase() : 'Espace'}</kbd></button>`).join('')}</div>`;
     const touches = G.etat === 'lecture' ? Object.fromEntries(buzzeurs.map(p => [humans().length > 1 ? TOUCHES[humans().indexOf(p)] : ' ', 'bz' + G.players.indexOf(p)]))
       : G.etat === 'reponse' && !qui.bot ? touchesReponse(q, mode) : {};
-    vue('j-buzz', `${pupitres(G.qui, 'pts', G.m.cible)}
+    vue('j-buzz', `${pupitres(G.qui, 'pts', G.m.cible)}${G.qui ? auTour(joueur(G.qui)) : ''}
       <section class="panel carte-q"><header class="qhead"><span>${G.m.type === 'neuf' ? `Pour ${G.val} point${G.val > 1 ? 's' : ''}` : 'Départage'}</span><small>${esc(q.cat)}</small></header>
       <p class="q lecture"><span id="lu">${esc(texte)}</span><span class="cache">${esc(q.text.slice(texte.length))}</span></p>
       <p class="note">${esc(G.note || '')}</p>${zone}</section>${pauseBas()}`,
@@ -211,7 +211,7 @@
   }
   function quatre() {
     const Q = G.quatre, p = joueur(Q.ordre[Q.i]), q = Q.q, mode = G.cfg.reponse, attend = Q.dit === null && !Q.fini;
-    vue('j-quatre', `${pupitres(p.name, 'serie', 4)}
+    vue('j-quatre', `${pupitres(p.name, 'serie', 4)}${auTour(p)}
       <div class="serie">${[4, 3, 2, 1].map(n => `<i class="${Q.cur >= n ? 'on' : p.serie >= n ? 'vu' : ''}">${n}</i>`).join('')}</div>
       <div class="ligne-chrono">${horloge(Q.t, 40000)}<div><b>${esc(p.name)}</b><small>${pictoTheme(Q.theme)} ${esc(Q.theme)}</small></div></div>
       <section class="panel carte-q">${Q.fini ? `<h2>Meilleure série : ${p.serie}</h2>` : `${enonce(q)}${p.bot ? (attend ? `<p class="think">${esc(p.name)} cherche<i></i><i></i><i></i></p>` : `<p class="answer"><small>Réponse</small>${esc(q.good)}</p>`) : zoneReponse(q, mode)}${!p.bot && !attend ? `<p class="answer petite">${esc(q.good)}</p>` : ''}`}</section>
@@ -318,7 +318,7 @@
     }
     const tient = F.etat === 'indices' ? joueur(main()) : F.qui ? joueur(F.qui) : null;
     const vus = F.etat === 'revele' ? 4 : Math.min(4, 1 + Math.floor(F.t / 5000));
-    vue('j-face', `${pupitres(tient?.name, 'pts', 12)}
+    vue('j-face', `${pupitres(tient?.name, 'pts', 12)}${tient ? auTour(tient) : ''}
       <section class="panel carte-q"><header class="qhead"><span>Trouvez la réponse commune</span><small>Thème : ${esc(e.cat)}</small></header>
       <ol class="indices">${e.indices.map((x, i) => `<li class="${i < vus ? 'on' : ''}">${i < vus ? esc(x) : '…'}</li>`).join('')}</ol>
       <p class="note">${esc(F.note)}</p>

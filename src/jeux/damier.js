@@ -118,7 +118,7 @@
     const zone = p.bot ? `<p class="think">${esc(p.name)} cherche<i></i><i></i><i></i></p>`
       : mode === 'voix' ? `<div class="row"><button class="ok" id="vrai">✓ Trouvé<kbd>Espace</kbd></button></div>`
       : zoneReponse(q, mode);
-    vue('j-duel', `<div class="faceoff">${cote(D.a)}<span class="vs">${pictoTheme(D.theme)}<small>${esc(D.theme)}</small></span>${cote(D.d)}</div>
+    vue('j-duel', `${auTour(p)}<div class="faceoff">${cote(D.a)}<span class="vs">${pictoTheme(D.theme)}<small>${esc(D.theme)}</small></span>${cote(D.d)}</div>
       <section class="panel carte-q">${enonce(q)}
         ${D.revele ? `<p class="answer ${D.ok ? '' : 'rate'}"><small>${D.ok ? 'Trouvé' : 'Passé · −3 s'}</small>${esc(q.good)}</p>` : zone}
       </section>

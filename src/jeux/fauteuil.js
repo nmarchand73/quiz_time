@@ -59,7 +59,7 @@
       return;
     }
     if (!A.mode) {
-      vue('j-poser', `${rang(p.name)}<section class="panel carte-q">${tete(esc(A.titre), A.th)}<p class="main-a">${esc(p.name)}, duo, carré ou cash ?</p>${boutonsModes()}</section>`,
+      vue('j-poser', `${rang(p.name)}<section class="panel carte-q">${tete(esc(A.titre), A.th)}${auTour(p, 'Duo, carré ou cash ?')}${boutonsModes()}</section>`,
         { mode: choisirMode }, p.bot ? {} : { 1: 'm-duo', 2: 'm-carre', 3: 'm-cash' });
       if (p.bot) { app.querySelectorAll('[data-a=mode]').forEach(b => b.disabled = true); plusTard(1400, () => choisirMode(iaMode(p))); }
       return;
@@ -69,7 +69,7 @@
       : !attend && A.cache ? `<p class="answer neutre"><small>Réponse enregistrée</small>${esc(A.dit || '…')}</p>`
       : !attend && mode === 'clavier' ? `<p class="answer ${A.juste ? '' : 'rate'}"><small>${A.juste ? 'Exact' : esc(p.name) + ' : ' + esc(A.dit || '…')}</small>${esc(q.good)}</p>`
       : zoneReponse(q, mode);
-    vue('j-poser', `${rang(p.name)}<section class="panel carte-q">${tete(`${esc(A.titre)} · ${nom}${A.enjeu ? ' ' + A.enjeu : ` ${pts} pt${pts > 1 ? 's' : ''}`}`, A.th || q.cat)}<p class="main-a">${esc(p.name)}</p>${enonce(q)}${corps}
+    vue('j-poser', `${rang(p.name)}<section class="panel carte-q">${tete(`${esc(A.titre)} · ${nom}${A.enjeu ? ' ' + A.enjeu : ` ${pts} pt${pts > 1 ? 's' : ''}`}`, A.th || q.cat)}${auTour(p)}${enonce(q)}${corps}
       ${!attend && !A.cache ? `<div class="row">${!A.juste && mode === 'clavier' && !p.bot && A.dit ? '<button data-a="bon">Ma réponse était juste</button>' : ''}<button class="cta" data-a="suite" id="jsuite">Continuer<kbd>Espace</kbd></button></div>` : ''}</section>`,
       { bon: () => { A.juste = true; afficher(); }, suite: valider }, !attend && !A.cache ? { ' ': 'jsuite' } : !p.bot && attend ? touchesReponse(q, mode) : {});
     if (attend && !p.bot) brancher(q, mode, repondre);
