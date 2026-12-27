@@ -18,6 +18,7 @@ Seul contre des IA (des adversaires IA complètent la table), ou à plusieurs au
 
 ## En jeu
 
+- L'accueil montre les sept jeux sur un seul écran, sans défilement ; sur téléphone, toute la carte d'un jeu se touche.
 - Règles rappelées au démarrage de chaque partie (case « Ne plus afficher »).
 - La Chaîne brisée suit les règles de l'émission : neuf candidats, neuf paliers jusqu'à 1 000, tour à deux de 1 min 30 comptant triple, duel en 5 questions puis mort subite, aucun joker, une pique de la présentation à chaque vote.
 - Aux Six Phares, jokers « 50/50 » et « Passer », une fois chacun par partie.
