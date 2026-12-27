@@ -1935,6 +1935,48 @@ body.archipel .banner b{filter:brightness(.62) saturate(1.3)}
 body.archipel.playing small{opacity:1!important}
 body.jeu-damier .case small,body.jeu-damier .case b{text-shadow:0 1px 3px #000,0 0 6px rgba(0,0,0,.8)}
 
+/* ===== Accueil : les sept jeux sur un seul écran, sans défilement ===== */
+body.menu .wrap{height:100vh;height:100dvh;min-height:0;box-sizing:border-box;overflow:hidden;max-width:1320px;padding-block:8px;gap:8px}
+body.menu .wrap footer{display:none}
+body.menu #app{flex:1 1 0;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:8px;width:100%}
+body.menu #app>*{margin-block:0;flex:none}
+body.menu #app>.hero{display:flex;justify-content:center;align-items:baseline;gap:14px;padding:0}
+body.menu #app>.hero h1{font-size:clamp(1.5rem,4.4vh,2.8rem);margin:0;line-height:1.05}
+body.menu #app>.hero .eyebrow{margin:0}
+body.menu #app>.quick{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:8px;min-width:0}
+body.menu #app>.quick>small{display:none}
+body.menu #app>.quick>div{display:flex;flex-wrap:nowrap;gap:8px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+body.menu #app>.quick button{flex:none;min-height:36px;padding:5px 14px;font-size:.85rem;white-space:nowrap}
+body.menu #app>.quick button span{display:none}
+body.menu #app>.count-qs{text-align:center;font-size:.72rem;line-height:1}
+body.menu #app>.games{flex:1 1 0;min-height:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;max-width:none;margin:0}
+body.menu .games>button{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;min-width:0;min-height:0;padding:8px 8px 10px;border-radius:18px}
+body.menu .games>button:nth-child(5){grid-column:2/span 2}
+body.menu .games>button>:is(canvas.art,svg){flex:1 1 0;min-height:0;height:0;max-height:none;width:100%;aspect-ratio:auto;margin:0;border-radius:12px}
+body.menu .games>button>b{flex:none;margin:0;padding:0;font-size:clamp(.95rem,2.3vh,1.45rem);line-height:1.1}
+body.menu .games>button>b::before,body.menu .games>button>b::after{display:none}
+body.menu .games>button>b small{display:block;font-size:.72rem;line-height:1.2;margin-top:2px}
+body.menu .games>button>span{flex:none;max-width:40ch;font-size:clamp(.72rem,1.6vh,.9rem);line-height:1.25;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+body.menu .games>button>em{flex:none;margin:0;padding:5px 22px;font-size:.85rem}
+/* écran en hauteur : deux colonnes, quatre rangées */
+@media(max-aspect-ratio:1/1){
+  body.menu #app>.games{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:8px}
+  body.menu .games>button:nth-child(5){grid-column:span 2}
+  body.menu .games>button:nth-child(7){grid-column:2/span 2}
+}
+/* petits écrans : on garde l'image, le nom et le jeu d'origine ; toute la carte est cliquable */
+@media(max-width:620px),(max-height:620px){
+  body.menu .games>button>span,body.menu .games>button>em{display:none}
+  body.menu .games>button{padding:5px;gap:3px;border-radius:14px}
+  body.menu .games>button>b{font-size:.86rem}
+  body.menu .games>button>b small{font-size:.6rem;letter-spacing:.02em;text-transform:none}
+  body.menu #app>.hero .eyebrow,body.menu #app>.count-qs{display:none}
+}
+@media(max-height:460px){
+  body.menu #app>.hero{display:none}
+  body.menu .games>button>b small{display:none}
+}
+
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
