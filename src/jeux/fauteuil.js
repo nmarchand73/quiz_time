@@ -61,7 +61,7 @@
     if (!A.mode) {
       vue('j-poser', `${rang(p.name)}<section class="panel carte-q">${tete(esc(A.titre), A.th)}${auTour(p, 'Duo, carré ou cash ?')}${boutonsModes()}</section>`,
         { mode: choisirMode }, p.bot ? {} : { 1: 'm-duo', 2: 'm-carre', 3: 'm-cash' });
-      if (p.bot) { app.querySelectorAll('[data-a=mode]').forEach(b => b.disabled = true); plusTard(1400, () => choisirMode(iaMode(p))); }
+      if (p.bot) { app.querySelectorAll('[data-a=mode]').forEach(b => b.disabled = true); plusTard(2200 + Math.random() * 1800, () => choisirMode(iaMode(p))); }
       return;
     }
     const attend = A.dit === null, mode = A.mode === 'cash' ? 'clavier' : 'choix', [nom, pts] = MODES[A.mode];
@@ -73,7 +73,7 @@
       ${!attend && !A.cache ? `<div class="row">${!A.juste && mode === 'clavier' && !p.bot && A.dit ? '<button data-a="bon">Ma réponse était juste</button>' : ''}<button class="cta" data-a="suite" id="jsuite">Continuer<kbd>Espace</kbd></button></div>` : ''}</section>`,
       { bon: () => { A.juste = true; afficher(); }, suite: valider }, !attend && !A.cache ? { ' ': 'jsuite' } : !p.bot && attend ? touchesReponse(q, mode) : {});
     if (attend && !p.bot) brancher(q, mode, repondre);
-    if (attend && p.bot) { const s = iaJuste(p, q, A.mode); plusTard(reflexion(q, s), () => repondre(s, s ? q.good : q.choices.find(c => c !== q.good))); }
+    if (attend && p.bot) { const s = iaJuste(p, q, A.mode); plusTard(reflexion(q, s) + (A.mode === 'cash' ? 1500 : 0), () => repondre(s, s ? q.good : q.choices.find(c => c !== q.good))); }
     if (!attend) {
       if (A.cache) return plusTard(1100, valider);
       if (mode === 'choix') corriger(q, A.dit);

@@ -307,7 +307,7 @@
       if (attend && !p.bot) brancher(q, mode, done);
       if (attend && p.bot) {
         const sait = iaSait(p, q, q.choices.length === 2 ? .2 : 0);
-        plusTard(reflexion(q, sait) * (ph === 'fatal' ? .7 : 1), () => done(sait, sait ? q.good : q.choices.find(c => c !== q.good)));
+        plusTard(reflexion(q, sait, ph === 'fatal'), () => done(sait, sait ? q.good : q.choices.find(c => c !== q.good)));
       }
       // Reprise après correction : on enchaîne.
       if (!attend && G.reprise) { G.reprise = false; const dit = G.dit; G.dit = null; done(reponseJuste(dit, q), dit); }
@@ -324,7 +324,7 @@
         <div class="props">${L.choix.map((c, i) => { const pris = L.pris.includes(c); return `<button id="s${i}" data-a="prop" data-v="${i}" class="${pris ? c === L.intruse ? 'bad' : 'good' : L.fini && c === L.intruse ? 'bad' : ''}" ${pris || !peut ? 'disabled' : ''}><b>${i + 1}</b>${esc(c)}</button>`; }).join('')}</div></section>`,
         { prop: i => choisirProposition(L.choix[Number(i)]) }, peut ? Object.fromEntries(L.choix.map((c, i) => [String(i + 1), 's' + i])) : {});
       if (L.attente && G.reprise) { G.reprise = false; L.attente = false; if (p.etat >= 2) return ouvrirDuel(p.name); G.tour = suivantEnLice(p.name); if (L.fini) nouvelleListe(); return afficher(); }
-      if (p.bot && !L.attente) plusTard(1800 + Math.random() * 1800, () => {
+      if (p.bot && !L.attente) plusTard(3000 + Math.random() * 3500, () => {
         const libres = L.choix.filter(c => !L.pris.includes(c)), sures = libres.filter(c => c !== L.intruse);
         choisirProposition(Math.random() < BOT_LEVELS[p.bot.level][1] && sures.length ? sures[Math.floor(Math.random() * sures.length)] : libres[Math.floor(Math.random() * libres.length)]);
       });

@@ -164,7 +164,11 @@ function majHorloge(el, ms, total) {
   el.classList.toggle('low', ms <= 10000);
 }
 // Temps de réaction d'une IA, comme un humain : lire puis chercher.
-const reflexion = (q, sait, base = 1400) => Math.round(base + Math.min(3500, q.text.split(/\s+/).length * 130) + LEVELS.indexOf(q.level) * 500 + (sait ? 0 : 1200) + Math.random() * 1400);
+// Le même temps « humain » que dans la Chaîne (lire, puis chercher) ; on se presse quand le chrono tourne.
+const reflexion = (q, sait, presse = false) => {
+  const choix = q.choices || [], t = thinkTime({ ...q, choices: choix }, sait ? choix.indexOf(q.good) : -1);
+  return presse ? Math.round(Math.max(2500, t * .62)) : t;
+};
 const iaSait = (p, q, bonus = 0) => botKnows(p.bot, q) || Math.random() < bonus;
 const hote = (texte) => host(esc(texte));
 const dire = (...phrases) => phrases[Math.floor(Math.random() * phrases.length)];

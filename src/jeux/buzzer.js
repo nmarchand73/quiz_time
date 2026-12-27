@@ -1,7 +1,10 @@
 /* ================= Le Dernier Buzz : neuf points, quatre à la suite, face-à-face ================= */
 (() => {
   const ID = 'buzzer', VITESSE = 48; // millisecondes par caractère lu
-  const TOUCHES = ['a', 'p', 'q', 'm'];
+  const TOUCHES = ['p', 'a', 'q', 'm']; // joueur 1 : P, joueur 2 : A
+  // Temps des IA, à l'échelle humaine : lire, se décider, buzzer, puis formuler la réponse.
+  const reaction = p => 1300 - p.bot.level * 250 + Math.random() * 1700;
+  const formuler = () => (G.cfg.reponse === 'choix' ? 1800 : 2800) + Math.random() * 1800;
   const enLice = () => G.players.filter(p => !p.out);
   const humain = list => list.some(p => !p.bot);
 
@@ -75,7 +78,10 @@
     G.plan = {};
     candidats().filter(p => p.bot).forEach(p => {
       const sait = iaSait(p, G.q, -.08);
-      if (sait || Math.random() < .08) G.plan[p.name] = { sait, t: Math.round(duree * (.5 + Math.random() * .7) + (sait ? Math.random() * 2500 : 2500)) };
+      if (!sait && Math.random() >= .08) return;
+      // Il faut avoir lu l'essentiel : d'autant plus que la question est dure et l'IA modeste.
+      const lu = sait ? .72 + Math.random() * .35 + LEVELS.indexOf(G.q.level) * .08 - p.bot.level * .06 : 1 + Math.random() * .3;
+      G.plan[p.name] = { sait, t: Math.round(Math.min(duree + 5500, duree * lu + reaction(p))) };
     });
   }
   const libres = () => candidats().filter(p => !G.exclus.includes(p.name));
@@ -87,7 +93,7 @@
     buzz();
     effet('onde');
     const p = joueur(nom);
-    if (p.bot) plusTard(1400, () => { const sait = G.plan[nom]?.sait; repondu(sait, sait ? G.q.good : G.q.choices.find(c => c !== G.q.good)); });
+    if (p.bot) plusTard(formuler(), () => { const sait = G.plan[nom]?.sait; repondu(sait, sait ? G.q.good : G.q.choices.find(c => c !== G.q.good)); });
   }
   function repondu(juste, dit) {
     if (G.etat !== 'reponse') return;
@@ -229,7 +235,7 @@
     });
     if (p.bot && attend) {
       const sait = iaSait(p, q);
-      plusTard(reflexion(q, sait, 800) * .8, () => { if (G.quatre === Q && Q.q === q) reponseQuatre(sait, sait ? q.good : ''); });
+      plusTard(reflexion(q, sait, true), () => { if (G.quatre === Q && Q.q === q) reponseQuatre(sait, sait ? q.good : ''); });
     }
   }
 
@@ -250,7 +256,7 @@
   function enigmeSuivante() {
     const F = G.face;
     F.n++;
-    Object.assign(F, { e: tirerEnigme(), premier: null, t: 0, rate: [], qui: null, etat: 'main', note: '' });
+    Object.assign(F, { e: tirerEnigme(), premier: null, t: 0, rate: [], qui: null, etat: 'main', note: '', tient: null, depuis: 0 });
     G.phase = 'face';
     face();
   }
@@ -267,7 +273,10 @@
     F.plan = {};
     F.noms.map(joueur).filter(p => p.bot).forEach(p => {
       const sait = iaSait(p, F.e);
-      if (sait || Math.random() < .25) F.plan[p.name] = { sait, t: 2500 + Math.random() * 16500 };
+      if (!sait && Math.random() >= .25) return;
+      // Les meilleures trouvent avec moins d'indices (un nouveau toutes les 5 secondes).
+      const indice = Math.max(0, Math.min(3, Math.round(2.4 - p.bot.level * .5 + (Math.random() - .5) * 2)));
+      F.plan[p.name] = { sait, t: Math.min(19600, indice * 5000 + 2200 + Math.random() * 2500) };
     });
     G.paused = false;
     face();
@@ -280,7 +289,7 @@
     face();
     effet('onde');
     const p = joueur(nom);
-    if (p.bot) plusTard(1500, () => { const s = F.plan[nom]?.sait; reponseFace(s, s ? F.e.good : F.e.choices.find(c => c !== F.e.good)); });
+    if (p.bot) plusTard(formuler(), () => { const s = F.plan[nom]?.sait; reponseFace(s, s ? F.e.good : F.e.choices.find(c => c !== F.e.good)); });
   }
   function reponseFace(juste, dit) {
     const F = G.face;
@@ -337,8 +346,10 @@
       const avant = [Math.floor(F.t / 5000), main()];
       F.t += dt;
       if (F.t >= 20000) return finEnigme('Le temps est écoulé.');
+      // Une IA qui vient de recevoir la main ne buzze pas dans l'instant.
+      if (F.tient !== main()) { F.tient = main(); F.depuis = F.t; }
       const bot = F.plan[main()];
-      if (bot && F.t >= bot.t) return buzzFace(main());
+      if (bot && F.t >= bot.t && F.t >= F.depuis + 1400) return buzzFace(main());
       if (Math.floor(F.t / 5000) !== avant[0] || main() !== avant[1]) face();
     });
   }
@@ -378,7 +389,7 @@
       <path d="M160-10L40 160h240z" fill="#ffd166" opacity=".08"/>
       ${[58, 126, 194, 262].map((x, i) => `<g transform="translate(${x} 0)"><path d="M-28 160v-58h56v58z" fill="#1d2759"/><rect x="-28" y="98" width="56" height="7" rx="3" fill="#ffd166"/><path d="M-17 98a17 17 0 0 1 34 0z" fill="${['#ff6b81','#41e2ff','#ffd166','#35d68a'][i]}"/><text y="138" text-anchor="middle" font-size="22" font-weight="800" fill="#ffe9ad">${[9, 7, 8, 4][i]}</text></g>`).join('')}
       <g stroke="#ffe9ad" stroke-width="4" stroke-linecap="round"><path d="M160 30v14M132 40l9 10M188 40l-9 10"/></g></svg>`,
-    regles: ['🔔 <b>Neuf points</b> : buzzez pendant la lecture. Questions à 1, 2 ou 3 points ; les 3 premiers à 9 passent.', '🔢 <b>Quatre à la suite</b> : un thème, 40 secondes. Une erreur remet la série à zéro. Les 2 meilleures séries passent.', '⚔️ <b>Face-à-face</b> : sur un thème choisi par le mieux classé, quatre indices pour une même réponse ; elle vaut 4, 3, 2 puis 1 point, et la main alterne. Premier à 12.', '⌨️ Au clavier : A, P, Q, M pour buzzer à plusieurs, Espace en solo.'],
+    regles: ['🔔 <b>Neuf points</b> : buzzez pendant la lecture. Questions à 1, 2 ou 3 points ; les 3 premiers à 9 passent.', '🔢 <b>Quatre à la suite</b> : un thème, 40 secondes. Une erreur remet la série à zéro. Les 2 meilleures séries passent.', '⚔️ <b>Face-à-face</b> : sur un thème choisi par le mieux classé, quatre indices pour une même réponse ; elle vaut 4, 3, 2 puis 1 point, et la main alterne. Premier à 12.', '⌨️ Au clavier : à plusieurs, joueur 1 buzze avec P, joueur 2 avec A (puis Q et M) ; Espace en solo.'],
     defauts: { reponse: 'choix' },
     options: [['reponse', 'Répondre', [['choix', '4 choix'], ['clavier', 'Au clavier']]]],
     places: () => '4 pupitres',

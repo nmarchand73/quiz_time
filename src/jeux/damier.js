@@ -159,7 +159,7 @@
   function jouerIA() {
     const D = G.duel, q = D.q, p = main(), sait = iaSait(p, q, q.img ? .08 : 0);
     D.attend = q.at;
-    const delai = Math.round((q.img ? 900 : 1600) + Math.random() * (sait ? 2600 : 3200) + (q.img ? 0 : q.text.length * 14));
+    const delai = q.img ? Math.round(1900 + Math.random() * (sait ? 2400 : 4000)) : reflexion(q, sait, true); // une image se reconnaît vite, pas instantanément
     plusTard(delai, () => { if (G.duel !== D || D.q !== q || D.revele) return; D.attend = 0; sait ? trouve(q.good) : passe(); });
   }
 
