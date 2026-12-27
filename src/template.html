@@ -763,7 +763,7 @@ function turnView() {
     </div>
     ${pods(player, list)}
     <div class="arena">
-      <ol class="panel ladder" aria-label="Chaîne des gains">${chain.map((v,i)=>`<li class="${i<R.step?'done':i===R.step?'next':''}">${window.innerWidth<=760 ? v.toLocaleString('fr-FR') : sum(v)}</li>`).join('')}</ol>
+      <ol class="panel ladder" aria-label="Chaîne des gains">${chain.map((v,i)=>`<li class="${i<R.step?'done':i===R.step?'next':''}">${sum(v)}</li>`).join('')}</ol>
       <section class="panel qcard" aria-live="polite"><div class="turnname">${avatar(player)}<span>${esc(player.name)}</span></div>${body}<p class="note ${/^Raté/.test(R.message||'')?'ko':/^Bonne|abri/.test(R.message||'')?'ok':''}">${esc(R.message||'')}</p></section>
     </div>
     <div class="dock">${dock}</div>`;

@@ -1100,3 +1100,8 @@ body.archipel.archipel .card .answer{font-size:calc(clamp(1.5rem,4vh,2.2rem)*var
   body.archipel.playing.archipel .side:has(.card.pick) .dock .cap b{width:28px;height:28px;font-size:.9rem}
   body.archipel.playing.archipel .side:has(.card.pick) .dock .cap svg{display:block;width:24px;height:24px}
 }
+
+/* ================= Le signe € bien visible partout ================= */
+.sum i{font-size:.86em;margin-left:.1em;opacity:1}
+@media(max-width:760px){body.chaine.playing .ladder li{padding-inline:0;letter-spacing:-.02em}body.chaine.playing .ladder .sum i{margin-left:0}}
+.allpacks{justify-content:center;margin:0 0 10px}

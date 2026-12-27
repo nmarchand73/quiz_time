@@ -336,12 +336,19 @@ function pickThemes(redraw) {
   const listed = PACK_GROUPS.flatMap(g => g[1]), others = BANK.packs.filter(n => !listed.includes(n));
   const groups = [...PACK_GROUPS, ...(others.length ? [['Autres', others]] : [])];
   modal(`<h2>${board ? 'Le thème de la soirée' : 'Les thèmes de la soirée'}</h2>
+    ${board ? '' : '<div class="seg allpacks"><button data-all="1">Tout sélectionner</button><button data-all="">Tout désélectionner</button></div>'}
     ${groups.map(([title, names]) => `<h4>${title}</h4><div class="banks">${names.filter(n => BANK.packs.includes(n)).map(n => `<button style="--c:${packColor(n)}" aria-pressed="${on.has(n)}" data-t="${BANK.packs.indexOf(n)}">${packTile(n, true)}</button>`).join('')}</div>`).join('')}
     <div class="row"><button class="cta" data-close>${board ? 'Fermer' : 'Valider'}</button></div>`);
   dlg.classList.add('themes');
   dlg.scrollTop = 0;
   const done = dlg.onclose;
   dlg.onclose = () => { dlg.classList.remove('themes'); dlg.onclose = null; done?.(); redraw(); };
+  dlg.querySelectorAll('[data-all]').forEach(a => a.onclick = () => {
+    on.clear();
+    if (a.dataset.all) BANK.packs.forEach(n => on.add(n));
+    dlg.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', on.has(BANK.packs[b.dataset.t])));
+    prefs.packs = [...on]; keep();
+  });
   dlg.querySelectorAll('[data-t]').forEach(b => b.onclick = () => {
     const name = BANK.packs[b.dataset.t];
     if (board) { prefs.boardPack = name; keep(); return dlg.close(); }
@@ -362,6 +369,7 @@ function catPanel(open) {
     const on = chosenPacks();
     return `<section class="panel"><h3>2 · Les catégories</h3>${tabs}
     <button class="pickth" data-a="themes">${on.length ? (board ? 'Changer de thème' : 'Modifier la sélection') : board ? 'Choisir le thème' : 'Choisir les thèmes'}<small>${BANK.packs.length} soirées au choix</small></button>
+    ${board ? '' : `<div class="seg" style="margin-top:8px"><button data-a="packsall" data-v="1" aria-pressed="${on.length === BANK.packs.length}">Tout sélectionner</button><button data-a="packsall" data-v="" ${on.length ? '' : 'disabled'}>Tout désélectionner</button></div>`}
     <div class="banks chosen">${on.map(name => `<button style="--c:${packColor(name)}" aria-pressed="true" data-a="themes">${packTile(name)}</button>`).join('')}</div>${board ? on.length ? colorKey(on[0]) : '' : ''}</section>`;
   }
   return `<section class="panel"><h3>2 · Les catégories</h3>${tabs}
@@ -378,6 +386,7 @@ function catPanel(open) {
 const catActions = redraw => ({
   mode2: v => { prefs.themeMode = v === 'packs'; keep(); redraw(); },
   themes: () => pickThemes(redraw),
+  packsall: v => { prefs.packs = v ? [...BANK.packs] : []; keep(); redraw(); },
   fam: k => {
     const themes = themesOf(Number(k)), on = themes.some(c => !prefs.off.includes(c));
     prefs.off = prefs.off.filter(c => !themes.includes(c));
