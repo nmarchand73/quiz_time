@@ -1932,7 +1932,8 @@ function update() {
   const R = G && G.R;
   if (!R || !R.running) return;
   const now = Date.now(), dt = now - R.last;
-  if (!R.paused && !R.locked) R.left -= R.botPlay ? dt / 3 : dt;
+  // Temps réel, comme à l'émission : seule la pause arrête le chrono.
+  if (!R.paused) R.left -= dt;
   R.last = now;
   const el = $('timer');
   if (el) {
@@ -1943,7 +1944,8 @@ function update() {
     $('stage').classList.toggle('tense', s <= 10);
     if (s !== R.saved) { R.saved = s; saveGame(); }
   }
-  if (R.left <= 0) return endRound('Temps écoulé');
+  // Une réponse déjà donnée compte encore : la manche se termine juste après.
+  if (R.left <= 0 && !R.locked) return endRound('Temps écoulé');
   if (!R.paused && R.botPlay) {
     R.botWait -= dt;
     if (R.botWait <= 0) { const play = R.botPlay; R.botPlay = null; play(); }
@@ -2053,7 +2055,7 @@ function turnView() {
         if (R.paused) return setTimeout(next, 300);
         answer(player, good);
       };
-      setTimeout(next, good ? 2200 : 4000);
+      setTimeout(next, good ? 1500 : 2800);
     },
     undo, pause: togglePause
   };
